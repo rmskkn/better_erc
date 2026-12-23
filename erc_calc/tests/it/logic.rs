@@ -1,7 +1,7 @@
 //! Logic truth tables (RPT-14)
 
-use erc_calc::test_support::{Bench, Built, Pin, figure, numbers, reason};
-use erc_calc::{Cell, Entry, Item, Table};
+use erc_calc::test_support::{Bench, Built, Pin, figure, numbers, reason, run};
+use erc_calc::{Cell, Circuit, Entry, Item, Table, Value};
 
 /// A two-input gate in a small package: A on pin 1, B on pin 2, Y on pin 4
 fn gate2(bench: Bench, name: &str, value: &str, nets: [&str; 3]) -> Bench {
@@ -137,6 +137,9 @@ fn type_numbers_name_the_function() {
         ("HEF4011B", "1110"),
         ("4070", "0110"),
         ("4077", "1001"),
+        ("74LS386", "0110"),
+        ("MC74VHC1GT08", "0001"),
+        ("MC74VHC1GT32", "0111"),
     ];
     for (value, want) in cases {
         let bench = gate2(Bench::new(), "U1", value, ["/A", "/B", "/Y"]).build();
@@ -147,6 +150,13 @@ fn type_numbers_name_the_function() {
             .collect();
         assert_eq!(found, want, "{value}");
     }
+}
+
+#[test]
+fn the_1g16_is_a_plain_buffer() {
+    // Nexperia 74LVC1G16, table 4: low gives low, high gives high
+    let bench = gate1(Bench::new(), "U1", "74LVC1G16", ["/A", "/Y"]).build();
+    assert_eq!(function(&bench.entry("logic", &[]), "/Y"), "/A");
 }
 
 #[test]
@@ -439,4 +449,144 @@ fn a_drawn_dual_gate_with_a_spare_one() {
     let bench = Bench::schematic("lib-4_pin_types").build();
     let want = ["/OUT4 from /IN1, /IN2", "/OUT5 from /IN1, /IN2"];
     assert_eq!(titles(&bench), want);
+}
+
+/// Two buffers with R1 between them and R2 from the input of the second to `to`
+fn divided(series: &str, pull: &str, to: &str) -> Entry {
+    let bench = gate1(Bench::new(), "U1", "74LVC1G34", ["/A", "/M"]);
+    let bench = gate1(bench, "U2", "74LVC1G34", ["/N", "/Y"]);
+    let bench = bench.resistor("R1", series, ["/M", "/N"]);
+    let answer = bench
+        .resistor("R2", pull, ["/N", to])
+        .build()
+        .run("logic", &[]);
+    let mut entries = answer.entries.into_iter();
+    entries
+        .find(|e| e.title.starts_with("/Y"))
+        .expect("the second buffer gives an entry")
+}
+
+#[test]
+fn a_pull_behind_a_series_resistor_divides_the_level() {
+    // 1 kΩ to 3.3 V against 100 kΩ to 0 V: 3.27 V, high whatever U1 does
+    assert_eq!(function(&divided("100k", "1k", "+3V3"), "/Y"), "always 1");
+    assert_eq!(function(&divided("100k", "1k", "GND"), "/Y"), "always 0");
+    // 1.65 V at the high level of U1 is no level
+    let entry = divided("10k", "10k", "GND");
+    let why = reason(&figure(&entry, "Function of /Y").value);
+    assert!(why.contains("R1") && why.contains("R2"), "{why}");
+    // A fifth of the pull passes the signal: a sixth of the rail is still low
+    assert_eq!(function(&divided("2k", "10k", "+3V3"), "/Y"), "/A");
+    assert_eq!(function(&divided("33", "10k", "GND"), "/Y"), "/A");
+}
+
+/// A solder jumper of two pins
+fn jumper(bench: Bench, state: &str, nets: [&str; 2]) -> Bench {
+    let pins = [
+        Pin::passive("1", "A", nets[0]),
+        Pin::passive("2", "B", nets[1]),
+    ];
+    let symbol = format!("Jumper:SolderJumper_2_{state}");
+    bench.part("JP1", &symbol, &format!("SolderJumper_2_{state}"), &pins)
+}
+
+#[test]
+fn an_open_jumper_joins_nothing() {
+    let gate = || gate2(Bench::new(), "U1", "74LVC1G08", ["/A", "/B", "/Y"]);
+    let pulled = |state: &str| {
+        let bench = jumper(gate(), state, ["/B", "GND"]);
+        let bench = bench.resistor("R1", "10k", ["/B", "+3V3"]);
+        bench.build().entry("logic", &[])
+    };
+    let open = pulled("Open");
+    assert_eq!(function(&open, "/Y"), "/A");
+    assert_note(&open.notes, "JP1");
+    assert_eq!(function(&pulled("Bridged"), "/Y"), "always 0");
+
+    let between = |state: &str| {
+        jumper(gate(), state, ["/A", "/B"])
+            .build()
+            .entry("logic", &[])
+    };
+    assert_eq!(function(&between("Open"), "/Y"), "/A and /B");
+    assert_eq!(function(&between("Bridged"), "/Y"), "/A");
+}
+
+#[test]
+fn a_pull_through_an_open_jumper_holds_nothing() {
+    let bench = gate2(Bench::new(), "U1", "74LVC1G08", ["/A", "/B", "/Y"]);
+    let bench = jumper(bench, "Open", ["/B", "/P"]);
+    let bench = bench.resistor("R1", "10k", ["/P", "+3V3"]).build();
+    assert_eq!(function(&bench.entry("logic", &[]), "/Y"), "/A and /B");
+}
+
+/// A supply of two pins from outside
+fn supply(bench: Bench, name: &str, rail: &str) -> Bench {
+    let pins = [
+        Pin::passive("1", "Pin_1", rail),
+        Pin::passive("2", "Pin_2", "GND"),
+    ];
+    bench.part(name, "Connector:Conn_01x02", "Conn", &pins)
+}
+
+/// The function of /Y with every supply on and without the one from J1
+fn without_j1(bench: Bench) -> [Value; 2] {
+    let bench = supply(supply(bench, "J1", "+12V"), "J2", "+3V3").build();
+    let of = |cx: &Circuit| {
+        let answer = run(cx, "logic", &[]);
+        figure(&answer.entries[0], "Function of /Y").value.clone()
+    };
+    [of(&bench.circuit()), of(&bench.circuit_in("J1 absent"))]
+}
+
+#[test]
+fn a_pull_to_a_rail_that_is_off_sets_no_level() {
+    let bench = gate1(Bench::new(), "U1", "74LVC1G34", ["/N", "/Y"]);
+    let [on, off] = without_j1(bench.resistor("R1", "10k", ["+12V", "/N"]));
+    assert_eq!(on.show(), "always 1");
+    assert!(reason(&off).contains("+12V"), "{off:?}");
+}
+
+#[test]
+fn a_gate_without_its_supply_has_no_function() {
+    let pins = [
+        Pin::input("2", "A", "/A"),
+        Pin::power("3", "GND", "GND"),
+        Pin::output("4", "Y", "/Y"),
+        Pin::power("5", "VCC", "+12V"),
+    ];
+    let bench = Bench::new().part("U1", "74xx:CD4050B", "CD4050B", &pins);
+    let [on, off] = without_j1(bench);
+    assert_eq!(on.show(), "/A");
+    assert!(reason(&off).contains("no supply"), "{off:?}");
+}
+
+#[test]
+fn a_gate_that_its_fixed_inputs_decide_has_that_function() {
+    let bench = gate2(Bench::new(), "U1", "74LVC1G08", ["", "GND", "/Y"]);
+    let entry = bench.build().entry("logic", &[]);
+    assert_eq!(rows(&entry), ["0"]);
+    assert_eq!(function(&entry, "/Y"), "always 0");
+    // The level of a loop that an input holds goes on to the next gate
+    let bench = gate2(Bench::new(), "U1", "74LVC1G00", ["GND", "/Q2", "/Q1"]);
+    let bench = gate2(bench, "U2", "74LVC1G00", ["/R", "/Q1", "/Q2"]);
+    let entry = bench.build().entry("logic", &[]);
+    assert_eq!(rows(&entry), ["0 1 1", "1 1 0"]);
+    assert_eq!(function(&entry, "/Q1"), "always 1");
+}
+
+#[test]
+fn many_inputs_with_a_loop_do_not_promise_formulas() {
+    let mut bench = gate2(Bench::new(), "U1", "74LVC1G02", ["/R", "/Q2", "/Q1"]);
+    bench = gate2(bench, "U2", "74LVC1G02", ["/S", "/Q1", "/Q2"]);
+    bench = gate2(bench, "U3", "74LVC1G08", ["/Q1", "/I3", "/N3"]);
+    bench = gate2(bench, "U4", "74LVC1G08", ["/N3", "/I4", "/N4"]);
+    bench = gate2(bench, "U5", "74LVC1G08", ["/N4", "/I5", "/N5"]);
+    bench = gate2(bench, "U6", "74LVC1G08", ["/N5", "/I6", "/N6"]);
+    bench = gate2(bench, "U7", "74LVC1G08", ["/N6", "/I7", "/Y"]);
+    let entry = bench.build().entry("logic", &[]);
+    assert_note(&entry.notes, "7 inputs");
+    assert_note(&entry.notes, "no formula");
+    let promises = entry.notes.iter().any(|n| n.contains("say the same"));
+    assert!(!promises, "{:?}", entry.notes);
 }

@@ -4,9 +4,10 @@ use super::Level;
 use super::parts::{Gate, net_of};
 use crate::circuit::Circuit;
 use erc_analysis::access::is_series;
+use erc_analysis::conduction::Element;
 use erc_analysis::graph::net_pins;
 use erc_analysis::pins::Drive;
-use erc_analysis::pull::pulls;
+use erc_analysis::pull::{Pull, SERIES_FRACTION_MAX, pulls};
 use erc_model::class::DiodeKind;
 use erc_model::part_data::PullSide;
 use erc_model::{EcadPinType, NetId, NetKind, PartClass, PartId, PinId};
@@ -14,6 +15,11 @@ use std::collections::{BTreeMap, BTreeSet};
 
 /// Of two resistors into a net, the one this many times smaller sets its level
 const DOMINANT_RATIO: f64 = 10.0;
+/// How far from a rail, as a part of the supply, a level still counts: a driven net in front of the largest series
+/// resistor that `erc_analysis::pull` lets a pull hold through
+const LEVEL_OFFSET_MAX: f64 = SERIES_FRACTION_MAX / (1.0 + SERIES_FRACTION_MAX);
+/// The rounding of the arithmetic, as a part of the supply
+const ROUNDING: f64 = 1e-9;
 
 /// A two-pin part from one net to another that a signal passes
 struct Series {
@@ -27,7 +33,7 @@ fn series(cx: &Circuit, net: NetId) -> Vec<Series> {
     let mut out = Vec::new();
     for pin in net_pins(board, net) {
         let part = board.pin(pin).part;
-        if !is_series(cx.view, cx.classes, part) {
+        if !is_series(cx.view, cx.classes, part) || is_open_jumper(cx, part) {
             continue;
         }
         let ohms = match cx.classes.get(part).is_dc_tie() {
@@ -41,6 +47,67 @@ fn series(cx: &Circuit, net: NetId) -> Vec<Series> {
         out.extend(far.map(|far| Series { part, far, ohms }));
     }
     out
+}
+
+/// Whether nothing says that a jumper is closed: the conduction graph has a switch for it, not a short
+fn is_open_jumper(cx: &Circuit, part: PartId) -> bool {
+    let is_closed = || {
+        let pins = cx.board().part(part).pins.iter();
+        let nets = pins.filter_map(|pin| cx.board().pin(*pin).net);
+        let mut edges = nets.flat_map(|net| cx.conduction.edges_at(net));
+        edges.any(|edge| edge.part == part && edge.element == Element::Short)
+    };
+    cx.classes.get(part) == PartClass::Jumper && !is_closed()
+}
+
+/// The resistors from a net to the supplies, as conductances in siemens
+#[derive(Clone, Copy, Debug, Default)]
+struct Strength {
+    up: f64,
+    down: f64,
+    /// To a rail without a supply, which may be at any level
+    unsure: f64,
+    /// A resistor on the net has no value that reads
+    is_unread: bool,
+}
+
+impl Strength {
+    fn is_none(self) -> bool {
+        !self.is_unread && self.up + self.down + self.unsure == 0.0
+    }
+
+    /// The level that the resistors give a net against a signal behind `ohms`; `None` when the signal passes
+    fn against(self, ohms: f64) -> Option<Level> {
+        if self.is_none() {
+            return None;
+        }
+        if self.is_unread || !ohms.is_finite() {
+            return Some(Level::Unknown);
+        }
+        let series = 1.0 / ohms;
+        let all = self.up + self.down + self.unsure + series;
+        let is_low = |siemens: f64| siemens / all <= LEVEL_OFFSET_MAX + ROUNDING;
+        let is_high = |siemens: f64| siemens / all >= 1.0 - LEVEL_OFFSET_MAX - ROUNDING;
+        if is_low(self.up + self.unsure) && is_high(self.up + series) {
+            None
+        } else if is_high(self.up) {
+            Some(Level::High)
+        } else if is_low(self.up + self.unsure + series) {
+            Some(Level::Low)
+        } else {
+            Some(Level::Unknown)
+        }
+    }
+}
+
+/// What holds a net while every output on it is open
+struct Rest {
+    level: Level,
+    /// The resistors that do
+    parts: BTreeSet<PartId>,
+    strength: Strength,
+    /// Why the level is not known, where it is not that the pulls go both ways
+    doubt: Option<String>,
 }
 
 /// Nets that 0 Ω links, beads and jumpers make one
@@ -106,6 +173,9 @@ pub(super) struct Node {
     pub(super) rest: Level,
     /// The resistors that make `rest`, or the fixed level
     pub(super) pulls: BTreeSet<PartId>,
+    strength: Strength,
+    /// Why `rest` is not known, where it is not that the pulls go both ways
+    doubt: Option<String>,
     /// Whether something other than the gates is on it
     pub(super) is_used: bool,
     pub(super) notes: Vec<String>,
@@ -180,15 +250,17 @@ impl<'a> Wiring<'a> {
         let tied = Tied::of(cx, root);
         let is_named = |net: &&NetId| cx.board().net(**net).kind == NetKind::Named;
         let name = tied.nets.iter().find(is_named).copied().unwrap_or(root);
-        let (rest, pulls) = self.rest(&tied);
+        let rest = self.rest(&tied);
         let others = self.others(&tied);
         let mut node = Node {
             name,
             source: Source::Free,
-            rest,
-            pulls,
+            rest: rest.level,
+            pulls: rest.parts,
+            strength: rest.strength,
+            doubt: rest.doubt,
             is_used: !others.is_empty(),
-            notes: Vec::new(),
+            notes: self.open_jumpers(&tied),
             tied,
         };
         if let Some(fixed) = self.by_power(&node.tied, drivers.contains_key(&root)) {
@@ -273,7 +345,7 @@ impl<'a> Wiring<'a> {
             return;
         }
         match self.feeder(&node.tied) {
-            Feeder::One(part, far) => {
+            Feeder::One(part, far, ohms) => {
                 let feeders = drivers.get(&far);
                 // A resistor from a gate's output back to its own input, as for hysteresis, is not what drives a net
                 // that something else drives
@@ -282,7 +354,13 @@ impl<'a> Wiring<'a> {
                     inputs.iter().any(|pin| self.pins.get(pin) == Some(&root))
                 });
                 if givers.is_empty() || (feeders.is_some() && !is_own) {
-                    node.source = Source::Through(part, far);
+                    node.source = match node.strength.against(ohms) {
+                        None => Source::Through(part, far),
+                        Some(level) => Source::Fixed(level, self.divided(node, part, level)),
+                    };
+                    if matches!(node.source, Source::Fixed(..)) {
+                        node.pulls.insert(part);
+                    }
                     return;
                 }
             }
@@ -316,7 +394,44 @@ impl<'a> Wiring<'a> {
         }
     }
 
+    /// Why the signal behind a resistor does not decide the level of a net
+    fn divided(&self, node: &Node, series: PartId, level: Level) -> String {
+        let cx = self.cx;
+        let (name, series) = (cx.net_name(node.name), cx.part_name(series));
+        let pulls: Vec<&str> = node.pulls.iter().map(|p| cx.part_name(*p)).collect();
+        let pulls = pulls.join(", ");
+        match (level.bit(), &node.doubt) {
+            (Some(bit), _) => format!(
+                "{name} is always {}: {pulls} outweighs the signal through {series}.",
+                u8::from(bit)
+            ),
+            (None, Some(doubt)) => doubt.clone(),
+            (None, None) => format!(
+                "{series} and {pulls} divide the signal to {name}: it does not reach both levels for sure."
+            ),
+        }
+    }
+
+    /// Notes on the jumpers that would join these nets to others
+    fn open_jumpers(&self, tied: &Tied) -> Vec<String> {
+        let cx = self.cx;
+        let pins = tied.nets.iter().flat_map(|net| net_pins(cx.board(), *net));
+        let parts: BTreeSet<PartId> = pins.map(|pin| cx.board().pin(pin).part).collect();
+        let is_open = |part: &PartId| cx.view.fitted(*part) && is_open_jumper(cx, *part);
+        let open = parts.into_iter().filter(is_open);
+        open.map(|part| {
+            format!(
+                "{} counts as open: its symbol does not say that it is closed.",
+                cx.part_name(part)
+            )
+        })
+        .collect()
+    }
+
     pub(super) fn both_ways(&self, node: &Node) -> String {
+        if let Some(doubt) = &node.doubt {
+            return doubt.clone();
+        }
         let parts: Vec<&str> = node.pulls.iter().map(|p| self.cx.part_name(*p)).collect();
         format!(
             "No single level holds {} while nothing drives it: {} pull it.",
@@ -349,25 +464,56 @@ impl<'a> Wiring<'a> {
         far.sort_by(|a, b| a.0.total_cmp(&b.0));
         match far.as_slice() {
             [] => Feeder::None,
-            [(_, part, net)] => Feeder::One(*part, *net),
+            [(ohms, part, net)] => Feeder::One(*part, *net, *ohms),
             [(least, part, net), (next, ..), ..]
                 if least.is_finite() && least * DOMINANT_RATIO <= *next =>
             {
-                Feeder::One(*part, *net)
+                Feeder::One(*part, *net, *least)
             }
             several => Feeder::Mixed(several.iter().map(|(_, p, _)| cx.part_name(*p)).collect()),
         }
     }
 
-    /// The level with every output on the nets open, and the resistors that make it
-    fn rest(&self, tied: &Tied) -> (Level, BTreeSet<PartId>) {
+    /// What holds the nets with every output on them open
+    fn rest(&self, tied: &Tied) -> Rest {
         let cx = self.cx;
         let (mut is_up, mut is_down, mut is_switched) = (false, false, false);
         let mut parts = BTreeSet::new();
+        let mut strength = Strength::default();
+        let mut doubt = None;
         for net in &tied.nets {
-            let found = pulls(cx.view, cx.classes, cx.values, cx.power, cx.feeds, *net);
-            is_up |= !found.up.is_empty();
-            is_down |= !found.down.is_empty();
+            let mut found = pulls(cx.view, cx.classes, cx.values, cx.power, cx.feeds, *net);
+            for list in [&mut found.up, &mut found.down, &mut found.switched] {
+                list.retain(|pull| !pull.via.is_some_and(|via| is_open_jumper(cx, via)));
+            }
+            let mut add = |pull: &Pull, to: fn(&mut Strength) -> &mut f64| {
+                // One behind a series part is on another net
+                if pull.via.is_none() {
+                    match cx.values.get(pull.part).value {
+                        Some(ohms) => *to(&mut strength) += 1.0 / ohms,
+                        None => strength.is_unread = true,
+                    }
+                }
+            };
+            for pull in &found.up {
+                if let Some(state) = cx.state.filter(|state| state.is_off(pull.to)) {
+                    add(pull, |s| &mut s.unsure);
+                    doubt = Some(format!(
+                        "{} pulls {} to {}, which has no supply in the power state `{}`.",
+                        cx.part_name(pull.part),
+                        cx.net_name(*net),
+                        cx.net_name(pull.to),
+                        state.name
+                    ));
+                } else {
+                    add(pull, |s| &mut s.up);
+                    is_up = true;
+                }
+            }
+            for pull in &found.down {
+                add(pull, |s| &mut s.down);
+                is_down = true;
+            }
             is_switched |= !found.switched.is_empty();
             parts.extend(found.parts());
         }
@@ -379,12 +525,18 @@ impl<'a> Wiring<'a> {
             }
         }
         let level = match (is_up, is_down, is_switched) {
+            _ if doubt.is_some() => Level::Unknown,
             (true, false, _) => Level::High,
             (false, true, false) => Level::Low,
             (false, false, false) => Level::Open,
             _ => Level::Unknown,
         };
-        (level, parts)
+        Rest {
+            level,
+            parts,
+            strength,
+            doubt,
+        }
     }
 
     /// The pins on the nets that are neither of the gates nor of a part that only passes, loads or clamps a signal
@@ -503,7 +655,8 @@ impl<'a> Wiring<'a> {
 
 enum Feeder<'a> {
     None,
-    One(PartId, NetId),
+    /// The resistor, the net behind it and its ohms, infinite where the value does not read
+    One(PartId, NetId, f64),
     /// Several resistors, none of which decides, by their names
     Mixed(Vec<&'a str>),
 }

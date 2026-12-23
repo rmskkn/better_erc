@@ -36,9 +36,11 @@ fn series_74(word: &str) -> Option<Function> {
     if !(is_maker && is_known) {
         return None;
     }
-    // One to three gates in a small package: `1G08`, `2GU04`, `1T08`
+    // One to three gates in a small package: `1G08`, `2GU04`, `1T08`, and with TTL levels `1GT08`
     let (size, number) = match number.as_bytes() {
-        [b'1'..=b'3', b'G' | b'T', ..] => (&number[1..2], number[2..].trim_start_matches('U')),
+        [b'1'..=b'3', b'G' | b'T', ..] => {
+            (&number[1..2], number[2..].trim_start_matches(['U', 'T']))
+        }
         _ => ("", number),
     };
     function_74(leading_digits(number), size)
@@ -50,8 +52,8 @@ fn leading_digits(text: &str) -> &str {
 }
 
 /// The function by the number in the 74 series: TI, Logic Guide, SDYU001AD, appendix D, and for 132 the SN74HC132
-/// datasheet. `size` is `G` or `T` for the small packages, where 16 and 17 are other functions than in `SN7416` and
-/// `SN7417`.
+/// datasheet. `size` is `G` or `T` for the small packages, where 16 (Nexperia 74LVC1G16, table 4) and 17 are
+/// other functions than in `SN7416` and `SN7417`.
 ///
 /// The configurable gates are by table 7-1 of their datasheets: SN74LVC1G57 (SCES414Q), SN74LVC1G97 (SCES416O) and
 /// SN74LVC1G98 (SCES417M). The table of SN74LVC1G58 (SCES415O) names its columns in an order that contradicts its
@@ -71,17 +73,19 @@ fn function_74(number: &str, size: &str) -> Option<Function> {
         ("27", _) => gate(Or, true, 3),
         ("33", _) => gate(Or, true, 2).open_drain(),
         ("04" | "14", _) => Function::pass(true),
-        ("05" | "06", _) | ("16", "G") => Function::pass(true).open_drain(),
+        ("05" | "06", _) => Function::pass(true).open_drain(),
         ("08" | "7001", _) => gate(And, false, 2),
         ("09", _) => gate(And, false, 2).open_drain(),
         ("11", _) => gate(And, false, 3),
         ("21", _) => gate(And, false, 4),
         ("32" | "7032", _) => gate(Or, false, 2),
         ("86", _) => gate(Xor, false, 2),
-        ("386", _) => gate(Xor, false, 3),
+        // Three inputs only in the small package: `74LS386` is a quad gate with two
+        ("386", "G") => gate(Xor, false, 3),
+        ("386", _) => gate(Xor, false, 2),
         ("7266", _) => gate(Xor, true, 2),
         ("266", _) => gate(Xor, true, 2).open_drain(),
-        ("34", _) | ("17", "G" | "T") => Function::pass(false),
+        ("34", _) | ("16" | "17", "G") | ("17", "T") => Function::pass(false),
         ("07", _) => Function::pass(false).open_drain(),
         ("125", _) => enabled(true),
         ("126", _) => enabled(false),

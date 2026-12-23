@@ -482,6 +482,30 @@ impl<'a> Group<'a> {
         }
     }
 
+    /// The levels of the inputs in each row of the truth table; the first input changes the slowest, as in a datasheet
+    fn given(&self) -> impl Iterator<Item = Vec<Level>> {
+        let count = self.inputs.len();
+        (0..1_usize << count).map(move |row| {
+            let bit = |at: usize| Level::of(Some((row >> (count - 1 - at)) & 1 == 1));
+            (0..count).map(bit).collect()
+        })
+    }
+
+    /// The driven nets that have one level whatever the inputs are, also where an open pin or a loop leaves the
+    /// formula of a gate without a term
+    fn constants(&self) -> BTreeMap<NetId, Level> {
+        let rows: Vec<BTreeMap<NetId, Level>> = match self.inputs.len() <= INPUTS_MAX {
+            true => self.given().map(|given| self.settle(&given)).collect(),
+            false => vec![self.settle(&vec![Level::Unknown; self.inputs.len()])],
+        };
+        let constant = |net: &NetId| {
+            let level = rows.first()?[net];
+            let is_level = matches!(level, Level::Low | Level::High | Level::Open);
+            (is_level && rows.iter().all(|row| row[net] == level)).then_some((*net, level))
+        };
+        self.driven.iter().filter_map(constant).collect()
+    }
+
     /// The levels of the driven nets with given inputs. Every net starts unknown and takes the level that the known
     /// ones decide, until nothing changes: a net in a loop stays unknown where the inputs do not decide it (ternary
     /// simulation, E. B. Eichelberger, Hazard Detection in Combinational and Sequential Switching Circuits, IBM
@@ -574,18 +598,36 @@ impl<'a> Group<'a> {
 
     /// The formulas of the driven nets
     fn formulas(&self) -> BTreeMap<NetId, Formula> {
-        let mut known: BTreeMap<NetId, Formula> = BTreeMap::new();
+        let constant = |(net, level): (NetId, Level)| {
+            let formula = match level.bit() {
+                Some(bit) => Formula::plain(Expr::Const(bit)),
+                None => Formula {
+                    text: Ok("always Z".to_owned()),
+                    logic: Err(self.floats(net)),
+                },
+            };
+            (net, formula)
+        };
+        let mut known: BTreeMap<NetId, Formula> =
+            self.constants().into_iter().map(constant).collect();
         // The nets inside come first in `driven`, but only the order of the gates has every net after what it needs
         for gate in &self.gates {
             let net = self.wiring.pins[&self.wiring.gates[*gate].output];
             let drivers = self.wiring.drivers(net);
             let is_last = self.gates.iter().rev().find(|g| drivers.contains(g)) == Some(gate);
-            if is_last {
+            if is_last && !known.contains_key(&net) {
                 let formula = self.formula(net, &known);
                 known.insert(net, formula.unwrap_or_else(Formula::missing));
             }
         }
         known
+    }
+
+    fn floats(&self, net: NetId) -> Missing {
+        Missing::new(format!(
+            "{} floats while no output drives it.",
+            self.name(net)
+        ))
     }
 
     fn formula(&self, net: NetId, known: &BTreeMap<NetId, Formula>) -> Result<Formula, Missing> {
@@ -606,12 +648,6 @@ impl<'a> Group<'a> {
             terms.push((function.stage, function.formula(&inputs), on));
         }
         let rest = wiring.nodes[&net].rest;
-        let floats = || {
-            Missing::new(format!(
-                "{} floats while no output drives it.",
-                self.name(net)
-            ))
-        };
         if terms.iter().all(|(stage, ..)| *stage == Stage::OpenDrain) {
             // Each may pull it low, so it is high only when all let go
             let terms = terms.into_iter().map(|(_, expr, _)| expr).collect();
@@ -625,7 +661,7 @@ impl<'a> Group<'a> {
                         Expr::Const(false) => Ok("always 0".to_owned()),
                         _ => Ok(format!("0 when {}, else Z", high.not().show())),
                     },
-                    logic: Err(floats()),
+                    logic: Err(self.floats(net)),
                 }),
                 Level::Unknown => Err(Missing::new(wiring.both_ways(&wiring.nodes[&net]))),
             };
@@ -645,7 +681,7 @@ impl<'a> Group<'a> {
             }
             (Expr::Const(false), _) => Formula {
                 text: Ok("always Z".to_owned()),
-                logic: Err(floats()),
+                logic: Err(self.floats(net)),
             },
             (on, _) => {
                 let level = match &expr {
@@ -654,7 +690,7 @@ impl<'a> Group<'a> {
                 };
                 Formula {
                     text: Ok(format!("{level} when {}, else Z", on.show())),
-                    logic: Err(floats()),
+                    logic: Err(self.floats(net)),
                 }
             }
         })
@@ -684,13 +720,20 @@ impl<'a> Group<'a> {
         };
         let (parts, nets) = self.subjects();
         let mut entry = Entry::new(title).about(nets).about(parts);
-        entry.figures = self.figures();
+        let formulas = self.formulas();
+        entry.figures = self.figures(&formulas);
         entry.notes = self.notes();
         if self.inputs.len() <= INPUTS_MAX {
             entry.tables.push(self.truth_table());
         } else {
+            let is_missing = |net: &NetId| formulas.get(net).is_none_or(|f| f.text.is_err());
+            let missing: Vec<NetId> = self.outputs.iter().copied().filter(is_missing).collect();
+            let formulas = match missing.as_slice() {
+                [] => "the formulas say the same".to_owned(),
+                missing => format!("no formula describes {}", self.names(missing)),
+            };
             entry.notes.push(format!(
-                "The circuit has {} inputs. A truth table is made for up to {INPUTS_MAX}; the formulas say the same.",
+                "The circuit has {} inputs. A truth table is made for up to {INPUTS_MAX}; {formulas}.",
                 self.inputs.len()
             ));
         }
@@ -737,8 +780,7 @@ impl<'a> Group<'a> {
         (parts, nets)
     }
 
-    fn figures(&self) -> Vec<Figure> {
-        let formulas = self.formulas();
+    fn figures(&self, formulas: &BTreeMap<NetId, Formula>) -> Vec<Figure> {
         let mut out = Vec::new();
         for net in &self.outputs {
             let value = match formulas.get(net).map(|f| f.text.clone()) {
@@ -808,12 +850,7 @@ impl<'a> Group<'a> {
             (self.name(*net), help)
         }));
         let mut table = Table::new("Truth table", &columns);
-        let count = self.inputs.len();
-        for row in 0..1_usize << count {
-            // The first input changes the slowest, as in a datasheet
-            let given: Vec<Level> = (0..count)
-                .map(|at| Level::of(Some((row >> (count - 1 - at)) & 1 == 1)))
-                .collect();
+        for given in self.given() {
             let levels = self.settle(&given);
             let nets = self.inputs.iter().chain(&self.driven);
             table.row(nets.map(|net| self.cell(*net, levels[net])).collect());
