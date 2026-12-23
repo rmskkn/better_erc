@@ -106,7 +106,7 @@ pub(super) struct Watch {
 
 impl Watch {
     /// Starts the watcher; its events wake `wake`'s UI when given (not in tests, which ask for each frame)
-    pub(super) fn start(&mut self, wake: Option<egui::Context>) {
+    pub(super) fn start(&mut self, wake: Option<super::Wake>) {
         if self.watcher.is_some() {
             return;
         }
@@ -115,9 +115,9 @@ impl Watch {
             if let Ok(ev) = ev
                 && !matches!(ev.kind, notify::EventKind::Access(_))
                 && tx.send(ev.paths).is_ok()
-                && let Some(ctx) = &wake
+                && let Some(wake) = &wake
             {
-                ctx.request_repaint();
+                wake.wake();
             }
         };
         match notify::recommended_watcher(handler) {
