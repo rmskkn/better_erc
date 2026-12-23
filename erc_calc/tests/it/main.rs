@@ -6,6 +6,7 @@ mod dcdc;
 mod decoupling;
 mod divider;
 mod filter;
+mod gaps;
 mod logic;
 mod opamp;
 mod passive;

@@ -1,6 +1,9 @@
 //! The calculations as a terminal shows them.
 
-use super::{CalcReport, Calculation, Cell, Entry, Input, InputKind, InputSpec, ItemName, Placed};
+use super::{
+    CalcReport, Calculation, Cell, Entry, Input, InputKind, InputSpec, ItemName, Placed, Unknowns,
+    unknowns_title,
+};
 use crate::lookup::text::{BOLD, Cell as Shown, DIM, WARN, paint, plain, table};
 use erc_calc::{Table, Value};
 use std::fmt::Write as _;
@@ -48,7 +51,7 @@ pub(super) fn title(placed: &Placed<ItemName>) -> String {
 
 impl CalcReport {
     /// The report as text, coloured when `colour`
-    pub fn render(&self, colour: bool) -> String {
+    pub fn render(&self, unknowns: Unknowns, colour: bool) -> String {
         let mut out = String::new();
         if let Some(state) = &self.state {
             let _ = writeln!(out, "Power state: {state}");
@@ -58,8 +61,26 @@ impl CalcReport {
             for note in &section.notes {
                 let _ = writeln!(out, "  {}", paint(colour, DIM, note));
             }
-            for placed in &section.entries {
+            let (known, unknown) = section.split();
+            for placed in known {
                 entry(&mut out, placed, colour);
+            }
+            if unknown.is_empty() {
+                continue;
+            }
+            let title = paint(colour, BOLD, &unknowns_title(unknown.len()));
+            let more = match unknowns {
+                Unknowns::Folded => paint(colour, DIM, " (--all shows them)"),
+                Unknowns::Shown => String::new(),
+            };
+            let _ = writeln!(out, "\n  {title}{more}");
+            if let Some(missing) = &section.missing {
+                let _ = writeln!(out, "{INDENT}{missing}");
+            }
+            if unknowns == Unknowns::Shown {
+                for placed in unknown {
+                    entry(&mut out, placed, colour);
+                }
             }
         }
         out
