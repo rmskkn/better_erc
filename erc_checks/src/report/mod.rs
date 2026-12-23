@@ -1,18 +1,17 @@
 //! The result of a run: [`Report`], serialisable to JSON with a versioned schema, compared with a baseline report,
 //! and rendered as text, Markdown ([`markdown`]) and SARIF 2.1 ([`sarif`]).
 
+pub mod alike;
+mod list;
 pub mod markdown;
-mod merge;
 mod needles;
 pub mod sarif;
-
-pub use merge::MERGE_SHOWN;
+mod text;
 
 use crate::catalogue::catalogue;
-use crate::finding::{BaselineState, Confidence, Finding, NotRun};
+use crate::finding::{BaselineState, Finding, NotRun};
 use crate::meta::{Severity, Tier};
-use crate::project_file::waiver::{WaiverOutcome, WaiverStatus, day};
-use anstyle::{AnsiColor, Style};
+use crate::project_file::waiver::WaiverOutcome;
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 use std::fmt::Write;
@@ -211,7 +210,7 @@ impl Report {
 
     /// [`Report::to_text`] as `render` says: coloured or not, with or without the related subjects
     pub fn to_text_with(&self, render: Render) -> String {
-        let st = Styles::new(render.color);
+        let st = text::Styles::new(render.color);
         let mut out = String::new();
         for b in &self.summary.boards {
             let variant = self
@@ -235,16 +234,9 @@ impl Report {
         }
         let cat = catalogue();
         let mut category = None;
-        let (items, style) = merge::split_style(merge::items(&self.findings, render.merge));
-        for item in items {
-            let f = match item {
-                merge::Item::Full(f) => f,
-                merge::Item::Rest(r) => {
-                    write_rest(&mut out, &r, &st);
-                    continue;
-                }
-            };
-            let c = f.check.split('-').next().unwrap_or("");
+        let (lines, style) = list::split_style(list::lines(&self.findings, render.merge));
+        for l in &lines {
+            let c = l.check().split('-').next().unwrap_or("");
             if category != Some(c) {
                 category = Some(c);
                 let title = cat
@@ -260,7 +252,7 @@ impl Report {
                 )
                 .unwrap();
             }
-            write_finding(&mut out, f, &st, render.related);
+            text::write_lines(&mut out, l, &st, render);
         }
         if style.count > 0 {
             writeln!(
@@ -271,7 +263,9 @@ impl Report {
                 st.bold.render_reset()
             )
             .unwrap();
-            write_items(&mut out, style.items, &st, render);
+            for l in &style.lines {
+                text::write_lines(&mut out, l, &st, render);
+            }
         }
         if !self.candidates.is_empty() {
             writeln!(
@@ -281,7 +275,7 @@ impl Report {
                 st.bold.render_reset()
             )
             .unwrap();
-            write_findings(&mut out, &self.candidates, &st, render);
+            text::write_findings(&mut out, &self.candidates, &st, render);
         }
         if let Some(d) = &self.baseline
             && !d.fixed.is_empty()
@@ -293,7 +287,7 @@ impl Report {
                 st.bold.render_reset()
             )
             .unwrap();
-            write_findings(&mut out, &d.fixed, &st, render);
+            text::write_findings(&mut out, &d.fixed, &st, render);
         }
         let not_run: Vec<&NotRun> = self.not_run().collect();
         if !not_run.is_empty() {
@@ -319,28 +313,13 @@ impl Report {
                 writeln!(out, "  {} {}: {}", n.kind, n.at, n.message).unwrap();
             }
         }
-        writeln!(out, "\n{}", self.summary_line_merged(self.merged(render))).unwrap();
+        writeln!(out, "\n{}", self.summary_line()).unwrap();
         out
-    }
-
-    /// How many findings `render` merges away in the text and Markdown reports: of the findings, the candidates
-    /// and the baseline's fixed findings
-    pub fn merged(&self, render: Render) -> usize {
-        let fixed = self.baseline.as_ref().map_or(&[][..], |d| &d.fixed[..]);
-        [&self.findings[..], &self.candidates[..], fixed]
-            .iter()
-            .map(|l| merge::merged(l, render.merge))
-            .sum()
     }
 
     /// `2 errors, 0 warnings, ... · checks: 11 ran, 0 not run, 502 planned · 3 ms`, with the baseline delta when
     /// there is one
     pub fn summary_line(&self) -> String {
-        self.summary_line_merged(0)
-    }
-
-    /// [`Report::summary_line`], saying how many findings were merged when any were
-    fn summary_line_merged(&self, merged: usize) -> String {
         let s = &self.summary;
         let baseline = self.baseline.as_ref().map_or(String::new(), |d| {
             format!(
@@ -355,13 +334,13 @@ impl Report {
         } else {
             String::new()
         };
-        let merged = if merged > 0 {
-            format!(" · {merged} merged (--no-merge shows all)")
+        let folded = if s.folded > 0 {
+            format!(", {} under their cause", s.folded)
         } else {
             String::new()
         };
         format!(
-            "{}, {}, {}, {} info, {}{waived}{baseline}{merged} · checks: {} ran, {} not run, {} planned · {} ms",
+            "{}, {}, {}, {} info, {}{waived}{folded}{baseline} · checks: {} ran, {} not run, {} planned · {} ms",
             plural(s.errors, "error"),
             plural(s.warnings, "warning"),
             plural(s.suggestions, "suggestion"),
@@ -380,7 +359,7 @@ pub(crate) fn plural(n: usize, w: &str) -> String {
 }
 
 /// How [`Report::to_text_with`], [`Report::to_markdown_with`] and [`Report::to_sarif_with`] render: the default
-/// is plain, with the related subjects, repeats merged
+/// is plain, with the related subjects, similar findings in blocks
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct Render {
     /// ANSI colours, text only
@@ -388,8 +367,8 @@ pub struct Render {
     /// [`Finding::related`]: a dim `related:` line in text, a line in the Markdown subjects cell, SARIF
     /// `relatedLocations`
     pub related: bool,
-    /// Of each run of findings with the same check and severity, show the first [`MERGE_SHOWN`] in full and the
-    /// rest as one line with their count and subjects; text and Markdown only, SARIF always has every finding
+    /// Show the findings of one check and severity that say the same as one block that names each of them
+    /// ([`alike`]), without their facts and input hashes; text and Markdown only, SARIF has each finding whole
     pub merge: bool,
 }
 
@@ -400,178 +379,5 @@ impl Default for Render {
             related: true,
             merge: true,
         }
-    }
-}
-
-/// The colours of the text rendering; all plain without colour
-struct Styles {
-    bold: Style,
-    new: Style,
-    dim: Style,
-    error: Style,
-    warning: Style,
-    suggestion: Style,
-}
-
-impl Styles {
-    fn new(color: bool) -> Styles {
-        let s = |style: Style| if color { style } else { Style::new() };
-        Styles {
-            bold: s(Style::new().bold()),
-            new: s(AnsiColor::Magenta.on_default().bold()),
-            dim: s(Style::new().dimmed()),
-            error: s(AnsiColor::Red.on_default().bold()),
-            warning: s(AnsiColor::Yellow.on_default().bold()),
-            suggestion: s(AnsiColor::Cyan.on_default()),
-        }
-    }
-
-    fn severity(&self, s: Severity) -> Style {
-        match s {
-            Severity::Error => self.error,
-            Severity::Warning => self.warning,
-            Severity::Suggestion => self.suggestion,
-            Severity::Info => self.dim,
-        }
-    }
-}
-
-impl Finding {
-    /// The finding as the text report writes it, without colours: severity, check, message, subjects, related
-    /// subjects, facts, fix
-    pub fn to_text(&self) -> String {
-        let mut out = String::new();
-        write_finding(&mut out, self, &Styles::new(false), true);
-        out
-    }
-}
-
-/// A list of findings, merged as `render` says
-fn write_findings(out: &mut String, findings: &[Finding], st: &Styles, render: Render) {
-    write_items(out, merge::items(findings, render.merge), st, render);
-}
-
-fn write_items(out: &mut String, items: Vec<merge::Item>, st: &Styles, render: Render) {
-    for item in items {
-        match item {
-            merge::Item::Full(f) => write_finding(out, f, st, render.related),
-            merge::Item::Rest(r) => write_rest(out, &r, st),
-        }
-    }
-}
-
-/// `  warning    IO-1           2 more of the same: U9.3, U9.5`
-fn write_rest(out: &mut String, r: &merge::Rest, st: &Styles) {
-    let sev = st.severity(r.severity);
-    let new = if r.new > 0 {
-        format!(
-            " {}({} new){}",
-            st.new.render(),
-            r.new,
-            st.new.render_reset()
-        )
-    } else {
-        String::new()
-    };
-    writeln!(
-        out,
-        "  {}{:<10}{} {:<14} {} more of the same{new}{}: {}",
-        sev.render(),
-        r.severity.name(),
-        sev.render_reset(),
-        r.check,
-        r.count,
-        r.names_count(),
-        r.subjects()
-    )
-    .unwrap();
-}
-
-fn write_finding(out: &mut String, f: &Finding, st: &Styles, related: bool) {
-    let estimate = match f.confidence {
-        Confidence::Estimate => " (estimate)",
-        _ => "",
-    };
-    let also = if f.also.is_empty() {
-        String::new()
-    } else {
-        format!(" (also {})", f.also.join(", "))
-    };
-    let new = match f.baseline {
-        Some(BaselineState::New) => format!(" {}[new]{}", st.new.render(), st.new.render_reset()),
-        _ => String::new(),
-    };
-    let waiver = match f.waiver.as_ref().map(|w| &w.status) {
-        Some(WaiverStatus::Applied) => " [waived]",
-        Some(WaiverStatus::Stale { .. }) => " [waiver stale]",
-        Some(WaiverStatus::Expired) => " [waiver expired]",
-        None => "",
-    };
-    let sev = st.severity(f.severity);
-    writeln!(
-        out,
-        "  {}{:<10}{} {:<14} {}{estimate}{also}{new}{waiver}",
-        sev.render(),
-        f.severity.name(),
-        sev.render_reset(),
-        format!("{} #{}", f.check, f.short_id),
-        f.message
-    )
-    .unwrap();
-    let subjects: Vec<String> = f.subjects.iter().map(|s| s.to_string()).collect();
-    writeln!(out, "  {:<10} {:<14} {}", "", "", subjects.join(", ")).unwrap();
-    if related && !f.related.is_empty() {
-        let names: Vec<String> = f.related.iter().map(|s| s.to_string()).collect();
-        writeln!(
-            out,
-            "  {:<10} {:<14} {}related: {}{}",
-            "",
-            "",
-            st.dim.render(),
-            names.join(", "),
-            st.dim.render_reset()
-        )
-        .unwrap();
-    }
-    for fact in &f.facts {
-        writeln!(
-            out,
-            "  {:<10} {:<14} {}{} = {} ({}){}",
-            "",
-            "",
-            st.dim.render(),
-            fact.name,
-            fact.value,
-            fact.source,
-            st.dim.render_reset()
-        )
-        .unwrap();
-    }
-    if let Some(fix) = &f.fix {
-        writeln!(out, "  {:<10} {:<14} fix: {fix}", "", "").unwrap();
-    }
-    if let Some(h) = &f.input_hash {
-        writeln!(
-            out,
-            "  {:<10} {:<14} {}input {h}{}",
-            "",
-            "",
-            st.dim.render(),
-            st.dim.render_reset()
-        )
-        .unwrap();
-    }
-    if let Some(w) = &f.waiver {
-        let verb = if w.applied() { "waived" } else { "was waived" };
-        writeln!(
-            out,
-            "  {:<10} {:<14} {verb} by {} on {}: {}",
-            "",
-            "",
-            w.who,
-            day(w.date),
-            w.reason
-        )
-        .unwrap();
     }
 }
