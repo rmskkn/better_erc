@@ -156,8 +156,10 @@ fn has_bead_value(board: &Board, part: PartId) -> bool {
     };
     let read = Value::read(&text.fact.value, Some(Unit::Henry));
     let names_henry = text.fact.value.contains(['H', 'h']);
+    // The R of `4R7` is the decimal point
+    let names_ohm = text.fact.value.contains('Ω') || text.fact.value.to_lowercase().contains("ohm");
     read.value.quantity().is_some_and(|q| match q.unit {
-        Unit::Ohm => true,
+        Unit::Ohm => names_ohm || q.value >= 1e3,
         Unit::Henry => q.value >= 1e3 && !names_henry,
         _ => false,
     })

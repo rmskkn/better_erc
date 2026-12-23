@@ -138,8 +138,9 @@ struct Place {
 
 impl Place {
     fn of(snapshot: &Snapshot) -> Result<Place, String> {
-        let unreadable =
-            |e: std::io::Error| format!("The directory of {} cannot be read: {e}", snapshot.project);
+        let unreadable = |e: std::io::Error| {
+            format!("The directory of {} cannot be read: {e}", snapshot.project)
+        };
         let dir = snapshot.dir.canonicalize().map_err(unreadable)?;
         let main = snapshot.main.clone();
         let Some(stem) = main.strip_suffix(KICAD_PROJECT) else {
@@ -305,7 +306,10 @@ pub(super) fn show(
         .collect();
     let far = choose(ui, "Other project", &others, &mut chosen.far);
     let from = ends.and_then(|e| e.get(host));
-    let to = ends.and_then(|e| e.iter().find(|(name, _)| Some(name.as_str()) == far.as_deref()));
+    let to = ends.and_then(|e| {
+        e.iter()
+            .find(|(name, _)| Some(name.as_str()) == far.as_deref())
+    });
     let target = from.zip(to).and_then(|(f, (name, _))| f.targets.get(name));
 
     let here = connector_choices(from, |c| {
