@@ -18,7 +18,7 @@ use erc_model::part_data::McuPins;
 use erc_model::passive::PassiveParam;
 use erc_model::{Board, Fact, NetId, PartId, PinId, Provenance, View};
 use erc_parts::PartsLock;
-use erc_parts::db::BoardParts;
+use erc_parts::db::{BoardParts, ProjectParts};
 use std::collections::BTreeMap;
 use std::fmt;
 
@@ -50,6 +50,9 @@ pub struct Circuit<'a> {
     pub feeds: &'a Feeds,
     /// The part files' entries
     pub data: &'a BoardParts,
+    /// The project's own part files, as `erc_analysis::calc::bias::Bias::of` takes them: [`Circuit::data`] has one
+    /// entry for each part, and a part may name several order codes
+    pub part_files: &'a ProjectParts,
     pub mcu: &'a McuPins,
     pub pins: &'a Pins,
     pub tree: &'a PowerTree,

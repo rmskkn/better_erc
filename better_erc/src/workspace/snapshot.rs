@@ -22,7 +22,7 @@ use erc_model::part_data::McuPins;
 use erc_model::system::SystemMap;
 use erc_model::{Board, BoardId, Design, NetId, PartId, PinId, Subject, VariantId, View};
 use erc_parts::PartsLock;
-use erc_parts::db::BoardParts;
+use erc_parts::db::{BoardParts, ProjectParts};
 use std::collections::{BTreeMap, BTreeSet};
 use std::path::PathBuf;
 use std::sync::Arc;
@@ -83,6 +83,8 @@ pub struct Analyses {
     pub feeds: Feeds,
     /// The part files' entries for the board's parts
     pub part_data: BoardParts,
+    /// The project's own part files
+    pub part_files: ProjectParts,
     pub mcu: McuPins,
     pub pins: Pins,
     pub conduction: Conduction,
@@ -311,6 +313,7 @@ impl Circuit {
             power: &of.power,
             feeds: &of.feeds,
             data: &of.part_data,
+            part_files: &of.part_files,
             mcu: &of.mcu,
             pins: &of.pins,
             tree: &of.power_tree,
@@ -343,6 +346,7 @@ impl Analyses {
             power: cx.power().clone(),
             feeds: cx.feeds().clone(),
             part_data: cx.part_data().clone(),
+            part_files: cx.config().part_files.clone(),
             mcu: cx.mcu_pins().clone(),
             pins: cx.pins().clone(),
             conduction: cx.conduction().clone(),

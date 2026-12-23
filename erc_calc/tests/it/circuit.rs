@@ -1,5 +1,6 @@
 //! What every calculation reads from a circuit, its inputs, and the list of calculations
 
+use erc_analysis::calc::bias::Bias;
 use erc_calc::test_support::{Bench, Pin, close, run};
 use erc_calc::{FindError, Given, InputError, Inputs, Spread, Unit, calculation, calculations};
 use erc_model::Provenance;
@@ -177,4 +178,42 @@ fn every_calculation_is_named_once_and_described() {
             "{calc:?}"
         );
     }
+}
+
+/// A capacitor that may be bought as either of two order codes, each with a bias curve of its own
+#[test]
+fn every_order_code_has_its_bias_curve() {
+    let data = r#"
+[docs]
+TEST = "Made up for this test"
+
+[[part]]
+name = "BENCH-STRONG"
+match = ["BENCH-STRONG"]
+
+[part.bias]
+left = [[0, 1.0], [10, 0.8]]
+doc = "TEST p. 1"
+
+[[part]]
+name = "BENCH-WEAK"
+match = ["BENCH-WEAK"]
+
+[part.bias]
+left = [[0, 1.0], [10, 0.4]]
+doc = "TEST p. 2"
+"#;
+    let bench = Bench::new()
+        .capacitor("C1", "10u", ["+5V", "GND"])
+        .field("C1", "MPN", "BENCH-STRONG")
+        .field("C1", "MPN2", "BENCH-WEAK")
+        .part_file("bench.toml", data)
+        .build();
+    let cx = bench.circuit();
+    let bias = Bias::of(cx.view, cx.tech, cx.part_files);
+    let left = bias.left(cx.find_part("C1").unwrap(), 5.0).unwrap();
+    assert_eq!(left.mpn.as_deref(), Some("BENCH-WEAK"), "the least counts");
+    // Half way from 1.0 to 0.4
+    close([left.farads], [7e-6]);
+    assert!(left.exact, "{left:?}");
 }

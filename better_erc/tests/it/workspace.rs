@@ -527,3 +527,19 @@ fn calculations_name_items_and_take_inputs() {
     assert!(wrong.entries.is_empty());
     assert!(wrong.error.is_some());
 }
+
+#[test]
+fn calculations_read_the_projects_part_files() {
+    let (main, _) = linked_copy("part-files");
+    let parts = main.parent().unwrap().join("parts");
+    std::fs::create_dir_all(&parts).unwrap();
+    let data = "[docs]\nTEST = \"Made up for this test\"\n\n[[part]]\nname = \"BENCH\"\nmatch = [\"BENCH\"]\n\n\
+                [part.bias]\nleft = [[0, 1.0], [10, 0.5]]\ndoc = \"TEST p. 1\"\n";
+    std::fs::write(parts.join("bench.toml"), data).unwrap();
+    let (workspace, _events) = unwatched();
+    let name = workspace.open(OpenSpec::new(&main));
+    let snapshot = loaded(&workspace, &name);
+    let cx = snapshot.circuits[0].calc(None);
+    let texts: Vec<&String> = cx.part_files.values().collect();
+    assert_eq!(texts, [data]);
+}
