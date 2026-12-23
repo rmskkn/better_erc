@@ -67,6 +67,8 @@ pub struct Checked {
 #[derive(Clone, Debug)]
 pub struct Row {
     pub found: FindingRow,
+    /// Which load of the project it is of
+    pub generation: u64,
     /// The place in [`Findings::rows`] of the finding that names its cause
     pub cause: Option<usize>,
     /// The places of its consequences
@@ -307,6 +309,7 @@ impl Row {
                 })
             });
         Row {
+            generation: snapshot.generation,
             members: members.collect(),
             subjects,
             related: items(&f.related),

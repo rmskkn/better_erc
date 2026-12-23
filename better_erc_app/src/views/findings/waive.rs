@@ -17,6 +17,8 @@ const REASON: &str = "Reason of the waiver";
 const WHO: &str = "Who accepts the finding";
 const LAST_DAY: &str = "Last day of the waiver";
 
+const WRITING: &str = "The project file is being written: wait until the design is checked again";
+
 const REASON_CHARS_MAX: usize = 1000;
 const WHO_CHARS_MAX: usize = 100;
 /// `2027-06-30`
@@ -33,6 +35,23 @@ struct Form {
 /// Where the form of `row` is kept: there is one while it is open
 pub(super) fn id(ui: &Ui, row: &Row) -> Id {
     ui.make_persistent_id(("waive", row.key()))
+}
+
+/// Where the generation of the project is kept that the last edit was asked for
+fn sent(row: &Row) -> Id {
+    Id::new(("waive_sent", &row.found.project))
+}
+
+/// Asks for `edits` of the project file, and has the buttons of every finding of the project off until it is read again
+fn send(ui: &Ui, row: &Row, edits: Vec<Edit>, out: &mut Vec<Request>) {
+    ui.data_mut(|d| d.insert_temp(sent(row), row.generation));
+    out.push(Request::Edit(row.found.project.clone(), edits));
+}
+
+/// Why nothing more can be written for `row` now
+fn why_writing(ui: &Ui, row: &Row) -> Option<&'static str> {
+    let sent = ui.data(|d| d.get_temp::<u64>(sent(row)));
+    (sent == Some(row.generation)).then_some(WRITING)
 }
 
 /// The buttons that open the form `id` and take the waiver of `row` back
@@ -58,12 +77,13 @@ pub(super) fn buttons(ui: &mut Ui, id: Id, row: &Row, out: &mut Vec<Request>) {
         let why_not = row
             .take_back
             .is_none()
-            .then_some("The project file does not have this waiver");
+            .then_some("The project file does not have this waiver")
+            .or_else(|| why_writing(ui, row));
         let remove = ActionButton::new("Remove waiver", help).disabled_because(why_not);
         if ui.add(remove).clicked()
             && let Some(edit) = &row.take_back
         {
-            out.push(Request::Edit(row.found.project.clone(), vec![edit.clone()]));
+            send(ui, row, vec![edit.clone()], out);
         }
     }
 }
@@ -89,14 +109,15 @@ pub(super) fn form(ui: &mut Ui, id: Id, row: &Row, out: &mut Vec<Request>) {
         let accepted = form.accept(&row.to_accept, today);
         ui.horizontal(|ui| {
             let help = "Writes the waiver to the project file and checks the design again";
-            let why_not = accepted.as_ref().err().cloned();
+            let is_writing = why_writing(ui, row).map(str::to_owned);
+            let why_not = is_writing.or_else(|| accepted.as_ref().err().cloned());
             let waive = ActionButton::new("Waive", help).primary();
             if ui.add(waive.disabled_because(why_not)).clicked()
                 && let Ok(waiver) = accepted
             {
                 let mut edits: Vec<Edit> = row.outdated.iter().cloned().collect();
                 edits.push(Edit::AddWaiver(waiver));
-                out.push(Request::Edit(row.found.project.clone(), edits));
+                send(ui, row, edits, out);
             }
             let cancel = ActionButton::new("Cancel", "Closes the form and drops what was typed");
             ui.add(cancel).clicked()

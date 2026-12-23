@@ -83,6 +83,19 @@ fn hover_off(h: &mut App) {
     h.run();
 }
 
+/// Clicks a button that writes the project file: it is off in the next frame, so a second click asks for nothing
+fn click_once(h: &mut App, label: &str) {
+    h.get_by_label(label).click();
+    h.step();
+    h.remove_cursor();
+    h.step();
+    assert!(is_off(h, label), "{label} is on while the file is written");
+}
+
+fn is_off(h: &App, label: &str) -> bool {
+    h.get_by_label(label).accesskit_node().is_disabled()
+}
+
 fn snapshot(h: &App) -> Option<Arc<Snapshot>> {
     let workspace = h.state().session().workspace();
     workspace.snapshot(&workspace.projects()[0].name)
@@ -118,7 +131,7 @@ fn a_finding_is_waived_in_the_project_file_and_the_waiver_removed() {
     fill(&mut h, WHO, "Jane Doe");
     fill(&mut h, LAST_DAY, "2099-12-31");
     h.snapshot("waive_form");
-    click(&mut h, "Waive");
+    click_once(&mut h, "Waive");
     settle_until(&mut h, "the reload", |h| !waivers(h).is_empty());
 
     let text = read(&file);
@@ -136,7 +149,7 @@ fn a_finding_is_waived_in_the_project_file_and_the_waiver_removed() {
     click(&mut h, "Waived 1");
     h.get_by_label_contains(", until 2099-12-31: The sensor's pins");
     assert!(h.query_by_label("Waive…").is_none(), "it is waived already");
-    click(&mut h, "Remove waiver");
+    click_once(&mut h, "Remove waiver");
     settle_until(&mut h, "the reload", |h| waivers(h).is_empty());
     assert_eq!(read(&file), "");
 }
@@ -173,12 +186,35 @@ fn a_refused_waiver_says_why_and_keeps_what_was_typed() {
     fill(&mut h, REASON, WHY);
     fill(&mut h, WHO, "Jane Doe");
     std::fs::write(&file, "# new\n").unwrap();
-    click(&mut h, "Waive");
+    click_once(&mut h, "Waive");
     settle_until(&mut h, "the message", |h| {
         h.query_by_label_contains("changed since it was read")
             .is_some()
     });
     assert_eq!(read(&file), "# new\n");
+    assert_eq!(h.get_by_label(REASON).value().as_deref(), Some(WHY));
+    // The file is read again: the next click writes
+    settle_until(&mut h, "the reload", |h| !is_off(h, "Waive"));
+    click(&mut h, "Waive");
+    settle_until(&mut h, "the waiver", |h| !waivers(h).is_empty());
+    assert!(read(&file).starts_with("# new\n"));
+}
+
+#[cfg(unix)]
+#[test]
+fn a_file_that_cannot_be_written_leaves_the_form_on() {
+    use std::os::unix::fs::PermissionsExt;
+    let (mut h, file) = open_copy("waive-read-only", "");
+    click(&mut h, "Waive…");
+    fill(&mut h, REASON, WHY);
+    fill(&mut h, WHO, "Jane Doe");
+    let dir = file.parent().unwrap();
+    let allow = |mode| std::fs::set_permissions(dir, PermissionsExt::from_mode(mode)).unwrap();
+    allow(0o555);
+    click_once(&mut h, "Waive");
+    settle_until(&mut h, "the refusal", |h| !is_off(h, "Waive"));
+    allow(0o755);
+    assert!(!file.exists());
     assert_eq!(h.get_by_label(REASON).value().as_deref(), Some(WHY));
 }
 
