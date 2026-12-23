@@ -18,7 +18,7 @@
 
 **Example.** A data logger writes to a microSD card and runs from PoE or bus power. A voltage comparator on both inputs tells the firmware early that power is gone, so it can stop writing to the card.
 
-**How to check.** From the regulator that makes the controller's supply, go to its input. Look for a divider or series resistor from that rail, or from another input of the board, to a GPIO, a comparator or a supervisor. A flag of a part on such a rail that reaches the controller counts too. The controller's internal detector on VDD (STM32 PVD) and the power-good output of its own regulator do not count: both see the rail after it has started to fall.
+**How to check.** From the regulator that makes the controller's supply, go to its input. Look for a divider or series resistor from that rail, or from another input of the board, to a GPIO, a comparator or a supervisor. A lone resistor to a net that a connector, a switch or another active part shares is the pull-up of a signal and does not count. A flag of a part on such a rail that reaches the controller counts too. The controller's internal detector on VDD (STM32 PVD) and the power-good output of its own regulator do not count: both see the rail after it has started to fall.
 
 **Fix.** A comparator or supervisor on the input with its output on an interrupt pin, enough bulk capacitance behind the regulator to hold up the time a write needs, and a power-loss-tolerant file system in the firmware.
 
