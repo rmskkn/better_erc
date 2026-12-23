@@ -503,9 +503,11 @@ fn solve(mut rows: Vec<Vec<Complex>>) -> Vec<Complex> {
     out
 }
 
-/// A factor between two voltages in decibels
+/// A factor between two voltages in decibels. Less than a millionth of a decibel is none: it is what rounding leaves
+/// of a gain of 1, and its digits differ from machine to machine.
 fn decibels(factor: f64) -> f64 {
-    20.0 * factor.log10()
+    let gain = 20.0 * factor.log10();
+    if gain.abs() < 1e-6 { 0.0 } else { gain }
 }
 
 /// The resonance of an inductor and a capacitor, Hz: `1 / (2π √(L C))` (The Art of Electronics, 3rd edition,
@@ -1799,6 +1801,14 @@ fn settling(corner: &Reading) -> [Figure; 2] {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn what_rounding_leaves_of_a_gain_of_one_is_no_decibel() {
+        for gain in [1.0, 1.0 - 2e-13, 1.0 + 2e-13] {
+            assert_eq!(decibels(gain).to_bits(), 0.0_f64.to_bits(), "{gain}");
+        }
+        assert!((decibels(0.5) + 6.0206).abs() < 1e-4);
+    }
 
     fn close(got: f64, want: f64) {
         assert!((got / want - 1.0).abs() < 1e-6, "{got} is not {want}");

@@ -11,6 +11,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Fixed
+
+- `RPT-9`: The pass-band gain of a filter that weakens nothing is 0 dB, not a rounding remainder.
+
 ## [0.20.0] - 2026-12-23
 
 ### Added
