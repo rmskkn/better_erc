@@ -26,6 +26,10 @@ subjects = ["part J2"]
 
 [[finding]]
 check = "DBG-18"
+subjects = ["net /SCL = mezz/SDA", "net /SDA = mezz/SCL"]
+
+[[finding]]
+check = "DBG-18"
 subjects = ["net mezz/SCL_S", "net mezz/SDA_S"]
 
 [[finding]]
@@ -67,6 +71,14 @@ subjects = ["net +3V3 = +5V = /INT = mezz/GND = fan/+5V"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND = mezz/+3V3 = mezz/+5V = mezz/INT = fan/GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL = mezz/SDA"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA = mezz/SCL"]
 
 [[finding]]
 check = "TEST-5"

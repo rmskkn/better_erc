@@ -21,6 +21,10 @@ check = "CLK-7"
 subjects = ["net /NRST", "pin U1.4"]
 
 [[finding]]
+check = "DBG-18"
+subjects = ["net /SCL = dut/SCL", "net /SDA = dut/SDA"]
+
+[[finding]]
 check = "DBG-3"
 subjects = ["part U1"]
 
@@ -117,6 +121,14 @@ subjects = ["net GND = dut/+3V3 = dut/GND = probe/GND"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net dut/+5V"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL = dut/SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA = dut/SDA"]
 
 [[finding]]
 check = "TEST-6"
