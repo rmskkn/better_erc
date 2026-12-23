@@ -5,7 +5,7 @@
 //! [`Ctx`], which holds the design and builds the analyses (part classes, I2C buses) on first use. Checks
 //! register themselves in a static registry; [`run`] works out per board which needs are available, runs the
 //! checks that can run in parallel, reports the others as [`NotRun`] with what would enable them, folds
-//! overlapping findings and returns a [`Report`] (JSON with a versioned schema, or text).
+//! overlapping findings, shows findings with one cause as one ([`cause`]) and returns a [`Report`] (JSON with a versioned schema, or text).
 //!
 //! The check catalogue (`docs/checks.md`) and its check pages are embedded at build time: [`explain`] and the
 //! not-run hints work offline, [`list`] gives every catalogue check as implemented or planned, and a test holds
@@ -17,6 +17,7 @@
 
 mod boot;
 pub mod catalogue;
+pub mod cause;
 pub mod ctx;
 pub mod engine;
 pub mod fields_sync;
@@ -88,7 +89,9 @@ pub use catalogue::{
 pub use ctx::{Availability, Config, Ctx};
 pub use draw::{arrange, place};
 pub use engine::{RunError, RunOptions, run, run_imported, run_with};
-pub use finding::{BaselineState, Confidence, Finding, FindingFact, Location, NotRun, SubjectRef};
+pub use finding::{
+    BaselineState, Confidence, Finding, FindingFact, FindingRef, Location, NotRun, SubjectRef,
+};
 pub use meta::{
     Check, CheckMeta, Need, Param, Registered, STYLE, Scope, Severity, Tier, check, is_style,
     registered,
@@ -98,5 +101,5 @@ pub use project::{
     BoardSource, CheckError, CheckOptions, CheckRun, Exit, Format, ImportRequest, OpenOptions,
     Project, Stage, Unavailable, Verdict, check_path, read_baseline,
 };
-pub use report::{Delta, MERGE_SHOWN, Render, Report, Status};
+pub use report::{Delta, Render, Report, Status};
 pub use units::Units;

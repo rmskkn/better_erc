@@ -4,7 +4,7 @@
 use crate::session::{Query, Request, Session};
 use better_erc::checks::Config;
 use better_erc::checks::internals::{self, Spec, builtin};
-use better_erc::checks::link::LinkedKind;
+use better_erc::checks::link::{LinkedDef, LinkedKind};
 use better_erc::checks::project_file::edit::{Edit, Link};
 use better_erc::model::{BoardId, Part, PartId, natural_cmp};
 use better_erc::workspace::{ProjectInfo, ProjectName, Scope, Selection, Snapshot};
@@ -101,9 +101,15 @@ fn connectors(snapshot: &Snapshot) -> Vec<Connector> {
         return Vec::new();
     };
     let config = config_of(snapshot);
+    // The joined circuit does not class a connector that is plugged in as one
+    let is_plugged = |part: PartId| {
+        let mut links = snapshot.design.links.iter();
+        links.any(|l| l.a == (id, part) || l.b == (id, part))
+    };
     let is_connector = |part: PartId| {
-        let part = circuit.part(id, part);
-        part.is_some_and(|p| circuit.analyses.classes.get(p).is_connector())
+        let joined = circuit.part(id, part);
+        let is_class = |p: PartId| circuit.analyses.classes.get(p).is_connector();
+        joined.is_some_and(is_class) || is_plugged(part)
     };
     let parts = board.parts.iter().enumerate();
     let mut out: Vec<Connector> = parts
@@ -168,6 +174,38 @@ impl Place {
             is_only_project: projects == 1,
         })
     }
+
+    /// Whether an entry of the project file in `dir` names this design, by either key and by any path
+    fn is_named_by(&self, dir: &Path, def: &LinkedDef) -> bool {
+        // A path that leads nowhere names no design
+        let Ok(named) = dir.join(&def.path).canonicalize() else {
+            return false;
+        };
+        match def.kind {
+            LinkedKind::Project => self.is_only_project && named == self.dir,
+            LinkedKind::Schematic => {
+                let file = self.file.as_ref().ok();
+                let file = file.and_then(|f| self.dir.join(f).canonicalize().ok());
+                file.is_some_and(|f| f == named)
+            }
+        }
+    }
+
+    /// The key and the path of a new entry for this design in the project file in `dir`; `None` without a path
+    fn seen_from(&self, dir: &Path) -> Result<Option<(LinkedKind, String)>, String> {
+        let Some(dir) = relative(dir, &self.dir) else {
+            return Ok(None);
+        };
+        if self.is_only_project && !dir.is_empty() {
+            return Ok(Some((LinkedKind::Project, dir)));
+        }
+        let file = self.file.clone()?;
+        let path = match dir.is_empty() {
+            true => file,
+            false => format!("{dir}/{file}"),
+        };
+        Ok(Some((LinkedKind::Schematic, path)))
+    }
 }
 
 impl Target {
@@ -179,41 +217,40 @@ impl Target {
         if (&from.dir, &from.main) == (&to.dir, &to.main) {
             return Err(format!("{} is the same design", far.project));
         }
-        let dir = relative(&from.dir, &to.dir).ok_or_else(|| {
-            format!(
-                "No relative path leads from {} to {}, and the project file takes no other",
-                host.project, far.project
-            )
-        })?;
-        let (kind, path) = if to.is_only_project && !dir.is_empty() {
-            (LinkedKind::Project, dir)
-        } else {
-            let file = to.file.clone()?;
-            let path = match dir.is_empty() {
-                true => file,
-                false => format!("{dir}/{file}"),
-            };
-            (LinkedKind::Schematic, path)
-        };
         let config = config_of(host);
         let there = config.and_then(|c| {
             let mut linked = c.linked.iter();
-            linked.find(|(_, def)| def.kind == kind && def.path == path)
+            linked.find(|(_, def)| to.is_named_by(&from.dir, def))
         });
-        let name = match there {
-            Some((name, _)) => name.clone(),
-            None => free_name(far.project.as_str(), |name| {
-                let is_used =
-                    |c: &Config| c.internals.contains_key(name) || c.linked.contains_key(name);
-                builtin::get(name).is_some() || config.is_some_and(is_used)
-            }),
+        let (name, kind, path) = match there {
+            Some((name, def)) => (name.clone(), def.kind, def.path.clone()),
+            None => {
+                let (kind, path) = to.seen_from(&from.dir)?.ok_or_else(|| {
+                    format!(
+                        "No relative path leads from {} to {}, and the project file takes no other",
+                        host.project, far.project
+                    )
+                })?;
+                let name = free_name(far.project.as_str(), |name| {
+                    let is_used =
+                        |c: &Config| c.internals.contains_key(name) || c.linked.contains_key(name);
+                    builtin::get(name).is_some() || config.is_some_and(is_used)
+                });
+                (name, kind, path)
+            }
+        };
+        // A part that names no connector meets the only one there
+        let only = match connectors(far).as_slice() {
+            [one] => Some(one.designator.clone()),
+            _ => None,
         };
         let board = host.design.boards.first();
         let parts = board.map_or(&[][..], |b| b.parts.as_slice());
         let taken = parts.iter().filter_map(|part| {
             let spec = Spec::parse(internals_of(part, config)?)?;
             let is_there = spec.name == name && spec.instance.is_none();
-            Some((spec.header.filter(|_| is_there)?, part.designator.clone()))
+            let header = spec.header.or_else(|| only.clone());
+            Some((header.filter(|_| is_there)?, part.designator.clone()))
         });
         Ok(Target {
             taken: taken.collect(),

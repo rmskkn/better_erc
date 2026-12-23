@@ -67,22 +67,27 @@ subjects = ["net /RETURN_B", "part U3"]
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U2-RXD-Pad3)", "pin U2.3"]
+cause = "SER-5"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U3-RXD-Pad3)", "pin U3.3"]
+cause = "SER-5"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U4-RXD-Pad3)", "pin U4.3"]
+cause = "SER-5"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U5-RXD-Pad3)", "pin U5.3"]
+cause = "SER-5"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U7-RXD-Pad3)", "pin U7.3"]
+cause = "SER-5"
 
 [[finding]]
 check = "IO-11"
@@ -223,3 +228,4 @@ also = ["TEST-1"]
 check = "WIRE-8"
 subjects = ["part U6", "pin U6.2"]
 also = ["TEST-1"]
+cause = "SER-5"

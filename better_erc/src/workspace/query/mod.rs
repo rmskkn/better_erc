@@ -25,7 +25,9 @@ mod power;
 mod supply;
 
 pub use calc::CalcItem;
-pub use findings::{FindingFilter, FindingGroup, FindingRow, GroupBy, Waived};
+pub use findings::{
+    BlockMember, FindingBlock, FindingFilter, FindingGroup, FindingRow, GroupBy, Waived, arrange,
+};
 pub use i2c::{I2cBusRow, I2cDeviceRow, I2cNode, I2cNodeKind, I2cPullUp};
 pub use links::{LinkEnd, LinkOrientation, LinkPin, LinkRow, LinkTable};
 pub use nets::{NetDetail, NetPin, NetRow};

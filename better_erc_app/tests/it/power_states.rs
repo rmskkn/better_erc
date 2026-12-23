@@ -4,6 +4,7 @@ use crate::support::{app, copy, nets_view, options, schematic, settle, settle_un
 use better_erc::analysis::power_states::Level;
 use better_erc::workspace::Snapshot;
 use better_erc_app::BetterErcApp;
+use better_erc_app::session::Request;
 use egui::{Key, Modifiers};
 use egui_kittest::Harness;
 use egui_kittest::kittest::{NodeT as _, Queryable};
@@ -139,6 +140,8 @@ fn a_text_that_is_no_voltage_is_refused_in_the_dialog() {
     let (mut h, file) = open_copy("states-wrong", "");
     open_picker(&mut h, "Everything on");
     click(&mut h, "New state…");
+    enter(&mut h, NAME_FIELD, "sleep");
+    click(&mut h, "+3V3_SENS is off");
     enter(&mut h, "Voltage of +3V3", "three");
     h.get_by_label_contains("\"three\" is not a number of volts");
     enter(&mut h, "Another net for the power state", "NO_SUCH_NET");
@@ -146,6 +149,100 @@ fn a_text_that_is_no_voltage_is_refused_in_the_dialog() {
     click(&mut h, "Cancel");
     assert!(h.query_by_label("Save").is_none());
     assert!(!file.exists());
+}
+
+/// Types into a field and leaves the text there, not set
+fn type_into(h: &mut Harness<'static, BetterErcApp>, field: &str, text: &str) {
+    h.get_by_label(field).focus();
+    h.run();
+    h.get_by_label(field).type_text(text);
+    h.run();
+}
+
+fn is_save_off(h: &Harness<'static, BetterErcApp>) -> bool {
+    h.get_by_label("Save").accesskit_node().is_disabled()
+}
+
+#[test]
+fn escape_in_a_field_takes_only_its_text_back() {
+    let (mut h, _) = open_copy("states-escape", "");
+    open_picker(&mut h, "Everything on");
+    click(&mut h, "New state…");
+    enter(&mut h, NAME_FIELD, "sleep");
+    click(&mut h, "+3V3_SENS is off");
+    for field in ["Voltage of +3V3", "Another net for the power state"] {
+        type_into(&mut h, field, "1.");
+        h.key_press(Key::Escape);
+        settle(&mut h);
+        let value = h.get_by_label(field).accesskit_node().value();
+        assert_eq!(value.unwrap_or_default(), "", "{field}");
+        assert!(!is_save_off(&h), "the draft stays");
+    }
+    // With no text to take back it closes the dialog
+    h.key_press(Key::Escape);
+    settle(&mut h);
+    assert!(h.query_by_label("Save").is_none());
+}
+
+#[test]
+fn a_refused_text_keeps_save_off_while_it_shows() {
+    let (mut h, _) = open_copy("states-refused", "");
+    open_picker(&mut h, "Everything on");
+    click(&mut h, "New state…");
+    enter(&mut h, NAME_FIELD, "sleep");
+    enter(&mut h, "Voltage of +3V3", "three");
+    enter(&mut h, "Voltage of +3V3_SENS", "3");
+    h.get_by_label_contains("\"three\" is not a number of volts");
+    assert!(is_save_off(&h));
+    h.get_by_label("Voltage of +3V3").focus();
+    h.run();
+    h.key_press(Key::Escape);
+    settle(&mut h);
+    assert!(h.query_by_label_contains("\"three\"").is_none());
+    assert!(!is_save_off(&h));
+}
+
+#[test]
+fn a_refused_text_is_gone_from_the_next_dialog() {
+    let (mut h, _) = open_copy("states-next", "");
+    open_picker(&mut h, "Everything on");
+    click(&mut h, "New state…");
+    enter(&mut h, "Voltage of +3V3", "three");
+    click(&mut h, "Cancel");
+    open_picker(&mut h, "Everything on");
+    click(&mut h, "New state…");
+    let value = h.get_by_label("Voltage of +3V3").accesskit_node().value();
+    assert_eq!(value.unwrap_or_default(), "");
+}
+
+/// Edits `sleep` while another program writes `text` to the project file, which is read again
+fn edit_while_it_changes(scratch: &str, text: &str, says: &str) {
+    let start = "[power_states.sleep]\noff = [\"+3V3_SENS\"]\n";
+    let (mut h, file) = open_copy(scratch, start);
+    open_picker(&mut h, "Everything on");
+    click(&mut h, "Edit sleep…");
+    assert!(!is_save_off(&h));
+    std::fs::write(&file, text).unwrap();
+    let session = h.state().session().clone();
+    let project = session.workspace().projects()[0].name.clone();
+    session.apply(vec![Request::Reload(project)]);
+    settle_until(&mut h, "the reason", |h| h.query_by_label(says).is_some());
+    assert!(is_save_off(&h));
+    let remove = h.get_by_label("Remove…");
+    assert!(remove.accesskit_node().is_disabled());
+    assert_eq!(std::fs::read_to_string(&file).unwrap(), text);
+}
+
+#[test]
+fn a_state_that_changed_in_the_file_is_not_written_over() {
+    let says = "The project file says something else of sleep now: cancel, and edit it again";
+    edit_while_it_changes("states-newer", SLEEP, says);
+}
+
+#[test]
+fn a_state_that_left_the_file_is_not_written_back() {
+    let says = "The project file has no state sleep now";
+    edit_while_it_changes("states-gone", "# none\n", says);
 }
 
 #[test]

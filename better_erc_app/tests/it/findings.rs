@@ -26,6 +26,15 @@ date = 2026-11-29
 reason = "The sensor's pins tolerate 3.6 V without a supply"
 "#;
 
+/// Accepts the missing test points of one of the design's two buses
+const CAUSE_WAIVER: &str = r#"
+[[waiver]]
+fingerprint = "DBG-18:net /A_SCL|net /A_SDA"
+who = "Jane Doe"
+date = 2026-11-29
+reason = "The bus is on the connector"
+"#;
+
 type App = Harness<'static, BetterErcApp>;
 
 fn view() -> Layout {
@@ -33,7 +42,11 @@ fn view() -> Layout {
 }
 
 fn findings(name: &str) -> App {
-    app(options(vec![schematic(name)], view))
+    findings_of(schematic(name))
+}
+
+fn findings_of(path: PathBuf) -> App {
+    app(options(vec![path], view))
 }
 
 /// Types into the filter field
@@ -176,7 +189,7 @@ fn a_hidden_severity_leaves_the_others() {
     h.get_by_label("Errors 3").click();
     settle(&mut h);
     assert!(h.query_by_label_contains(I2C_11).is_none());
-    h.get_by_label("152 of 155");
+    h.get_by_label("148 of 151");
 }
 
 #[test]
@@ -187,7 +200,7 @@ fn a_filter_that_hides_all_can_be_cleared() {
     h.snapshot("findings_filtered_out");
     h.get_by_label("Clear the filters").click();
     settle(&mut h);
-    h.get_by_label("155 of 155");
+    h.get_by_label("151 of 151");
 }
 
 #[test]
@@ -231,6 +244,67 @@ fn nothing_open_is_no_empty_list() {
     assert!(h.query_by_label("No project is open").is_none());
 }
 
+#[test]
+fn a_block_names_each_finding_and_what_it_leads_to() {
+    let mut h = findings(DESIGN);
+    filter(&mut h, "DBG-18");
+    h.get_by_label("2 of 151");
+    h.get_by_label("2 findings");
+    assert_eq!(h.query_all_by_label("leads to").count(), 4);
+    h.snapshot("findings_block");
+}
+
+#[test]
+fn a_click_in_a_block_opens_that_finding() {
+    let mut h = findings(DESIGN);
+    filter(&mut h, "DBG-18");
+    let ids: Vec<String> = {
+        let ids = h.query_all_by_label_contains("#");
+        let ids = ids.filter_map(|n| n.accesskit_node().value());
+        ids.filter(|id| id.starts_with('#')).collect()
+    };
+    assert_eq!(ids.len(), 2, "{ids:?}");
+    h.get_by_label(&ids[1]).click();
+    settle(&mut h);
+    let of_second = selected(&h);
+    assert!(!of_second.is_empty());
+    h.get_by_label(&ids[0]).click();
+    settle(&mut h);
+    assert_ne!(selected(&h), of_second);
+    // A consequence opens too, and leads back to its cause
+    h.get_all_by_label("leads to").next().unwrap().click();
+    settle(&mut h);
+    h.get_by_label("About TEST-5");
+    h.get_by_label_contains("DBG-18: ").click();
+    settle(&mut h);
+    h.get_by_label("About DBG-18");
+}
+
+#[test]
+fn a_waived_cause_brings_its_consequences_back() {
+    let waived = copy(DESIGN, "waived_cause", CAUSE_WAIVER);
+    let mut h = with_panel(vec![waived], view);
+    h.get_by_label("1 waived finding is not counted");
+    // The two lines of the bus count on their own again
+    click_group(&mut h, "TEST-5");
+    h.get_by_label("2 of 153");
+    assert!(h.query_by_label("leads to").is_none());
+}
+
+#[test]
+fn a_cause_raised_by_its_consequence_says_so() {
+    // A 3.3 V regulator on a rail named for 3.6 V, fed from 3.5 V: RAIL-3 and, for that reason, RAIL-9
+    let path = copy("rail-9_no_headroom", "raised", "");
+    let text = std::fs::read_to_string(&path).unwrap();
+    std::fs::write(&path, text.replace("+3V3_B", "+3V6_B")).unwrap();
+    let mut h = findings_of(path);
+    filter(&mut h, "RAIL-3");
+    h.get_all_by_label("warning by itself").next().unwrap();
+    h.get_by_label("leads to");
+    h.get_by_label("Errors 1");
+    h.snapshot("findings_raised");
+}
+
 /// The Findings page with its panel, in a window with room for every group
 fn with_panel(paths: Vec<PathBuf>, layout: fn() -> Layout) -> App {
     let mut options = options(paths, layout);
@@ -262,12 +336,12 @@ fn a_severity_of_the_panel_leaves_its_findings() {
     let mut h = with_panel(vec![schematic(DESIGN)], view);
     h.set_size(egui::vec2(1300.0, 800.0));
     settle(&mut h);
-    h.get_by_label("155 of 155");
+    h.get_by_label("151 of 151");
     click_group(&mut h, "Errors");
-    h.get_by_label("3 of 155");
+    h.get_by_label("3 of 151");
     h.snapshot("findings_panel");
     click_group(&mut h, "Errors");
-    h.get_by_label("155 of 155");
+    h.get_by_label("151 of 151");
     // No finding is an info: the group takes no click
     click_group(&mut h, "Infos");
     assert_eq!(page_filter(&h), None);
@@ -277,12 +351,12 @@ fn a_severity_of_the_panel_leaves_its_findings() {
 fn a_check_of_the_panel_leaves_its_findings() {
     let mut h = with_panel(vec![schematic(DESIGN)], view);
     click_group(&mut h, "DEC-1");
-    h.get_by_label("3 of 155");
+    h.get_by_label("3 of 151");
     let check = FindingsFilter::Check("DEC-1".to_owned());
     assert_eq!(page_filter(&h), Some(check));
     // Another group takes its place
     click_group(&mut h, "I2C-5");
-    h.get_by_label("1 of 155");
+    h.get_by_label("1 of 151");
 }
 
 #[test]
@@ -295,10 +369,10 @@ fn a_sheet_of_the_panel_leaves_its_findings() {
         panic!("the page is filtered by the sheet");
     };
     assert_eq!(sheet.name, "/Sensors/");
-    // The order code of a resistor on the first sheet
-    assert!(has_group(&h, "BOM-14"));
+    // About a connector on the first sheet
+    assert!(has_group(&h, "PIN-4"));
     let about = |h: &App, text: &str| h.query_all_by_label_contains(text).count() > 0;
-    assert!(about(&h, "I2C-11 ") && !about(&h, "BOM-14 "));
+    assert!(about(&h, "I2C-11 ") && !about(&h, "PIN-4 "));
 }
 
 #[test]
@@ -313,11 +387,7 @@ fn the_panel_leaves_out_waived_findings() {
 fn the_panel_says_that_a_project_was_not_checked() {
     let project_file = "[drawing]\nnotes = \"no_such.toml\"\n";
     let broken = copy(ESTIMATES, "panel_not_checked", project_file);
-    let mut h = with_panel(vec![schematic(DESIGN), broken], view);
-    h.state()
-        .session()
-        .apply([Request::Scope(Scope::Workspace)]);
-    settle(&mut h);
+    let mut h = with_panel(vec![broken], view);
     h.get_by_label_contains("so its findings are not known");
     // A count that is not known is no 0: the group takes a click
     click_group(&mut h, "Infos");

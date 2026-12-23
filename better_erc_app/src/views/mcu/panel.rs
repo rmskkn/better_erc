@@ -3,7 +3,6 @@
 use super::query::{Controller, McuQuery, Mcus};
 use crate::draw::{Filtered, Group, GroupCount, content};
 use crate::session::{GroupFilter, Request, Session};
-use better_erc::workspace::ProjectName;
 use better_erc::workspace::query::Named;
 use egui::Ui;
 use serde::{Deserialize, Serialize};
@@ -12,7 +11,6 @@ use ve_theme::icons::ph;
 
 /// What the groups are called in the texts of the empty and loading states
 const WHAT: &str = "controllers";
-const NOT_CHECKED: &str = "the checks did not run";
 const GONE: &str = "it is not on the boards in scope";
 
 /// The controller whose pins the page shows
@@ -25,43 +23,47 @@ impl GroupFilter for McuFilter {
     }
 }
 
+/// What the page says when the boards in scope no longer have the filter's controller
+pub(super) fn gone(filter: &McuFilter) -> String {
+    format!("{} is not on the boards in scope", filter.0.name)
+}
+
 /// A controller in the panel
 #[derive(Clone, Debug, PartialEq)]
 struct Entry {
     part: Named,
-    /// Unknown when the checks did not run
+    /// Unknown when none was found and not every check could look for them
     conflicts: GroupCount,
     help: String,
 }
 
 impl Entry {
-    fn of(controller: &Controller, mcus: &Mcus) -> Entry {
-        let conflicts = match controller.is_checked {
-            true => GroupCount::Inside(controller.conflicts.len()),
-            false => GroupCount::Unknown(why_not_checked(mcus, &controller.part.item.project)),
+    fn of(controller: &Controller) -> Entry {
+        let found = controller.conflicts.len();
+        let (conflicts, more) = match &controller.not_known {
+            None => (GroupCount::Inside(found), String::new()),
+            Some(why) if found == 0 => (GroupCount::Unknown(why.clone()), String::new()),
+            Some(why) => (
+                GroupCount::Inside(found),
+                format!(" There may be more: {why}."),
+            ),
         };
         let value = controller.value.as_deref().unwrap_or("No value");
         Entry {
             part: controller.part.clone(),
             conflicts,
             help: format!(
-                "{value}, {}. The number is that of its conflicts: findings that stop a pin from doing its job.",
+                "{value}, {}. The number is that of its conflicts: findings that stop a pin from doing its job.{more}",
                 controller.part.item.project
             ),
         }
     }
 }
 
-fn why_not_checked(mcus: &Mcus, project: &ProjectName) -> String {
-    let mut failed = mcus.not_checked.iter();
-    let why = failed.find(|(p, _)| p == project);
-    why.map_or_else(|| NOT_CHECKED.to_owned(), |(_, why)| why.clone())
-}
-
 /// The controllers in the order of the view, and the one the page is filtered by also when it is gone
 fn entries(mcus: &Mcus, current: Option<&McuFilter>) -> Vec<Entry> {
     let controllers = mcus.controllers.iter();
-    let mut entries: Vec<Entry> = controllers.map(|c| Entry::of(c, mcus)).collect();
+    let mut entries: Vec<Entry> = controllers.map(Entry::of).collect();
     if let Some(McuFilter(part)) = current
         && entries.iter().all(|e| e.part.item != part.item)
     {
@@ -173,13 +175,21 @@ mod tests {
     #[test]
     fn conflicts_are_not_known_without_the_checks() {
         let mut mcus = mcus(DESIGN);
-        let project = mcus.controllers[0].part.item.project.clone();
-        mcus.controllers.truncate(1);
-        mcus.controllers[0].is_checked = false;
-        let unknown = |why: &str| GroupCount::Unknown(why.to_owned());
-        assert_eq!(entries(&mcus, None)[0].conflicts, unknown(NOT_CHECKED));
-        mcus.not_checked = vec![(project, "a broken file".to_owned())];
-        assert_eq!(entries(&mcus, None)[0].conflicts, unknown("a broken file"));
+        for controller in &mut mcus.controllers {
+            controller.not_known = Some("a broken file".to_owned());
+        }
+        let entries = entries(&mcus, None);
+        assert_eq!(
+            entries[1].conflicts,
+            GroupCount::Unknown("a broken file".to_owned())
+        );
+        // What was found is not hidden
+        assert_eq!(entries[0].conflicts, GroupCount::Inside(2));
+        assert!(
+            entries[0]
+                .help
+                .ends_with("There may be more: a broken file.")
+        );
     }
 
     #[test]

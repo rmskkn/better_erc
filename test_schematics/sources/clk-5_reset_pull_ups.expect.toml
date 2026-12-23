@@ -27,6 +27,7 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /NRST", "pin U1.3"]
+cause = "CLK-5"
 
 [[finding]]
 check = "IO-10"

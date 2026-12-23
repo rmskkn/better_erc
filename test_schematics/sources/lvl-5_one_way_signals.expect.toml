@@ -122,18 +122,22 @@ subjects = ["net GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL_1V8"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL_3V3"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA_1V8"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA_3V3"]
+cause = "DBG-18"
 
 [[finding]]
 check = "WIRE-8"
@@ -149,6 +153,7 @@ also = ["TEST-1"]
 check = "WIRE-8"
 subjects = ["part U11", "pin U11.3"]
 also = ["TEST-1"]
+cause = "SER-5"
 
 [[finding]]
 check = "WIRE-8"

@@ -47,18 +47,22 @@ subjects = ["net /SKEW_D", "part R43", "part R44"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R31", "part R32"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R33", "part R34"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R41", "part R42"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R43", "part R44"]
+cause = "IO-16"
 
 [[finding]]
 check = "NAME-5"

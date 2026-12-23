@@ -85,10 +85,12 @@ subjects = ["net /X_CS", "part U5"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /N_CS", "pin U8.3"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /X_CS", "pin U5.3"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-13"
@@ -159,6 +161,7 @@ also = ["TEST-1"]
 check = "WIRE-8"
 subjects = ["part U5", "pin U5.6"]
 also = ["TEST-1"]
+cause = "SER-5"
 
 [[finding]]
 check = "WIRE-8"
@@ -174,3 +177,4 @@ also = ["TEST-1"]
 check = "WIRE-8"
 subjects = ["part U8", "pin U8.6"]
 also = ["TEST-1"]
+cause = "SER-5"

@@ -27,10 +27,12 @@ subjects = ["net /SW_5V_G", "pin U3.3"]
 [[finding]]
 check = "DEC-10"
 subjects = ["net +12V"]
+cause = "RAIL-5"
 
 [[finding]]
 check = "DEC-10"
 subjects = ["net +3V3"]
+cause = "RAIL-5"
 
 [[finding]]
 check = "DEC-7"

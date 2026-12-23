@@ -12,7 +12,7 @@ use ve_theme::icons::ph;
 use ve_theme::props::TextField;
 use ve_theme::{ActionButton, UiExt};
 
-/// Picks that wait for the next frame
+/// Choice that wait for the next frame
 const PICKS_MAX: usize = 8;
 /// The longest commit, branch, tag or path the field takes
 const REVISION_CHARS_MAX: usize = 1024;
@@ -53,25 +53,40 @@ fn typed(text: &str) -> Option<Revision> {
     }
 }
 
-/// The dialogs of the system, answered on threads that have nothing of the app but the sender
-pub(super) struct Picks(
-    SyncSender<(ProjectName, PathBuf)>,
-    Receiver<(ProjectName, PathBuf)>,
-);
+/// What the choice keeps between frames
+pub(super) struct Choice {
+    /// The dialogs of the system are answered on threads that have nothing of the app but this sender
+    send: SyncSender<(ProjectName, PathBuf)>,
+    picked: Receiver<(ProjectName, PathBuf)>,
+    /// The project the field was last drawn for, and the frame
+    field: Option<(ProjectName, u64)>,
+}
 
-impl Default for Picks {
+impl Default for Choice {
     fn default() -> Self {
         let (send, picked) = sync_channel(PICKS_MAX);
-        Picks(send, picked)
+        Choice {
+            send,
+            picked,
+            field: None,
+        }
     }
 }
 
-impl Picks {
+impl Choice {
     /// Hands on what was picked since the last frame
     pub(super) fn take(&self, out: &mut Vec<Request>) {
-        while let Ok((project, path)) = self.1.try_recv() {
+        while let Ok((project, path)) = self.picked.try_recv() {
             out.push(Request::CompareWith(project, Some(Revision::Path(path))));
         }
+    }
+
+    /// Whether the field was drawn for `project` in the frame before too. A field that comes back commits what was
+    /// typed when it went away (another tab came to the front), which nobody asked for.
+    fn field_stayed(&mut self, ui: &Ui, project: &ProjectName) -> bool {
+        let frame = ui.ctx().cumulative_frame_nr();
+        let before = self.field.replace((project.clone(), frame));
+        before.is_some_and(|(of, at)| of == *project && at + 1 >= frame)
     }
 
     fn file(&self, session: &Session, project: &ProjectName, out: &mut Vec<Request>) {
@@ -93,7 +108,7 @@ impl Picks {
         asked: impl Future<Output = Option<rfd::FileHandle>> + Send + 'static,
         out: &mut Vec<Request>,
     ) {
-        let (send, wake, project) = (self.0.clone(), session.repainter(), project.clone());
+        let (send, wake, project) = (self.send.clone(), session.repainter(), project.clone());
         let started = task::spawn("berc-pick", move || {
             if let Some(picked) = pollster::block_on(asked)
                 && send.send((project, picked.path().to_owned())).is_ok()
@@ -119,13 +134,14 @@ pub(super) fn revision(
     ui: &mut Ui,
     session: &Session,
     (project, old): (Option<&ProjectName>, Option<&Revision>),
-    picks: &Picks,
+    choice: &mut Choice,
     out: &mut Vec<Request>,
 ) {
     ui.muted_label("Compare with");
-    if let (Some(project), Some(old @ Revision::Path(path))) = (project, old) {
-        path_chip(ui, project, (old, path), out);
-    }
+    let clears = match old {
+        Some(old @ Revision::Path(path)) => path_chip(ui, old, path),
+        _ => false,
+    };
     let off = project.is_none().then_some(NOTHING_OPEN);
     // A path shows as a chip by its name, and the field is there for another choice
     let current = match old {
@@ -145,7 +161,10 @@ pub(super) fn revision(
         .trim()
         .disabled_because(off)
         .show(ui);
-    if let (Some(project), Some(text)) = (project, &field.committed) {
+    if let Some(project) = project
+        && choice.field_stayed(ui, project)
+        && let Some(text) = &field.committed
+    {
         out.push(Request::CompareWith(project.clone(), typed(text)));
     }
 
@@ -167,27 +186,26 @@ pub(super) fn revision(
     .disabled_because(off.or(old.is_none().then_some(NO_REVISION)));
     let [last, file, folder, again] = [last, file, folder, again].map(|b| ui.add(b).clicked());
     let Some(project) = project else { return };
+    // After the field: the click that clears also commits what was typed there
+    if clears {
+        out.push(Request::CompareWith(project.clone(), None));
+    }
     if last {
         out.push(Request::CompareWith(project.clone(), Some(last_commit())));
     }
     if file {
-        picks.file(session, project, out);
+        choice.file(session, project, out);
     }
     if folder {
-        picks.folder(session, project, out);
+        choice.folder(session, project, out);
     }
     if again {
         out.push(Request::Reload(project.clone()));
     }
 }
 
-/// Another design by its name, the whole path on hover; a click takes it back
-fn path_chip(
-    ui: &mut Ui,
-    project: &ProjectName,
-    (old, path): (&Revision, &Path),
-    out: &mut Vec<Request>,
-) {
+/// Another design by its name, the whole path on hover; whether it was clicked, to take it back
+fn path_chip(ui: &mut Ui, old: &Revision, path: &Path) -> bool {
     let name = revision_name(old);
     let chip = ui
         .add(Button::new(format!("{name} {}", ph::X)))
@@ -197,9 +215,7 @@ fn path_chip(
         });
     let said = format!("Stop comparing with {name}");
     chip.widget_info(|| WidgetInfo::labeled(WidgetType::Button, true, &said));
-    if chip.clicked() {
-        out.push(Request::CompareWith(project.clone(), None));
-    }
+    chip.clicked()
 }
 
 #[cfg(test)]

@@ -7,7 +7,7 @@ code:
   - better_erc_app/src/views/findings/mod.rs
   - better_erc_app/src/views/findings/query.rs
   - better_erc_app/src/views/findings/order.rs
-related: [VIEW-1, APP-8]
+related: [VIEW-1, APP-8, RPT-28, RPT-29]
 ---
 
 Groups by check, severity, item or board, and they fold. Filters: text, severity, confidence, waived. A click on a
