@@ -20,6 +20,8 @@
 
 **How to check.** Parts and net ties with one pin on each of the two ground nets, plus IC pins (AGND/DGND roles) that join them; exactly one is expected (or zero if the project says the grounds are one plane by naming only).
 
+The local ground of a single regulator, as `GND-1` describes it, is not reported: only the parts of that regulator are on it, and one joint takes it to the power ground. The regulator's own pins on both grounds do not count as a second joint. A second IC on that ground or a second joint brings the finding back.
+
 **Fix.** One plane and no split (`GND-1`). The local ground of a single regulator keeps one joint, to its power ground.
 
 **References.** MT-031 "Separating analog and digital ground planes", "Grounding and decoupling mixed-signal ICs with low digital currents" (AGND and DGND pins joined at the part); SLYT499; SLYT512.

@@ -14,17 +14,19 @@
 
 **What it catches.** A board that the project states as a bus end, with nothing from 100 to 130 Ω between A and B. One resistor, two halves with or without a centre capacitor, and a termination behind a jumper, switch, relay, header or transistor all count, and so does a transceiver with a termination pin of its own. A resistor that is not fitted does not count; the message names it.
 
+On a node that the project states in the middle of the bus (`bus_end = false`), a fixed termination is a warning, as `SER-13` gives it for CAN.
+
 Two suggestions follow the rule of CAN (`SER-13`), on a bus that leaves the board on a connector: a fixed 120 Ω while the project does not state `bus_end`, and one resistor of about 60 Ω that stands for both terminations.
 
-**Why it matters.** RS-485 runs on twisted pair of about 120 Ω; an unterminated end reflects each edge back. At 9600 baud over a few metres it hardly matters, but at hundreds of kbit/s or over 100 m the reflections cross the ±200 mV threshold and corrupt bits. Termination also sets the idle differential voltage together with failsafe biasing (`SER-10`).
+**Why it matters.** RS-485 runs on twisted pair of about 120 Ω; an unterminated end reflects each edge back. At 9600 baud over a few metres it hardly matters, but at hundreds of kbit/s or over 100 m the reflections cross the ±200 mV threshold and corrupt bits. A driver has to give 1.5 V into 54 Ω, about two terminations in parallel. A third one brings the load to 40 Ω and lowers the voltage at every receiver. Termination also sets the idle differential voltage together with failsafe biasing (`SER-10`).
 
 **Example.** A Modbus RTU sensor board with a THVD1450 at 115 200 baud on 300 m of cable, the last device on the line, with no termination footprint: the installer adds a resistor in the terminal block, or the link runs with errors on hot days.
 
-**How to check.** Find the RS-485 transceivers by their pins (`A` and `B`, with `DE` and `RE` where the description does not say RS-485) and search the ways from A to B. A bus whose connectors do not state `bus_end` gets a note, and a suggestion when its termination is fixed. `bus_end = true` with a fixed 120 Ω is right, and `bus_end = false` is quiet. A termination behind a switch, a relay or a jumper and one inside the transceiver fit any place. Resistors in parallel count together: two of 240 Ω are one termination. Its limits (`min_termination` 100 Ω, `max_termination` 130 Ω) and the 47 Ω of `max_series` are chosen values around the 120 Ω of the cable.
+**How to check.** Find the RS-485 transceivers by their pins (`A` and `B`, with `DE` and `RE` where the description does not say RS-485) and search the ways from A to B. A bus whose connectors do not state `bus_end` gets a note, and a suggestion when its termination is fixed. `bus_end = true` with a fixed 120 Ω is right, and with `bus_end = false` it is a warning. A termination behind a switch, a relay or a jumper and one inside the transceiver fit any place. Resistors in parallel count together: two of 240 Ω are one termination. Its limits (`min_termination` 100 Ω, `max_termination` 130 Ω) and the 47 Ω of `max_series` are chosen values around the 120 Ω of the cable.
 
 **Fix.** On a bus that leaves the board: 120 Ω from A to B behind a switch, a mechanical relay or a solder jumper, so the node fits any place. A fixed 120 Ω is right only on a board that is always at an end: state it with `bus_end = true`. A MOSFET, an analog switch or a photorelay is no good switch here (`SER-3`). Size the resistor for a driver short (RS-485 drivers deliver up to ~250 mA into a short).
 
-**References.** SLLA272 §6 (Bus Termination and Stub Length, Figure 6-1); SLLA070 §4 (termination techniques), §2.2.5 (250 mA short-circuit limit); TIA-485-A; Wikipedia, RS-485.
+**References.** SLLA272 §4 (Signal Levels, 1.5 V across 54 Ω), §6 (Bus Termination and Stub Length, Figure 6-1); SLLA070 §4 (termination techniques), §2.2.5 (250 mA short-circuit limit); TIA-485-A; Wikipedia, RS-485.
 
 <!-- berc:generated (written by `just book`) -->
 

@@ -233,6 +233,41 @@ pub(super) fn resistors<'a>(
         .collect()
 }
 
+/// The warning on a fixed termination of a node in the middle of the bus. `effect` is what a third termination does.
+pub(super) fn extra(
+    cx: &Ctx,
+    meta: &'static CheckMeta,
+    bus: &Bus,
+    place: Place,
+    bus_name: &str,
+    fixed: &Between,
+    effect: &str,
+) -> Finding {
+    let resistors = resistors(cx, &fixed.parts);
+    let names = designators(cx, resistors.iter().copied());
+    let terminate = if resistors.len() == 1 {
+        "terminates"
+    } else {
+        "terminate"
+    };
+    let (name, value, source) = stated(cx, place);
+    cx.finding(meta)
+        .severity(Severity::Warning)
+        .parts(bus.transceivers.iter().copied())
+        .part(place.connector)
+        .parts(resistors)
+        .related_nets(bus.lines.iter().flatten().copied())
+        .message(format!(
+            "{bus_name} bus of {} on {}: this board sits in the middle of the bus, but {names} always {terminate} it with {}: a third termination {effect}",
+            designators(cx, bus.transceivers.iter().copied()),
+            cx.board().part(place.connector).designator,
+            format_si(fixed.ohms, Unit::Ohm),
+        ))
+        .fact(name, value, source)
+        .fix("leave the termination to the two ends of the bus, or put it behind a switch, a mechanical relay or a solder jumper")
+        .build()
+}
+
 /// The suggestion on a fixed termination of a bus that leaves the board, where the project states no place
 pub(super) fn unstated(
     cx: &Ctx,
