@@ -1,5 +1,6 @@
 //! `PIN-14` No bulk capacitance where a supply arrives through a long cable or is hot-plugged
 
+use super::pin_5::{is_varistor, overvoltage_controller};
 use super::power_input::{InputKind, PowerInput, loads, power_inputs};
 use super::{designators, pin_list};
 use crate::meta::*;
@@ -109,14 +110,16 @@ pub(crate) fn guarded(cx: &Ctx, input: &PowerInput) -> bool {
         .into_iter()
         .filter(|p| cx.fitted(*p))
         .any(|p| {
-            matches!(
-                cx.classes().get(p),
-                PartClass::LoadSwitch
-                    | PartClass::Unknown
-                    | PartClass::Diode {
-                        kind: None | Some(DiodeKind::Zener | DiodeKind::Tvs { .. })
-                    }
-            )
+            is_varistor(cx, p)
+                || overvoltage_controller(cx, p)
+                || matches!(
+                    cx.classes().get(p),
+                    PartClass::LoadSwitch
+                        | PartClass::Unknown
+                        | PartClass::Diode {
+                            kind: None | Some(DiodeKind::Zener | DiodeKind::Tvs { .. })
+                        }
+                )
         })
 }
 
@@ -302,7 +305,8 @@ mod tests {
     fn ringing_inputs() {
         // J1 a header on 3 m of cable, J2 a barrel jack, J3 plugged in live. Right: J4 (an electrolytic), J5 (a
         // TVS), J6 (a snubber), J7 (12 V doubles to 24 V, but the project says it is never plugged in live), J8 (a
-        // header of which nothing is said), J9 (5 V: the peak stays within the rating)
+        // header of which nothing is said), J9 (5 V: the peak stays within the rating), J10
+        // (a varistor)
         let found = crate::testing::fingerprints(&super::Pin14, "pin-14_ringing_inputs");
         assert_eq!(
             found,

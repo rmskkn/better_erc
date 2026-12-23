@@ -5,8 +5,16 @@ check = "BAT-1"
 subjects = ["part BT1"]
 
 [[finding]]
+check = "BOM-10"
+subjects = ["part RV20"]
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board pin-5_unclamped_inputs"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J22"]
 
 [[finding]]
 check = "DBG-4"
@@ -38,6 +46,22 @@ subjects = ["net +12V_F2"]
 
 [[finding]]
 check = "DBG-4"
+subjects = ["net +12V_K"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_L"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_L2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +24V_M"]
+
+[[finding]]
+check = "DBG-4"
 subjects = ["net +3V3_A"]
 
 [[finding]]
@@ -63,6 +87,18 @@ subjects = ["net +3V3_F"]
 [[finding]]
 check = "DBG-4"
 subjects = ["net +3V3_G"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_K"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_L"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_M"]
 
 [[finding]]
 check = "DBG-4"
@@ -102,11 +138,43 @@ subjects = ["net +12V_F2"]
 
 [[finding]]
 check = "DEC-1"
+subjects = ["net +12V_K"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V_L"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V_L2"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +24V_M"]
+
+[[finding]]
+check = "DEC-1"
 subjects = ["net +5V_USB"]
 
 [[finding]]
 check = "DEC-1"
 subjects = ["net +VBAT"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part D22", "part D3"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part J20", "part J7"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R1", "part R21"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U20", "part U8"]
 
 [[finding]]
 check = "PIN-1"
@@ -119,6 +187,18 @@ subjects = ["net +12V_C", "pin J3.1"]
 [[finding]]
 check = "PIN-1"
 subjects = ["net +12V_D", "pin J4.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V_K", "pin J20.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V_L", "pin J21.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +24V_M", "pin J22.1"]
 
 [[finding]]
 check = "PIN-1"
@@ -135,6 +215,18 @@ subjects = ["net +12V_C", "pin J3.1"]
 [[finding]]
 check = "PIN-4"
 subjects = ["net +12V_D", "pin J4.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V_K", "pin J20.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V_L", "pin J21.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +24V_M", "pin J22.1"]
 
 [[finding]]
 check = "PIN-4"
@@ -159,6 +251,18 @@ subjects = ["net +5V_USB", "pin J2.A9"]
 [[finding]]
 check = "TEST-1"
 subjects = ["part U2", "pin U2.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U20", "pin U20.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U22", "pin U22.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U23", "pin U23.3"]
 
 [[finding]]
 check = "TEST-1"
@@ -210,6 +314,22 @@ subjects = ["net +12V_F2"]
 
 [[finding]]
 check = "TEST-4"
+subjects = ["net +12V_K"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_L"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_L2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +24V_M"]
+
+[[finding]]
+check = "TEST-4"
 subjects = ["net +3V3_A"]
 
 [[finding]]
@@ -235,6 +355,18 @@ subjects = ["net +3V3_F"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net +3V3_G"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_K"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_L"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_M"]
 
 [[finding]]
 check = "TEST-4"

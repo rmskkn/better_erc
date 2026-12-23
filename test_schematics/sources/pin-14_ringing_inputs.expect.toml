@@ -2,7 +2,11 @@
 
 [[finding]]
 check = "BOM-1"
-subjects = ["part C11", "part C12", "part C21", "part C22", "part C31", "part C32", "part C41", "part C42", "part C51", "part C52", "part C61", "part C62", "part C63", "part C71", "part C72", "part C81", "part C82", "part C91", "part C92"]
+subjects = ["part C101", "part C102", "part C11", "part C12", "part C21", "part C22", "part C31", "part C32", "part C41", "part C42", "part C51", "part C52", "part C61", "part C62", "part C63", "part C71", "part C72", "part C81", "part C82", "part C91", "part C92"]
+
+[[finding]]
+check = "BOM-10"
+subjects = ["part RV1"]
 
 [[finding]]
 check = "BOM-14"
@@ -46,6 +50,10 @@ subjects = ["net +12V_H"]
 
 [[finding]]
 check = "DBG-4"
+subjects = ["net +12V_J"]
+
+[[finding]]
+check = "DBG-4"
 subjects = ["net +3V3_A"]
 
 [[finding]]
@@ -82,6 +90,10 @@ subjects = ["net +3V3_I"]
 
 [[finding]]
 check = "DBG-4"
+subjects = ["net +3V3_J"]
+
+[[finding]]
+check = "DBG-4"
 subjects = ["net +5V_I"]
 
 [[finding]]
@@ -115,6 +127,10 @@ subjects = ["net +12V_G", "pin U7.3"]
 [[finding]]
 check = "DBG-7"
 subjects = ["net +12V_H", "pin U8.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V_J", "pin U101.3"]
 
 [[finding]]
 check = "DBG-7"
@@ -157,12 +173,24 @@ check = "DRV-7"
 subjects = ["net /SW_I", "part U9"]
 
 [[finding]]
+check = "DRV-7"
+subjects = ["net /SW_J", "part U101"]
+
+[[finding]]
 check = "NAME-5"
-subjects = ["part C12", "part C21", "part C22", "part C31", "part C32", "part C41", "part C43", "part C51", "part C52", "part C61", "part C63", "part C71", "part C72", "part C81", "part C82", "part C91"]
+subjects = ["part C101", "part C12", "part C21", "part C22", "part C31", "part C32", "part C41", "part C43", "part C51", "part C52", "part C61", "part C63", "part C71", "part C72", "part C81", "part C82", "part C91", "part C92"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part L101", "part L9"]
 
 [[finding]]
 check = "NAME-5"
 subjects = ["part R12", "part R21", "part R22", "part R31", "part R32", "part R41", "part R42", "part R51", "part R52", "part R61", "part R63", "part R71", "part R72", "part R81", "part R82", "part R91"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U101", "part U9"]
 
 [[finding]]
 check = "PIN-1"
@@ -195,6 +223,10 @@ subjects = ["net +12V_G", "pin J7.1"]
 [[finding]]
 check = "PIN-1"
 subjects = ["net +12V_H", "pin J8.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V_J", "pin J10.1"]
 
 [[finding]]
 check = "PIN-1"
@@ -248,6 +280,10 @@ subjects = ["net +12V_G", "pin J7.1"]
 [[finding]]
 check = "PIN-4"
 subjects = ["net +12V_H", "pin J8.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V_J", "pin J10.1"]
 
 [[finding]]
 check = "PIN-4"
@@ -315,6 +351,10 @@ subjects = ["net +12V_H", "part J8", "part U8"]
 
 [[finding]]
 check = "PIN-6"
+subjects = ["net +12V_J", "part J10", "part U101"]
+
+[[finding]]
+check = "PIN-6"
 subjects = ["net +5V_I", "part J9", "part U9"]
 
 [[finding]]
@@ -355,6 +395,10 @@ subjects = ["net +12V_H"]
 
 [[finding]]
 check = "TEST-4"
+subjects = ["net +12V_J"]
+
+[[finding]]
+check = "TEST-4"
 subjects = ["net +3V3_A"]
 
 [[finding]]
@@ -388,6 +432,10 @@ subjects = ["net +3V3_H"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net +3V3_I"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_J"]
 
 [[finding]]
 check = "TEST-4"
