@@ -7,8 +7,11 @@
 mod recognise;
 
 use crate::class::PartClasses;
+use crate::conduction::Conduction;
 use crate::pins::Pins;
 use crate::power::Power;
+use crate::value::Values;
+use erc_model::part_data::McuPins;
 use erc_model::{NetId, PartId, PinId, View};
 use serde::{Deserialize, Serialize};
 
@@ -176,9 +179,14 @@ pub struct Terminator {
 pub struct Inputs<'a> {
     pub view: View<'a>,
     pub classes: &'a PartClasses,
+    pub values: &'a Values,
     pub power: &'a Power,
     /// What each pin is for, from the part data and the pin names
     pub pins: &'a Pins,
+    /// What the controllers' ports can be, from the vendor data (`PA13`: SWDIO)
+    pub mcu: &'a McuPins,
+    /// What joins two nets: series resistors, switches, diodes
+    pub conduction: &'a Conduction,
 }
 
 impl Interfaces {

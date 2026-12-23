@@ -5,9 +5,6 @@ use crate::entry::Entry;
 use crate::input::{Given, InputError, InputSpec, Inputs};
 use serde::Serialize;
 
-/// What a stub answers until it is written
-const NOT_WRITTEN: &str = "This calculation is not written yet.";
-
 /// One calculation, as a `static` of its module
 #[derive(Clone, Copy, Debug, Serialize)]
 pub struct Calculation {
@@ -59,11 +56,6 @@ impl Answer {
     /// No entries, and why
     pub fn none(why: impl Into<String>) -> Answer {
         Answer::of(Vec::new(), why)
-    }
-
-    /// What a calculation that is only planned answers
-    pub(crate) fn not_written() -> Answer {
-        Answer::none(NOT_WRITTEN)
     }
 }
 

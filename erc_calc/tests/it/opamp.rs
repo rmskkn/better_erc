@@ -110,8 +110,10 @@ fn an_empty_board_has_no_entries_and_says_why() {
 
 #[test]
 fn a_non_inverting_stage_by_hand() {
-    let bench = non_inverting()
+    let bench = op_amp(Bench::new(), "U1", ["/IN", "/FB", "/OUT"])
+        .resistor("R1", "90k", ["/OUT", "/FB"])
         .field("R1", "Tolerance", "1%")
+        .resistor("R2", "10k", ["/FB", "GND"])
         .field("R2", "Tolerance", "1%")
         .build();
     let entry = bench.entry("opamp", &[("offset", "0.001"), ("gbw", "1000000")]);

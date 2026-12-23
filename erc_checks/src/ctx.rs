@@ -893,8 +893,11 @@ impl<'a> Ctx<'a> {
             Interfaces::of(InterfaceInputs {
                 view: self.view(),
                 classes: self.classes(),
+                values: self.values(),
                 power: self.power(),
                 pins: self.pins(),
+                mcu: self.mcu_pins(),
+                conduction: self.conduction(),
             })
         })
     }

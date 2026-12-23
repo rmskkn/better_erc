@@ -12,7 +12,7 @@ use crate::input::{InputKind, InputSpec, Inputs};
 use crate::reading::{Known, Missing, Reading, Spread, compute};
 use crate::registry::{Answer, Calculation};
 use crate::unit::Unit;
-use erc_analysis::divider::{Divider, Element};
+use erc_analysis::divider::Divider;
 use erc_analysis::pins::PinUse;
 use erc_analysis::power_states::{Control, Feed, Level, PowerSource};
 use erc_analysis::power_tree::{Converter, ConverterKind};
@@ -723,11 +723,7 @@ impl<'a> Fall<'a> {
         if !stretch.nets.contains(&divider.top.end) {
             return None;
         }
-        let count = |e: &Element| e.resistors.len();
-        let chain = Chain {
-            top: divider.top.elements.iter().rev().map(count).collect(),
-            bottom: divider.bottom.elements.iter().map(count).collect(),
-        };
+        let chain = Chain::of(&divider);
         let threshold = enable_threshold(cx, pin);
         let ohms: Vec<Reading> = divider.parts().iter().map(|p| cx.main_value(*p)).collect();
         let from: Vec<&Reading> = std::iter::once(&threshold).chain(&ohms).collect();

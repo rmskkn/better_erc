@@ -27,6 +27,7 @@ pub use saved::SavedProject;
 pub(crate) use saved::{load, load_page_panel, save, save_page_panel};
 
 use better_erc::OpenOptions;
+use better_erc::diff::revision::Revision;
 use better_erc::workspace::{Events, OpenSpec, ProjectName, Scope, Workspace, WorkspaceOptions};
 use std::collections::BTreeMap;
 use std::path::PathBuf;
@@ -92,6 +93,8 @@ struct Opened {
     power_state: Option<String>,
     /// What its pages are filtered by
     filters: PageFilters,
+    /// What the Compare page compares it with
+    older: Option<Revision>,
 }
 
 /// The lock, also after a panic in another holder: every change under these locks is a single step
@@ -149,6 +152,7 @@ impl Session {
             name: None,
             power_state: None,
             filters: PageFilters::default(),
+            older: None,
             in_front: true,
         })
     }
@@ -171,12 +175,27 @@ impl Session {
             others,
             power_state: saved.power_state,
             filters: saved.filters,
+            older: saved.older,
         });
         let mut focus = lock(&self.0.focus);
         if saved.in_front || focus.scope().project().is_none() {
             focus.set_scope(Scope::System(name.clone()));
         }
         name
+    }
+
+    /// The older revision that the project `scope` is about is compared with; for all projects at once, that of the
+    /// project in front. `None`: none was chosen.
+    pub fn compared_with(&self, scope: &Scope) -> Option<Revision> {
+        let front = self.focus().scope;
+        let project = scope.project().or(front.project())?;
+        lock(&self.0.opened).get(project)?.older.clone()
+    }
+
+    fn compare_with(&self, project: &ProjectName, older: Option<Revision>) {
+        if let Some(opened) = lock(&self.0.opened).get_mut(project) {
+            opened.older = older;
+        }
     }
 
     /// Closes a project
@@ -250,6 +269,7 @@ impl Session {
                     name: Some(p.name),
                     power_state: p.power_state.or(known.power_state),
                     filters: known.filters,
+                    older: known.older,
                 }
             })
             .collect()
