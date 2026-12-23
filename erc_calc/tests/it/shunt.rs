@@ -416,6 +416,41 @@ fn an_adc_without_an_amplifier() {
 }
 
 #[test]
+fn an_adc_behind_a_loaded_way_needs_its_full_scale() {
+    let bench = exact(Bench::new(), "R1", "0.1", ["/SENSE", "GND"])
+        .resistor("R2", "100", ["/SENSE", "/ADC"])
+        .resistor("R3", "100k", ["/ADC", "GND"])
+        .current("/SENSE", 1.0);
+    let bench = load(mcu(bench, "U1", "/ADC"), "+12V", "/SENSE").build();
+    let entry = bench.entry("shunt", &[("bits", "12")]);
+    assert_eq!(entry.title, "R1 with U1.7");
+    for name in ["Highest measured current", "Current per ADC step"] {
+        let reason = reason(&figure(&entry, name).value);
+        assert!(reason.contains("R3 changes the voltage"), "{reason}");
+    }
+    // 3.3 V over 0.1 Ω
+    let entry = bench.entry("shunt", &[("bits", "12"), ("full_scale", "3.3")]);
+    close(range(&entry), [0.0, 33.0]);
+    close(found(&entry, "Current per ADC step"), [33.0 / 4096.0; 3]);
+}
+
+#[test]
+fn an_adc_with_an_unknown_reference_voltage_is_named() {
+    let pins = [
+        Pin::power("4", "VDDA", "/VREF"),
+        Pin::power("5", "VSSA", "GND"),
+        Pin::io("7", "PA0", "/SENSE"),
+    ];
+    let bench = exact(Bench::new(), "R1", "0.1", ["/SENSE", "GND"])
+        .part("U1", "MCU_ST_STM32G0:STM32G071KBTx", "STM32G071KBT6", &pins)
+        .capacitor("C1", "100n", ["/VREF", "GND"]);
+    let entry = entry(load(bench, "+12V", "/SENSE"));
+    assert_eq!(entry.title, "R1 with U1.7");
+    let highest = reason(&figure(&entry, "Highest measured current").value);
+    assert!(highest.contains("/VREF"), "{highest}");
+}
+
+#[test]
 fn a_monitor_without_an_output_needs_its_full_scale() {
     let pins = [
         Pin::input("10", "IN+", "+12V"),
@@ -437,9 +472,12 @@ fn a_monitor_without_an_output_needs_its_full_scale() {
     assert_eq!(entry.title, "R1 with U1");
     let highest = &figure(&entry, "Highest measured current").value;
     assert!(reason(highest).contains("full_scale"));
-    // 80 mV over 10 mΩ
-    let entry = bench.entry("shunt", &[("full_scale", "0.08")]);
-    close(found(&entry, "Highest measured current"), [8.0; 3]);
+    // 81.92 mV over 10 mΩ both ways; 2.5 µV for each of the 32768 steps of a direction (SBOS547C p. 24)
+    let entry = bench.entry("shunt", &[("full_scale", "0.08192"), ("bits", "16")]);
+    close(found(&entry, "Highest measured current"), [8.192; 3]);
+    close(range(&entry), [-8.192, 8.192]);
+    close(found(&entry, "Current per ADC step"), [0.25e-3; 3]);
+    assert!(has_note(&entry, "both directions"), "{:?}", entry.notes);
 }
 
 #[test]
@@ -450,15 +488,17 @@ fn a_shunt_with_four_terminals() {
         Pin::passive("3", "~", "/S-"),
         Pin::passive("4", "~", "/LOAD"),
     ];
-    let bench = Bench::new()
-        .part("R1", "Device:R_Shunt", "10m", &pins)
-        .field("R1", "Tolerance", "0%")
-        .current("/LOAD", 5.0);
-    let bench = ina(bench, "U1", "INA181A1", ["/S+", "/S-", "GND", "/OUT"]);
-    let entry = entry(load(bench, "/LOAD", "GND"));
-    assert_eq!(entry.title, "R1 with U1");
-    close(found(&entry, "Shunt voltage"), [50e-3; 3]);
-    close(found(&entry, "Output at the current"), [1.0; 3]);
+    for symbol in ["Device:R_Shunt", "Device:R_Shunt_US"] {
+        let bench = Bench::new()
+            .part("R1", symbol, "10m", &pins)
+            .field("R1", "Tolerance", "0%")
+            .current("/LOAD", 5.0);
+        let bench = ina(bench, "U1", "INA181A1", ["/S+", "/S-", "GND", "/OUT"]);
+        let entry = entry(load(bench, "/LOAD", "GND"));
+        assert_eq!(entry.title, "R1 with U1", "{symbol}");
+        close(found(&entry, "Shunt voltage"), [50e-3; 3]);
+        close(found(&entry, "Output at the current"), [1.0; 3]);
+    }
 }
 
 #[test]
