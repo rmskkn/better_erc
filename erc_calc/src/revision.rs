@@ -202,10 +202,11 @@ impl Windows {
         (f64::from(at) + 0.5) / f64::from(self.count)
     }
 
-    /// The window that a share of the range is in
-    pub fn of(self, share: f64) -> u32 {
-        // A share of 1 is the upper end of the last window
-        ((share * f64::from(self.count)).max(0.0) as u32).min(self.count - 1)
+    /// The window that has the code of a share, as [`Windows::codes`] deals them out: firmware sees the code alone, so
+    /// a share just past the end of a window still belongs to it
+    pub fn of(self, share: f64, bits: u32) -> u32 {
+        let at = (code(share, bits) * u64::from(self.count)) >> bits;
+        u32::try_from(at).map_or(self.count - 1, |at| at.min(self.count - 1))
     }
 
     /// How far a share stays from the nearer end of a window; negative outside
@@ -214,12 +215,19 @@ impl Windows {
         (share - low).min(high - share)
     }
 
-    /// The first and the last code of a window for an ideal ADC of `bits`, whose code is the share of the reference
-    /// times 2^bits, rounded down
-    pub fn codes(self, at: u32, bits: u32) -> (u64, u64) {
+    /// The first and the last code of a window for an ideal ADC of `bits`; `None` for a window without a code, which
+    /// an ADC of few bits leaves between many revisions
+    pub fn codes(self, at: u32, bits: u32) -> Option<(u64, u64)> {
         let first = |edge: u32| (u64::from(edge) << bits).div_ceil(u64::from(self.count));
-        (first(at), first(at + 1) - 1)
+        let (first, end) = (first(at), first(at + 1));
+        (first < end).then(|| (first, end - 1))
     }
+}
+
+/// The result of an ideal ADC of `bits`: the share of the reference times 2^bits, rounded down, at most the last code
+fn code(share: f64, bits: u32) -> u64 {
+    let codes = f64::from(bits).exp2();
+    (share * codes).floor().clamp(0.0, codes - 1.0) as u64
 }
 
 /// Resistors in parallel, ohms; 0 with a 0 Ω link among them
@@ -231,7 +239,9 @@ fn parallel(ohms: &[f64]) -> f64 {
 }
 
 /// Whether the name of a net says that it tells the revision or the kind of the board: `BOARD_ID`, `HW_REV`,
-/// `PCB_VER`, `RID_REV`. Every word of the name has to fit, so that `VIN_REV`, `MOTOR_REV` and `USB_ID` do not.
+/// `PCB_VER`, `RID_REV`. Every word of the name has to fit, so that `VIN_REV`, `MOTOR_REV` and `USB_ID` do not. `REV`
+/// also means reverse: with a word for detecting or selecting alone (`REV_DET`, `REV_SEL`) it is a polarity or a
+/// direction.
 pub fn is_revision_name(name: &str) -> bool {
     /// Says it alone
     const ALONE: &[&str] = &[
@@ -245,17 +255,20 @@ pub fn is_revision_name(name: &str) -> bool {
     const KIND: &[&str] = &["ID", "VER", "VERSION", "VARIANT"];
     /// Says nothing against it
     const BESIDE: &[&str] = &[
-        "ADC", "AIN", "AN", "SENSE", "SNS", "DET", "DETECT", "STRAP", "SEL", "RES", "BOM",
-        "PRODUCT", "MCU", "",
+        "ADC", "AIN", "AN", "STRAP", "RES", "BOM", "PRODUCT", "MCU", "",
     ];
+    /// Makes a reverse polarity or a direction of a lone `REV`
+    const DETECTS: &[&str] = &["SENSE", "SNS", "DET", "DETECT", "SEL"];
     let words = words(name);
     let has = |list: &[&str]| words.iter().any(|w| list.contains(&w.as_str()));
     let fits = |w: &String| {
-        [ALONE, BOARD, KIND, BESIDE]
+        [ALONE, BOARD, KIND, BESIDE, DETECTS]
             .iter()
             .any(|list| list.contains(&w.as_str()))
     };
-    (has(ALONE) || (has(BOARD) && has(KIND))) && words.iter().all(fits)
+    let is_clear = |w: &String| w != "REV" && ALONE.contains(&w.as_str());
+    let is_reverse = has(DETECTS) && !has(BOARD) && !has(KIND) && !words.iter().any(is_clear);
+    (has(ALONE) || (has(BOARD) && has(KIND))) && words.iter().all(fits) && !is_reverse
 }
 
 /// The words of a net's own name in capitals, without the sheet and without digits at the end: `/MCU/BoardId1` has
@@ -537,7 +550,7 @@ impl<'a> Found<'a> {
         let own = share
             .as_ref()
             .ok()
-            .map(|known| self.windows.of(known.spread.nominal));
+            .map(|known| self.windows.of(known.spread.nominal, self.bits));
         let rows = self.rows();
         entry.figures = self.figures(&share, own, &rows);
         entry.notes = self.notes(&share, own, &rows);
@@ -559,10 +572,7 @@ impl<'a> Found<'a> {
             (Err(missing), _) => (Value::unknown(missing.0.clone()), Vec::new()),
             (Ok(_), None) => (Value::unknown("The voltage is in no window."), Vec::new()),
         };
-        let codes = f64::from(self.bits).exp2();
-        let code = compute(Unit::One, &[share], |v| {
-            (v[0] * codes).floor().min(codes - 1.0)
-        });
+        let code = compute(Unit::One, &[share], |v| code(v[0], self.bits) as f64);
         let source = compute(Unit::Ohm, &[&self.varying, &self.fixed], parallel);
         vec![
             Figure::of(
@@ -649,7 +659,13 @@ impl<'a> Found<'a> {
             if own == Some(at) {
                 name.push_str(" (this board)");
             }
-            let (first, last) = self.windows.codes(at, self.bits);
+            let codes = match self.windows.codes(at, self.bits) {
+                Some((first, last)) => Value::text(format!("{first} to {last}")),
+                None => Value::unknown(format!(
+                    "An ADC of {} bits has no code for this window.",
+                    self.bits
+                )),
+            };
             let margin = match &row.share {
                 Ok(share) => Value::number(Spread::exact(self.margin(at, share)), Unit::Percent),
                 Err(missing) => Value::unknown(missing.0.clone()),
@@ -659,7 +675,7 @@ impl<'a> Found<'a> {
                 ohms.clone().into(),
                 self.level(&ohms).into(),
                 row.share.clone().into(),
-                Cell::text(format!("{first} to {last}")),
+                codes.into(),
                 margin.into(),
             ]);
         }
@@ -724,6 +740,13 @@ impl<'a> Found<'a> {
                 "Voltages of the table leave their windows at the worst tolerances: take fewer revisions, a finer series or closer tolerances.".to_owned(),
             );
         }
+        let has_no_code = |at: u32| self.windows.codes(at, self.bits).is_none();
+        if rows.is_ok() && (0..self.windows.count).any(has_no_code) {
+            notes.push(format!(
+                "An ADC of {} bits cannot tell {} revisions apart: take fewer revisions or a finer ADC.",
+                self.bits, self.windows.count
+            ));
+        }
         if let Some(pin) = self.driver {
             notes.push(format!(
                 "{} drives {}: the voltage of its supply counts as the voltage on top.",
@@ -785,19 +808,43 @@ mod tests {
         assert_eq!(windows.ends(3), (0.375, 0.5));
         close(windows.middle(3), 0.4375);
         assert_eq!(
-            [0.0, 0.374, 0.375, 1.0].map(|s| windows.of(s)),
+            [0.0, 0.374, 0.375, 1.0].map(|s| windows.of(s, 12)),
             [0, 2, 3, 7]
         );
         close(windows.margin(3, 0.4), 0.025);
         close(windows.margin(3, 0.52), -0.02);
-        assert_eq!(windows.codes(0, 12), (0, 511));
-        assert_eq!(windows.codes(7, 12), (3584, 4095));
+        assert_eq!(windows.codes(0, 12), Some((0, 511)));
+        assert_eq!(windows.codes(7, 12), Some((3584, 4095)));
         // 4096 / 3 is 1365.33: code 1365 starts below the edge, 1366 above it
         let thirds = Windows { count: 3 };
         assert_eq!(
             [0, 1, 2].map(|at| thirds.codes(at, 12)),
-            [(0, 1365), (1366, 2730), (2731, 4095)]
+            [(0, 1365), (1366, 2730), (2731, 4095)].map(Some)
         );
+        // 0.3334 is past the first third, but its code is still 1365
+        assert_eq!([0.3334, 0.3336].map(|s| thirds.of(s, 12)), [0, 1]);
+    }
+
+    #[test]
+    fn each_code_is_of_one_window() {
+        // More windows than codes: some have none
+        for (count, bits) in [(26, 4), (3, 4), (8, 12), (26, 10)] {
+            let windows = Windows { count };
+            let mut next = 0;
+            for at in 0..count {
+                let Some((first, last)) = windows.codes(at, bits) else {
+                    continue;
+                };
+                assert_eq!(first, next, "{count} windows, {bits} bits");
+                for code in [first, last] {
+                    let share = (code as f64 + 0.5) / f64::from(bits).exp2();
+                    assert_eq!(windows.of(share, bits), at, "code {code}");
+                }
+                next = last + 1;
+            }
+            assert_eq!(next, 1 << bits);
+        }
+        assert_eq!(Windows { count: 26 }.codes(2, 4), None);
     }
 
     #[test]
@@ -813,6 +860,9 @@ mod tests {
             "ADC_REV",
             "Rev",
             "/HW_ID0",
+            "HW_REV_SEL",
+            "REVISION_SENSE",
+            "RID_REV_DET",
         ] {
             assert!(is_revision_name(name), "{name}");
         }
@@ -823,6 +873,9 @@ mod tests {
             "ID",
             "REVERSE",
             "PREV",
+            "REV_DET",
+            "REV_SENSE",
+            "/REV_SEL",
             "GRID",
             "HW_RESET",
             "BOARD_TEMP",
