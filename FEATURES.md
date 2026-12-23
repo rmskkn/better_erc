@@ -854,8 +854,8 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [RPT-25 Markdown report](features/rpt/RPT-25-markdown-report.md): Markdown report for a pull request comment.
 - ✅ [RPT-26 Passive calculators](features/rpt/RPT-26-passive-calculators.md): Passive calculators: leakage, electrolytic life, resistor drift, NTC self-heating, pulse energy; shared by the PAS and RATE checks.
 - ✅ [RPT-27 Short finding ids](features/rpt/RPT-27-short-finding-ids.md): Short finding ids (`BOM-14 #2s5`), unique in a run and stable while the finding stays.
-- 🚧 [RPT-28 Similar findings as one block](features/rpt/RPT-28-merged-repeats.md): Findings of one check that say the same are one block in text, Markdown and the workspace query, every one named.
-- 🚧 [RPT-29 Consequences under their cause](features/rpt/RPT-29-consequences-under-their-cause.md): A finding that follows from another check's finding is shown under it, and raises its severity.
+- ✅ [RPT-28 Similar findings as one block](features/rpt/RPT-28-merged-repeats.md): Findings of one check that say the same are one block in text, Markdown and the app, every one named.
+- ✅ [RPT-29 Consequences under their cause](features/rpt/RPT-29-consequences-under-their-cause.md): A finding that follows from another check's finding is shown under it, and raises its severity.
 
 ## Views (`VIEW`)
 
@@ -874,7 +874,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 📋 [VIEW-16 Alterations](features/view/VIEW-16-alterations.md): Alterations: parts recognised as MCUs, pins converted to tristate, changes from config files.
 - 🚧 [VIEW-17 Pedantic review mode](features/view/VIEW-17-pedantic-review-mode.md): Pedantic review mode: each net with its interface, approve or reject, comments by audience.
 - 📋 [VIEW-18 Net highlight in KiCad](features/view/VIEW-18-net-highlight-in-kicad.md): Highlight the selected net in KiCad, or in the browser for Altium 365.
-- ✅ [VIEW-19 Footprint review app](features/view/VIEW-19-footprint-review-tab.md): Footprint review, the app `berc-footprints`: a footprint drawn over its datasheet drawing, scaled by a ruler, with copper, mask and paste views; Accept records the review.
+- ✅ [VIEW-19 Footprint review app](features/view/VIEW-19-footprint-review-tab.md): The app `berc-footprints` draws a footprint over its datasheet drawing with copper, mask and paste views; Accept records the review.
 - 🚧 [VIEW-20 SpaceMouse in footprint review](features/view/VIEW-20-spacemouse-in-footprint-review.md): Footprint review on a SpaceMouse: pan, zoom, pie menus, shared `spacemouse.toml`.
 - ✅ [VIEW-21 Review notes](features/view/VIEW-21-review-notes.md): Footprint review notes and measurements appended to a Markdown file.
 - ✅ [VIEW-22 Drawing to DXF](features/view/VIEW-22-drawing-to-dxf.md): Footprint review: select pieces of the PDF drawing and save them as DXF.
@@ -898,7 +898,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 🚧 [VIEW-41 Findings view](features/view/VIEW-41-findings-view.md): Findings view: grouped, filtered findings; the open one shows its fix, items, figures with sources and the check's page.
 - 🚧 [VIEW-42 MCU pins view](features/view/VIEW-42-mcu-pins.md): MCU pins view: each controller's pins with function, levels before firmware, pulls and far ends, conflicts first.
 - ✅ [VIEW-43 Parts view](features/view/VIEW-43-parts-view.md): Parts view: every part with its findings, class, value, order code, footprint, sheet, supply and whether it is fitted, filtered and in any order.
-- ✅ [VIEW-44 Page panels and filters](features/view/VIEW-44-page-panels.md): The left panel is a rail of page icons with the groups of the page beside it; a click on a group filters every view of the page.
+- ✅ [VIEW-44 Page panels and filters](features/view/VIEW-44-page-panels.md): A rail of page icons with the groups of the page beside it; a click on a group filters every view of the page.
 - ✅ [VIEW-45 Findings panel](features/view/VIEW-45-findings-panel.md): Panel of the Findings page: the findings by severity, check and sheet.
 - ✅ [VIEW-46 Power panel](features/view/VIEW-46-power-panel.md): Panel of the Power page: the rails with voltage and state; a click selects one and scrolls to it.
 - ✅ [VIEW-47 Boards panel](features/view/VIEW-47-boards-panel.md): Panel of the Boards page: the boards with the number of their links; a click shows the links of one.
@@ -910,7 +910,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 ## App (`APP`)
 
 - ✅ [APP-1 App window](features/app/APP-1-app-window.md): Desktop app on the `ve_app` shell of vhrd_egui: bars, side panels, tiles of views, settings, about and debug windows.
-- ✅ [APP-2 Pages, project tabs and status bar](features/app/APP-2-sidebar-and-status-bar.md): The views as pages in the left panel, the open projects as tabs in the top bar. Load and check progress as jobs, failures as messages in the status bar.
+- ✅ [APP-2 Pages, project tabs and status bar](features/app/APP-2-sidebar-and-status-bar.md): The views as pages of the left panel, the open projects as tabs. Progress shows as jobs, failures as messages in the status bar.
 - ✅ [APP-3 App version](features/app/APP-3-app-version.md): `better_erc --version` with version, git SHA and commit time, as `berc` has.
 - ✅ [APP-4 The vhrd look](features/app/APP-4-the-vhrd-look.md): The vhrd look in the whole app, dark and light, through the `ve_app` shell.
 - ✅ [APP-5 Desktop theme colours](features/app/APP-5-desktop-theme-colours.md): Colours follow the desktop theme, chosen in the *Settings* window.
@@ -942,10 +942,10 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 🚧 [TOOL-20 KiCad bridge](features/tool/TOOL-20-kicad-bridge.md): better_erc inside KiCad: a cxx bridge `berc::check` on the editor's unsaved sheets, shown as ERC markers by a KiCad fork.
 - ✅ [TOOL-21 Drawing check crate](features/tool/TOOL-21-drawing-check-crate.md): Crate `draw_check`: points, boxes, shapes, texts boxed through `FontMetrics` (newstroke), the pair sweep, near-miss and line-up that `DRAW-7`, `-9`, `-34`, `-36` and `-45` run on.
 - ✅ [TOOL-22 Arrange a sheet](features/tool/TOOL-22-arrange-a-sheet.md): `berc arrange`: a sheet's blocks, buses and a placement that wires more of them, as text, JSON or SVG ([docs/arrange.md](docs/arrange.md)).
-- ✅ [TOOL-24 Check guidance](features/tool/TOOL-24-check-guidance.md): `berc check` guidance: a text report with open findings, on a pipe, ends with a note to fix every finding, drawing ones included, and waive only what is right.
-- 🚧 [TOOL-25 Placer](features/tool/TOOL-25-placer.md): Placer, cluster pass: each anchor's decoupling, switcher, crystal, ESD and pin parts placed by a priority cascade, grouped beside the board, escape-checked on 1 and 2 layers ([proto/placer](proto/placer/README.md)).
-- ✅ [TOOL-26 Net and part lookup](features/tool/TOOL-26-net-and-part-lookup.md): `berc net` and `berc part`: a net's names, pins, passives as a tree with roles, divider and rails, `--sch` the net drawn top to bottom in the terminal; a part's pins and nets ([docs/net-lookup.md](docs/net-lookup.md)).
-- ✅ [TOOL-27 Parts list](features/tool/TOOL-27-parts-list.md): `berc parts list`: every part of one or more designs with symbol, class, MPNs and footprint, as JSON with each pin's net, type, use and no-connect flag ([docs/net-lookup.md](docs/net-lookup.md)).
+- ✅ [TOOL-24 Check guidance](features/tool/TOOL-24-check-guidance.md): The text report of `berc check` ends with a note, on a pipe, to fix every finding and to waive only what is right.
+- 🚧 [TOOL-25 Placer](features/tool/TOOL-25-placer.md): Places the parts around each anchor by a priority cascade, grouped beside the board, with an escape check ([proto/placer](proto/placer/README.md)).
+- ✅ [TOOL-26 Net and part lookup](features/tool/TOOL-26-net-and-part-lookup.md): `berc net` and `berc part`: a net with its names, pins and passives, a part with its pins and nets ([docs/net-lookup.md](docs/net-lookup.md)).
+- ✅ [TOOL-27 Parts list](features/tool/TOOL-27-parts-list.md): `berc parts list`: every part of one or more designs with its fields and pins, as JSON ([docs/net-lookup.md](docs/net-lookup.md)).
 - ✅ [TOOL-28 Compare two berc versions](features/tool/TOOL-28-compare-two-berc-versions.md): `berc checks compare --against BERC`: findings gone and added per design and check between two berc versions ([docs/development.md](docs/development.md)).
 - ✅ [TOOL-29 Calculations on the command line](features/tool/TOOL-29-berc-calc.md): `berc calc`: what the circuits of a design do in figures with tolerances and sources, as text, JSON or Markdown ([docs/calculations.md](docs/calculations.md)).
 

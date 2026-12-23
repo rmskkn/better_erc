@@ -2,7 +2,7 @@
 id: APP-2
 title: Pages, project tabs and status bar
 status: done
-summary: "The views as pages in the left panel, the open projects as tabs in the top bar. Load and check progress as jobs, failures as messages in the status bar."
+summary: "The views as pages of the left panel, the open projects as tabs. Progress shows as jobs, failures as messages in the status bar."
 code:
   - better_erc_app/src/pages.rs
   - better_erc_app/src/panels/projects.rs
