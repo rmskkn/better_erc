@@ -387,3 +387,124 @@ fn the_filters_of_analog_supplies() {
     // A 0 Ω link is no filter
     assert!(!titles(&answer).iter().any(|t| t.starts_with("+3V3_VDDA")));
 }
+
+/// An output pin on `/SRC` and an input pin on `/ADC`
+fn between() -> Bench {
+    let source = [Pin::output("1", "OUT", "/SRC")];
+    Bench::new()
+        .part("U1", "Test:SENSOR", "SENSOR", &source)
+        .part("U2", "Test:ADC", "ADC", &[Pin::input("1", "AIN0", "/ADC")])
+}
+
+fn is_about(got: f64, want: f64) {
+    assert!((got / want - 1.0).abs() < 1e-3, "{got} is not {want}");
+}
+
+#[test]
+fn a_narrow_band_pass() {
+    let entry = between()
+        .resistor("R1", "1k", ["/SRC", "/ADC"])
+        .inductor("L1", "10uH", ["/ADC", "GND"])
+        .capacitor("C1", "1.2n", ["/ADC", "GND"])
+        .build()
+        .entry("filter", &[]);
+    assert_eq!(figure(&entry, "Type").value, Value::text("band-pass"));
+    is_about(nominal(&entry, "Lower corner"), 1_388_080.0);
+    is_about(nominal(&entry, "Upper corner"), 1_520_710.0);
+    assert!(entry.figure("Peak").is_none());
+}
+
+#[test]
+fn a_trap_is_a_band_stop() {
+    let entry = between()
+        .resistor("R1", "1k", ["/SRC", "/ADC"])
+        .inductor("L1", "10uH", ["/ADC", "/T"])
+        .capacitor("C1", "1n", ["/T", "GND"])
+        .build()
+        .entry("filter", &[]);
+    assert_eq!(figure(&entry, "Type").value, Value::text("band-stop"));
+    // 1 / (2π √(10 µH · 1 nF))
+    is_about(nominal(&entry, "Notch"), 1_591_549.0);
+    assert!(nominal(&entry, "Lower corner") < nominal(&entry, "Upper corner"));
+}
+
+#[test]
+fn a_twin_t_is_a_band_stop() {
+    let entry = between()
+        .resistor("R1", "10k", ["/SRC", "/A"])
+        .resistor("R2", "10k", ["/A", "/ADC"])
+        .capacitor("C1", "20n", ["/A", "GND"])
+        .capacitor("C2", "10n", ["/SRC", "/B"])
+        .capacitor("C3", "10n", ["/B", "/ADC"])
+        .resistor("R3", "5k", ["/B", "GND"])
+        .build()
+        .entry("filter", &[]);
+    assert_eq!(figure(&entry, "Type").value, Value::text("band-stop"));
+    // 1 / (2π · 10 kΩ · 10 nF), and the corners at f0 (√5 ∓ 2)
+    is_about(nominal(&entry, "Notch"), CORNER);
+    is_about(
+        nominal(&entry, "Lower corner"),
+        CORNER * (5f64.sqrt() - 2.0),
+    );
+    is_about(
+        nominal(&entry, "Upper corner"),
+        CORNER * (5f64.sqrt() + 2.0),
+    );
+}
+
+#[test]
+fn the_gain_at_a_frequency_near_a_resonance() {
+    let entry = supply_filter()
+        .field("L1", "Tolerance", "0%")
+        .field("C1", "Tolerance", "20%")
+        .build()
+        .entry("filter", &[("at", "17000"), ("load", "10")]);
+    let [_, _, high] = numbers(&figure(&entry, "Gain at the given frequency").value);
+    // At 17 kHz L1 resonates with 8.765 µF, inside the tolerance: there the gain is R / (ω L) = 10 / 1.0681
+    let want = 20.0 * (10.0 / (std::f64::consts::TAU * 17e3 * 10e-6)).log10();
+    assert!((high - want).abs() < 1e-3, "{high} is not {want}");
+}
+
+#[test]
+fn unread_capacitors_beside_equal_resistors_stay_a_filter() {
+    let entry = between()
+        .resistor("R1", "10k", ["/SRC", "/ADC"])
+        .capacitor("C1", "TBD", ["/SRC", "/ADC"])
+        .resistor("R2", "10k", ["/ADC", "GND"])
+        .capacitor("C2", "TBD", ["/ADC", "GND"])
+        .build()
+        .entry("filter", &[]);
+    for name in ["Type", "Pass-band gain"] {
+        let why = reason(&figure(&entry, name).value);
+        assert!(why.contains("C1") || why.contains("C2"), "{name}: {why}");
+    }
+}
+
+#[test]
+fn a_balanced_divider_is_no_filter_and_a_note_says_so() {
+    let answer = between()
+        .resistor("R1", "10k", ["/SRC", "/ADC"])
+        .capacitor("C1", "1n", ["/SRC", "/ADC"])
+        .resistor("R2", "10k", ["/ADC", "GND"])
+        .capacitor("C2", "1n", ["/ADC", "GND"])
+        .build()
+        .run("filter", &[]);
+    assert!(answer.entries.is_empty(), "{:?}", titles(&answer));
+    let has = |note: &String| note.contains("/ADC") && note.contains("change nothing");
+    assert!(answer.notes.iter().any(has), "{:?}", answer.notes);
+}
+
+#[test]
+fn a_filter_between_two_pins_that_may_drive_has_no_direction() {
+    let answer = Bench::new()
+        .part("U1", "Test:MCU", "MCU", &[Pin::io("1", "PA0", "/SRC")])
+        .part("U2", "Test:MCU", "MCU", &[Pin::io("1", "PA1", "/ADC")])
+        .capacitor("C1", "1n", ["/SRC", "GND"])
+        .resistor("R1", "1k", ["/SRC", "/ADC"])
+        .capacitor("C2", "100n", ["/ADC", "GND"])
+        .build()
+        .run("filter", &[]);
+    assert!(answer.entries.is_empty(), "{:?}", titles(&answer));
+    let has = |note: &String| note.contains("which way");
+    assert!(answer.notes.iter().any(has), "{:?}", answer.notes);
+}

@@ -6,7 +6,7 @@ use super::query::{Row, WaiverState};
 use super::sign::{self, sign};
 use super::{copy, query, waive};
 use crate::session::{Focus, Request};
-use egui::{Label, RichText, ScrollArea, Ui};
+use egui::{Id, Label, RichText, ScrollArea, Ui};
 use ve_theme::props::{Facts, SubPane, notice};
 use ve_theme::{ActionButton, Tone, UiExt};
 
@@ -23,6 +23,7 @@ pub(super) fn show(
     area.show(ui, |ui| {
         let t = ui.tokens();
         ui.spacing_mut().item_spacing.y = t.space.s;
+        let form = waive::id(ui, row);
         egui::Frame::new().inner_margin(t.space.m).show(ui, |ui| {
             head(ui, row);
             ve_basics::copyable(ui, |ui| {
@@ -31,7 +32,8 @@ pub(super) fn show(
                     .color(t.colors.text);
                 ui.add(Label::new(message).wrap());
             });
-            actions(ui, row, focus, out);
+            actions(ui, row, focus, form, out);
+            waive::form(ui, form, row, out);
             waiver(ui, row);
             if let Some(fix) = &row.found.fix {
                 ui.section_header("Fix", "What the check proposes");
@@ -80,8 +82,9 @@ fn head(ui: &mut Ui, row: &Row) {
     });
 }
 
-fn actions(ui: &mut Ui, row: &Row, focus: &Focus, out: &mut Vec<Request>) {
-    ui.horizontal(|ui| {
+fn actions(ui: &mut Ui, row: &Row, focus: &Focus, form: Id, out: &mut Vec<Request>) {
+    // A waiver out of date brings two buttons
+    ui.horizontal_wrapped(|ui| {
         let is_selected = row.members.iter().all(|m| focus.selection.contains(m));
         let why_not = match (row.members.is_empty(), is_selected) {
             (true, _) => Some("It is about no single item"),
@@ -96,7 +99,7 @@ fn actions(ui: &mut Ui, row: &Row, focus: &Focus, out: &mut Vec<Request>) {
         if ui.add(ActionButton::new("Copy as text", help)).clicked() {
             ui.ctx().copy_text(copy::text(row));
         }
-        waive::button(ui, row, out);
+        waive::buttons(ui, form, row, out);
     });
 }
 

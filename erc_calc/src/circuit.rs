@@ -175,8 +175,8 @@ impl<'a> Circuit<'a> {
         Ok(Known::input(name, Spread::exact(number), unit, source))
     }
 
-    /// The voltage of a net against its ground: a rail's from the project file, its name or its regulator; 0 V on a
-    /// ground
+    /// The voltage of a net against its ground: the one the project gives for the power state looked at, else a rail's
+    /// from the project file, its name or its regulator; 0 V on a ground
     ///
     /// # Errors
     ///
@@ -196,6 +196,14 @@ impl<'a> Circuit<'a> {
                 "{name} has no supply in the power state `{}`.",
                 state.name
             )));
+        }
+        let of_state = self.state.and_then(|state| {
+            let span = state.voltage(net)?;
+            Some((span, state.source.clone()?))
+        });
+        if let Some((span, source)) = of_state {
+            let spread = Spread::new(span.min, span.nominal, span.max);
+            return Ok(Known::input(name, spread, Unit::Volt, source));
         }
         let Some(fact) = self.tree.voltage(net) else {
             return Err(Missing::new(format!(

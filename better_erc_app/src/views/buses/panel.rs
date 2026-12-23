@@ -127,7 +127,7 @@ fn show(ui: &mut Ui, page: Filtered<'_, BusesFilter>, groups: &Groups, out: &mut
     };
     let buses = with_current(&groups.buses, current);
     if buses.is_empty() {
-        ui.muted_label("No I2C bus");
+        ui.muted_label("None on these boards");
     }
     for (bus, parts) in buses {
         let group = Group {

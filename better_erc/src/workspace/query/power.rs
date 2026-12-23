@@ -104,7 +104,7 @@ pub struct RailRow {
     pub net: Named,
     /// The boards it runs on
     pub boards: Vec<String>,
-    /// Its nominal voltage
+    /// Its nominal voltage: in the state where the project gives one for it, else with everything on
     pub volts: Option<f64>,
     /// Its lowest and highest voltage with the nominal one
     pub span: Option<Span>,
@@ -235,7 +235,10 @@ impl On<'_> {
     fn rail(&self, net: NetId) -> RailRow {
         let tree = &self.circuit.analyses.power_tree;
         let design = &self.selected.snapshot.design;
-        let voltage = tree.voltage(net);
+        let state = self.circuit.state(self.selected.power_state.as_deref());
+        let of_state = state.and_then(|s| Some((s.voltage(net)?, s.source.as_ref()?)));
+        let usual = || tree.voltage(net).map(|v| (v.value.0, &v.source));
+        let voltage = of_state.or_else(usual);
         let board = self.circuit.on();
         let loads: BTreeMap<_, _> = tree
             .loads
@@ -252,9 +255,9 @@ impl On<'_> {
                 .into_iter()
                 .map(|b| design.board(b).name.clone())
                 .collect(),
-            volts: voltage.map(|v| v.value.0.nominal),
-            span: voltage.map(|v| v.value.0),
-            volts_from: voltage.map(|v| v.source.kind().to_owned()),
+            volts: voltage.map(|(span, _)| span.nominal),
+            span: voltage.map(|(span, _)| span),
+            volts_from: voltage.map(|(_, source)| source.kind().to_owned()),
             supply: self.supply(net).unwrap_or_else(|| Supply::Unknown {
                 reason: "no power state is known".to_owned(),
                 causes: Vec::new(),
