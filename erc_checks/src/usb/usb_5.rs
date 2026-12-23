@@ -6,6 +6,7 @@ use super::vbus_nets;
 use crate::meta::*;
 use crate::text::designators;
 use crate::{Ctx, Finding};
+use erc_analysis::conduction::Element;
 use erc_analysis::feed::{Link, LinkKind, SourceKind};
 use erc_analysis::supply::caps_to_ground;
 use erc_analysis::value::format_si;
@@ -20,7 +21,13 @@ static META: CheckMeta = CheckMeta {
     severity: Severity::Warning,
     tier: Tier::Mid,
     scope: Scope::Board,
-    needs: &[Need::Graph, Need::PartClasses, Need::Values, Need::Rails],
+    needs: &[
+        Need::Graph,
+        Need::PartClasses,
+        Need::Values,
+        Need::Rails,
+        Need::Conduction,
+    ],
     overlaps: &[],
     params: &[
         Param {
@@ -49,8 +56,8 @@ static META: CheckMeta = CheckMeta {
 };
 
 /// The nets a host charges at attach: VBUS and what it feeds through ferrites, filter inductors, fuses, small
-/// resistors and diodes. A switch, a transistor, a jumper or a regulator ends them, and so does a diode to a rail
-/// that has a supply of its own.
+/// resistors, diodes and the body diodes of transistors. A switch, a transistor whose body diode blocks, a jumper
+/// or a regulator ends them, and so does a diode to a rail that has a supply of its own.
 fn charged(cx: &Ctx, vbus: Vec<NetId>) -> BTreeSet<NetId> {
     let feeds = cx.feeds();
     let nodes = &cx.power().switching_nodes;
@@ -73,7 +80,21 @@ fn charged(cx: &Ctx, vbus: Vec<NetId>) -> BTreeSet<NetId> {
         LinkKind::Diode => l.forward.is_some_and(|cathode| !supplied(cathode)),
         LinkKind::Jumper | LinkKind::Switch | LinkKind::Transistor => false,
     };
-    feeds.reach(vbus, &pass).into_keys().collect()
+    let mut nets: BTreeSet<NetId> = vbus.into_iter().collect();
+    loop {
+        nets = feeds.reach(nets, &pass).into_keys().collect();
+        let behind: BTreeSet<NetId> = nets
+            .iter()
+            .flat_map(|net| cx.conduction().edges_at(*net).map(move |e| (net, e)))
+            .filter(|(net, e)| e.element == Element::BodyDiode && e.a == **net)
+            .map(|(_, e)| e.b)
+            .filter(|far| !nets.contains(far) && !cx.power().is_ground(*far) && !supplied(*far))
+            .collect();
+        if behind.is_empty() {
+            return nets;
+        }
+        nets.extend(behind);
+    }
 }
 
 impl Check for Usb5 {
@@ -168,15 +189,17 @@ inventory::submit!(Registered(&Usb5));
 mod tests {
     #[test]
     fn much_capacitance() {
-        // J1 has 57 µF on VBUS, J2 (Micro-B) 22 µF behind a ferrite, J3 47 µF behind a diode; J4 (10 µF and
-        // 100 nF), J5 (47 µF behind a load switch), J6 (47 µF behind 10 Ω) and J7 (a source with Rp) quiet
+        // J1 has 57 µF on VBUS, J2 (Micro-B) 22 µF behind a ferrite, J3 47 µF behind a diode, J8 47 µF behind
+        // a P-MOSFET against reverse polarity; J4 (10 µF and 100 nF), J5 (47 µF behind a load switch), J6 (47 µF
+        // behind 10 Ω), J7 (a source with Rp) and J9 (47 µF behind a P-MOSFET that switches) quiet
         let found = crate::testing::fingerprints(&super::Usb5, "usb-5_device_bulk");
         assert_eq!(
             found,
             [
                 "USB-5:net /VBUS_1|part J1",
                 "USB-5:net /VBUS_2|part J2",
-                "USB-5:net /VBUS_3|part J3"
+                "USB-5:net /VBUS_3|part J3",
+                "USB-5:net /VBUS_8|part J8"
             ],
             "{found:?}"
         );
