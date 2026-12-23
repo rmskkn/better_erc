@@ -25,12 +25,28 @@ check = "BOM-12"
 subjects = ["part R4"]
 
 [[finding]]
+check = "BOM-12"
+subjects = ["part R6"]
+
+[[finding]]
+check = "BOM-12"
+subjects = ["part R7"]
+
+[[finding]]
 check = "BOM-15"
 subjects = ["item CAP-NRND", "part C1", "part C2"]
 
 [[finding]]
 check = "BOM-15"
 subjects = ["item IC-LTB", "part U1"]
+
+[[finding]]
+check = "BOM-15"
+subjects = ["item RES-LIFEBUY", "part R6"]
+
+[[finding]]
+check = "BOM-15"
+subjects = ["item RES-NRND", "part R7"]
 
 [[finding]]
 check = "BOM-15"
@@ -69,6 +85,14 @@ check = "LIB-6"
 subjects = ["part R4"]
 
 [[finding]]
+check = "LIB-6"
+subjects = ["part R6"]
+
+[[finding]]
+check = "LIB-6"
+subjects = ["part R7"]
+
+[[finding]]
 check = "NAME-7"
 subjects = ["board bom-15_lifecycle"]
 
@@ -103,6 +127,14 @@ subjects = ["part R3", "pin R3.1", "pin R3.2"]
 [[finding]]
 check = "WIRE-8"
 subjects = ["part R4", "pin R4.1", "pin R4.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R6", "pin R6.1", "pin R6.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R7", "pin R7.1", "pin R7.2"]
 
 [[finding]]
 check = "WIRE-8"
