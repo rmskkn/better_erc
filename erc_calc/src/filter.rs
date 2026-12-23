@@ -26,7 +26,7 @@ use erc_analysis::graph::net_pins;
 use erc_analysis::passive_role::PassiveRole;
 use erc_analysis::pins::{Drive, PinUse};
 use erc_model::passive::PassiveParam;
-use erc_model::{EcadPinType, NetId, PartClass, PartId, PinId, Provenance};
+use erc_model::{EcadPinType, NetId, PartClass, PartId, PinId};
 use std::collections::{BTreeMap, BTreeSet};
 use std::f64::consts::{SQRT_2, TAU};
 use std::ops::{Add, Div, Mul, Sub};
@@ -989,6 +989,7 @@ impl<'a> Search<'a> {
                 groups.entry((far, element)).or_default().push(edge.part);
             } else if element == Element::Resistor
                 && inner.len() < INNER_MAX
+                && !inner.contains(&far)
                 && let Some((ground, capacitors)) = self.damper(far, output)
             {
                 inner.push(far);
