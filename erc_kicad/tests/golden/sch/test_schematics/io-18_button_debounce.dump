@@ -1,0 +1,327 @@
+board io-18_button_debounce
+label / local BTN_A at 88.9,48.26 net /BTN_A
+label / local BTN_A at 142.24,46.99 net /BTN_A
+label / local BTN_A at 187.96,54.61 net /BTN_A
+label / local BTN_B at 50.8,85.09 net /BTN_B
+label / local BTN_B at 88.9,50.8 net /BTN_B
+label / local BTN_B at 233.68,46.99 net /BTN_B
+label / local BTN_B at 279.4,54.61 net /BTN_B
+label / local BTN_C at 96.52,85.09 net /BTN_C
+label / local BTN_C at 142.24,92.71 net /BTN_C
+label / local BTN_C at 187.96,85.09 net /BTN_C
+label / local BTN_C_IN at 88.9,53.34 net /BTN_C_IN
+label / local BTN_C_IN at 187.96,92.71 net /BTN_C_IN
+label / local BTN_C_IN at 233.68,85.09 net /BTN_C_IN
+label / local BTN_D at 50.8,130.81 net /BTN_D
+label / local BTN_D at 96.52,123.19 net /BTN_D
+label / local BTN_D at 279.4,85.09 net /BTN_D
+label / local BTN_D_IN at 88.9,55.88 net /BTN_D_IN
+label / local BTN_D_IN at 96.52,130.81 net /BTN_D_IN
+label / local NRST at 88.9,60.96 net /NRST
+label / local NRST at 142.24,123.19 net /NRST
+label / local NRST at 187.96,130.81 net /NRST
+label / power +3V3 at 43.18,43.18 net +3V3
+label / power +3V3 at 50.8,123.19 net +3V3
+label / power +3V3 at 88.9,43.18 net +3V3
+label / power +3V3 at 142.24,85.09 net +3V3
+label / power +3V3 at 187.96,46.99 net +3V3
+label / power +3V3 at 187.96,123.19 net +3V3
+label / power +3V3 at 279.4,46.99 net +3V3
+label / power GND at 43.18,45.72 net GND
+label / power GND at 50.8,92.71 net GND
+label / power GND at 88.9,45.72 net GND
+label / power GND at 96.52,92.71 net GND
+label / power GND at 142.24,54.61 net GND
+label / power GND at 142.24,130.81 net GND
+label / power GND at 233.68,54.61 net GND
+label / power GND at 233.68,92.71 net GND
+label / power GND at 279.4,92.71 net GND
+nc / at 88.9,58.42 pin U1 7
+net +3V3 class = Default @ sch io-18_button_debounce.kicad_sch note "effective net class"
+net +3V3 kind power
+net /BTN_A class = Default @ sch io-18_button_debounce.kicad_sch note "effective net class"
+net /BTN_A kind named
+net /BTN_B class = Default @ sch io-18_button_debounce.kicad_sch note "effective net class"
+net /BTN_B kind named
+net /BTN_C class = Default @ sch io-18_button_debounce.kicad_sch note "effective net class"
+net /BTN_C kind named
+net /BTN_C_IN class = Default @ sch io-18_button_debounce.kicad_sch note "effective net class"
+net /BTN_C_IN kind named
+net /BTN_D class = Default @ sch io-18_button_debounce.kicad_sch note "effective net class"
+net /BTN_D kind named
+net /BTN_D_IN class = Default @ sch io-18_button_debounce.kicad_sch note "effective net class"
+net /BTN_D_IN kind named
+net /NRST class = Default @ sch io-18_button_debounce.kicad_sch note "effective net class"
+net /NRST kind named
+net GND class = Default @ sch io-18_button_debounce.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PA4-Pad7) class = Default @ sch io-18_button_debounce.kicad_sch note "effective net class"
+net unconnected-(U1-PA4-Pad7) kind unconnected
+part C2 field Value = 100nF @ sch io-18_button_debounce.kicad_sch
+part C2 flag dnp = no @ sch io-18_button_debounce.kicad_sch
+part C2 flag exclude_from_sim = no @ sch io-18_button_debounce.kicad_sch
+part C2 flag in_bom = yes @ sch io-18_button_debounce.kicad_sch
+part C2 flag on_board = yes @ sch io-18_button_debounce.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 10180000-0000-4000-8000-000000000033 line 207 at 50.8,88.9 rot 0
+part C2 value = qty 0.0000001 F @ sch io-18_button_debounce.kicad_sch note "from the Value field"
+part C3 field Value = 100nF @ sch io-18_button_debounce.kicad_sch
+part C3 flag dnp = no @ sch io-18_button_debounce.kicad_sch
+part C3 flag exclude_from_sim = no @ sch io-18_button_debounce.kicad_sch
+part C3 flag in_bom = yes @ sch io-18_button_debounce.kicad_sch
+part C3 flag on_board = yes @ sch io-18_button_debounce.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 10180000-0000-4000-8000-00000000004a line 265 at 233.68,88.9 rot 0
+part C3 value = qty 0.0000001 F @ sch io-18_button_debounce.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch io-18_button_debounce.kicad_sch
+part J1 flag dnp = no @ sch io-18_button_debounce.kicad_sch
+part J1 flag exclude_from_sim = no @ sch io-18_button_debounce.kicad_sch
+part J1 flag in_bom = yes @ sch io-18_button_debounce.kicad_sch
+part J1 flag on_board = yes @ sch io-18_button_debounce.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 10180000-0000-4000-8000-000000000001 line 87 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch io-18_button_debounce.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch io-18_button_debounce.kicad_sch
+part R1 flag dnp = no @ sch io-18_button_debounce.kicad_sch
+part R1 flag exclude_from_sim = no @ sch io-18_button_debounce.kicad_sch
+part R1 flag in_bom = yes @ sch io-18_button_debounce.kicad_sch
+part R1 flag on_board = yes @ sch io-18_button_debounce.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 10180000-0000-4000-8000-000000000021 line 159 at 187.96,50.8 rot 0
+part R1 value = text 10k @ sch io-18_button_debounce.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch io-18_button_debounce.kicad_sch
+part R2 flag dnp = no @ sch io-18_button_debounce.kicad_sch
+part R2 flag exclude_from_sim = no @ sch io-18_button_debounce.kicad_sch
+part R2 flag in_bom = yes @ sch io-18_button_debounce.kicad_sch
+part R2 flag on_board = yes @ sch io-18_button_debounce.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 10180000-0000-4000-8000-00000000002d line 191 at 279.4,50.8 rot 0
+part R2 value = text 10k @ sch io-18_button_debounce.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch io-18_button_debounce.kicad_sch
+part R3 flag dnp = no @ sch io-18_button_debounce.kicad_sch
+part R3 flag exclude_from_sim = no @ sch io-18_button_debounce.kicad_sch
+part R3 flag in_bom = yes @ sch io-18_button_debounce.kicad_sch
+part R3 flag on_board = yes @ sch io-18_button_debounce.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 10180000-0000-4000-8000-00000000003f line 239 at 142.24,88.9 rot 0
+part R3 value = text 10k @ sch io-18_button_debounce.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch io-18_button_debounce.kicad_sch
+part R4 flag dnp = no @ sch io-18_button_debounce.kicad_sch
+part R4 flag exclude_from_sim = no @ sch io-18_button_debounce.kicad_sch
+part R4 flag in_bom = yes @ sch io-18_button_debounce.kicad_sch
+part R4 flag on_board = yes @ sch io-18_button_debounce.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 10180000-0000-4000-8000-000000000056 line 297 at 50.8,127 rot 0
+part R4 value = text 10k @ sch io-18_button_debounce.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch io-18_button_debounce.kicad_sch
+part R5 flag dnp = no @ sch io-18_button_debounce.kicad_sch
+part R5 flag exclude_from_sim = no @ sch io-18_button_debounce.kicad_sch
+part R5 flag in_bom = yes @ sch io-18_button_debounce.kicad_sch
+part R5 flag on_board = yes @ sch io-18_button_debounce.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 10180000-0000-4000-8000-000000000067 line 339 at 187.96,127 rot 0
+part R5 value = text 10k @ sch io-18_button_debounce.kicad_sch note "from the Value field"
+part R13 field Value = 1k @ sch io-18_button_debounce.kicad_sch
+part R13 flag dnp = no @ sch io-18_button_debounce.kicad_sch
+part R13 flag exclude_from_sim = no @ sch io-18_button_debounce.kicad_sch
+part R13 flag in_bom = yes @ sch io-18_button_debounce.kicad_sch
+part R13 flag on_board = yes @ sch io-18_button_debounce.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid 10180000-0000-4000-8000-000000000045 line 255 at 187.96,88.9 rot 0
+part R13 value = text 1k @ sch io-18_button_debounce.kicad_sch note "from the Value field"
+part R14 field Value = 1k @ sch io-18_button_debounce.kicad_sch
+part R14 flag dnp = no @ sch io-18_button_debounce.kicad_sch
+part R14 flag exclude_from_sim = no @ sch io-18_button_debounce.kicad_sch
+part R14 flag in_bom = yes @ sch io-18_button_debounce.kicad_sch
+part R14 flag on_board = yes @ sch io-18_button_debounce.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid 10180000-0000-4000-8000-00000000005c line 313 at 96.52,127 rot 0
+part R14 value = text 1k @ sch io-18_button_debounce.kicad_sch note "from the Value field"
+part SW1 field Value = SW_Push @ sch io-18_button_debounce.kicad_sch
+part SW1 flag dnp = no @ sch io-18_button_debounce.kicad_sch
+part SW1 flag exclude_from_sim = no @ sch io-18_button_debounce.kicad_sch
+part SW1 flag in_bom = yes @ sch io-18_button_debounce.kicad_sch
+part SW1 flag on_board = yes @ sch io-18_button_debounce.kicad_sch
+part SW1 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW1 unit 1 sheet / uuid 10180000-0000-4000-8000-00000000001b line 143 at 142.24,50.8 rot 0
+part SW1 value = text SW_Push @ sch io-18_button_debounce.kicad_sch note "from the Value field"
+part SW2 field Value = SW_Push @ sch io-18_button_debounce.kicad_sch
+part SW2 flag dnp = no @ sch io-18_button_debounce.kicad_sch
+part SW2 flag exclude_from_sim = no @ sch io-18_button_debounce.kicad_sch
+part SW2 flag in_bom = yes @ sch io-18_button_debounce.kicad_sch
+part SW2 flag on_board = yes @ sch io-18_button_debounce.kicad_sch
+part SW2 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW2 unit 1 sheet / uuid 10180000-0000-4000-8000-000000000027 line 175 at 233.68,50.8 rot 0
+part SW2 value = text SW_Push @ sch io-18_button_debounce.kicad_sch note "from the Value field"
+part SW3 field Value = SW_Push @ sch io-18_button_debounce.kicad_sch
+part SW3 flag dnp = no @ sch io-18_button_debounce.kicad_sch
+part SW3 flag exclude_from_sim = no @ sch io-18_button_debounce.kicad_sch
+part SW3 flag in_bom = yes @ sch io-18_button_debounce.kicad_sch
+part SW3 flag on_board = yes @ sch io-18_button_debounce.kicad_sch
+part SW3 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW3 unit 1 sheet / uuid 10180000-0000-4000-8000-000000000039 line 223 at 96.52,88.9 rot 0
+part SW3 value = text SW_Push @ sch io-18_button_debounce.kicad_sch note "from the Value field"
+part SW4 field Value = SW_Push @ sch io-18_button_debounce.kicad_sch
+part SW4 flag dnp = no @ sch io-18_button_debounce.kicad_sch
+part SW4 flag exclude_from_sim = no @ sch io-18_button_debounce.kicad_sch
+part SW4 flag in_bom = yes @ sch io-18_button_debounce.kicad_sch
+part SW4 flag on_board = yes @ sch io-18_button_debounce.kicad_sch
+part SW4 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW4 unit 1 sheet / uuid 10180000-0000-4000-8000-000000000050 line 281 at 279.4,88.9 rot 0
+part SW4 value = text SW_Push @ sch io-18_button_debounce.kicad_sch note "from the Value field"
+part SW5 field Value = SW_Push @ sch io-18_button_debounce.kicad_sch
+part SW5 flag dnp = no @ sch io-18_button_debounce.kicad_sch
+part SW5 flag exclude_from_sim = no @ sch io-18_button_debounce.kicad_sch
+part SW5 flag in_bom = yes @ sch io-18_button_debounce.kicad_sch
+part SW5 flag on_board = yes @ sch io-18_button_debounce.kicad_sch
+part SW5 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW5 unit 1 sheet / uuid 10180000-0000-4000-8000-000000000061 line 323 at 142.24,127 rot 0
+part SW5 value = text SW_Push @ sch io-18_button_debounce.kicad_sch note "from the Value field"
+part U1 field Value = MCU_NRST @ sch io-18_button_debounce.kicad_sch
+part U1 flag dnp = no @ sch io-18_button_debounce.kicad_sch
+part U1 flag exclude_from_sim = no @ sch io-18_button_debounce.kicad_sch
+part U1 flag in_bom = yes @ sch io-18_button_debounce.kicad_sch
+part U1 flag on_board = yes @ sch io-18_button_debounce.kicad_sch
+part U1 lib MCU_Fixture:MCU_NRST sheet / symbol MCU_Fixture:MCU_NRST
+part U1 unit 1 sheet / uuid 10180000-0000-4000-8000-000000000008 line 109 at 96.52,50.8 rot 0
+part U1 value = text MCU_NRST @ sch io-18_button_debounce.kicad_sch note "from the Value field"
+pin C2 1 name "" unit 1 net /BTN_B
+pin C2 1 type = passive @ sch io-18_button_debounce.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch io-18_button_debounce.kicad_sch
+pin C3 1 name "" unit 1 net /BTN_C_IN
+pin C3 1 type = passive @ sch io-18_button_debounce.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch io-18_button_debounce.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch io-18_button_debounce.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch io-18_button_debounce.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch io-18_button_debounce.kicad_sch
+pin R1 2 name "" unit 1 net /BTN_A
+pin R1 2 type = passive @ sch io-18_button_debounce.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch io-18_button_debounce.kicad_sch
+pin R2 2 name "" unit 1 net /BTN_B
+pin R2 2 type = passive @ sch io-18_button_debounce.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch io-18_button_debounce.kicad_sch
+pin R3 2 name "" unit 1 net /BTN_C
+pin R3 2 type = passive @ sch io-18_button_debounce.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch io-18_button_debounce.kicad_sch
+pin R4 2 name "" unit 1 net /BTN_D
+pin R4 2 type = passive @ sch io-18_button_debounce.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch io-18_button_debounce.kicad_sch
+pin R5 2 name "" unit 1 net /NRST
+pin R5 2 type = passive @ sch io-18_button_debounce.kicad_sch
+pin R13 1 name "" unit 1 net /BTN_C
+pin R13 1 type = passive @ sch io-18_button_debounce.kicad_sch
+pin R13 2 name "" unit 1 net /BTN_C_IN
+pin R13 2 type = passive @ sch io-18_button_debounce.kicad_sch
+pin R14 1 name "" unit 1 net /BTN_D
+pin R14 1 type = passive @ sch io-18_button_debounce.kicad_sch
+pin R14 2 name "" unit 1 net /BTN_D_IN
+pin R14 2 type = passive @ sch io-18_button_debounce.kicad_sch
+pin SW1 1 name 1 unit 1 net /BTN_A
+pin SW1 1 type = passive @ sch io-18_button_debounce.kicad_sch
+pin SW1 2 name 2 unit 1 net GND
+pin SW1 2 type = passive @ sch io-18_button_debounce.kicad_sch
+pin SW2 1 name 1 unit 1 net /BTN_B
+pin SW2 1 type = passive @ sch io-18_button_debounce.kicad_sch
+pin SW2 2 name 2 unit 1 net GND
+pin SW2 2 type = passive @ sch io-18_button_debounce.kicad_sch
+pin SW3 1 name 1 unit 1 net /BTN_C
+pin SW3 1 type = passive @ sch io-18_button_debounce.kicad_sch
+pin SW3 2 name 2 unit 1 net GND
+pin SW3 2 type = passive @ sch io-18_button_debounce.kicad_sch
+pin SW4 1 name 1 unit 1 net /BTN_D
+pin SW4 1 type = passive @ sch io-18_button_debounce.kicad_sch
+pin SW4 2 name 2 unit 1 net GND
+pin SW4 2 type = passive @ sch io-18_button_debounce.kicad_sch
+pin SW5 1 name 1 unit 1 net /NRST
+pin SW5 1 type = passive @ sch io-18_button_debounce.kicad_sch
+pin SW5 2 name 2 unit 1 net GND
+pin SW5 2 type = passive @ sch io-18_button_debounce.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch io-18_button_debounce.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch io-18_button_debounce.kicad_sch
+pin U1 3 name PA0 unit 1 net /BTN_A
+pin U1 3 type = bidirectional @ sch io-18_button_debounce.kicad_sch
+pin U1 4 name PA1 unit 1 net /BTN_B
+pin U1 4 type = bidirectional @ sch io-18_button_debounce.kicad_sch
+pin U1 5 name PA2 unit 1 net /BTN_C_IN
+pin U1 5 type = bidirectional @ sch io-18_button_debounce.kicad_sch
+pin U1 6 name PA3 unit 1 net /BTN_D_IN
+pin U1 6 type = bidirectional @ sch io-18_button_debounce.kicad_sch
+pin U1 7 name PA4 unit 1 nc net unconnected-(U1-PA4-Pad7)
+pin U1 7 type = bidirectional @ sch io-18_button_debounce.kicad_sch
+pin U1 8 name NRST unit 1 net /NRST
+pin U1 8 type = input @ sch io-18_button_debounce.kicad_sch
+sheet / name "" file io-18_button_debounce.kicad_sch uuid /
+source file io-18_button_debounce.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash cca8b46adb5b3331
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_NRST description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_NRST field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_NRST field Reference U
+symbol MCU_Fixture:MCU_NRST field Value MCU_NRST
+symbol MCU_Fixture:MCU_NRST hash d2a2860180d96f49
+symbol MCU_Fixture:MCU_NRST pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_NRST pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_NRST pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_NRST pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_NRST pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_NRST pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_NRST pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_NRST pin 8 unit 1 body 1 name NRST type input style line
+symbol MCU_Fixture:MCU_NRST units 1
+symbol Switch:SW_Push description "Push button switch, generic, two pins"
+symbol Switch:SW_Push field Description "Push button switch, generic, two pins"
+symbol Switch:SW_Push field Reference SW
+symbol Switch:SW_Push field Value SW_Push
+symbol Switch:SW_Push hash b034fc69a532597f
+symbol Switch:SW_Push pin 1 unit 1 body 1 name 1 type passive style line
+symbol Switch:SW_Push pin 2 unit 1 body 1 name 2 type passive style line
+symbol Switch:SW_Push units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash fca8419549965c30
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 0727dc0bf1d78692
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

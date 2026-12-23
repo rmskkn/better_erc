@@ -86,6 +86,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: update the board from the schematic
 ```
 
-LAY-1 also fires on the test schematics of other checks: `lib-11_diode_polarity`.
+LAY-1 also fires on the test schematics of other checks: `lay-24_no_stackup`, `lay-24_stackup_stated`, `lib-11_diode_polarity`.
 
 <!-- berc:generated-end -->
