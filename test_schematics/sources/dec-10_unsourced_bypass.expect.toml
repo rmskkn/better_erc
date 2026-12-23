@@ -27,18 +27,22 @@ subjects = ["net +5V0_USBIN"]
 [[finding]]
 check = "DEC-10"
 subjects = ["net +5V0_FLT"]
+cause = "RAIL-5"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /AIN1", "pin U1.3"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /AIN2", "pin U2.3"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /AIN3", "pin U3.3"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "PIN-4"

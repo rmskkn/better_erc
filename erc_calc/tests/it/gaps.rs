@@ -1,6 +1,6 @@
 //! Which entries say nothing, and what they lack, merged into one line
 
-use erc_calc::test_support::{Bench, Built, Pin, run};
+use erc_calc::test_support::{Bench, Built};
 use erc_calc::{Entry, Figure, Gaps, Names, Spread, Table, Unit, Value};
 
 fn figure(value: Value) -> Figure {
@@ -91,38 +91,4 @@ fn the_reasons_of_a_table_go_before_those_of_the_figures() {
     table.row(vec![Value::unknown("R1 has no value.").into()]);
     entry.tables.push(table);
     assert_eq!(entry.reasons(), ["R1 has no value."]);
-}
-
-/// The search for supplies finds the rail, and no source knows what the part on it takes
-#[test]
-fn a_supply_without_data_says_what_would_give_it() {
-    let built = Bench::new()
-        .part(
-            "J1",
-            "Connector:Conn_01x02",
-            "5V in",
-            &[
-                Pin::passive("1", "Pin_1", "+5V"),
-                Pin::passive("2", "Pin_2", "GND"),
-            ],
-        )
-        .part(
-            "U1",
-            "Test:MADE_UP",
-            "MADE_UP",
-            &[Pin::power("1", "VDD", "+5V"), Pin::power("2", "GND", "GND")],
-        )
-        .build();
-    let cx = built.circuit();
-    let names = Names::of(&cx);
-    let mut gaps = Gaps::default();
-    for entry in &run(&cx, "consumption", &[]).entries {
-        assert!(!entry.has_known(), "{entry:?}");
-        gaps.add(&names, entry);
-    }
-    let line = gaps.line().unwrap();
-    assert!(
-        line.starts_with("Missing: ") && line.contains("U1"),
-        "{line}"
-    );
 }

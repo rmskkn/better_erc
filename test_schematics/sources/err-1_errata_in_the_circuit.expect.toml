@@ -203,10 +203,12 @@ subjects = ["net /HUB_RST_B", "part U8"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /HUB_RST_A", "pin U7.26"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /HUB_RST_B", "pin U8.26"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-5"
@@ -240,10 +242,12 @@ subjects = ["net GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-6"

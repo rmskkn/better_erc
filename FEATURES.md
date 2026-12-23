@@ -64,7 +64,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 📋 [NET-25 Chains](features/net/NET-25-chains.md): Chains: the stages a quantity passes through, for the grade checks (`ANA-24`, `ANA-25`).
 - ✅ [NET-26 Drawing geometry](features/net/NET-26-drawing-geometry.md): Drawing geometry: sheets, wires, fields, text, symbol bodies and pin sides; read by the `DRAW` checks.
 - ✅ [NET-27 Signal-level database](features/net/NET-27-signal-level-database.md): Signal-level database: logic families, buses and differential standards, each value with its source.
-- 📋 [NET-28 Interface recogniser](features/net/NET-28-interface-recogniser.md): Interfaces such as SPI, UART, CAN and USB recognised from pin functions and the circuit, not only from the names of nets.
+- 🚧 [NET-28 Interface recogniser](features/net/NET-28-interface-recogniser.md): Interfaces such as SPI, UART, CAN and USB recognised from pin functions and the circuit, not only from the names of nets.
 
 ## Checks and diagnostics (`DIAG`)
 
@@ -854,7 +854,8 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [RPT-25 Markdown report](features/rpt/RPT-25-markdown-report.md): Markdown report for a pull request comment.
 - ✅ [RPT-26 Passive calculators](features/rpt/RPT-26-passive-calculators.md): Passive calculators: leakage, electrolytic life, resistor drift, NTC self-heating, pulse energy; shared by the PAS and RATE checks.
 - ✅ [RPT-27 Short finding ids](features/rpt/RPT-27-short-finding-ids.md): Short finding ids (`BOM-14 #2s5`), unique in a run and stable while the finding stays.
-- ✅ [RPT-28 Merged repeats](features/rpt/RPT-28-merged-repeats.md): Repeats merged in text and Markdown: three findings per check and severity, the rest on one line.
+- 🚧 [RPT-28 Similar findings as one block](features/rpt/RPT-28-merged-repeats.md): Findings of one check that say the same are one block in text, Markdown and the workspace query, every one named.
+- 🚧 [RPT-29 Consequences under their cause](features/rpt/RPT-29-consequences-under-their-cause.md): A finding that follows from another check's finding is shown under it, and raises its severity.
 
 ## Views (`VIEW`)
 
@@ -917,7 +918,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [APP-7 Brand strip](features/app/APP-7-brand-strip.md): Brand strip at the start of the top bar, with the app menu.
 - 🚧 [APP-8 Shared selection and hover](features/app/APP-8-shared-selection.md): One selection and one hover for all views: a name lights the same item everywhere, and a click selects it.
 - ✅ [APP-9 Power state picker](features/app/APP-9-power-state-picker.md): The power state of each project, picked in the top bar, applies to every view.
-- 🚧 [APP-10 Edits from the app](features/app/APP-10-edits-from-the-app.md): The project file changed from the app: the voltage of a net in the inspector.
+- ✅ [APP-10 Edits from the app](features/app/APP-10-edits-from-the-app.md): The project file changed from the app: net voltages, waivers, power states and links between open projects.
 
 ## Tools (`TOOL`)
 

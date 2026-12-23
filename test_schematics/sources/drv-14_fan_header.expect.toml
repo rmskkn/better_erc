@@ -19,14 +19,17 @@ subjects = ["net /PUMP_SW", "part M1"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /FAN_EN", "pin Q1.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /FAN_PWM_GATE", "pin Q2.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /PUMP_GATE", "pin Q3.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-11"

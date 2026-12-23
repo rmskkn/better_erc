@@ -43,10 +43,12 @@ subjects = ["net /SCL", "net /SDA", "part R601", "part R602"]
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U601-BOOT0-Pad1)", "pin U601.1"]
+cause = "BOOT-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U601-NRST-Pad4)", "pin U601.4"]
+cause = "CLK-5"
 
 [[finding]]
 check = "NAME-7"
@@ -76,10 +78,12 @@ subjects = ["net VCC"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA"]
+cause = "DBG-18"
 
 [[finding]]
 check = "WIRE-8"

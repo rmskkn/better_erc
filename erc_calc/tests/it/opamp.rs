@@ -48,9 +48,12 @@ fn inverting() -> Bench {
 
 /// The output comes within 20 mV and 50 mV of the supplies, the inputs within 0 V and 1 V
 fn with_data(bench: Bench) -> Built {
-    let bench = bench.part_file(
-        "bench.toml",
-        r#"
+    with_footroom(bench, "0.0")
+}
+
+/// The same, with the inputs no closer to the ground than `volts`
+fn with_footroom(bench: Bench, volts: &str) -> Built {
+    let data = r#"
 [docs]
 TEST = "Made up for this test"
 
@@ -59,7 +62,7 @@ name = "BENCH-OPA"
 match = ["BENCH-OPA"]
 
 [part.figures]
-in_footroom = { max = 0.0, doc = "TEST p. 1" }
+in_footroom = { max = FOOTROOM, doc = "TEST p. 1" }
 in_headroom = { max = 1.0, doc = "TEST p. 1" }
 out_footroom = { typ = 0.005, max = 0.02, doc = "TEST p. 1" }
 out_headroom = { max = 0.05, doc = "TEST p. 1" }
@@ -68,9 +71,9 @@ out_headroom = { max = 0.05, doc = "TEST p. 1" }
 names = ["+", "-"]
 leakage = 1e-9
 doc = "TEST p. 1"
-"#,
-    );
-    bench.build()
+"#;
+    let data = data.replace("FOOTROOM", volts);
+    bench.part_file("bench.toml", &data).build()
 }
 
 fn found(entry: &Entry, name: &str) -> [f64; 3] {
@@ -215,6 +218,17 @@ fn an_inverting_stage_on_one_supply_has_no_room_for_positive_inputs() {
 }
 
 #[test]
+fn an_input_pin_held_outside_its_range_leaves_no_input() {
+    // + is at the ground, 1 V below where the inputs start to work, and /IN does not move it
+    let entry = with_footroom(inverting(), "1.0").entry("opamp", &[]);
+    for name in ["Lowest input", "Highest input"] {
+        assert!(reason(&figure(&entry, name).value).contains("No input works"));
+    }
+    let has = |note: &String| note.contains("No input works");
+    assert!(entry.notes.iter().any(has), "{:?}", entry.notes);
+}
+
+#[test]
 fn a_summing_stage_has_a_gain_for_each_input() {
     let bench = exact(inverting(), "R3", "50k", ["/IN2", "/SUM"]).build();
     let entry = bench.entry("opamp", &[]);
@@ -283,6 +297,65 @@ fn a_capacitor_in_the_feedback_sets_the_upper_corner() {
     assert_eq!(entry.curves[0].name, "Gain over frequency");
 }
 
+/// A band-pass with multiple feedback: 1 kHz, Q 10
+fn band_pass(tolerance: &str) -> Entry {
+    let bench = op_amp(Bench::new(), "U1", ["GND", "/S", "/OUT"]);
+    let bench = exact(bench, "R1", "159k", ["/IN", "/N"]);
+    let bench = exact(bench, "R2", "800", ["/N", "GND"]);
+    let bench = exact(bench, "R3", "318k", ["/S", "/OUT"]);
+    let bench = bench
+        .capacitor("C1", "10n", ["/N", "/OUT"])
+        .field("C1", "Tolerance", tolerance)
+        .capacitor("C2", "10n", ["/N", "/S"])
+        .field("C2", "Tolerance", tolerance);
+    bench.build().entry("opamp", &[])
+}
+
+#[test]
+fn a_narrow_band_pass_has_both_corners() {
+    let entry = band_pass("0%");
+    // f0² = 1 / ((2πC)² R3 (R1 || R2)), the band is 1 / (πC R3) wide, and f1, f2 = √(f0² + B²/4) ∓ B/2
+    let shunt = 159e3 * 800.0 / 159.8e3;
+    let square = 1.0 / ((TAU * 10e-9).powi(2) * 318e3 * shunt);
+    let half = 1.0 / (TAU * 10e-9 * 318e3);
+    let middle = (square + half * half).sqrt();
+    close(found(&entry, "Lower corner"), [middle - half; 3]);
+    close(found(&entry, "Upper corner"), [middle + half; 3]);
+    // R3 / (R1 (1 + C1 / C2))
+    close(found(&entry, "Largest gain"), [1.0; 3]);
+}
+
+#[test]
+fn the_largest_gain_is_that_of_the_moved_peak() {
+    // R3 / (R1 (1 + C ratio)) with the capacitors 5 % apart from their values in opposite ways
+    let (low, high) = (2.0 / (1.0 + 1.05 / 0.95), 2.0 / (1.0 + 0.95 / 1.05));
+    close(found(&band_pass("5%"), "Largest gain"), [low, 1.0, high]);
+}
+
+#[test]
+fn a_pin_that_only_reads_the_input_filter_does_not_drive_it() {
+    let filtered = || {
+        let bench = op_amp(Bench::new(), "U1", ["/F", "/OUT", "/OUT"]);
+        let bench = load(bench, "U2", "/OUT");
+        let bench = exact(bench, "R1", "10k", ["/IN", "/F"]);
+        exact_capacitor(bench, "C1", "10n", ["/F", "GND"])
+    };
+    let comparator = [
+        Pin::input("1", "+", "/REF"),
+        Pin::power("2", "V-", "GND"),
+        Pin::input("3", "-", "/F"),
+        Pin::output("4", "~", "/TRIP"),
+        Pin::power("5", "V+", "+5V"),
+    ];
+    let compared = filtered().part("U3", "Comparator:LMV331", "LMV331", &comparator);
+    for bench in [filtered(), compared, load(filtered(), "U3", "/F")] {
+        let entry = bench.build().entry("opamp", &[]);
+        // 1 / (2π × 10 kΩ × 10 nF)
+        close(found(&entry, "Upper corner"), [1.0 / (TAU * 1e-4); 3]);
+        assert!(has_source(&entry, "+", 1.0));
+    }
+}
+
 #[test]
 fn an_input_through_a_capacitor_has_no_gain_at_0_hz() {
     // A follower with /MIC through 1 µF on a divider of 2.5 V with 100 kΩ
@@ -344,6 +417,45 @@ fn a_photodiode_drives_a_transimpedance_amplifier() {
     close(found(&entry, "Noise gain"), [1.0; 3]);
     close(found(&entry, "Output offset"), [1e-3; 3]);
     close(found(&entry, "Output voltage"), [0.0; 3]);
+}
+
+#[test]
+fn the_source_capacitance_sets_the_bandwidth_of_a_transimpedance_amplifier() {
+    let bench = op_amp(Bench::new(), "U1", ["GND", "/SUM", "/OUT"]);
+    let diode = [
+        Pin::passive("1", "K", "/SUM"),
+        Pin::passive("2", "A", "GND"),
+    ];
+    let bench = bench.part("D1", "Device:D_Photo", "BPW34", &diode);
+    let bench = exact(bench, "R1", "1M", ["/SUM", "/OUT"]).build();
+    let gbw = ("gbw", "1000000");
+    let entry = bench.entry("opamp", &[gbw]);
+    let why = reason(&figure(&entry, "Bandwidth").value).to_owned();
+    assert!(why.contains("`capacitance`"), "{why}");
+    assert!(entry.curves.iter().all(|c| c.name != "Gain over frequency"));
+
+    let entry = bench.entry("opamp", &[gbw, ("capacitance", "72p")]);
+    // Z = -R / (1 + (jf / GBW)(1 + j2πf R C)) = -R / (1 - y + jf / GBW) with y = f² 2πRC / GBW.
+    // |Z|² = R² / 2 at 1 = y² - 2y + f² / GBW², next to its peak it is the level that counts
+    let square = 1e6 / (TAU * 1e6 * 72e-12);
+    let damping = square / 1e12;
+    // The peak is at y = 1 - d / 2 with |1 / Z|² = d - d² / 4, and 3 dB lower that is twice as large
+    let half = damping / 2.0;
+    let y = 1.0 - half + (damping - half * half).sqrt();
+    close(found(&entry, "Bandwidth"), [(y * square).sqrt(); 3]);
+}
+
+#[test]
+fn a_clamp_on_the_inverting_input_of_a_follower_drives_nothing() {
+    let bench = op_amp(Bench::new(), "U1", ["/IN", "/FB", "/OUT"]);
+    let bench = exact(load(bench, "U2", "/OUT"), "R1", "10k", ["/FB", "/OUT"]);
+    let clamp = [Pin::passive("1", "K", "+5V"), Pin::passive("2", "A", "/FB")];
+    let bench = bench.part("D1", "Device:D_Schottky", "BAT54", &clamp);
+    let entry = bench.build().entry("opamp", &[]);
+    assert_eq!(word(&entry, "Mode"), "follower");
+    close(found(&entry, "Gain"), [1.0; 3]);
+    let has = |note: &String| note.contains("clamp D1");
+    assert!(entry.notes.iter().any(has), "{:?}", entry.notes);
 }
 
 #[test]

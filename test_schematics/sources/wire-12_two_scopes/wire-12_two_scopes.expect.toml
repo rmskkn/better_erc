@@ -27,14 +27,17 @@ subjects = ["net UART_TX", "part R104", "part R2"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R104", "part R2"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R5", "part R6"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net /Sensor/+3V3", "part R101", "part R103"]
+cause = "IO-16"
 
 [[finding]]
 check = "NAME-13"

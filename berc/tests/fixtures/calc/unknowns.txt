@@ -1,21 +1,17 @@
 Power state: everything on
 
-Consumption
+Passive calculators
 
-  +5V current
-    Counted current  166.7 µA  158.7 µA to 175.4 µA
-    Total current    166.7 µA  158.7 µA to 175.4 µA
-    Counted power    833.3 µW  793.7 µW to 877.2 µW
-    Consumers
-      Part  Rail  What    Current
-      R1    +5V   R1, R2  166.7 µA (158.7 µA to 175.4 µA)
-    In the power state `everything on`.
+  R1 drift
+    Drift                 unknown  No source states the temperature coefficient of R1: an MPN with data in the parts snapshot or a part file would.
+    Drift by temperature  unknown  No source states the temperature coefficient of R1: an MPN with data in the parts snapshot or a part file would.
+    Drift by age          unknown  No source states the stability of R1: an MPN with data in the parts snapshot or a part file would.
+    Resistance            10 mΩ    9.5 mΩ to 10.5 mΩ
+    Resistance over life  unknown  No source states the temperature coefficient of R1: an MPN with data in the parts snapshot or a part file would.
+    The role of the resistor on the board: current-sense resistor.
     It rests on
-      +5V           5 V    derived voltage from the net name
-      R1            10 kΩ  sch lookup.kicad_sch
+      R1            10 mΩ  sch pas-17_stiff_capacitors.kicad_sch
       R1 tolerance  5 %    assumed 5 %, no source states the tolerance
-      R2            20 kΩ  sch lookup.kicad_sch
-      R2 tolerance  5 %    assumed 5 %, no source states the tolerance
 
-  2 entries without a known figure (--all shows them)
-    Missing most often, in 2 of 2: No source states the supply current of U1: the project file can state the `current` of +3V3. The same holds for U2.
+  3 entries without a known figure (--all shows them)
+    Missing most often, in 3 of 3: No source gives the voltage of +BATT: the project file can state it as `voltage` of the net.

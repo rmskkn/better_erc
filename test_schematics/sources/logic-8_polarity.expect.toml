@@ -55,6 +55,7 @@ subjects = ["net /INT", "pin U7.3", "pin U8.3"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /PG_A", "pin U2.3"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
@@ -63,6 +64,7 @@ subjects = ["net /PG_B", "pin U3.3"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /RST_B", "pin U4.3"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "RAIL-5"

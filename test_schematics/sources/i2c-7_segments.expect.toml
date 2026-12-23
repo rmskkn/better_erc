@@ -127,10 +127,12 @@ subjects = ["net /SCL1_3V3", "net /SDA1_3V3", "net /UNM1", "net /UNM2", "part R4
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U401-BOOT0-Pad1)", "pin U401.1"]
+cause = "BOOT-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U401-NRST-Pad4)", "pin U401.4"]
+cause = "CLK-5"
 
 [[finding]]
 check = "IO-1"
@@ -207,50 +209,62 @@ subjects = ["net VCC_3V3"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL1_1V2"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL1_1V8"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL1_3V3"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL1_3V3_VCC2"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL_U7"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA1_1V2"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA1_1V8"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA1_3V3"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA1_3V3_VCC2"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA_U7"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /UNM1"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /UNM2"]
+cause = "DBG-18"
 
 [[finding]]
 check = "WIRE-1"

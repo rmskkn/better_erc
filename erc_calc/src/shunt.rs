@@ -35,7 +35,9 @@ const ARM_RESISTORS_MAX: usize = 3;
 const ONE_WAY_SHARE: f64 = 0.1;
 /// The pins an MCU's ADC takes its reference from, the first that the part has
 const MCU_REFERENCES: [&str; 3] = ["VREF+", "ADC_AVDD", "VDDA"];
-/// The current and the sense pins of KiCad's four-terminal `Device:R_Shunt`, each sense pin beside its current pin
+/// KiCad's symbols of a resistor with four terminals, without the library
+const FOUR_TERMINAL_SYMBOLS: [&str; 2] = ["R_Shunt", "R_Shunt_US"];
+/// The current and the sense pins of those symbols, each sense pin beside its current pin
 const FOUR_TERMINALS: [(&str, &str); 2] = [("1", "2"), ("4", "3")];
 /// The points of a line of the curve
 const CURVE_POINTS: usize = 101;
@@ -87,7 +89,7 @@ const INPUTS: &[InputSpec] = &[
     InputSpec {
         key: "bits",
         title: "ADC bits",
-        help: "The bits of the ADC that reads the output. Without it, the current of one ADC step is unknown.",
+        help: "The bits of the ADC that reads the output, with the sign bit of a monitor without an output. Without it, the current of one ADC step is unknown.",
         kind: InputKind::Number {
             unit: Unit::One,
             default: None,
@@ -336,8 +338,9 @@ fn shunts(cx: &Circuit) -> Vec<Shunt> {
 /// The current and the sense nets of a small resistor with four terminals, which the conduction graph has no edge for
 fn four_terminals(cx: &Circuit, part: PartId) -> Option<([NetId; 2], [NetId; 2])> {
     let inst = cx.board().part(part);
+    let is_symbol = |name: &&str| inst.lib_id.ends_with(*name);
     let is_shunt = cx.classes.get(part).is_resistor()
-        && inst.lib_id.ends_with("R_Shunt")
+        && FOUR_TERMINAL_SYMBOLS.iter().any(is_symbol)
         && is_small(cx.values.get(part).value);
     if !is_shunt {
         return None;
@@ -448,10 +451,11 @@ struct Reader {
     notes: Vec<String>,
 }
 
-/// An ADC input that reads a signal, with the voltage it measures against
+/// An ADC input that reads a signal
 struct AdcInput {
     pin: PinId,
-    volts: Known,
+    /// What it measures against; missing too when a resistor to a rail or a ground scales the signal on the way
+    volts: Reading,
 }
 
 /// The reference pin's net of a pin that an ADC reads: an MCU's by the vendor's pin data, another IC's by its use
@@ -498,16 +502,7 @@ fn has_pin(cx: &Circuit, net: NetId, is_it: impl Fn(PartClass, PinUse) -> bool) 
 }
 
 /// The ADC inputs behind a net, over at most `ohms_max`. The ways through another amplifier's resistors are none.
-///
-/// # Errors
-///
-/// A resistor to a rail or a ground scales the signal on the way, or the voltage of a reference is unknown.
-fn adc_inputs(
-    cx: &Circuit,
-    from: NetId,
-    ohms_max: f64,
-    own: &[PartId],
-) -> Result<Vec<AdcInput>, Missing> {
+fn adc_inputs(cx: &Circuit, from: NetId, ohms_max: f64, own: &[PartId]) -> Vec<AdcInput> {
     let pass = |edge: &Edge, far: NetId| {
         let is_amplifier = has_pin(cx, far, |class, what| match what {
             PinUse::Sense | PinUse::AnalogOutput => true,
@@ -532,18 +527,18 @@ fn adc_inputs(
                 continue;
             };
             // A load on the output itself takes nothing away
-            if let Some(edge) = to_power.filter(|_| ohms > 0.0) {
-                return Err(Missing::new(format!(
+            let volts = match to_power.filter(|_| ohms > 0.0) {
+                Some(edge) => Err(Missing::new(format!(
                     "{} changes the voltage on its way to {}: the input `full_scale` can state the highest output that is read.",
                     cx.part_name(edge.part),
                     cx.pin_name(pin)
-                )));
-            }
-            let volts = volts_near(cx, reference)?;
+                ))),
+                None => volts_near(cx, reference),
+            };
             found.push(AdcInput { pin, volts });
         }
     }
-    Ok(found)
+    found
 }
 
 /// A channel of a current-sense amplifier or monitor
@@ -715,20 +710,22 @@ struct Output {
 }
 
 fn output(cx: &Circuit, part: PartId, out: PinId, given: &Stated) -> Output {
-    let adcs = connected(cx, out).map_or_else(
-        || Ok(Vec::new()),
-        |net| adc_inputs(cx, net, ADC_SERIES_OHMS_MAX, &[]),
-    );
-    let lowest = adcs.map(|adcs| {
-        let nominal = |a: &AdcInput| a.volts.spread.nominal;
-        adcs.into_iter()
-            .min_by(|a, b| nominal(a).total_cmp(&nominal(b)))
+    let adcs = connected(cx, out).map_or_else(Vec::new, |net| {
+        adc_inputs(cx, net, ADC_SERIES_OHMS_MAX, &[])
     });
+    let known = adcs.into_iter().map(|adc| Ok((adc.pin, adc.volts?)));
+    let lowest = known
+        .collect::<Result<Vec<(PinId, Known)>, Missing>>()
+        .map(|adcs| {
+            let nominal = |volts: &Known| volts.spread.nominal;
+            adcs.into_iter()
+                .min_by(|a, b| nominal(&a.1).total_cmp(&nominal(&b.1)))
+        });
     let full_scale = given.full_scale.clone().map(Amount::of);
     let adc = lowest.as_ref().ok().and_then(Option::as_ref);
-    let pin = adc.map(|a| a.pin);
+    let pin = adc.map(|(pin, _)| *pin);
     let adc_volts = match &lowest {
-        Ok(Some(adc)) => Ok(Amount::of(adc.volts.clone())),
+        Ok(Some((_, volts))) => Ok(Amount::of(volts.clone())),
         Ok(None) => full_scale.clone().ok_or_else(|| {
             Missing::new(format!(
                 "No ADC input with a known reference reads the output of {}: the input `full_scale` can state its full scale.",
@@ -833,6 +830,7 @@ fn sense_reader(
             "No source states the full scale of {name}, which has no output pin: the input `full_scale` can state it."
         ))
     });
+    // A monitor has a sign: TI, INA226 datasheet SBOS547C, the shunt voltage register, where 7FFF is the full scale
     let mut reader = Reader {
         label: channel.unit.label(cx.board()),
         parts: vec![part],
@@ -840,12 +838,17 @@ fn sense_reader(
         hot,
         gain: no_gain("the monitor reads the shunt voltage itself"),
         zero: Ok(Amount::exact(0.0)),
-        floor: Ok(Amount::exact(0.0)),
+        floor: combine(&[&full_scale], |v| 0.0 - v[0]),
         ceiling: full_scale.clone(),
-        adc_volts: full_scale,
+        adc_volts: combine(&[&full_scale], |v| 2.0 * v[0]),
         notes: Vec::new(),
     };
     let Some(out) = channel.unit.out else {
+        if full_scale.is_ok() {
+            reader.notes.push(format!(
+                "{name} is taken to measure both directions, with one of the ADC bits as the sign. One that measures a single direction starts at 0 A and has steps half as large."
+            ));
+        }
         return reader;
     };
     let of_part = || {
@@ -1097,9 +1100,9 @@ fn adc_readers(cx: &Circuit, shunt: &Shunt, given: &Stated) -> Vec<Reader> {
     }
     let mut readers: BTreeMap<PinId, Reader> = BTreeMap::new();
     for tap in &shunt.taps[end] {
-        for adc in adc_inputs(cx, *tap, FILTER_OHMS_MAX, &shunt.parts).unwrap_or_default() {
-            let volts = Amount::of(adc.volts);
+        for adc in adc_inputs(cx, *tap, FILTER_OHMS_MAX, &shunt.parts) {
             let full_scale = given.full_scale.clone().map(Amount::of);
+            let volts = amount(adc.volts).or_else(|missing| full_scale.clone().ok_or(missing));
             readers.entry(adc.pin).or_insert_with(|| Reader {
                 label: cx.pin_name(adc.pin),
                 parts: vec![cx.board().pin(adc.pin).part],
@@ -1108,8 +1111,8 @@ fn adc_readers(cx: &Circuit, shunt: &Shunt, given: &Stated) -> Vec<Reader> {
                 gain: no_gain("the ADC reads the shunt voltage itself"),
                 zero: Ok(Amount::exact(0.0)),
                 floor: Ok(Amount::exact(0.0)),
-                ceiling: Ok(full_scale.unwrap_or_else(|| volts.clone())),
-                adc_volts: Ok(volts),
+                ceiling: full_scale.map_or_else(|| volts.clone(), Ok),
+                adc_volts: volts,
                 notes: Vec::new(),
             });
         }

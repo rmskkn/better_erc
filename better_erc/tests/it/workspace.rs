@@ -1,8 +1,9 @@
 //! The workspace: linked projects and one alone, reloads that never show half a change, item references, queries.
 
+use better_erc::checks::Severity;
 use better_erc::model::layout::PadId;
 use better_erc::model::{BoardId, LabelId, NetId, PartId, PinId, SheetId, Subject};
-use better_erc::workspace::query::{NetDetail, PowerGraph, Supply, SwitchOff};
+use better_erc::workspace::query::{FindingRow, NetDetail, PowerGraph, Supply, SwitchOff, arrange};
 use better_erc::workspace::{
     Event, Events, FindingFilter, GroupBy, Item, ItemRef, LoadState, OpenSpec, PowerStateError,
     ProjectInfo, ProjectName, Scope, Snapshot, Workspace, WorkspaceOptions,
@@ -339,6 +340,52 @@ fn queries_over_linked_boards() {
     let some: usize = about.iter().map(|g| g.findings.len()).sum();
     assert!(0 < some && some < all, "{some} of {all}");
     assert!(system.not_checked().is_empty());
+}
+
+/// The rows of a list as the reports show them: each once, a consequence under its cause or, without it, alone
+#[test]
+fn findings_are_arranged_by_cause_and_message() {
+    let dir = std::path::Path::new(env!("CARGO_TARGET_TMPDIR")).join("arranged");
+    std::fs::create_dir_all(&dir).unwrap();
+    let source = concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/../test_schematics/sources/rail-9_no_headroom.kicad_sch"
+    );
+    // A 3.3 V regulator on a rail named for 3.6 V, fed from 3.5 V: RAIL-3 and, for that reason, RAIL-9
+    let text = std::fs::read_to_string(source).unwrap();
+    let path = dir.join("arranged.kicad_sch");
+    std::fs::write(&path, text.replace("+3V3_B", "+3V6_B")).unwrap();
+    let (workspace, events) = unwatched();
+    let name = workspace.open(OpenSpec::new(path));
+    loaded(&workspace, &name);
+    drain(&events);
+    let on = workspace.select(&Scope::Project(name));
+    let groups = on.findings(&FindingFilter::default(), GroupBy::Severity);
+    let rows: Vec<&FindingRow> = groups.iter().flat_map(|g| &g.findings).collect();
+
+    let blocks = arrange(&rows);
+    let members = blocks.iter().flat_map(|b| &b.members);
+    let mut places: Vec<usize> = members
+        .flat_map(|m| std::iter::once(m.row).chain(m.consequences.iter().copied()))
+        .collect();
+    places.sort_unstable();
+    assert_eq!(places, (0..rows.len()).collect::<Vec<_>>());
+    assert!(blocks.iter().any(|b| b.members.len() > 1));
+
+    let is_folded = |r: &&FindingRow| r.check == "RAIL-9" && r.cause.is_some();
+    let folded = rows.iter().position(is_folded).unwrap();
+    let mut members = blocks.iter().flat_map(|b| &b.members);
+    let cause = members
+        .find(|m| m.consequences.contains(&folded))
+        .expect("RAIL-9 is under its cause");
+    let cause = rows[cause.row];
+    assert_eq!(cause.check, "RAIL-3");
+    assert_eq!(cause.severity, Severity::Error);
+    assert_eq!(cause.own_severity, Some(Severity::Warning));
+
+    let alone = arrange(&[rows[folded]]);
+    assert_eq!(alone[0].members[0].row, 0);
+    assert_eq!(alone[0].message, rows[folded].message);
 }
 
 fn rail<'g>(graph: &'g PowerGraph, name: &str) -> &'g better_erc::workspace::query::RailRow {

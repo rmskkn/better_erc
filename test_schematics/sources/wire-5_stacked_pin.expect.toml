@@ -27,10 +27,12 @@ subjects = ["net +3V3", "part U1"]
 [[finding]]
 check = "SHORT-6"
 subjects = ["net VIO", "part U1", "pin U1.1"]
+cause = "WIRE-5"
 
 [[finding]]
 check = "SHORT-6"
 subjects = ["net VIO", "part U1", "pin U1.2"]
+cause = "WIRE-5"
 
 [[finding]]
 check = "TEST-1"

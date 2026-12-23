@@ -215,6 +215,7 @@ subjects = ["net /GATE_D", "part R4", "part R5"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +24V_D2", "part R4", "part R5"]
+cause = "IO-16"
 
 [[finding]]
 check = "PIN-17"

@@ -27,6 +27,7 @@ subjects = ["net +5V"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /SENSE_IN", "pin U2.3"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "NAME-13"

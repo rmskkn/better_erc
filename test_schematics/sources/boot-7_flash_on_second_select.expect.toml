@@ -79,6 +79,7 @@ subjects = ["net /CS_H", "part U12"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /CS_A", "pin U2.1"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
@@ -87,6 +88,7 @@ subjects = ["net /CS_B", "pin U1.60", "pin U3.1"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /CS_C", "pin U5.1"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
@@ -95,6 +97,7 @@ subjects = ["net /CS_D", "pin U4.60"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /CS_E", "pin U8.1"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
@@ -103,10 +106,12 @@ subjects = ["net /CS_F", "pin U6.60", "pin U7.1"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /CS_G", "pin U10.1"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /CS_H", "pin U12.1"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
@@ -128,58 +133,72 @@ subjects = ["net /GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CLK1"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CLK2"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CLK3"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CLK4"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CLK5"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_A"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_B"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_C"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_D"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_F"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_G"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_H"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_J"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net unconnected-(U9-~{QSPI_SS}-Pad60)"]
+cause = "DBG-18"
 
 [[finding]]
 check = "WIRE-13"

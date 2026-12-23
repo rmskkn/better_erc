@@ -79,18 +79,22 @@ subjects = ["net /PHY5_RST", "part U5"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /PHY1_RST", "pin U1.15"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /PHY3_RST", "pin U3.15"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /PHY4_RST", "pin U4.15"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /PHY5_RST", "pin U5.15"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-5"

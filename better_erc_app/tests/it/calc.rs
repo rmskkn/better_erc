@@ -10,6 +10,8 @@ use ve_app::Layout;
 
 /// Two resistors in series from a high voltage
 const DIVIDER: &str = "pas-23_high_voltage_divider";
+/// A shunt with a known drift and capacitors whose leakage nothing states
+const NO_DATA: &str = "pas-17_stiff_capacitors";
 const HEAD: &str = "Voltage dividers";
 
 fn view() -> Layout {
@@ -42,10 +44,10 @@ fn a_narrow_view_has_the_open_entry_below() {
 /// Only the entries without a known figure are folded away, under what they lack
 #[test]
 fn entries_that_say_nothing_open_with_a_click() {
-    let mut h = calc();
+    let mut h = app(options(vec![schematic(NO_DATA)], view));
     h.set_size(egui::vec2(1300.0, 1200.0));
     settle(&mut h);
-    let entry = "+3V3 current";
+    let entry = "C2 leakage";
     assert!(h.query_by_label(entry).is_none());
     h.snapshot("calc_unknowns");
     h.get_by_label_contains("without a known figure").click();

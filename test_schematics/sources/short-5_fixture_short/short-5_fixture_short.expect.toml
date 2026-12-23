@@ -59,10 +59,12 @@ subjects = ["net /SDA = dut/SDA", "part R3", "part dut/R2"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R2", "part dut/R1"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R3", "part dut/R2"]
+cause = "IO-16"
 
 [[finding]]
 check = "LVL-2"
@@ -125,10 +127,12 @@ subjects = ["net dut/+5V"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL = dut/SCL"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA = dut/SDA"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-6"

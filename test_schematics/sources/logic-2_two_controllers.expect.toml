@@ -66,10 +66,12 @@ subjects = ["net /MOTION", "pin U3.3", "pin U5.3"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /SUP_RESET", "pin U6.3"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /WAKE", "pin U2.3"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "RAIL-5"

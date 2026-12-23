@@ -1,7 +1,8 @@
 //! Rail sensitivity (RPT-5)
 
 use erc_calc::test_support::{Bench, Pin, close, figure, numbers, reason, run};
-use erc_calc::{Cell, Entry, Item, Table, Value};
+use erc_calc::{Cell, Entry, Input, Item, Table, Value};
+use erc_model::Provenance;
 
 const PARTS: &str = r#"
 [docs]
@@ -60,6 +61,15 @@ fn regulator(bench: Bench, input: &str, enable: &str) -> Bench {
         .volts("+3V3", 3.3)
 }
 
+/// A supply from outside, at a connector
+fn fed(bench: Bench, name: &str, supply: &str) -> Bench {
+    let pins = [
+        Pin::passive("1", "Pin_1", supply),
+        Pin::passive("2", "Pin_2", "GND"),
+    ];
+    bench.part(name, "Connector:Conn_01x02", "PWR", &pins)
+}
+
 fn mcu(bench: Bench, name: &str, supply: &str) -> Bench {
     let pins = [
         Pin::power("1", "VDD", supply),
@@ -73,7 +83,8 @@ fn battery() -> Bench {
     let bench = Bench::new()
         .volts("+BATT", 4.2)
         .part_file("bench.toml", PARTS);
-    mcu(regulator(bench, "+BATT", "+BATT"), "U2", "+3V3").field("U2", "MPN", "BENCH-MCU")
+    let bench = regulator(fed(bench, "J1", "+BATT"), "+BATT", "+BATT");
+    mcu(bench, "U2", "+3V3").field("U2", "MPN", "BENCH-MCU")
 }
 
 fn found(entry: &Entry, name: &str) -> [f64; 3] {
@@ -170,9 +181,10 @@ fn a_buck_converter_drops_out_at_its_duty() {
         .part("U1", "Regulator_Switching:Buck", "BUCK", &pins)
         .field("U1", "MPN", "BENCH-BUCK")
         .inductor("L1", "2u2", ["/SW", "+3V3"])
-        .part_file("bench.toml", PARTS)
-        .build();
-    let entry = bench.entry("sag", &[("rail", "+BATT")]);
+        .part_file("bench.toml", PARTS);
+    let entry = fed(bench, "J1", "+BATT")
+        .build()
+        .entry("sag", &[("rail", "+BATT")]);
     // 3.3 V at 90 %
     close(found(&entry, "First known limit"), [3.3 / 0.9; 3]);
 }
@@ -193,7 +205,7 @@ fn boost() -> Bench {
         .inductor("L1", "2u2", ["+BATT", "/SW"])
         .part("D1", "Device:D_Schottky", "SS34", &diode)
         .part_file("bench.toml", PARTS);
-    mcu(bench, "U2", "+5V")
+    mcu(fed(bench, "J1", "+BATT"), "U2", "+5V")
 }
 
 #[test]
@@ -218,7 +230,7 @@ fn a_divider_on_the_enable_turns_off_earlier() {
         .field("R1", "Tolerance", "0%")
         .field("R2", "Tolerance", "0%")
         .part_file("bench.toml", PARTS);
-    let entry = regulator(bench, "+BATT", "/EN")
+    let entry = regulator(fed(bench, "J1", "+BATT"), "+BATT", "/EN")
         .build()
         .entry("sag", &[("rail", "+BATT")]);
     let limits = entry.table("What stops first").unwrap();
@@ -227,6 +239,25 @@ fn a_divider_on_the_enable_turns_off_earlier() {
         numbers(cell(limits, "divider on its enable", "Supply voltage")),
         [1.6, 2.6, 3.6],
     );
+}
+
+#[test]
+fn the_usual_enable_threshold_is_named_as_assumed() {
+    let bench = Bench::new()
+        .volts("+BATT", 4.2)
+        .resistor("R1", "300k", ["+BATT", "/EN"])
+        .resistor("R2", "100k", ["/EN", "GND"])
+        .part_file("bench.toml", PARTS);
+    // At 1.2 V the output holds longer than the enable does
+    let entry = regulator(fed(bench, "J1", "+BATT"), "+BATT", "/EN")
+        .volts("+3V3", 1.2)
+        .build()
+        .entry("sag", &[("rail", "+BATT")]);
+    let first = figure(&entry, "First known limit");
+    let is_assumed = |i: &Input| {
+        i.name.ends_with("usual threshold") && matches!(i.source, Provenance::Assumed { .. })
+    };
+    assert!(first.inputs.iter().any(is_assumed), "{first:?}");
 }
 
 /// One MCU behind a diode from +BATT
@@ -240,7 +271,7 @@ fn behind_a_diode() -> Bench {
         .part("D1", "Device:D_Schottky", "D_Schottky", &pins)
         .field("D1", "MPN", "BENCH-D")
         .part_file("bench.toml", PARTS);
-    mcu(bench, "U2", "/VIN").field("U2", "MPN", "BENCH-MCU")
+    mcu(fed(bench, "J1", "+BATT"), "U2", "/VIN").field("U2", "MPN", "BENCH-MCU")
 }
 
 #[test]
@@ -256,7 +287,7 @@ fn a_net_behind_two_diodes_follows_neither() {
         Pin::passive("1", "K", "/VIN"),
         Pin::passive("2", "A", "+5V"),
     ];
-    let bench = behind_a_diode()
+    let bench = fed(behind_a_diode(), "J2", "+5V")
         .part("D2", "Device:D_Schottky", "D_Schottky", &pins)
         .field("D2", "MPN", "BENCH-D")
         .build();
@@ -311,8 +342,10 @@ fn two_regulators_on_one_battery_are_one_entry() {
 fn what_is_no_falling_supply_has_no_entry() {
     // A ground, a negative rail, and a rail with only a resistor on it
     let bench = Bench::new().volts("-5V", -5.0).volts("+12V", 12.0);
-    let bench = mcu(bench, "U1", "-5V")
+    let bench = mcu(fed(bench, "J1", "-5V"), "U1", "-5V").field("U1", "MPN", "BENCH-MCU");
+    let bench = fed(bench, "J2", "+12V")
         .resistor("R1", "10k", ["+12V", "GND"])
+        .part_file("bench.toml", PARTS)
         .build();
     let answer = bench.run("sag", &[]);
     assert!(answer.entries.is_empty(), "{:#?}", answer.entries);
@@ -320,13 +353,8 @@ fn what_is_no_falling_supply_has_no_entry() {
 
 #[test]
 fn a_supply_that_is_off_has_no_entry() {
-    let pins = [
-        Pin::passive("1", "Pin_1", "+BATT"),
-        Pin::passive("2", "Pin_2", "GND"),
-    ];
-    let bench = battery()
-        .part("J1", "Connector:Conn_01x02", "PWR", &pins)
-        .build();
+    let bench = battery().build();
+    assert_eq!(bench.run("sag", &[]).entries.len(), 2);
     let absent = bench.states().into_iter().find(|s| *s == "J1 absent");
     let cx = bench.circuit_in(absent.expect("the only supply can be absent"));
     let answer = run(&cx, "sag", &[]);
@@ -341,4 +369,53 @@ fn the_schematic_without_headroom() {
     let entry = bench.entry("sag", &[("rail", "VBAT")]);
     let u1 = bench.circuit().find_part("U1").unwrap();
     assert!(entry.subjects.contains(&Item::Part(u1)));
+}
+
+#[test]
+fn a_supply_with_no_known_limit_is_named_in_one_note() {
+    let bench = Bench::new().volts("+5V", 5.0).volts("+12V", 12.0);
+    let bench = mcu(fed(bench, "J1", "+5V"), "U1", "+5V");
+    let bench = mcu(fed(bench, "J2", "+12V"), "U2", "+12V").build();
+    let answer = bench.run("sag", &[]);
+    assert!(answer.entries.is_empty(), "{:#?}", answer.entries);
+    let names_both = |n: &&String| n.contains("+5V") && n.contains("+12V");
+    assert_eq!(
+        answer.notes.iter().filter(names_both).count(),
+        1,
+        "{:?}",
+        answer.notes
+    );
+}
+
+#[test]
+fn a_charge_pump_pin_has_no_entry() {
+    let pins = [
+        Pin::power("1", "VDD", "+3V3"),
+        Pin::power("2", "C2P", "/C2P"),
+        Pin::power("3", "C2N", "/C2N"),
+        Pin::power("4", "GND", "GND"),
+    ];
+    let bench = battery()
+        .part("U5", "Test:OLED", "OLED", &pins)
+        .field("U5", "MPN", "BENCH-MCU")
+        .capacitor("C1", "1u", ["/C2P", "/C2N"])
+        .build();
+    let answer = bench.run("sag", &[]);
+    let titles: Vec<&str> = answer.entries.iter().map(|e| e.title.as_str()).collect();
+    assert_eq!(titles, ["+BATT as it falls", "+3V3 as it falls"]);
+    let is_named = |n: &String| n.contains("/C2P") && n.contains("/C2N");
+    assert!(answer.notes.iter().any(is_named), "{:?}", answer.notes);
+}
+
+#[test]
+fn between_the_ends_of_a_limit_the_tolerances_decide() {
+    let bench = battery().build();
+    let says = |low: &str, what: &str| {
+        let entry = bench.entry("sag", &[("rail", "+BATT"), ("low", low)]);
+        entry.notes.iter().any(|n| n.contains(what))
+    };
+    // The regulator holds its output down to 3.5 V, at most 3.6 V
+    assert!(says("3.55", "may be out of the range"));
+    assert!(!says("3.55", "is out of the range"));
+    assert!(says("3.45", "is out of the range"));
 }

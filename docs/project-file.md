@@ -251,7 +251,11 @@ off = ["+3V3_SENS"]
 voltages = { "+3V3" = 1.8 }
 ```
 
-A net that the state does not name is unknown in it. No analysis uses these states yet, so a file that has them gets a note under the report.
+A state joins those that the schematic gives, such as a switch that is off or a connector that is unplugged. The checks, the calculations, and the app use it. A state with the name of one from the schematic replaces it. The name `everything on` is taken.
+
+What a state says decides more rails than those it names. A rail that is fed only from rails that are off is off too. A rail behind a diode or a series resistor from a rail that is on is on. Every other rail is unknown in the state, also one behind a regulator, because firmware can switch the regulator off.
+
+While a state is chosen, its voltages replace the usual ones. A rail at 0 V is off. A net that no board has gets a note under the report.
 
 ## Report units and the parts snapshot
 

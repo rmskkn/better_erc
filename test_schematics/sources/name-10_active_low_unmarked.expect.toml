@@ -46,7 +46,9 @@ subjects = ["net /EXP_OE", "pin U3.1"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /FLASH_CS", "pin U2.1"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /HUB_RESET", "pin U1.1"]
+cause = "LOGIC-8"
