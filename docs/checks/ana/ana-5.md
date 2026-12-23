@@ -25,6 +25,8 @@
 
 A part without either figure is not judged. A regulator, an op-amp or another output on the net exempts it.
 
+The default of `shift_max` is a chosen value, not a datasheet figure.
+
 **Fix.** Buffer the divider with an op-amp follower, use a reference IC, or drive REF from a low-impedance source (the ADC's own reference buffer, where it is offered); at least lower the divider values and recompute.
 
 **References.** INA181 §7.4.2 ("buffer the reference voltage connected to the REF pin"), §7.4.5 (500 kΩ input network to OUT and REF); Kitchin, "Correctly providing in-amp reference voltage" and "Supplying reference voltages for in-amps, op amps, and ADCs" (Figures 8, 9); MT-068.

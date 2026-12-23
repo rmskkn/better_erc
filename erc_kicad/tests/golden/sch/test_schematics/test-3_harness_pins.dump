@@ -1,0 +1,319 @@
+board test-3_harness_pins
+label / local CAN_H at 134.62,50.8 net /CAN_H
+label / local CAN_H at 226.06,53.34 net /CAN_H
+label / local CAN_H at 279.4,46.99 net /CAN_H
+label / local CAN_L at 43.18,83.82 net /CAN_L
+label / local CAN_L at 226.06,55.88 net /CAN_L
+label / local CAN_L at 279.4,54.61 net /CAN_L
+label / local CAN_RX at 88.9,55.88 net /CAN_RX
+label / local CAN_RX at 226.06,50.8 net /CAN_RX
+label / local CAN_TX at 88.9,53.34 net /CAN_TX
+label / local CAN_TX at 226.06,48.26 net /CAN_TX
+label / local DRIVE at 88.9,50.8 net /DRIVE
+label / local DRIVE at 180.34,81.28 net /DRIVE
+label / local LAMP at 134.62,58.42 net /LAMP
+label / local LAMP at 180.34,86.36 net /LAMP
+label / local LOOP at 43.18,81.28 net /LOOP
+label / local LOOP at 134.62,53.34 net /LOOP
+label / local SENSE at 88.9,48.26 net /SENSE
+label / local SENSE at 187.96,54.61 net /SENSE
+label / local SENSE_IN at 134.62,48.26 net /SENSE_IN
+label / local SENSE_IN at 187.96,46.99 net /SENSE_IN
+label / local SPARE at 96.52,85.09 net /SPARE
+label / local SPARE at 134.62,55.88 net /SPARE
+label / local SPARE at 142.24,85.09 net /SPARE
+label / power +3V3 at 43.18,43.18 net +3V3
+label / power +3V3 at 88.9,43.18 net +3V3
+label / power +3V3 at 134.62,43.18 net +3V3
+label / power +3V3 at 226.06,43.18 net +3V3
+label / power GND at 43.18,45.72 net GND
+label / power GND at 43.18,86.36 net GND
+label / power GND at 88.9,45.72 net GND
+label / power GND at 96.52,92.71 net GND
+label / power GND at 134.62,45.72 net GND
+label / power GND at 142.24,92.71 net GND
+label / power GND at 180.34,83.82 net GND
+label / power GND at 226.06,45.72 net GND
+nc / at 88.9,58.42 pin U1 7
+nc / at 134.62,60.96 pin J1 8
+net +3V3 class = Default @ sch test-3_harness_pins.kicad_sch note "effective net class"
+net +3V3 kind power
+net /CAN_H class = Default @ sch test-3_harness_pins.kicad_sch note "effective net class"
+net /CAN_H kind named
+net /CAN_L class = Default @ sch test-3_harness_pins.kicad_sch note "effective net class"
+net /CAN_L kind named
+net /CAN_RX class = Default @ sch test-3_harness_pins.kicad_sch note "effective net class"
+net /CAN_RX kind named
+net /CAN_TX class = Default @ sch test-3_harness_pins.kicad_sch note "effective net class"
+net /CAN_TX kind named
+net /DRIVE class = Default @ sch test-3_harness_pins.kicad_sch note "effective net class"
+net /DRIVE kind named
+net /LAMP class = Default @ sch test-3_harness_pins.kicad_sch note "effective net class"
+net /LAMP kind named
+net /LOOP class = Default @ sch test-3_harness_pins.kicad_sch note "effective net class"
+net /LOOP kind named
+net /SENSE class = Default @ sch test-3_harness_pins.kicad_sch note "effective net class"
+net /SENSE kind named
+net /SENSE_IN class = Default @ sch test-3_harness_pins.kicad_sch note "effective net class"
+net /SENSE_IN kind named
+net /SPARE class = Default @ sch test-3_harness_pins.kicad_sch note "effective net class"
+net /SPARE kind named
+net GND class = Default @ sch test-3_harness_pins.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(J1-Pin_8-Pad8) class = Default @ sch test-3_harness_pins.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_8-Pad8) kind unconnected
+net unconnected-(U1-PA4-Pad7) class = Default @ sch test-3_harness_pins.kicad_sch note "effective net class"
+net unconnected-(U1-PA4-Pad7) kind unconnected
+part C3 field Value = 4.7nF @ sch test-3_harness_pins.kicad_sch
+part C3 flag dnp = no @ sch test-3_harness_pins.kicad_sch
+part C3 flag exclude_from_sim = no @ sch test-3_harness_pins.kicad_sch
+part C3 flag in_bom = yes @ sch test-3_harness_pins.kicad_sch
+part C3 flag on_board = yes @ sch test-3_harness_pins.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 7e030000-0000-4000-8000-000000000053 line 303 at 142.24,88.9 rot 0
+part C3 value = qty 0.0000000047 F @ sch test-3_harness_pins.kicad_sch note "from the Value field"
+part J1 field Value = HARNESS @ sch test-3_harness_pins.kicad_sch
+part J1 flag dnp = no @ sch test-3_harness_pins.kicad_sch
+part J1 flag exclude_from_sim = no @ sch test-3_harness_pins.kicad_sch
+part J1 flag in_bom = yes @ sch test-3_harness_pins.kicad_sch
+part J1 flag on_board = yes @ sch test-3_harness_pins.kicad_sch
+part J1 lib Connector_Generic:Conn_01x08 sheet / symbol Connector_Generic:Conn_01x08
+part J1 unit 1 sheet / uuid 7e030000-0000-4000-8000-000000000019 line 185 at 142.24,50.8 rot 0
+part J1 value = text HARNESS @ sch test-3_harness_pins.kicad_sch note "from the Value field"
+part J2 field Value = AUX @ sch test-3_harness_pins.kicad_sch
+part J2 flag dnp = no @ sch test-3_harness_pins.kicad_sch
+part J2 flag exclude_from_sim = no @ sch test-3_harness_pins.kicad_sch
+part J2 flag in_bom = yes @ sch test-3_harness_pins.kicad_sch
+part J2 flag on_board = yes @ sch test-3_harness_pins.kicad_sch
+part J2 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J2 unit 1 sheet / uuid 7e030000-0000-4000-8000-000000000045 line 269 at 50.8,88.9 rot 0
+part J2 value = text AUX @ sch test-3_harness_pins.kicad_sch note "from the Value field"
+part J9 field Value = PWR @ sch test-3_harness_pins.kicad_sch
+part J9 flag dnp = no @ sch test-3_harness_pins.kicad_sch
+part J9 flag exclude_from_sim = no @ sch test-3_harness_pins.kicad_sch
+part J9 flag in_bom = yes @ sch test-3_harness_pins.kicad_sch
+part J9 flag on_board = yes @ sch test-3_harness_pins.kicad_sch
+part J9 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J9 unit 1 sheet / uuid 7e030000-0000-4000-8000-000000000001 line 131 at 50.8,50.8 rot 0
+part J9 value = text PWR @ sch test-3_harness_pins.kicad_sch note "from the Value field"
+part Q1 field Value = 2N7002 @ sch test-3_harness_pins.kicad_sch
+part Q1 flag dnp = no @ sch test-3_harness_pins.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch test-3_harness_pins.kicad_sch
+part Q1 flag in_bom = yes @ sch test-3_harness_pins.kicad_sch
+part Q1 flag on_board = yes @ sch test-3_harness_pins.kicad_sch
+part Q1 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
+part Q1 unit 1 sheet / uuid 7e030000-0000-4000-8000-000000000059 line 319 at 187.96,88.9 rot 0
+part Q1 value = text 2N7002 @ sch test-3_harness_pins.kicad_sch note "from the Value field"
+part R1 field Value = 1k @ sch test-3_harness_pins.kicad_sch
+part R1 flag dnp = no @ sch test-3_harness_pins.kicad_sch
+part R1 flag exclude_from_sim = no @ sch test-3_harness_pins.kicad_sch
+part R1 flag in_bom = yes @ sch test-3_harness_pins.kicad_sch
+part R1 flag on_board = yes @ sch test-3_harness_pins.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 7e030000-0000-4000-8000-00000000002c line 219 at 187.96,50.8 rot 0
+part R1 value = text 1k @ sch test-3_harness_pins.kicad_sch note "from the Value field"
+part R2 field Value = 120 @ sch test-3_harness_pins.kicad_sch
+part R2 flag dnp = no @ sch test-3_harness_pins.kicad_sch
+part R2 flag exclude_from_sim = no @ sch test-3_harness_pins.kicad_sch
+part R2 flag in_bom = yes @ sch test-3_harness_pins.kicad_sch
+part R2 flag on_board = yes @ sch test-3_harness_pins.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 7e030000-0000-4000-8000-000000000040 line 259 at 279.4,50.8 rot 0
+part R2 value = text 120 @ sch test-3_harness_pins.kicad_sch note "from the Value field"
+part R3 field Value = 1M @ sch test-3_harness_pins.kicad_sch
+part R3 flag dnp = no @ sch test-3_harness_pins.kicad_sch
+part R3 flag exclude_from_sim = no @ sch test-3_harness_pins.kicad_sch
+part R3 flag in_bom = yes @ sch test-3_harness_pins.kicad_sch
+part R3 flag on_board = yes @ sch test-3_harness_pins.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 7e030000-0000-4000-8000-00000000004d line 287 at 96.52,88.9 rot 0
+part R3 value = text 1M @ sch test-3_harness_pins.kicad_sch note "from the Value field"
+part U1 field Value = MCU_IO4 @ sch test-3_harness_pins.kicad_sch
+part U1 flag dnp = no @ sch test-3_harness_pins.kicad_sch
+part U1 flag exclude_from_sim = no @ sch test-3_harness_pins.kicad_sch
+part U1 flag in_bom = yes @ sch test-3_harness_pins.kicad_sch
+part U1 flag on_board = yes @ sch test-3_harness_pins.kicad_sch
+part U1 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
+part U1 unit 1 sheet / uuid 7e030000-0000-4000-8000-000000000008 line 153 at 96.52,50.8 rot 0
+part U1 value = text MCU_IO4 @ sch test-3_harness_pins.kicad_sch note "from the Value field"
+part U2 field Value = CAN_Test @ sch test-3_harness_pins.kicad_sch
+part U2 flag dnp = no @ sch test-3_harness_pins.kicad_sch
+part U2 flag exclude_from_sim = no @ sch test-3_harness_pins.kicad_sch
+part U2 flag in_bom = yes @ sch test-3_harness_pins.kicad_sch
+part U2 flag on_board = yes @ sch test-3_harness_pins.kicad_sch
+part U2 lib Interface_CAN_LIN:CAN_Test sheet / symbol Interface_CAN_LIN:CAN_Test
+part U2 unit 1 sheet / uuid 7e030000-0000-4000-8000-000000000031 line 229 at 233.68,50.8 rot 0
+part U2 value = text CAN_Test @ sch test-3_harness_pins.kicad_sch note "from the Value field"
+pin C3 1 name "" unit 1 net /SPARE
+pin C3 1 type = passive @ sch test-3_harness_pins.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch test-3_harness_pins.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch test-3_harness_pins.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch test-3_harness_pins.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /SENSE_IN
+pin J1 3 type = passive @ sch test-3_harness_pins.kicad_sch
+pin J1 4 name Pin_4 unit 1 net /CAN_H
+pin J1 4 type = passive @ sch test-3_harness_pins.kicad_sch
+pin J1 5 name Pin_5 unit 1 net /LOOP
+pin J1 5 type = passive @ sch test-3_harness_pins.kicad_sch
+pin J1 6 name Pin_6 unit 1 net /SPARE
+pin J1 6 type = passive @ sch test-3_harness_pins.kicad_sch
+pin J1 7 name Pin_7 unit 1 net /LAMP
+pin J1 7 type = passive @ sch test-3_harness_pins.kicad_sch
+pin J1 8 name Pin_8 unit 1 nc net unconnected-(J1-Pin_8-Pad8)
+pin J1 8 type = passive @ sch test-3_harness_pins.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /LOOP
+pin J2 1 type = passive @ sch test-3_harness_pins.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /CAN_L
+pin J2 2 type = passive @ sch test-3_harness_pins.kicad_sch
+pin J2 3 name Pin_3 unit 1 net GND
+pin J2 3 type = passive @ sch test-3_harness_pins.kicad_sch
+pin J9 1 name Pin_1 unit 1 net +3V3
+pin J9 1 type = passive @ sch test-3_harness_pins.kicad_sch
+pin J9 2 name Pin_2 unit 1 net GND
+pin J9 2 type = passive @ sch test-3_harness_pins.kicad_sch
+pin Q1 1 name G unit 1 net /DRIVE
+pin Q1 1 type = input @ sch test-3_harness_pins.kicad_sch
+pin Q1 2 name S unit 1 net GND
+pin Q1 2 type = passive @ sch test-3_harness_pins.kicad_sch
+pin Q1 3 name D unit 1 net /LAMP
+pin Q1 3 type = passive @ sch test-3_harness_pins.kicad_sch
+pin R1 1 name "" unit 1 net /SENSE_IN
+pin R1 1 type = passive @ sch test-3_harness_pins.kicad_sch
+pin R1 2 name "" unit 1 net /SENSE
+pin R1 2 type = passive @ sch test-3_harness_pins.kicad_sch
+pin R2 1 name "" unit 1 net /CAN_H
+pin R2 1 type = passive @ sch test-3_harness_pins.kicad_sch
+pin R2 2 name "" unit 1 net /CAN_L
+pin R2 2 type = passive @ sch test-3_harness_pins.kicad_sch
+pin R3 1 name "" unit 1 net /SPARE
+pin R3 1 type = passive @ sch test-3_harness_pins.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch test-3_harness_pins.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch test-3_harness_pins.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch test-3_harness_pins.kicad_sch
+pin U1 3 name PA0 unit 1 net /SENSE
+pin U1 3 type = bidirectional @ sch test-3_harness_pins.kicad_sch
+pin U1 4 name PA1 unit 1 net /DRIVE
+pin U1 4 type = bidirectional @ sch test-3_harness_pins.kicad_sch
+pin U1 5 name PA2 unit 1 net /CAN_TX
+pin U1 5 type = bidirectional @ sch test-3_harness_pins.kicad_sch
+pin U1 6 name PA3 unit 1 net /CAN_RX
+pin U1 6 type = bidirectional @ sch test-3_harness_pins.kicad_sch
+pin U1 7 name PA4 unit 1 nc net unconnected-(U1-PA4-Pad7)
+pin U1 7 type = bidirectional @ sch test-3_harness_pins.kicad_sch
+pin U2 1 name TXD unit 1 net /CAN_TX
+pin U2 1 type = input @ sch test-3_harness_pins.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch test-3_harness_pins.kicad_sch
+pin U2 3 name VCC unit 1 net +3V3
+pin U2 3 type = power_in @ sch test-3_harness_pins.kicad_sch
+pin U2 4 name RXD unit 1 net /CAN_RX
+pin U2 4 type = output @ sch test-3_harness_pins.kicad_sch
+pin U2 6 name CANL unit 1 net /CAN_L
+pin U2 6 type = bidirectional @ sch test-3_harness_pins.kicad_sch
+pin U2 7 name CANH unit 1 net /CAN_H
+pin U2 7 type = bidirectional @ sch test-3_harness_pins.kicad_sch
+sheet / name "" file test-3_harness_pins.kicad_sch uuid /
+source file test-3_harness_pins.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash cca8b46adb5b3331
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Connector_Generic:Conn_01x03 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x03 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x03 field Reference J
+symbol Connector_Generic:Conn_01x03 field Value Conn_01x03
+symbol Connector_Generic:Conn_01x03 hash 413aba5a4e317b82
+symbol Connector_Generic:Conn_01x03 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x03 units 1
+symbol Connector_Generic:Conn_01x08 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x08 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x08 field Reference J
+symbol Connector_Generic:Conn_01x08 field Value Conn_01x08
+symbol Connector_Generic:Conn_01x08 hash 7f06b1cd78c56d6f
+symbol Connector_Generic:Conn_01x08 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 6 unit 1 body 1 name Pin_6 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 7 unit 1 body 1 name Pin_7 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 8 unit 1 body 1 name Pin_8 type passive style line
+symbol Connector_Generic:Conn_01x08 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_CAN_LIN:CAN_Test description "CAN transceiver, test symbol"
+symbol Interface_CAN_LIN:CAN_Test field Description "CAN transceiver, test symbol"
+symbol Interface_CAN_LIN:CAN_Test field Reference U
+symbol Interface_CAN_LIN:CAN_Test field Value CAN_Test
+symbol Interface_CAN_LIN:CAN_Test hash 0c4991473e6a456e
+symbol Interface_CAN_LIN:CAN_Test pin 1 unit 1 body 1 name TXD type input style line
+symbol Interface_CAN_LIN:CAN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_CAN_LIN:CAN_Test pin 3 unit 1 body 1 name VCC type power_in style line
+symbol Interface_CAN_LIN:CAN_Test pin 4 unit 1 body 1 name RXD type output style line
+symbol Interface_CAN_LIN:CAN_Test pin 6 unit 1 body 1 name CANL type bidirectional style line
+symbol Interface_CAN_LIN:CAN_Test pin 7 unit 1 body 1 name CANH type bidirectional style line
+symbol Interface_CAN_LIN:CAN_Test units 1
+symbol MCU_Fixture:MCU_IO4 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Reference U
+symbol MCU_Fixture:MCU_IO4 field Value MCU_IO4
+symbol MCU_Fixture:MCU_IO4 hash a51c2cf0c2e5fd40
+symbol MCU_Fixture:MCU_IO4 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 units 1
+symbol Transistor_FET:2N7002 description "N-Channel MOSFET"
+symbol Transistor_FET:2N7002 field Description "N-Channel MOSFET"
+symbol Transistor_FET:2N7002 field Reference Q
+symbol Transistor_FET:2N7002 field Value 2N7002
+symbol Transistor_FET:2N7002 hash 3666a4680b5e54ae
+symbol Transistor_FET:2N7002 pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:2N7002 pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:2N7002 pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:2N7002 units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash fca8419549965c30
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 0727dc0bf1d78692
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

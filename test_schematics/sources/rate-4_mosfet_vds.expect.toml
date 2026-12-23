@@ -17,8 +17,36 @@ check = "DBG-4"
 subjects = ["net +28V"]
 
 [[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW7", "part Q7", "part Q8"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW9", "part Q10", "part Q9"]
+
+[[finding]]
 check = "IO-1"
 subjects = ["net /CTRL", "pin Q1.1", "pin Q2.1", "pin Q3.1", "pin Q4.1", "pin Q5.1", "pin Q6.1"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /HI7", "pin Q7.1"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /HI9", "pin Q9.1"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /LO7", "pin Q8.1"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /LO9", "pin Q10.1"]
 
 [[finding]]
 check = "IO-11"
@@ -45,6 +73,22 @@ check = "IO-11"
 subjects = ["net /CTRL", "part Q6"]
 
 [[finding]]
+check = "IO-11"
+subjects = ["net /HI7", "part Q7"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /HI9", "part Q9"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /LO7", "part Q8"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /LO9", "part Q10"]
+
+[[finding]]
 check = "IO-16"
 subjects = ["net /DIV5", "part R3", "part R4"]
 
@@ -65,6 +109,10 @@ check = "RATE-4"
 subjects = ["net /LOAD1", "part Q1"]
 
 [[finding]]
+check = "RATE-4"
+subjects = ["net /SW7", "part Q8"]
+
+[[finding]]
 check = "TEST-4"
 subjects = ["net +12V"]
 
@@ -78,7 +126,27 @@ subjects = ["net +28V"]
 
 [[finding]]
 check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HI7", "pin Q7.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HI9", "pin Q9.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LO7", "pin Q8.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LO9", "pin Q10.1"]
 
 [[finding]]
 check = "WIRE-1"

@@ -5,8 +5,18 @@ label / local GATE_E at 88.9,119.38 net /GATE_E
 label / local GATE_E at 147.32,115.57 net /GATE_E
 label / local GATE_G at 185.42,154.94 net /GATE_G
 label / local GATE_G at 243.84,163.83 net /GATE_G
+label / local GATE_M at 91.44,264.16 net /GATE_M
+label / local GATE_M at 152.4,260.35 net /GATE_M
+label / local GATE_P at 91.44,299.72 net /GATE_P
+label / local GATE_P at 142.24,309.88 net /GATE_P
 label / local RETURN_G at 137.16,152.4 net /RETURN_G
 label / local RETURN_G at 185.42,160.02 net /RETURN_G
+label / local RET_M at 50.8,273.05 net /RET_M
+label / local RET_M at 91.44,266.7 net /RET_M
+label / local RET_N at 254,273.05 net /RET_N
+label / local RET_N at 304.8,260.35 net /RET_N
+label / local VCAP_P at 142.24,299.72 net /VCAP_P
+label / local VCAP_P at 203.2,295.91 net /VCAP_P
 label / power +3V3_A at 91.44,53.34 net +3V3_A
 label / power +3V3_A at 147.32,189.23 net +3V3_A
 label / power +3V3_B at 236.22,53.34 net +3V3_B
@@ -17,6 +27,11 @@ label / power +3V3_F at 91.44,160.02 net +3V3_F
 label / power +3V3_G at 284.48,160.02 net +3V3_G
 label / power +3V3_H at 91.44,195.58 net +3V3_H
 label / power +3V3_I at 236.22,195.58 net +3V3_I
+label / power +3V3_K at 195.58,233.68 net +3V3_K
+label / power +3V3_L at 246.38,233.68 net +3V3_L
+label / power +3V3_M at 195.58,269.24 net +3V3_M
+label / power +3V3_N at 347.98,269.24 net +3V3_N
+label / power +3V3_P at 246.38,304.8 net +3V3_P
 label / power +5V_USB at 50.8,189.23 net +5V_USB
 label / power +5V_USB at 91.44,190.5 net +5V_USB
 label / power +12V_A at 50.8,46.99 net +12V_A
@@ -45,31 +60,61 @@ label / power +12V_F2 at 292.1,125.73 net +12V_F2
 label / power +12V_G at 139.7,149.86 net +12V_G
 label / power +12V_G at 243.84,153.67 net +12V_G
 label / power +12V_G at 284.48,154.94 net +12V_G
+label / power +12V_K at 50.8,227.33 net +12V_K
+label / power +12V_K at 101.6,227.33 net +12V_K
+label / power +12V_K at 246.38,228.6 net +12V_K
+label / power +12V_K2 at 101.6,234.95 net +12V_K2
+label / power +12V_K2 at 152.4,227.33 net +12V_K2
+label / power +12V_K2 at 195.58,228.6 net +12V_K2
+label / power +12V_M at 50.8,262.89 net +12V_M
+label / power +12V_M at 152.4,270.51 net +12V_M
+label / power +12V_M at 195.58,264.16 net +12V_M
+label / power +12V_N at 254,262.89 net +12V_N
+label / power +12V_N at 347.98,264.16 net +12V_N
+label / power +12V_P at 50.8,298.45 net +12V_P
+label / power +12V_P at 93.98,302.26 net +12V_P
+label / power +12V_P at 144.78,304.8 net +12V_P
+label / power +12V_P at 144.78,312.42 net +12V_P
+label / power +12V_P at 203.2,306.07 net +12V_P
+label / power +12V_P2 at 93.98,304.8 net +12V_P2
+label / power +12V_P2 at 144.78,307.34 net +12V_P2
+label / power +12V_P2 at 246.38,299.72 net +12V_P2
 label / power +VBAT at 195.58,189.23 net +VBAT
 label / power +VBAT at 236.22,190.5 net +VBAT
 label / power GND at 50.8,54.61 net GND
 label / power GND at 50.8,125.73 net GND
 label / power GND at 50.8,161.29 net GND
 label / power GND at 50.8,196.85 net GND
+label / power GND at 50.8,234.95 net GND
+label / power GND at 50.8,306.07 net GND
 label / power GND at 91.44,50.8 net GND
 label / power GND at 91.44,157.48 net GND
 label / power GND at 91.44,193.04 net GND
+label / power GND at 93.98,269.24 net GND
 label / power GND at 99.06,90.17 net GND
 label / power GND at 139.7,86.36 net GND
 label / power GND at 139.7,154.94 net GND
+label / power GND at 144.78,302.26 net GND
 label / power GND at 147.32,54.61 net GND
 label / power GND at 147.32,125.73 net GND
 label / power GND at 147.32,196.85 net GND
+label / power GND at 152.4,234.95 net GND
 label / power GND at 187.96,121.92 net GND
 label / power GND at 187.96,157.48 net GND
 label / power GND at 195.58,90.17 net GND
 label / power GND at 195.58,196.85 net GND
+label / power GND at 195.58,231.14 net GND
+label / power GND at 195.58,266.7 net GND
 label / power GND at 236.22,50.8 net GND
 label / power GND at 236.22,193.04 net GND
 label / power GND at 243.84,125.73 net GND
+label / power GND at 246.38,231.14 net GND
+label / power GND at 246.38,302.26 net GND
 label / power GND at 284.48,86.36 net GND
 label / power GND at 284.48,157.48 net GND
 label / power GND at 292.1,54.61 net GND
+label / power GND at 304.8,270.51 net GND
+label / power GND at 347.98,266.7 net GND
 net +3V3_A class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
 net +3V3_A kind power
 net +3V3_B class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
@@ -88,6 +133,16 @@ net +3V3_H class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective
 net +3V3_H kind power
 net +3V3_I class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
 net +3V3_I kind power
+net +3V3_K class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
+net +3V3_K kind power
+net +3V3_L class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
+net +3V3_L kind power
+net +3V3_M class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
+net +3V3_M kind power
+net +3V3_N class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
+net +3V3_N kind power
+net +3V3_P class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
+net +3V3_P kind power
 net +5V_USB class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
 net +5V_USB kind power
 net +12V_A class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
@@ -114,6 +169,18 @@ net +12V_F2 class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effectiv
 net +12V_F2 kind power
 net +12V_G class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
 net +12V_G kind power
+net +12V_K class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
+net +12V_K kind power
+net +12V_K2 class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
+net +12V_K2 kind power
+net +12V_M class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
+net +12V_M kind power
+net +12V_N class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
+net +12V_N kind power
+net +12V_P class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
+net +12V_P kind power
+net +12V_P2 class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
+net +12V_P2 kind power
 net +VBAT class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
 net +VBAT kind power
 net /GATE_C class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
@@ -122,8 +189,18 @@ net /GATE_E class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effectiv
 net /GATE_E kind named
 net /GATE_G class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
 net /GATE_G kind named
+net /GATE_M class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
+net /GATE_M kind named
+net /GATE_P class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
+net /GATE_P kind named
 net /RETURN_G class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
 net /RETURN_G kind named
+net /RET_M class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
+net /RET_M kind named
+net /RET_N class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
+net /RET_N kind named
+net /VCAP_P class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
+net /VCAP_P kind named
 net GND class = Default @ sch pin-1_reversed_inputs.kicad_sch note "effective net class"
 net GND kind power
 part BT1 field Value = 18650 @ sch pin-1_reversed_inputs.kicad_sch
@@ -132,15 +209,23 @@ part BT1 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part BT1 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part BT1 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part BT1 lib Device:Battery_Cell sheet / symbol Device:Battery_Cell
-part BT1 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000226 line 1010 at 195.58,193.04 rot 0
+part BT1 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000226 line 1146 at 195.58,193.04 rot 0
 part BT1 value = text 18650 @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part C24 field Value = 100n @ sch pin-1_reversed_inputs.kicad_sch
+part C24 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part C24 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part C24 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part C24 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part C24 lib Device:C sheet / symbol Device:C
+part C24 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000378 line 1563 at 203.2,302.26 rot 0
+part C24 value = text 100n @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part D1 field Value = Schottky @ sch pin-1_reversed_inputs.kicad_sch
 part D1 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
 part D1 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part D1 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part D1 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part D1 lib Device:D_Schottky sheet / symbol Device:D_Schottky
-part D1 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000083 line 602 at 243.84,86.36 rot 0
+part D1 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000083 line 738 at 243.84,86.36 rot 0
 part D1 value = text Schottky @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part D2 field Value = Schottky @ sch pin-1_reversed_inputs.kicad_sch
 part D2 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -148,15 +233,23 @@ part D2 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part D2 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part D2 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part D2 lib Device:D_Schottky sheet / symbol Device:D_Schottky
-part D2 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000148 line 792 at 50.8,157.48 rot 0
+part D2 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000148 line 928 at 50.8,157.48 rot 0
 part D2 value = text Schottky @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part D20 field Value = D_Schottky @ sch pin-1_reversed_inputs.kicad_sch
+part D20 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part D20 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part D20 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part D20 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part D20 lib Device:D_Schottky sheet / symbol Device:D_Schottky
+part D20 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000257 line 1242 at 152.4,231.14 rot 0
+part D20 value = text D_Schottky @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part F1 field Value = 3A @ sch pin-1_reversed_inputs.kicad_sch
 part F1 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
 part F1 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part F1 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part F1 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part F1 lib Device:Fuse sheet / symbol Device:Fuse
-part F1 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000025 line 434 at 195.58,50.8 rot 0
+part F1 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000025 line 570 at 195.58,50.8 rot 0
 part F1 value = qty 3 A @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part F2 field Value = 3A @ sch pin-1_reversed_inputs.kicad_sch
 part F2 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -164,15 +257,23 @@ part F2 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part F2 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part F2 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part F2 lib Device:Fuse sheet / symbol Device:Fuse
-part F2 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000141 line 770 at 292.1,121.92 rot 0
+part F2 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000141 line 906 at 292.1,121.92 rot 0
 part F2 value = qty 3 A @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part F20 field Value = 2A @ sch pin-1_reversed_inputs.kicad_sch
+part F20 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part F20 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part F20 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part F20 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part F20 lib Device:Fuse sheet / symbol Device:Fuse
+part F20 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000250 line 1220 at 101.6,231.14 rot 0
+part F20 value = qty 2 A @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part J1 field Value = PWR_A @ sch pin-1_reversed_inputs.kicad_sch
 part J1 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
 part J1 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part J1 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J1 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000001 line 360 at 50.8,50.8 rot 0
+part J1 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000001 line 496 at 50.8,50.8 rot 0
 part J1 value = text PWR_A @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part J2 field Value = PWR_B @ sch pin-1_reversed_inputs.kicad_sch
 part J2 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -180,7 +281,7 @@ part J2 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part J2 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J2 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J2 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000018 line 412 at 147.32,50.8 rot 0
+part J2 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000018 line 548 at 147.32,50.8 rot 0
 part J2 value = text PWR_B @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part J3 field Value = PWR_C @ sch pin-1_reversed_inputs.kicad_sch
 part J3 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -188,7 +289,7 @@ part J3 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part J3 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J3 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J3 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000042 line 486 at 292.1,50.8 rot 0
+part J3 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000042 line 622 at 292.1,50.8 rot 0
 part J3 value = text PWR_C @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part J4 field Value = PWR_D @ sch pin-1_reversed_inputs.kicad_sch
 part J4 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -196,7 +297,7 @@ part J4 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part J4 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J4 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J4 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000076 line 580 at 195.58,86.36 rot 0
+part J4 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000076 line 716 at 195.58,86.36 rot 0
 part J4 value = text PWR_D @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part J5 field Value = PWR_E @ sch pin-1_reversed_inputs.kicad_sch
 part J5 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -204,7 +305,7 @@ part J5 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part J5 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J5 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J5 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000100 line 654 at 50.8,121.92 rot 0
+part J5 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000100 line 790 at 50.8,121.92 rot 0
 part J5 value = text PWR_E @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part J6 field Value = PWR_F @ sch pin-1_reversed_inputs.kicad_sch
 part J6 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -212,7 +313,7 @@ part J6 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part J6 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J6 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J6 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J6 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000134 line 748 at 243.84,121.92 rot 0
+part J6 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000134 line 884 at 243.84,121.92 rot 0
 part J6 value = text PWR_F @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part J7 field Value = PWR_G @ sch pin-1_reversed_inputs.kicad_sch
 part J7 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -220,7 +321,7 @@ part J7 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part J7 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J7 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J7 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
-part J7 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000165 line 844 at 147.32,157.48 rot 0
+part J7 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000165 line 980 at 147.32,157.48 rot 0
 part J7 value = text PWR_G @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part J8 field Value = USB-C @ sch pin-1_reversed_inputs.kicad_sch
 part J8 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -228,7 +329,7 @@ part J8 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part J8 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J8 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J8 lib Connector:USB_C_Receptacle_PowerOnly_6P sheet / symbol Connector:USB_C_Receptacle_PowerOnly_6P
-part J8 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000202 line 936 at 50.8,193.04 rot 0
+part J8 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000202 line 1072 at 50.8,193.04 rot 0
 part J8 value = text USB-C @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part J9 field Value = OUT @ sch pin-1_reversed_inputs.kicad_sch
 part J9 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -236,15 +337,47 @@ part J9 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part J9 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J9 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part J9 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J9 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000219 line 988 at 147.32,193.04 rot 0
+part J9 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000219 line 1124 at 147.32,193.04 rot 0
 part J9 value = text OUT @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part J20 field Value = Conn_01x02 @ sch pin-1_reversed_inputs.kicad_sch
+part J20 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part J20 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part J20 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part J20 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part J20 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J20 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000243 line 1198 at 50.8,231.14 rot 0
+part J20 value = text Conn_01x02 @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part J21 field Value = Conn_01x02 @ sch pin-1_reversed_inputs.kicad_sch
+part J21 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part J21 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part J21 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part J21 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part J21 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J21 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000284 line 1324 at 50.8,266.7 rot 0
+part J21 value = text Conn_01x02 @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part J22 field Value = Conn_01x02 @ sch pin-1_reversed_inputs.kicad_sch
+part J22 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part J22 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part J22 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part J22 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part J22 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J22 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000318 line 1408 at 254,266.7 rot 0
+part J22 value = text Conn_01x02 @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part J23 field Value = Conn_01x02 @ sch pin-1_reversed_inputs.kicad_sch
+part J23 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part J23 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part J23 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part J23 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part J23 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J23 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000342 line 1472 at 50.8,302.26 rot 0
+part J23 value = text Conn_01x02 @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part Q1 field Value = PMOS @ sch pin-1_reversed_inputs.kicad_sch
 part Q1 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
 part Q1 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part Q1 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part Q1 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part Q1 lib Device:Q_PMOS_GSD sheet / symbol Device:Q_PMOS_GSD
-part Q1 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000049 line 508 at 50.8,86.36 rot 0
+part Q1 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000049 line 644 at 50.8,86.36 rot 0
 part Q1 value = text PMOS @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part Q2 field Value = PMOS @ sch pin-1_reversed_inputs.kicad_sch
 part Q2 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -252,7 +385,7 @@ part Q2 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part Q2 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part Q2 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part Q2 lib Device:Q_PMOS_GSD sheet / symbol Device:Q_PMOS_GSD
-part Q2 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000107 line 676 at 99.06,121.92 rot 0
+part Q2 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000107 line 812 at 99.06,121.92 rot 0
 part Q2 value = text PMOS @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part Q3 field Value = NMOS @ sch pin-1_reversed_inputs.kicad_sch
 part Q3 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -260,15 +393,31 @@ part Q3 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part Q3 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part Q3 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part Q3 lib Device:Q_NMOS_GSD sheet / symbol Device:Q_NMOS_GSD
-part Q3 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000175 line 869 at 195.58,157.48 rot 0
+part Q3 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000175 line 1005 at 195.58,157.48 rot 0
 part Q3 value = text NMOS @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part Q21 field Value = Q_NMOS_GSD @ sch pin-1_reversed_inputs.kicad_sch
+part Q21 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part Q21 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part Q21 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part Q21 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part Q21 lib Device:Q_NMOS_GSD sheet / symbol Device:Q_NMOS_GSD
+part Q21 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000291 line 1341 at 101.6,266.7 rot 0
+part Q21 value = text Q_NMOS_GSD @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part Q23 field Value = Q_NMOS_GSD @ sch pin-1_reversed_inputs.kicad_sch
+part Q23 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part Q23 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part Q23 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part Q23 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part Q23 lib Device:Q_NMOS_GSD sheet / symbol Device:Q_NMOS_GSD
+part Q23 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000349 line 1494 at 101.6,302.26 rot 0
+part Q23 value = text Q_NMOS_GSD @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part R1 field Value = 10k @ sch pin-1_reversed_inputs.kicad_sch
 part R1 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
 part R1 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part R1 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part R1 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000059 line 533 at 99.06,86.36 rot 0
+part R1 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000059 line 669 at 99.06,86.36 rot 0
 part R1 value = text 10k @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part R2 field Value = 10k @ sch pin-1_reversed_inputs.kicad_sch
 part R2 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -276,7 +425,7 @@ part R2 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part R2 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part R2 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000117 line 701 at 147.32,121.92 rot 0
+part R2 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000117 line 837 at 147.32,121.92 rot 0
 part R2 value = text 10k @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part R3 field Value = 10k @ sch pin-1_reversed_inputs.kicad_sch
 part R3 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -284,15 +433,31 @@ part R3 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part R3 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part R3 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000185 line 889 at 243.84,157.48 rot 0
+part R3 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000185 line 1025 at 243.84,157.48 rot 0
 part R3 value = text 10k @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part R21 field Value = 10k @ sch pin-1_reversed_inputs.kicad_sch
+part R21 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part R21 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part R21 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part R21 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part R21 lib Device:R sheet / symbol Device:R
+part R21 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000301 line 1361 at 152.4,266.7 rot 0
+part R21 value = text 10k @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part R22 field Value = 10m @ sch pin-1_reversed_inputs.kicad_sch
+part R22 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part R22 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part R22 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part R22 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part R22 lib Device:R sheet / symbol Device:R
+part R22 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000325 line 1425 at 304.8,266.7 rot 0
+part R22 value = text 10m @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part U1 field Value = LDO @ sch pin-1_reversed_inputs.kicad_sch
 part U1 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
 part U1 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part U1 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U1 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U1 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U1 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000008 line 382 at 99.06,50.8 rot 0
+part U1 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000008 line 518 at 99.06,50.8 rot 0
 part U1 value = text LDO @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part U2 field Value = LDO @ sch pin-1_reversed_inputs.kicad_sch
 part U2 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -300,7 +465,7 @@ part U2 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part U2 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U2 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U2 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U2 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000032 line 456 at 243.84,50.8 rot 0
+part U2 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000032 line 592 at 243.84,50.8 rot 0
 part U2 value = text LDO @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part U3 field Value = LDO @ sch pin-1_reversed_inputs.kicad_sch
 part U3 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -308,7 +473,7 @@ part U3 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part U3 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U3 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U3 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U3 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000066 line 550 at 147.32,86.36 rot 0
+part U3 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000066 line 686 at 147.32,86.36 rot 0
 part U3 value = text LDO @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part U4 field Value = LDO @ sch pin-1_reversed_inputs.kicad_sch
 part U4 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -316,7 +481,7 @@ part U4 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part U4 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U4 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U4 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U4 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000090 line 624 at 292.1,86.36 rot 0
+part U4 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000090 line 760 at 292.1,86.36 rot 0
 part U4 value = text LDO @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part U5 field Value = LDO @ sch pin-1_reversed_inputs.kicad_sch
 part U5 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -324,7 +489,7 @@ part U5 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part U5 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U5 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U5 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U5 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000124 line 718 at 195.58,121.92 rot 0
+part U5 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000124 line 854 at 195.58,121.92 rot 0
 part U5 value = text LDO @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part U6 field Value = LDO @ sch pin-1_reversed_inputs.kicad_sch
 part U6 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -332,7 +497,7 @@ part U6 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part U6 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U6 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U6 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U6 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000155 line 814 at 99.06,157.48 rot 0
+part U6 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000155 line 950 at 99.06,157.48 rot 0
 part U6 value = text LDO @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part U7 field Value = LDO @ sch pin-1_reversed_inputs.kicad_sch
 part U7 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -340,7 +505,7 @@ part U7 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part U7 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U7 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U7 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U7 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000192 line 906 at 292.1,157.48 rot 0
+part U7 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000192 line 1042 at 292.1,157.48 rot 0
 part U7 value = text LDO @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part U8 field Value = LDO @ sch pin-1_reversed_inputs.kicad_sch
 part U8 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -348,7 +513,7 @@ part U8 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part U8 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U8 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U8 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U8 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000209 line 958 at 99.06,193.04 rot 0
+part U8 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000209 line 1094 at 99.06,193.04 rot 0
 part U8 value = text LDO @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 part U9 field Value = LDO @ sch pin-1_reversed_inputs.kicad_sch
 part U9 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
@@ -356,12 +521,64 @@ part U9 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
 part U9 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U9 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
 part U9 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U9 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000233 line 1032 at 243.84,193.04 rot 0
+part U9 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000233 line 1168 at 243.84,193.04 rot 0
 part U9 value = text LDO @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part U20 field Value = LDO_Test @ sch pin-1_reversed_inputs.kicad_sch
+part U20 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part U20 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part U20 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part U20 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part U20 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U20 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000264 line 1264 at 203.2,231.14 rot 0
+part U20 value = text LDO_Test @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part U21 field Value = LDO_Test @ sch pin-1_reversed_inputs.kicad_sch
+part U21 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part U21 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part U21 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part U21 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part U21 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U21 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000274 line 1294 at 254,231.14 rot 0
+part U21 value = text LDO_Test @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part U22 field Value = LDO_Test @ sch pin-1_reversed_inputs.kicad_sch
+part U22 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part U22 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part U22 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part U22 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part U22 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U22 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000308 line 1378 at 203.2,266.7 rot 0
+part U22 value = text LDO_Test @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part U23 field Value = LDO_Test @ sch pin-1_reversed_inputs.kicad_sch
+part U23 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part U23 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part U23 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part U23 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part U23 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U23 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000332 line 1442 at 355.6,266.7 rot 0
+part U23 value = text LDO_Test @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part U24 field Value = LM74700QDBVRQ1 @ sch pin-1_reversed_inputs.kicad_sch
+part U24 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part U24 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part U24 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part U24 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part U24 lib T:LM74700 sheet / symbol T:LM74700
+part U24 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000359 line 1519 at 152.4,302.26 rot 0
+part U24 value = text LM74700QDBVRQ1 @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
+part U25 field Value = LDO_Test @ sch pin-1_reversed_inputs.kicad_sch
+part U25 flag dnp = no @ sch pin-1_reversed_inputs.kicad_sch
+part U25 flag exclude_from_sim = no @ sch pin-1_reversed_inputs.kicad_sch
+part U25 flag in_bom = yes @ sch pin-1_reversed_inputs.kicad_sch
+part U25 flag on_board = yes @ sch pin-1_reversed_inputs.kicad_sch
+part U25 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U25 unit 1 sheet / uuid a1010001-0000-4000-8000-000000000385 line 1580 at 254,302.26 rot 0
+part U25 value = text LDO_Test @ sch pin-1_reversed_inputs.kicad_sch note "from the Value field"
 pin BT1 1 name + unit 1 net +VBAT
 pin BT1 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
 pin BT1 2 name - unit 1 net GND
 pin BT1 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin C24 1 name "" unit 1 net /VCAP_P
+pin C24 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin C24 2 name "" unit 1 net +12V_P
+pin C24 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
 pin D1 1 name K unit 1 net +12V_D2
 pin D1 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
 pin D1 2 name A unit 1 net +12V_D
@@ -370,6 +587,10 @@ pin D2 1 name K unit 1 net +12V_F2
 pin D2 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
 pin D2 2 name A unit 1 net GND
 pin D2 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin D20 1 name K unit 1 net +12V_K2
+pin D20 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin D20 2 name A unit 1 net GND
+pin D20 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
 pin F1 1 name "" unit 1 net +12V_B
 pin F1 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
 pin F1 2 name "" unit 1 net +12V_B2
@@ -378,6 +599,10 @@ pin F2 1 name "" unit 1 net +12V_F
 pin F2 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
 pin F2 2 name "" unit 1 net +12V_F2
 pin F2 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin F20 1 name "" unit 1 net +12V_K
+pin F20 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin F20 2 name "" unit 1 net +12V_K2
+pin F20 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
 pin J1 1 name Pin_1 unit 1 net +12V_A
 pin J1 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -416,6 +641,22 @@ pin J9 1 name Pin_1 unit 1 net +3V3_A
 pin J9 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
 pin J9 2 name Pin_2 unit 1 net GND
 pin J9 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin J20 1 name Pin_1 unit 1 net +12V_K
+pin J20 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin J20 2 name Pin_2 unit 1 net GND
+pin J20 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin J21 1 name Pin_1 unit 1 net +12V_M
+pin J21 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin J21 2 name Pin_2 unit 1 net /RET_M
+pin J21 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin J22 1 name Pin_1 unit 1 net +12V_N
+pin J22 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin J22 2 name Pin_2 unit 1 net /RET_N
+pin J22 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin J23 1 name Pin_1 unit 1 net +12V_P
+pin J23 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin J23 2 name Pin_2 unit 1 net GND
+pin J23 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
 pin Q1 1 name G unit 1 net /GATE_C
 pin Q1 1 type = input @ sch pin-1_reversed_inputs.kicad_sch
 pin Q1 2 name S unit 1 net +12V_C
@@ -434,6 +675,18 @@ pin Q3 2 name S unit 1 net GND
 pin Q3 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
 pin Q3 3 name D unit 1 net /RETURN_G
 pin Q3 3 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin Q21 1 name G unit 1 net /GATE_M
+pin Q21 1 type = input @ sch pin-1_reversed_inputs.kicad_sch
+pin Q21 2 name S unit 1 net /RET_M
+pin Q21 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin Q21 3 name D unit 1 net GND
+pin Q21 3 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin Q23 1 name G unit 1 net /GATE_P
+pin Q23 1 type = input @ sch pin-1_reversed_inputs.kicad_sch
+pin Q23 2 name S unit 1 net +12V_P
+pin Q23 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin Q23 3 name D unit 1 net +12V_P2
+pin Q23 3 type = passive @ sch pin-1_reversed_inputs.kicad_sch
 pin R1 1 name "" unit 1 net /GATE_C
 pin R1 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
 pin R1 2 name "" unit 1 net GND
@@ -446,6 +699,14 @@ pin R3 1 name "" unit 1 net +12V_G
 pin R3 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
 pin R3 2 name "" unit 1 net /GATE_G
 pin R3 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin R21 1 name "" unit 1 net /GATE_M
+pin R21 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin R21 2 name "" unit 1 net +12V_M
+pin R21 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin R22 1 name "" unit 1 net /RET_N
+pin R22 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin R22 2 name "" unit 1 net GND
+pin R22 2 type = passive @ sch pin-1_reversed_inputs.kicad_sch
 pin U1 1 name VIN unit 1 net +12V_A
 pin U1 1 type = power_in @ sch pin-1_reversed_inputs.kicad_sch
 pin U1 2 name GND unit 1 net GND
@@ -500,6 +761,48 @@ pin U9 2 name GND unit 1 net GND
 pin U9 2 type = power_in @ sch pin-1_reversed_inputs.kicad_sch
 pin U9 3 name VOUT unit 1 net +3V3_I
 pin U9 3 type = power_out @ sch pin-1_reversed_inputs.kicad_sch
+pin U20 1 name VIN unit 1 net +12V_K2
+pin U20 1 type = power_in @ sch pin-1_reversed_inputs.kicad_sch
+pin U20 2 name GND unit 1 net GND
+pin U20 2 type = power_in @ sch pin-1_reversed_inputs.kicad_sch
+pin U20 3 name VOUT unit 1 net +3V3_K
+pin U20 3 type = power_out @ sch pin-1_reversed_inputs.kicad_sch
+pin U21 1 name VIN unit 1 net +12V_K
+pin U21 1 type = power_in @ sch pin-1_reversed_inputs.kicad_sch
+pin U21 2 name GND unit 1 net GND
+pin U21 2 type = power_in @ sch pin-1_reversed_inputs.kicad_sch
+pin U21 3 name VOUT unit 1 net +3V3_L
+pin U21 3 type = power_out @ sch pin-1_reversed_inputs.kicad_sch
+pin U22 1 name VIN unit 1 net +12V_M
+pin U22 1 type = power_in @ sch pin-1_reversed_inputs.kicad_sch
+pin U22 2 name GND unit 1 net GND
+pin U22 2 type = power_in @ sch pin-1_reversed_inputs.kicad_sch
+pin U22 3 name VOUT unit 1 net +3V3_M
+pin U22 3 type = power_out @ sch pin-1_reversed_inputs.kicad_sch
+pin U23 1 name VIN unit 1 net +12V_N
+pin U23 1 type = power_in @ sch pin-1_reversed_inputs.kicad_sch
+pin U23 2 name GND unit 1 net GND
+pin U23 2 type = power_in @ sch pin-1_reversed_inputs.kicad_sch
+pin U23 3 name VOUT unit 1 net +3V3_N
+pin U23 3 type = power_out @ sch pin-1_reversed_inputs.kicad_sch
+pin U24 1 name VCAP unit 1 net /VCAP_P
+pin U24 1 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin U24 2 name GND unit 1 net GND
+pin U24 2 type = power_in @ sch pin-1_reversed_inputs.kicad_sch
+pin U24 3 name EN unit 1 net +12V_P
+pin U24 3 type = input @ sch pin-1_reversed_inputs.kicad_sch
+pin U24 4 name CATHODE unit 1 net +12V_P2
+pin U24 4 type = passive @ sch pin-1_reversed_inputs.kicad_sch
+pin U24 5 name GATE unit 1 net /GATE_P
+pin U24 5 type = output @ sch pin-1_reversed_inputs.kicad_sch
+pin U24 6 name ANODE unit 1 net +12V_P
+pin U24 6 type = power_in @ sch pin-1_reversed_inputs.kicad_sch
+pin U25 1 name VIN unit 1 net +12V_P2
+pin U25 1 type = power_in @ sch pin-1_reversed_inputs.kicad_sch
+pin U25 2 name GND unit 1 net GND
+pin U25 2 type = power_in @ sch pin-1_reversed_inputs.kicad_sch
+pin U25 3 name VOUT unit 1 net +3V3_P
+pin U25 3 type = power_out @ sch pin-1_reversed_inputs.kicad_sch
 sheet / name "" file pin-1_reversed_inputs.kicad_sch uuid /
 source file pin-1_reversed_inputs.kicad_sch
 source tool kicad
@@ -537,6 +840,14 @@ symbol Device:Battery_Cell hash dc8745f430c99df8
 symbol Device:Battery_Cell pin 1 unit 1 body 1 name + type passive style line
 symbol Device:Battery_Cell pin 2 unit 1 body 1 name - type passive style line
 symbol Device:Battery_Cell units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
 symbol Device:D_Schottky description "Schottky diode"
 symbol Device:D_Schottky field Description "Schottky diode"
 symbol Device:D_Schottky field Reference D
@@ -588,6 +899,18 @@ symbol Regulator_Linear:LDO_Test pin 1 unit 1 body 1 name VIN type power_in styl
 symbol Regulator_Linear:LDO_Test pin 2 unit 1 body 1 name GND type power_in style line
 symbol Regulator_Linear:LDO_Test pin 3 unit 1 body 1 name VOUT type power_out style line
 symbol Regulator_Linear:LDO_Test units 1
+symbol T:LM74700 description "Ideal diode controller, reverse battery protection"
+symbol T:LM74700 field Description "Ideal diode controller, reverse battery protection"
+symbol T:LM74700 field Reference U
+symbol T:LM74700 field Value LM74700
+symbol T:LM74700 hash e3202bbd8bd90bee
+symbol T:LM74700 pin 1 unit 1 body 1 name VCAP type passive style line
+symbol T:LM74700 pin 2 unit 1 body 1 name GND type power_in style line
+symbol T:LM74700 pin 3 unit 1 body 1 name EN type input style line
+symbol T:LM74700 pin 4 unit 1 body 1 name CATHODE type passive style line
+symbol T:LM74700 pin 5 unit 1 body 1 name GATE type output style line
+symbol T:LM74700 pin 6 unit 1 body 1 name ANODE type power_in style line
+symbol T:LM74700 units 1
 symbol power:+3V3_A description "Power symbol +3V3_A"
 symbol power:+3V3_A field Description "Power symbol +3V3_A"
 symbol power:+3V3_A field Reference "#PWR"
@@ -651,6 +974,41 @@ symbol power:+3V3_I field Value +3V3_I
 symbol power:+3V3_I hash 48bbfd946fd953df
 symbol power:+3V3_I pin 1 unit 1 body 1 name +3V3_I type power_in style line
 symbol power:+3V3_I units 1 power global
+symbol power:+3V3_K description "Power symbol +3V3_K"
+symbol power:+3V3_K field Description "Power symbol +3V3_K"
+symbol power:+3V3_K field Reference "#PWR"
+symbol power:+3V3_K field Value +3V3_K
+symbol power:+3V3_K hash a40726740db7cdd5
+symbol power:+3V3_K pin 1 unit 1 body 1 name +3V3_K type power_in style line
+symbol power:+3V3_K units 1 power global
+symbol power:+3V3_L description "Power symbol +3V3_L"
+symbol power:+3V3_L field Description "Power symbol +3V3_L"
+symbol power:+3V3_L field Reference "#PWR"
+symbol power:+3V3_L field Value +3V3_L
+symbol power:+3V3_L hash 11da7be42e6c2aca
+symbol power:+3V3_L pin 1 unit 1 body 1 name +3V3_L type power_in style line
+symbol power:+3V3_L units 1 power global
+symbol power:+3V3_M description "Power symbol +3V3_M"
+symbol power:+3V3_M field Description "Power symbol +3V3_M"
+symbol power:+3V3_M field Reference "#PWR"
+symbol power:+3V3_M field Value +3V3_M
+symbol power:+3V3_M hash 7efeeae2de02029b
+symbol power:+3V3_M pin 1 unit 1 body 1 name +3V3_M type power_in style line
+symbol power:+3V3_M units 1 power global
+symbol power:+3V3_N description "Power symbol +3V3_N"
+symbol power:+3V3_N field Description "Power symbol +3V3_N"
+symbol power:+3V3_N field Reference "#PWR"
+symbol power:+3V3_N field Value +3V3_N
+symbol power:+3V3_N hash 07205cee9d30d7d0
+symbol power:+3V3_N pin 1 unit 1 body 1 name +3V3_N type power_in style line
+symbol power:+3V3_N units 1 power global
+symbol power:+3V3_P description "Power symbol +3V3_P"
+symbol power:+3V3_P field Description "Power symbol +3V3_P"
+symbol power:+3V3_P field Reference "#PWR"
+symbol power:+3V3_P field Value +3V3_P
+symbol power:+3V3_P hash 27692278ac1e89c6
+symbol power:+3V3_P pin 1 unit 1 body 1 name +3V3_P type power_in style line
+symbol power:+3V3_P units 1 power global
 symbol power:+5V_USB description "Power symbol +5V_USB"
 symbol power:+5V_USB field Description "Power symbol +5V_USB"
 symbol power:+5V_USB field Reference "#PWR"
@@ -742,6 +1100,48 @@ symbol power:+12V_G field Value +12V_G
 symbol power:+12V_G hash 3079995041cd4db6
 symbol power:+12V_G pin 1 unit 1 body 1 name +12V_G type power_in style line
 symbol power:+12V_G units 1 power global
+symbol power:+12V_K description "Power symbol +12V_K"
+symbol power:+12V_K field Description "Power symbol +12V_K"
+symbol power:+12V_K field Reference "#PWR"
+symbol power:+12V_K field Value +12V_K
+symbol power:+12V_K hash 2dcf7cae11131cea
+symbol power:+12V_K pin 1 unit 1 body 1 name +12V_K type power_in style line
+symbol power:+12V_K units 1 power global
+symbol power:+12V_K2 description "Power symbol +12V_K2"
+symbol power:+12V_K2 field Description "Power symbol +12V_K2"
+symbol power:+12V_K2 field Reference "#PWR"
+symbol power:+12V_K2 field Value +12V_K2
+symbol power:+12V_K2 hash 4adfc5ccc2c133ac
+symbol power:+12V_K2 pin 1 unit 1 body 1 name +12V_K2 type power_in style line
+symbol power:+12V_K2 units 1 power global
+symbol power:+12V_M description "Power symbol +12V_M"
+symbol power:+12V_M field Description "Power symbol +12V_M"
+symbol power:+12V_M field Reference "#PWR"
+symbol power:+12V_M field Value +12V_M
+symbol power:+12V_M hash d5d146a7764b11dc
+symbol power:+12V_M pin 1 unit 1 body 1 name +12V_M type power_in style line
+symbol power:+12V_M units 1 power global
+symbol power:+12V_N description "Power symbol +12V_N"
+symbol power:+12V_N field Description "Power symbol +12V_N"
+symbol power:+12V_N field Reference "#PWR"
+symbol power:+12V_N field Value +12V_N
+symbol power:+12V_N hash a8a3add043be0257
+symbol power:+12V_N pin 1 unit 1 body 1 name +12V_N type power_in style line
+symbol power:+12V_N units 1 power global
+symbol power:+12V_P description "Power symbol +12V_P"
+symbol power:+12V_P field Description "Power symbol +12V_P"
+symbol power:+12V_P field Reference "#PWR"
+symbol power:+12V_P field Value +12V_P
+symbol power:+12V_P hash 6c9904fda55cdc29
+symbol power:+12V_P pin 1 unit 1 body 1 name +12V_P type power_in style line
+symbol power:+12V_P units 1 power global
+symbol power:+12V_P2 description "Power symbol +12V_P2"
+symbol power:+12V_P2 field Description "Power symbol +12V_P2"
+symbol power:+12V_P2 field Reference "#PWR"
+symbol power:+12V_P2 field Value +12V_P2
+symbol power:+12V_P2 hash 8be17b18bf09d87d
+symbol power:+12V_P2 pin 1 unit 1 body 1 name +12V_P2 type power_in style line
+symbol power:+12V_P2 units 1 power global
 symbol power:+VBAT description "Power symbol +VBAT"
 symbol power:+VBAT field Description "Power symbol +VBAT"
 symbol power:+VBAT field Reference "#PWR"

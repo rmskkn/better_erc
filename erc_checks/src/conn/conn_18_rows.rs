@@ -2,7 +2,7 @@
 //! (`PinHeader_2x05_P2.54mm`, `Conn_02x05_Odd_Even`), for `CONN-18` and `CONN-19`; and whether the board's designer
 //! chose which net goes on which pin
 
-use super::conn_15::claimed;
+use super::conn_15::is_standard;
 use crate::Ctx;
 use erc_analysis::connector::is_shell_pin;
 use erc_model::class::ConnectorKind;
@@ -177,7 +177,7 @@ pub(super) fn own_pinout(cx: &Ctx, part: PartId) -> bool {
             .map(|p| b.pin(*p))
             .all(|p| is_shell_pin(p) || is_generic(p))
         && pins.iter().all(|p| b.internals.role(*p).is_none())
-        && claimed(cx, part).is_none()
+        && !is_standard(cx, part)
 }
 
 #[cfg(test)]

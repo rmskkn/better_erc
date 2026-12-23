@@ -70,6 +70,13 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             +3V3 voltage = 3.3 V (derived voltage from the net name)
                             fix: a low-leakage diode in series with the cell, its anode to the cell, and a resistor that limits the current if the diode fails
                             input in1:bb1d1a4481d422a9
+  error      BAT-4 #xqx     BT9 (CR2032) is a primary cell and takes current from +3V3 (U1) through D7: nothing blocks a charge current into it
+                            net /VB9, part BT9
+                            related: net +3V3, part D7, part U1
+                            BT9 type = CR2032 (sch bat-4_primary_cells.kicad_sch)
+                            +3V3 voltage = 3.3 V (derived voltage from the net name)
+                            fix: a low-leakage diode in series with the cell, its anode to the cell, and a resistor that limits the current if the diode fails
+                            input in1:bb1d1a4481d422a9
 ```
 
 <!-- berc:generated-end -->

@@ -20,7 +20,7 @@
 
 **How to check.** Needs a per-part rule (pin group → capacitors and values) in the library; sum the capacitors on the rail and compare with what its parts ask for together.
 
-better_erc (`erc_checks/src/dec/dec_2.rs`) adds up the capacitors from a rail to ground and the capacitance that the datasheets of the parts on it ask for at their supply inputs, and reports a rail that has less: a minimum counts as it is, a typical value to one half (`value_share_min`). One finding for a rail, with every part and its datasheet. A rail with no capacitor at all is reported by `DEC-1`, a capacitor whose value does not read leaves the rail unjudged, and pins other than supply inputs belong to `DEC-3` and `DEC-5`. How many capacitors there are for the pins is counted by `DEC-7`.
+better_erc (`erc_checks/src/dec/dec_2.rs`) adds up the capacitors from a rail to ground and the capacitance that the datasheets of the parts on it ask for at their supply inputs, and reports a rail that has less: a minimum counts as it is, a typical value to one half (`value_share_min`, a chosen value). One finding for a rail, with every part and its datasheet. A rail with no capacitor at all is reported by `DEC-1`, a capacitor whose value does not read leaves the rail unjudged, and pins other than supply inputs belong to `DEC-3` and `DEC-5`. How many capacitors there are for the pins is counted by `DEC-7`.
 
 **Fix.** Match the datasheet; where it is silent, 100 nF per pin plus 1-10 µF per rail is the usual default.
 

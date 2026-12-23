@@ -20,7 +20,7 @@
 
 **Example.** Reference designators at 0.6 mm height with 0.1 mm lines, sent to a fab whose minimum is 1.0 mm text and 0.15 mm lines: the assembly house sees blurred blobs and works from the drawing only.
 
-**How to check.** Follow each silk line and count its length on a pad that is open in the mask on that side: from `overlap` on, it is reported, once per library footprint that draws it, apart for its own pads and for pads of others. A text counts when its anchor lies on a pad. Silk texts lower than `text_height` are one finding for the board. Texts on the silk or outer copper of a side that read backwards from it are one finding per side. A footprint kept out of the BOM, such as a logo of silk and copper, may draw over its own pads.
+**How to check.** Follow each silk line and count its length on a pad that is open in the mask on that side: from `overlap` on, it is reported, once per library footprint that draws it, apart for its own pads and for pads of others. A text counts when its anchor lies on a pad. Silk texts lower than `text_height` are one finding for the board. Texts on the silk or outer copper of a side that read backwards from it are one finding per side. A footprint kept out of the BOM, such as a logo of silk and copper, may draw over its own pads. The 0.2 mm of `overlap` is a chosen value.
 
 **Fix.** Keep silk clear of pads (KLC asks for 0.2 mm), text at or above the fab's minimum, bottom text mirrored.
 
@@ -73,6 +73,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:288678791addfaab
 ```
 
-LAY-23 also fires on the test schematics of other checks: `lay-10_large_pad_paste`, `lay-6_hidden_marks`, `lib-12_missing_courtyard`, `lib-16_pins_and_pads`, `lib-18_mirrored_footprint`, `lib-20_board_footprint`, `lib-28_no_model_shown`, `lib-31_mount_attribute`, `lib-8_chip_pads`, `test-8_pogo_needles`.
+LAY-23 also fires on the test schematics of other checks: `lay-10_large_pad_paste`, `lay-6_hidden_marks`, `lib-11_diode_polarity`, `lib-12_missing_courtyard`, `lib-16_pins_and_pads`, `lib-18_mirrored_footprint`, `lib-20_board_footprint`, `lib-28_no_model_shown`, `lib-31_mount_attribute`, `lib-8_chip_pads`, `test-8_pogo_needles`.
 
 <!-- berc:generated-end -->

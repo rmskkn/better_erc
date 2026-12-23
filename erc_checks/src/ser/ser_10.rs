@@ -2,6 +2,7 @@
 
 use super::bus_termination::{Bus, Ohms, Termination, buses};
 use super::bus_transceiver::{rs485_lines, rs485_transceivers};
+use super::line_resistance::{Current, between};
 use crate::meta::*;
 use crate::text::{and_list, designators};
 use crate::{Ctx, Finding};
@@ -328,12 +329,11 @@ fn parallel(pulls: &[Pull]) -> Option<f64> {
 /// A pair that leaves less than the threshold between the lines across the termination on this board, at the rail's
 /// highest voltage. The far end's termination, which halves it, is not counted.
 fn weak(cx: &Ctx, bus: &Bus, ohms: Ohms, a: &Pulls, b: &Pulls, threshold: f64) -> Option<Fault> {
-    let Termination::Fixed {
-        ohms: terminator, ..
-    } = bus.termination(cx, ohms)
-    else {
+    if !matches!(bus.termination(cx, ohms), Termination::Fixed(_)) {
         return None;
-    };
+    }
+    // One with a capacitor in series takes no current from the pair
+    let terminator = between(cx, &bus.lines, Current::Dc)?.ohms;
     let (up, down) = (parallel(&a.up)?, parallel(&b.down)?);
     let tree = cx.power_tree();
     // With an unknown rail among them, the pair may be strong enough
@@ -370,8 +370,9 @@ inventory::submit!(Registered(&Ser10));
 mod tests {
     #[test]
     fn idle_buses() {
-        // U1 has no bias, U3 has it the wrong way round, U4 a pair of 10 kΩ, U6 only a pull-up. Right: U2, the fail-safe
-        // U5, and U7, whose pull-up is behind a jumper
+        // U1 has no bias, U3 has it the wrong way round, U4 a pair of 10 kΩ, U6 only a pull-up, U8 a pair of 10 kΩ
+        // across two 240 Ω in parallel. Right: U2, the fail-safe U5, U7, whose pull-up is behind a jumper, and U9, whose
+        // termination takes no direct current
         let found = crate::testing::fingerprints(&super::Ser10, "ser-10_rs485_idle_bias");
         assert_eq!(
             found,
@@ -380,6 +381,7 @@ mod tests {
                 "SER-10:part U3",
                 "SER-10:part U4",
                 "SER-10:part U6",
+                "SER-10:part U8",
             ],
             "{found:?}"
         );

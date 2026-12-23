@@ -206,17 +206,19 @@ fn is_timing_name(name: &str) -> bool {
 /// inductor, or a supply input of the part on the same net. The datasheet's minimum then applies, not its typical value.
 pub(crate) fn supplied(cx: &Ctx, case: &Case) -> bool {
     let b = cx.board();
-    case.nets.iter().any(|net| {
-        let feeds = cx.feeds();
-        let own_supply = |p: PinId| {
-            b.pin(p).part == case.part
-                && !case.pins.contains(&p)
-                && cx.pins().what(p) == Some(PinUse::Supply)
-        };
-        feeds.sources_on(*net).iter().any(|s| s.part != case.part)
-            || feeds.links_at(*net).any(|l| l.kind == LinkKind::Inductor)
-            || net_pins(b, *net).any(own_supply)
-    })
+    joined(cx, case.nets.iter().copied(), false)
+        .iter()
+        .any(|net| {
+            let feeds = cx.feeds();
+            let own_supply = |p: PinId| {
+                b.pin(p).part == case.part
+                    && !case.pins.contains(&p)
+                    && cx.pins().what(p) == Some(PinUse::Supply)
+            };
+            feeds.sources_on(*net).iter().any(|s| s.part != case.part)
+                || feeds.links_at(*net).any(|l| l.kind == LinkKind::Inductor)
+                || net_pins(b, *net).any(own_supply)
+        })
 }
 
 /// The lowest capacitance to accept: `share` of the typical value and never less than the minimum; for a pin supplied

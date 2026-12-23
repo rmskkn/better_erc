@@ -18,7 +18,7 @@
 
 **Example.** A reverse-polarity diode across a 12 V input, drawn with the anode on `+12V` and the cathode on `GND`: the bench supply goes into current limit at turn-on, on a battery the diode explodes.
 
-**How to check.** Diodes from pin names (A/K) and FETs from pin names and channel type (`LIB-3`); for each, the voltages of the two nets (`NET-5`) tell whether the diode is forward-biased in normal operation. The check reports one with more than `forward_voltage` across it at any voltage the two rails may have; a series diode that drops a supply on purpose stays below that. A ground counts as 0 V, and a rail without a known voltage is not judged. LEDs are left to [`DRV-17`](../drv/drv-17.md).
+**How to check.** Diodes from pin names (A/K) and FETs from pin names and channel type (`LIB-3`); for each, the voltages of the two nets (`NET-5`) tell whether the diode is forward-biased in normal operation. The check reports one with more than `forward_voltage` (1 V, a chosen value) across it at any voltage the two rails may have; a series diode that drops a supply on purpose stays below that. A ground counts as 0 V, and a rail without a known voltage is not judged. LEDs are left to [`DRV-17`](../drv/drv-17.md).
 
 **Fix.** Turn the diode around; swap source and drain of the FET (`DRV-11`).
 

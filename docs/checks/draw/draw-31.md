@@ -20,6 +20,8 @@
 
 **How to check.** Sections are clusters of symbols, labels and wires closer than the section gap, with `parts_min` parts or more. Sections with the same number of parts of each kind are taken for one circuit drawn several times and need no heading of their own. A heading is a free text of `drawing.group_heading_size` or larger, or a bold one outside a note box; a cost line is none.
 
+The default of `parts_min` (4) is a chosen value, not taken from a standard.
+
 **Fix.** Put a heading above each section that names its function.
 
 **Scope.** A sheet with any heading is quiet: one heading may stand for several groups, so a single section without its own is not reported. Whether a heading names the function is for the reader to judge.

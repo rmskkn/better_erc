@@ -6,7 +6,7 @@
 |---|---|---|
 | warning | <span class="berc-dot berc-done">●</span> done | mid, depends on NET-5, NET-10, IMP-6 |
 
-**Data it needs:** graph, part classes, values, rails.
+**Data it needs:** graph, part classes, values, rails, signal following.
 
 <!-- berc:facts-end -->
 
@@ -18,7 +18,7 @@
 
 **Example.** A USB dongle with more than 110 µF directly on its VBUS is plugged into a hub port: the port's VBUS droops and the hub resets. The same dongle droops a laptop's port in the same way. A 10 Ω resistor in series limits the inrush current; a load switch with soft start is the better fix.
 
-**How to check.** Decide the port role (Rd on CC, a Type-B or Micro-B receptacle). Add up the capacitance on the VBUS net and on the nets reached through ferrites, 0 Ω ties and diodes, up to the first load switch or limiter, and compare with 10 µF. Look by hand at regulators that have no soft start: their output capacitors charge from VBUS too.
+**How to check.** Decide the port role (Rd on CC, a Type-B or Micro-B receptacle). Add up the capacitance on the VBUS net and on the nets reached through ferrites, 0 Ω ties and diodes, up to the first load switch or limiter, and compare with 10 µF. Look by hand at regulators that have no soft start: their output capacitors charge from VBUS too. A transistor passes when its body diode conducts from VBUS to the load, as with a P-MOSFET against reverse polarity: the capacitors behind it charge at attach whatever its gate does. Two transistors back to back, or one whose body diode blocks, count as a switch. `tolerance` (20 %) and `limiter_min` (1 Ω) are chosen values, not figures of a standard.
 
 **Fix.** Keep ≤ 10 µF on VBUS and put the rest behind a load switch with controlled rise time (AN5225 suggests a gate-drain capacitor of 100 pF per 10 µF of load); or a dedicated inrush limiter.
 
@@ -67,6 +67,13 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             net /VBUS_3, part J3
                             related: net /VIN_3, part C31
                             C31 = 47 µF (sch usb-5_device_bulk.kicad_sch)
+                            capacitance_max = 10 µF (derived USB-5 default)
+                            tolerance = 0.2 (derived USB-5 default)
+                            fix: 10 µF or less on VBUS, the rest behind a load switch with a controlled rise time
+  warning    USB-5 #d88n    USB device port J8 has 47 µF on VBUS (C81) with no inrush limiter in front, more than 10 µF: the host's VBUS droops at attach, and other devices on its hub may reset
+                            net /VBUS_8, part J8
+                            related: net /VIN_8, part C81
+                            C81 = 47 µF (sch usb-5_device_bulk.kicad_sch)
                             capacitance_max = 10 µF (derived USB-5 default)
                             tolerance = 0.2 (derived USB-5 default)
                             fix: 10 µF or less on VBUS, the rest behind a load switch with a controlled rise time

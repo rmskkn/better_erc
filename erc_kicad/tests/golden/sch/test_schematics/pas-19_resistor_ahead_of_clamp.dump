@@ -16,6 +16,12 @@ label / local IN7 at 50.8,118.11 net /IN7
 label / local IN7 at 93.98,48.26 net /IN7
 label / local IN8 at 101.6,118.11 net /IN8
 label / local IN8 at 144.78,48.26 net /IN8
+label / local IN9 at 38.1,215.9 net /IN9
+label / local IN9 at 96.52,213.36 net /IN9
+label / local IN9 at 142.24,213.36 net /IN9
+label / local IN10 at 220.98,215.9 net /IN10
+label / local IN10 at 279.4,213.36 net /IN10
+label / local IN10 at 325.12,213.36 net /IN10
 label / local S1 at 50.8,90.17 net /S1
 label / local S1 at 50.8,153.67 net /S1
 label / local S1 at 195.58,48.26 net /S1
@@ -38,18 +44,38 @@ label / local S7 at 50.8,189.23 net /S7
 label / local S7 at 195.58,63.5 net /S7
 label / local S8 at 101.6,125.73 net /S8
 label / local S8 at 195.58,66.04 net /S8
+label / local S9 at 96.52,226.06 net /S9
+label / local S9 at 187.96,213.36 net /S9
+label / local S9 at 403.86,215.9 net /S9
+label / local S10 at 279.4,226.06 net /S10
+label / local S10 at 370.84,213.36 net /S10
+label / local S10 at 403.86,218.44 net /S10
 label / power +3V3 at 210.82,48.26 net +3V3
+label / power +3V3 at 429.26,215.9 net +3V3
+label / power GND at 38.1,218.44 net GND
 label / power GND at 43.18,63.5 net GND
 label / power GND at 50.8,161.29 net GND
 label / power GND at 50.8,196.85 net GND
 label / power GND at 93.98,50.8 net GND
 label / power GND at 101.6,161.29 net GND
+label / power GND at 142.24,226.06 net GND
 label / power GND at 144.78,50.8 net GND
 label / power GND at 152.4,161.29 net GND
+label / power GND at 187.96,226.06 net GND
 label / power GND at 203.2,161.29 net GND
 label / power GND at 210.82,50.8 net GND
+label / power GND at 220.98,218.44 net GND
 label / power GND at 254,161.29 net GND
 label / power GND at 304.8,161.29 net GND
+label / power GND at 325.12,226.06 net GND
+label / power GND at 370.84,226.06 net GND
+label / power GND at 429.26,218.44 net GND
+nc / at 408.94,220.98 pin U2 3
+nc / at 408.94,223.52 pin U2 4
+nc / at 408.94,226.06 pin U2 5
+nc / at 408.94,228.6 pin U2 6
+nc / at 408.94,231.14 pin U2 7
+nc / at 408.94,233.68 pin U2 8
 net +3V3 class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
 net +3V3 kind power
 net /IN1 class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
@@ -68,6 +94,10 @@ net /IN7 class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "ef
 net /IN7 kind named
 net /IN8 class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
 net /IN8 kind named
+net /IN9 class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
+net /IN9 kind named
+net /IN10 class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
+net /IN10 kind named
 net /S1 class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
 net /S1 kind named
 net /S2 class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
@@ -84,15 +114,47 @@ net /S7 class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "eff
 net /S7 kind named
 net /S8 class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
 net /S8 kind named
+net /S9 class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
+net /S9 kind named
+net /S10 class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
+net /S10 kind named
 net GND class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
 net GND kind power
+net unconnected-(U2-I3-Pad3) class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
+net unconnected-(U2-I3-Pad3) kind unconnected
+net unconnected-(U2-I4-Pad4) class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
+net unconnected-(U2-I4-Pad4) kind unconnected
+net unconnected-(U2-I5-Pad5) class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
+net unconnected-(U2-I5-Pad5) kind unconnected
+net unconnected-(U2-I6-Pad6) class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
+net unconnected-(U2-I6-Pad6) kind unconnected
+net unconnected-(U2-I7-Pad7) class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
+net unconnected-(U2-I7-Pad7) kind unconnected
+net unconnected-(U2-I8-Pad8) class = Default @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "effective net class"
+net unconnected-(U2-I8-Pad8) kind unconnected
+part C1 field Value = 100n @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part C1 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part C1 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part C1 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part C1 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000149 line 443 at 142.24,219.71 rot 0
+part C1 value = text 100n @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
+part C2 field Value = 1n @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part C2 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part C2 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part C2 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part C2 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000180 line 510 at 325.12,219.71 rot 0
+part C2 value = text 1n @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part D1 field Value = "5V TVS" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D1 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D1 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D1 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D1 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D1 lib Device:D_TVS sheet / symbol Device:D_TVS
-part D1 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000092 line 289 at 50.8,157.48 rot 0
+part D1 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000092 line 300 at 50.8,157.48 rot 0
 part D1 value = qty 5 V @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part D2 field Value = "5V TVS" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D2 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
@@ -100,7 +162,7 @@ part D2 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sc
 part D2 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D2 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D2 lib Device:D_TVS sheet / symbol Device:D_TVS
-part D2 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000098 line 305 at 101.6,157.48 rot 0
+part D2 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000098 line 316 at 101.6,157.48 rot 0
 part D2 value = qty 5 V @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part D3 field Value = "5V TVS" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D3 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
@@ -108,7 +170,7 @@ part D3 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sc
 part D3 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D3 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D3 lib Device:D_TVS sheet / symbol Device:D_TVS
-part D3 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000104 line 321 at 152.4,157.48 rot 0
+part D3 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000104 line 332 at 152.4,157.48 rot 0
 part D3 value = qty 5 V @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part D4 field Value = "5V TVS" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D4 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
@@ -116,7 +178,7 @@ part D4 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sc
 part D4 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D4 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D4 lib Device:D_TVS sheet / symbol Device:D_TVS
-part D4 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000110 line 337 at 203.2,157.48 rot 0
+part D4 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000110 line 348 at 203.2,157.48 rot 0
 part D4 value = qty 5 V @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part D5 field Value = "5V TVS" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D5 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
@@ -124,7 +186,7 @@ part D5 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sc
 part D5 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D5 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D5 lib Device:D_TVS sheet / symbol Device:D_TVS
-part D5 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000116 line 353 at 254,157.48 rot 0
+part D5 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000116 line 364 at 254,157.48 rot 0
 part D5 value = qty 5 V @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part D6 field Value = "5V TVS" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D6 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
@@ -132,7 +194,7 @@ part D6 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sc
 part D6 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D6 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D6 lib Device:D_TVS sheet / symbol Device:D_TVS
-part D6 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000122 line 369 at 304.8,157.48 rot 0
+part D6 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000122 line 380 at 304.8,157.48 rot 0
 part D6 value = qty 5 V @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part D7 field Value = "5V TVS" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D7 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
@@ -140,15 +202,31 @@ part D7 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sc
 part D7 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D7 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part D7 lib Device:D_TVS sheet / symbol Device:D_TVS
-part D7 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000128 line 385 at 50.8,193.04 rot 0
+part D7 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000128 line 396 at 50.8,193.04 rot 0
 part D7 value = qty 5 V @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
+part D8 field Value = "5V TVS" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part D8 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part D8 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part D8 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part D8 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part D8 lib Device:D_TVS sheet / symbol Device:D_TVS
+part D8 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000157 line 461 at 187.96,219.71 rot 0
+part D8 value = qty 5 V @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
+part D9 field Value = "5V TVS" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part D9 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part D9 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part D9 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part D9 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part D9 lib Device:D_TVS sheet / symbol Device:D_TVS
+part D9 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000188 line 528 at 370.84,219.71 rot 0
+part D9 value = qty 5 V @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part J1 field Value = "Field wiring" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part J1 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part J1 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part J1 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part J1 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part J1 lib Connector:Screw_Terminal_01x07 sheet / symbol Connector:Screw_Terminal_01x07
-part J1 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000001 line 106 at 50.8,50.8 rot 0
+part J1 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000001 line 117 at 50.8,50.8 rot 0
 part J1 value = text "Field wiring" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part J2 field Value = "Inner board" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part J2 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
@@ -156,7 +234,7 @@ part J2 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sc
 part J2 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part J2 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J2 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000017 line 132 at 101.6,50.8 rot 0
+part J2 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000017 line 143 at 101.6,50.8 rot 0
 part J2 value = text "Inner board" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part J3 field Value = "Field wiring" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part J3 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
@@ -164,8 +242,24 @@ part J3 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sc
 part J3 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part J3 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part J3 lib Connector:Screw_Terminal_01x02 sheet / symbol Connector:Screw_Terminal_01x02
-part J3 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000023 line 148 at 152.4,50.8 rot 0
+part J3 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000023 line 159 at 152.4,50.8 rot 0
 part J3 value = text "Field wiring" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
+part J4 field Value = "Field wiring" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part J4 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part J4 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part J4 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part J4 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part J4 lib Connector:Screw_Terminal_01x02 sheet / symbol Connector:Screw_Terminal_01x02
+part J4 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000134 line 412 at 50.8,218.44 rot 0
+part J4 value = text "Field wiring" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
+part J5 field Value = "Field wiring" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part J5 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part J5 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part J5 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part J5 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part J5 lib Connector:Screw_Terminal_01x02 sheet / symbol Connector:Screw_Terminal_01x02
+part J5 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000165 line 479 at 233.68,218.44 rot 0
+part J5 value = text "Field wiring" @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part R1 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R1 field Mpn1 = RC0402FR-07100RL @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R1 field Value = 100 @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
@@ -174,7 +268,7 @@ part R1 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sc
 part R1 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R1 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000052 line 202 at 50.8,86.36 rot 0
+part R1 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000052 line 213 at 50.8,86.36 rot 0
 part R1 value = text 100 @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part R2 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R2 field Mpn1 = RT0402BRD07100RL @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
@@ -184,7 +278,7 @@ part R2 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sc
 part R2 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R2 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000057 line 213 at 101.6,86.36 rot 0
+part R2 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000057 line 224 at 101.6,86.36 rot 0
 part R2 value = text 100 @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part R3 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R3 field Mpn1 = RC0402FR-07100RL @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
@@ -194,7 +288,7 @@ part R3 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sc
 part R3 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R3 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000062 line 224 at 152.4,86.36 rot 0
+part R3 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000062 line 235 at 152.4,86.36 rot 0
 part R3 value = text 100 @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part R4 field Footprint = Resistor_SMD:R_1206_3216Metric @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R4 field Mpn1 = RC1206FR-07100RL @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
@@ -204,7 +298,7 @@ part R4 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sc
 part R4 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R4 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000067 line 235 at 203.2,86.36 rot 0
+part R4 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000067 line 246 at 203.2,86.36 rot 0
 part R4 value = text 100 @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part R5 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R5 field Mpn1 = ERJ-PA2F1000X @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
@@ -214,7 +308,7 @@ part R5 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sc
 part R5 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R5 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000072 line 246 at 254,86.36 rot 0
+part R5 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000072 line 257 at 254,86.36 rot 0
 part R5 value = text 100 @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part R6 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R6 field Value = 100 @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
@@ -223,7 +317,7 @@ part R6 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sc
 part R6 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R6 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R6 lib Device:R sheet / symbol Device:R
-part R6 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000077 line 257 at 304.8,86.36 rot 0
+part R6 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000077 line 268 at 304.8,86.36 rot 0
 part R6 value = text 100 @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part R7 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R7 field Mpn1 = RC0402FR-07100RL @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
@@ -233,7 +327,7 @@ part R7 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sc
 part R7 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R7 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R7 lib Device:R sheet / symbol Device:R
-part R7 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000082 line 267 at 50.8,121.92 rot 0
+part R7 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000082 line 278 at 50.8,121.92 rot 0
 part R7 value = text 100 @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part R8 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R8 field Mpn1 = RC0402FR-07100RL @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
@@ -243,16 +337,52 @@ part R8 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sc
 part R8 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R8 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part R8 lib Device:R sheet / symbol Device:R
-part R8 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000087 line 278 at 101.6,121.92 rot 0
+part R8 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000087 line 289 at 101.6,121.92 rot 0
 part R8 value = text 100 @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
+part R9 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part R9 field Mpn1 = RC0402FR-07100RL @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part R9 field Value = 100 @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part R9 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part R9 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part R9 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part R9 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000142 line 430 at 96.52,219.71 rot 0
+part R9 value = text 100 @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
+part R10 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part R10 field Mpn1 = RC0402FR-07100RL @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part R10 field Value = 100 @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part R10 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part R10 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part R10 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part R10 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000173 line 497 at 279.4,219.71 rot 0
+part R10 value = text 100 @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
 part U1 field Value = Logic_Test @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part U1 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part U1 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part U1 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part U1 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 part U1 lib Interface:Logic_Test sheet / symbol Interface:Logic_Test
-part U1 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000029 line 164 at 203.2,50.8 rot 0
+part U1 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000029 line 175 at 203.2,50.8 rot 0
 part U1 value = text Logic_Test @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
+part U2 field Value = Logic_Test @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part U2 flag dnp = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part U2 flag exclude_from_sim = no @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part U2 flag in_bom = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part U2 flag on_board = yes @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+part U2 lib Interface:Logic_Test sheet / symbol Interface:Logic_Test
+part U2 unit 1 sheet / uuid a5190001-0000-4000-8000-000000000196 line 546 at 416.56,218.44 rot 0
+part U2 value = text Logic_Test @ sch pas-19_resistor_ahead_of_clamp.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /IN9
+pin C1 1 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin C2 1 name "" unit 1 net /IN10
+pin C2 1 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 pin D1 1 name A1 unit 1 net /S1
 pin D1 1 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 pin D1 2 name A2 unit 1 net GND
@@ -281,6 +411,14 @@ pin D7 1 name A1 unit 1 net /S7
 pin D7 1 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 pin D7 2 name A2 unit 1 net GND
 pin D7 2 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin D8 1 name A1 unit 1 net /S9
+pin D8 1 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin D8 2 name A2 unit 1 net GND
+pin D8 2 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin D9 1 name A1 unit 1 net /S10
+pin D9 1 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin D9 2 name A2 unit 1 net GND
+pin D9 2 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 pin J1 1 name Pin_1 unit 1 net /IN1
 pin J1 1 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 pin J1 2 name Pin_2 unit 1 net /IN2
@@ -303,6 +441,14 @@ pin J3 1 name Pin_1 unit 1 net /IN8
 pin J3 1 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 pin J3 2 name Pin_2 unit 1 net GND
 pin J3 2 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /IN9
+pin J4 1 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin J4 2 name Pin_2 unit 1 net GND
+pin J4 2 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /IN10
+pin J5 1 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin J5 2 name Pin_2 unit 1 net GND
+pin J5 2 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 pin R1 1 name "" unit 1 net /IN1
 pin R1 1 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 pin R1 2 name "" unit 1 net /S1
@@ -335,6 +481,14 @@ pin R8 1 name "" unit 1 net /IN8
 pin R8 1 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 pin R8 2 name "" unit 1 net /S8
 pin R8 2 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin R9 1 name "" unit 1 net /IN9
+pin R9 1 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin R9 2 name "" unit 1 net /S9
+pin R9 2 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin R10 1 name "" unit 1 net /IN10
+pin R10 1 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin R10 2 name "" unit 1 net /S10
+pin R10 2 type = passive @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 pin U1 1 name I1 unit 1 net /S1
 pin U1 1 type = input @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 pin U1 2 name I2 unit 1 net /S2
@@ -355,6 +509,26 @@ pin U1 9 name VCC unit 1 net +3V3
 pin U1 9 type = power_in @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 pin U1 10 name GND unit 1 net GND
 pin U1 10 type = power_in @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin U2 1 name I1 unit 1 net /S9
+pin U2 1 type = input @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin U2 2 name I2 unit 1 net /S10
+pin U2 2 type = input @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin U2 3 name I3 unit 1 nc net unconnected-(U2-I3-Pad3)
+pin U2 3 type = input @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin U2 4 name I4 unit 1 nc net unconnected-(U2-I4-Pad4)
+pin U2 4 type = input @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin U2 5 name I5 unit 1 nc net unconnected-(U2-I5-Pad5)
+pin U2 5 type = input @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin U2 6 name I6 unit 1 nc net unconnected-(U2-I6-Pad6)
+pin U2 6 type = input @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin U2 7 name I7 unit 1 nc net unconnected-(U2-I7-Pad7)
+pin U2 7 type = input @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin U2 8 name I8 unit 1 nc net unconnected-(U2-I8-Pad8)
+pin U2 8 type = input @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin U2 9 name VCC unit 1 net +3V3
+pin U2 9 type = power_in @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
+pin U2 10 name GND unit 1 net GND
+pin U2 10 type = power_in @ sch pas-19_resistor_ahead_of_clamp.kicad_sch
 sheet / name "" file pas-19_resistor_ahead_of_clamp.kicad_sch uuid /
 source file pas-19_resistor_ahead_of_clamp.kicad_sch
 source tool kicad
@@ -388,6 +562,14 @@ symbol Connector_Generic:Conn_01x02 hash ed260e46fd0fd1bb
 symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
 symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
 symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
 symbol Device:D_TVS description "Bidirectional transient-voltage-suppression diode"
 symbol Device:D_TVS field Description "Bidirectional transient-voltage-suppression diode"
 symbol Device:D_TVS field Reference D

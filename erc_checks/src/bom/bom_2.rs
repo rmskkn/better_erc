@@ -235,7 +235,8 @@ mod tests {
     #[test]
     fn second_ratings_without_a_reason() {
         // 100 nF in 0402 is 16 V X7R: C5 (50 V) and C6 (X5R) sit on 3.3 V like the rest. Right: C7 (50 V on 24 V), C8
-        // (C0G), C9 (0603), C10 (on a net of no known voltage). Of 1 µF there is no usual one (C11 to C13), and of
+        // (C0G), C9 (0603), C10 (on a net of no known voltage), C23 (1 nF of 2 kV
+        // between two isolated grounds, beside C20 to C22 of 50 V). Of 1 µF there is no usual one (C11 to C13), and of
         // 10 nF the usual one is not good enough: X5R beside X7R (C17)
         let found = crate::testing::fingerprints(&super::Bom2, "bom-2_second_ratings");
         assert_eq!(found, ["BOM-2:part C5|part C6"], "{found:?}");

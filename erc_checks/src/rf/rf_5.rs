@@ -143,11 +143,18 @@ mod tests {
     #[test]
     fn floating_controls() {
         // U2 open, U3 with both inputs on ports alone, U4 with one of its three inputs open. Right or not judged:
-        // U5 (a port and a pull-down), U6 (driven by the radio U8), U7 (tied to rail and ground)
+        // U5 (a port and a pull-down), U6 (driven by the radio U8), U7 (tied to rail and ground). U9 and U10 have one
+        // input each open, named CONTROL1 and B.
         let found = crate::testing::fingerprints(&super::Rf5, "rf-5_front_end_controls");
         assert_eq!(
             found,
-            ["RF-5:pin U2.3", "RF-5:pin U3.3|pin U3.4", "RF-5:pin U4.5"],
+            [
+                "RF-5:pin U10.7",
+                "RF-5:pin U2.3",
+                "RF-5:pin U3.3|pin U3.4",
+                "RF-5:pin U4.5",
+                "RF-5:pin U9.6"
+            ],
             "{found:?}"
         );
     }

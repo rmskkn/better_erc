@@ -166,12 +166,16 @@ inventory::submit!(Registered(&Leak5));
 mod tests {
     #[test]
     fn leds_on_the_battery() {
-        // D1 on +BATT and D2 behind a fuse on VSYS; D3 (IO pin), D4 (transistor), D5 (switch), D6 (regulated rail),
+        // D1 on +BATT, D2 behind a fuse on VSYS, D10 behind a MOSFET against reverse polarity; D3 (IO pin), D4 (transistor), D5 (switch), D6 (regulated rail),
         // D7 (DNP), D8 (an IO pin on its anode) and D9 (reversed) quiet
         let found = crate::testing::fingerprints(&super::Leak5, "leak-5_battery_leds");
         assert_eq!(
             found,
-            ["LEAK-5:net +BATT|part D1", "LEAK-5:net /VSYS|part D2"],
+            [
+                "LEAK-5:net +BATT|part D1",
+                "LEAK-5:net /VPROT|part D10",
+                "LEAK-5:net /VSYS|part D2"
+            ],
             "{found:?}"
         );
     }

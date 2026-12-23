@@ -19,8 +19,10 @@ label / local IO6 at 154.94,53.34 net /IO6
 label / local IO6 at 215.9,48.26 net /IO6
 label / local IO7 at 154.94,50.8 net /IO7
 label / local IO7 at 215.9,50.8 net /IO7
+label / local IO8 at 78.74,127 net /IO8
 label / local IO8 at 215.9,53.34 net /IO8
 label / local IO8 at 337.82,58.42 net /IO8
+label / local IO9 at 78.74,124.46 net /IO9
 label / local IO9 at 215.9,55.88 net /IO9
 label / local IO9 at 337.82,55.88 net /IO9
 label / local NRST at 215.9,30.48 net /NRST
@@ -53,14 +55,36 @@ label / power +5V at 154.94,45.72 net +5V
 label / power +5V at 154.94,48.26 net +5V
 label / power +5V at 337.82,25.4 net +5V
 label / power +60V at 33.02,25.4 net +60V
+label / power +60V at 33.02,114.3 net +60V
+label / power +60V at 78.74,114.3 net +60V
+label / power +60V at 124.46,116.84 net +60V
+label / power +60V at 170.18,114.3 net +60V
 label / power +60V at 276.86,27.94 net +60V
+label / power +60V_B at 33.02,116.84 net +60V_B
+label / power +60V_B at 78.74,129.54 net +60V_B
+label / power +60V_B at 124.46,119.38 net +60V_B
+label / power +60V_B at 170.18,119.38 net +60V_B
+label / power +60V_C at 33.02,119.38 net +60V_C
+label / power +60V_D at 33.02,121.92 net +60V_D
 label / power GND at 20.32,92.71 net GND
 label / power GND at 33.02,27.94 net GND
 label / power GND at 33.02,43.18 net GND
+label / power GND at 33.02,124.46 net GND
+label / power GND at 33.02,127 net GND
+label / power GND at 33.02,129.54 net GND
+label / power GND at 33.02,132.08 net GND
+label / power GND at 78.74,116.84 net GND
+label / power GND at 78.74,119.38 net GND
+label / power GND at 78.74,121.92 net GND
+label / power GND at 78.74,132.08 net GND
 label / power GND at 93.98,27.94 net GND
 label / power GND at 93.98,53.34 net GND
 label / power GND at 93.98,55.88 net GND
+label / power GND at 124.46,114.3 net GND
+label / power GND at 124.46,121.92 net GND
 label / power GND at 154.94,27.94 net GND
+label / power GND at 170.18,116.84 net GND
+label / power GND at 170.18,121.92 net GND
 label / power GND at 215.9,27.94 net GND
 label / power GND at 337.82,27.94 net GND
 label / power GND at 337.82,60.96 net GND
@@ -74,6 +98,12 @@ net +5V class = Default @ sch pas-27_array_neighbours.kicad_sch note "effective 
 net +5V kind power
 net +60V class = Default @ sch pas-27_array_neighbours.kicad_sch note "effective net class"
 net +60V kind power
+net +60V_B class = Default @ sch pas-27_array_neighbours.kicad_sch note "effective net class"
+net +60V_B kind power
+net +60V_C class = Default @ sch pas-27_array_neighbours.kicad_sch note "effective net class"
+net +60V_C kind power
+net +60V_D class = Default @ sch pas-27_array_neighbours.kicad_sch note "effective net class"
+net +60V_D kind power
 net /FB2 class = Default @ sch pas-27_array_neighbours.kicad_sch note "effective net class"
 net /FB2 kind named
 net /FB3 class = Default @ sch pas-27_array_neighbours.kicad_sch note "effective net class"
@@ -112,7 +142,7 @@ part J1 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
 part J1 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
 part J1 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000001 line 152 at 50.8,25.4 rot 0
+part J1 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000001 line 195 at 50.8,25.4 rot 0
 part J1 value = text Conn_01x02 @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
 part J2 field Value = Conn_01x02 @ sch pas-27_array_neighbours.kicad_sch
 part J2 flag dnp = no @ sch pas-27_array_neighbours.kicad_sch
@@ -120,7 +150,7 @@ part J2 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
 part J2 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
 part J2 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
 part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J2 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000010 line 176 at 111.76,25.4 rot 0
+part J2 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000010 line 219 at 111.76,25.4 rot 0
 part J2 value = text Conn_01x02 @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
 part J3 field Value = Conn_01x02 @ sch pas-27_array_neighbours.kicad_sch
 part J3 flag dnp = no @ sch pas-27_array_neighbours.kicad_sch
@@ -128,7 +158,7 @@ part J3 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
 part J3 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
 part J3 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
 part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J3 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000019 line 200 at 172.72,25.4 rot 0
+part J3 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000019 line 243 at 172.72,25.4 rot 0
 part J3 value = text Conn_01x02 @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
 part L2 field Value = 4.7u @ sch pas-27_array_neighbours.kicad_sch
 part L2 flag dnp = no @ sch pas-27_array_neighbours.kicad_sch
@@ -136,7 +166,7 @@ part L2 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
 part L2 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
 part L2 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
 part L2 lib Device:L sheet / symbol Device:L
-part L2 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000225 line 584 at 48.26,86.36 rot 0
+part L2 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000225 line 627 at 48.26,86.36 rot 0
 part L2 value = text 4.7u @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
 part L3 field Value = 4.7u @ sch pas-27_array_neighbours.kicad_sch
 part L3 flag dnp = no @ sch pas-27_array_neighbours.kicad_sch
@@ -144,7 +174,7 @@ part L3 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
 part L3 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
 part L3 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
 part L3 lib Device:L sheet / symbol Device:L
-part L3 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000233 line 602 at 76.2,86.36 rot 0
+part L3 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000233 line 645 at 76.2,86.36 rot 0
 part L3 value = text 4.7u @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
 part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-27_array_neighbours.kicad_sch
 part R1 field Value = 510 @ sch pas-27_array_neighbours.kicad_sch
@@ -153,7 +183,7 @@ part R1 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
 part R1 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
 part R1 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000217 line 566 at 20.32,86.36 rot 0
+part R1 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000217 line 609 at 20.32,86.36 rot 0
 part R1 value = text 510 @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
 part RN1 field Footprint = Resistor_SMD:R_Array_Convex_4x0603 @ sch pas-27_array_neighbours.kicad_sch
 part RN1 field Value = 10k @ sch pas-27_array_neighbours.kicad_sch
@@ -162,7 +192,7 @@ part RN1 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
 part RN1 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
 part RN1 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
 part RN1 lib Device:R_Pack04 sheet / symbol Device:R_Pack04
-part RN1 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000070 line 281 at 294.64,25.4 rot 0
+part RN1 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000070 line 324 at 294.64,25.4 rot 0
 part RN1 value = text 10k @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
 part RN2 field Footprint = Resistor_SMD:R_Array_Convex_4x0603 @ sch pas-27_array_neighbours.kicad_sch
 part RN2 field Power = 63mW @ sch pas-27_array_neighbours.kicad_sch
@@ -172,7 +202,7 @@ part RN2 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
 part RN2 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
 part RN2 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
 part RN2 lib Device:R_Pack04 sheet / symbol Device:R_Pack04
-part RN2 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000129 line 395 at 111.76,40.64 rot 0
+part RN2 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000129 line 438 at 111.76,40.64 rot 0
 part RN2 value = text 1k @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
 part RN3 field Footprint = Resistor_SMD:R_Array_Convex_4x0603 @ sch pas-27_array_neighbours.kicad_sch
 part RN3 field Power = 63mW @ sch pas-27_array_neighbours.kicad_sch
@@ -182,7 +212,7 @@ part RN3 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
 part RN3 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
 part RN3 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
 part RN3 lib Device:R_Pack04 sheet / symbol Device:R_Pack04
-part RN3 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000159 line 456 at 172.72,40.64 rot 0
+part RN3 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000159 line 499 at 172.72,40.64 rot 0
 part RN3 value = text 10k @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
 part RN4 field Footprint = Resistor_SMD:R_Array_Convex_4x0603 @ sch pas-27_array_neighbours.kicad_sch
 part RN4 field Power = 63mW @ sch pas-27_array_neighbours.kicad_sch
@@ -192,15 +222,49 @@ part RN4 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
 part RN4 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
 part RN4 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
 part RN4 lib Device:R_Pack04 sheet / symbol Device:R_Pack04
-part RN4 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000188 line 511 at 355.6,45.72 rot 0
+part RN4 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000188 line 554 at 355.6,45.72 rot 0
 part RN4 value = text 10k @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
+part RN5 field Footprint = Resistor_SMD:R_Array_Convex_4x0603 @ sch pas-27_array_neighbours.kicad_sch
+part RN5 field Value = 100k @ sch pas-27_array_neighbours.kicad_sch
+part RN5 flag dnp = no @ sch pas-27_array_neighbours.kicad_sch
+part RN5 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
+part RN5 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
+part RN5 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
+part RN5 lib Device:R_Pack04 sheet / symbol Device:R_Pack04
+part RN5 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000241 line 663 at 50.8,114.3 rot 0
+part RN5 value = text 100k @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
+part RN6 field Footprint = Resistor_SMD:R_Array_Convex_4x0603 @ sch pas-27_array_neighbours.kicad_sch
+part RN6 field Value = 100k @ sch pas-27_array_neighbours.kicad_sch
+part RN6 flag dnp = no @ sch pas-27_array_neighbours.kicad_sch
+part RN6 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
+part RN6 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
+part RN6 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
+part RN6 lib Device:R_Pack04 sheet / symbol Device:R_Pack04
+part RN6 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000274 line 741 at 96.52,114.3 rot 0
+part RN6 value = text 100k @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
+part RN7 field Value = 100k @ sch pas-27_array_neighbours.kicad_sch
+part RN7 flag dnp = no @ sch pas-27_array_neighbours.kicad_sch
+part RN7 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
+part RN7 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
+part RN7 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
+part RN7 lib Device:R_Pack02_Row sheet / symbol Device:R_Pack02_Row
+part RN7 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000305 line 807 at 142.24,114.3 rot 0
+part RN7 value = text 100k @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
+part RN8 field Value = 100k @ sch pas-27_array_neighbours.kicad_sch
+part RN8 flag dnp = no @ sch pas-27_array_neighbours.kicad_sch
+part RN8 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
+part RN8 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
+part RN8 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
+part RN8 lib Device:R_Pack02_Row sheet / symbol Device:R_Pack02_Row
+part RN8 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000322 line 849 at 187.96,114.3 rot 0
+part RN8 value = text 100k @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
 part U1 field Value = MCU_Test @ sch pas-27_array_neighbours.kicad_sch
 part U1 flag dnp = no @ sch pas-27_array_neighbours.kicad_sch
 part U1 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
 part U1 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
 part U1 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
 part U1 lib MCU_Fixture:MCU_Test11 sheet / symbol MCU_Fixture:MCU_Test11
-part U1 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000028 line 224 at 233.68,25.4 rot 0
+part U1 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000028 line 267 at 233.68,25.4 rot 0
 part U1 value = text MCU_Test @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
 part U2 field Value = TPS62130RGT @ sch pas-27_array_neighbours.kicad_sch
 part U2 flag dnp = no @ sch pas-27_array_neighbours.kicad_sch
@@ -208,7 +272,7 @@ part U2 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
 part U2 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
 part U2 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
 part U2 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
-part U2 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000099 line 335 at 355.6,25.4 rot 0
+part U2 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000099 line 378 at 355.6,25.4 rot 0
 part U2 value = text TPS62130RGT @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
 part U3 field Value = TPS62130RGT @ sch pas-27_array_neighbours.kicad_sch
 part U3 flag dnp = no @ sch pas-27_array_neighbours.kicad_sch
@@ -216,7 +280,7 @@ part U3 flag exclude_from_sim = no @ sch pas-27_array_neighbours.kicad_sch
 part U3 flag in_bom = yes @ sch pas-27_array_neighbours.kicad_sch
 part U3 flag on_board = yes @ sch pas-27_array_neighbours.kicad_sch
 part U3 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
-part U3 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000114 line 365 at 50.8,40.64 rot 0
+part U3 unit 1 sheet / uuid 5a270000-0000-4000-8000-000000000114 line 408 at 50.8,40.64 rot 0
 part U3 value = text TPS62130RGT @ sch pas-27_array_neighbours.kicad_sch note "from the Value field"
 pin J1 1 name Pin_1 unit 1 net +60V
 pin J1 1 type = passive @ sch pas-27_array_neighbours.kicad_sch
@@ -306,6 +370,54 @@ pin RN4 7 name R2.2 unit 1 net GND
 pin RN4 7 type = passive @ sch pas-27_array_neighbours.kicad_sch
 pin RN4 8 name R1.2 unit 1 net /FB3
 pin RN4 8 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN5 1 name R1.1 unit 1 net +60V
+pin RN5 1 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN5 2 name R2.1 unit 1 net +60V_B
+pin RN5 2 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN5 3 name R3.1 unit 1 net +60V_C
+pin RN5 3 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN5 4 name R4.1 unit 1 net +60V_D
+pin RN5 4 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN5 5 name R4.2 unit 1 net GND
+pin RN5 5 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN5 6 name R3.2 unit 1 net GND
+pin RN5 6 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN5 7 name R2.2 unit 1 net GND
+pin RN5 7 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN5 8 name R1.2 unit 1 net GND
+pin RN5 8 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN6 1 name R1.1 unit 1 net +60V
+pin RN6 1 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN6 2 name R2.1 unit 1 net GND
+pin RN6 2 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN6 3 name R3.1 unit 1 net GND
+pin RN6 3 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN6 4 name R4.1 unit 1 net GND
+pin RN6 4 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN6 5 name R4.2 unit 1 net /IO9
+pin RN6 5 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN6 6 name R3.2 unit 1 net /IO8
+pin RN6 6 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN6 7 name R2.2 unit 1 net +60V_B
+pin RN6 7 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN6 8 name R1.2 unit 1 net GND
+pin RN6 8 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN7 1 name R1.1 unit 1 net GND
+pin RN7 1 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN7 2 name R1.2 unit 1 net +60V
+pin RN7 2 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN7 3 name R2.1 unit 1 net +60V_B
+pin RN7 3 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN7 4 name R2.2 unit 1 net GND
+pin RN7 4 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN8 1 name R1.1 unit 1 net +60V
+pin RN8 1 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN8 2 name R1.2 unit 1 net GND
+pin RN8 2 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN8 3 name R2.1 unit 1 net +60V_B
+pin RN8 3 type = passive @ sch pas-27_array_neighbours.kicad_sch
+pin RN8 4 name R2.2 unit 1 net GND
+pin RN8 4 type = passive @ sch pas-27_array_neighbours.kicad_sch
 pin U1 1 name VDD unit 1 net +3V3
 pin U1 1 type = power_in @ sch pas-27_array_neighbours.kicad_sch
 pin U1 2 name VSS unit 1 net GND
@@ -376,6 +488,16 @@ symbol Device:R hash 8d4237cb2cb756ad
 symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
 symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
 symbol Device:R units 1
+symbol Device:R_Pack02_Row description "2 resistor network, the pins of each element in a row"
+symbol Device:R_Pack02_Row field Description "2 resistor network, the pins of each element in a row"
+symbol Device:R_Pack02_Row field Reference RN
+symbol Device:R_Pack02_Row field Value R_Pack02_Row
+symbol Device:R_Pack02_Row hash 2db66ed38b98db94
+symbol Device:R_Pack02_Row pin 1 unit 1 body 1 name R1.1 type passive style line
+symbol Device:R_Pack02_Row pin 2 unit 1 body 1 name R1.2 type passive style line
+symbol Device:R_Pack02_Row pin 3 unit 1 body 1 name R2.1 type passive style line
+symbol Device:R_Pack02_Row pin 4 unit 1 body 1 name R2.2 type passive style line
+symbol Device:R_Pack02_Row units 1
 symbol Device:R_Pack04 description "4 resistor network, parallel topology"
 symbol Device:R_Pack04 field Description "4 resistor network, parallel topology"
 symbol Device:R_Pack04 field Reference RN
@@ -454,6 +576,27 @@ symbol power:+60V field Value +60V
 symbol power:+60V hash d0e7d26f33fbbc01
 symbol power:+60V pin 1 unit 1 body 1 name +60V type power_in style line
 symbol power:+60V units 1 power global
+symbol power:+60V_B description "Power symbol +60V_B"
+symbol power:+60V_B field Description "Power symbol +60V_B"
+symbol power:+60V_B field Reference "#PWR"
+symbol power:+60V_B field Value +60V_B
+symbol power:+60V_B hash 71a975d23294b592
+symbol power:+60V_B pin 1 unit 1 body 1 name +60V_B type power_in style line
+symbol power:+60V_B units 1 power global
+symbol power:+60V_C description "Power symbol +60V_C"
+symbol power:+60V_C field Description "Power symbol +60V_C"
+symbol power:+60V_C field Reference "#PWR"
+symbol power:+60V_C field Value +60V_C
+symbol power:+60V_C hash f61522e0e6d02583
+symbol power:+60V_C pin 1 unit 1 body 1 name +60V_C type power_in style line
+symbol power:+60V_C units 1 power global
+symbol power:+60V_D description "Power symbol +60V_D"
+symbol power:+60V_D field Description "Power symbol +60V_D"
+symbol power:+60V_D field Reference "#PWR"
+symbol power:+60V_D field Value +60V_D
+symbol power:+60V_D hash 8c745fd14a00d9c4
+symbol power:+60V_D pin 1 unit 1 body 1 name +60V_D type power_in style line
+symbol power:+60V_D units 1 power global
 symbol power:GND description "Power symbol GND"
 symbol power:GND field Description "Power symbol GND"
 symbol power:GND field Reference "#PWR"

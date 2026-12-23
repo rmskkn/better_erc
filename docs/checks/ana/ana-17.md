@@ -20,6 +20,8 @@
 
 **How to check.** Compare the rail at the end of the divider with the net at the ADC's reference pin. The two count as one source when only ferrites, windings, load switches or a filter of up to 100 Ω are between them. Sensors behind a connector and signals with an absolute voltage, such as a divided supply, are not checked. A finding can be ignored when the firmware also measures the sensor's rail.
 
+The default of `max_filter` is a chosen value, not a datasheet figure.
+
 **Fix.** Feed the sensor from the ADC's reference, with a buffer if the reference cannot supply the current, or measure the sensor's rail on a second channel.
 
 **References.** SBAA275 §1.4 (ratiometric measurements); AN2834 §3.2.2 (reference voltage / power supply regulation); RP2350 §6.1.5 (ADC supply ADC_AVDD).

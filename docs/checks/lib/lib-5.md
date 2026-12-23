@@ -56,6 +56,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: draw the symbol from the datasheet's pin table for this package; number an exposed pad one above the last lead
 ```
 
-LIB-5 also fires on the test schematics of other checks: `ana-19_dac_load`, `ana-2_clock_beside_analog`, `bom-4_placement`, `bom-4_resistor_arrays`, `dbg-23_spare_gpios`.
+LIB-5 also fires on the test schematics of other checks: `ana-19_dac_load`, `ana-2_clock_beside_analog`, `bom-23_order_codes_differ`, `bom-4_placement`, `bom-4_resistor_arrays`, `dbg-23_spare_gpios`, `i2c-11_sensors_on_second_sheet`.
 
 <!-- berc:generated-end -->

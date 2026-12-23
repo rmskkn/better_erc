@@ -19,12 +19,21 @@ label / local SW_U3 at 187.96,64.77 net /SW_U3
 label / local SW_U3 at 276.86,30.48 net /SW_U3
 label / local SW_U4 at 271.78,64.77 net /SW_U4
 label / local SW_U4 at 337.82,30.48 net /SW_U4
+label / local TRIM3 at 142.24,132.08 net /TRIM3
+label / local TRIM3 at 187.96,119.38 net /TRIM3
 label / local VSENSE1 at 20.32,87.63 net /VSENSE1
 label / local VSENSE1 at 33.02,45.72 net /VSENSE1
 label / local VSENSE1 at 355.6,77.47 net /VSENSE1
 label / local VSENSE2 at 33.02,48.26 net /VSENSE2
 label / local VSENSE2 at 48.26,100.33 net /VSENSE2
 label / local VSENSE2 at 76.2,87.63 net /VSENSE2
+label / local VSENSE3 at 33.02,127 net /VSENSE3
+label / local VSENSE3 at 96.52,132.08 net /VSENSE3
+label / local VSENSE3 at 142.24,119.38 net /VSENSE3
+label / local VSENSE4 at 33.02,129.54 net /VSENSE4
+label / local VSENSE4 at 233.68,132.08 net /VSENSE4
+label / local VSENSE4 at 279.4,119.38 net /VSENSE4
+label / local VSENSE4 at 325.12,119.38 net /VSENSE4
 label / power +1V2 at 271.78,77.47 net +1V2
 label / power +1V2 at 299.72,64.77 net +1V2
 label / power +1V8 at 187.96,77.47 net +1V8
@@ -32,27 +41,34 @@ label / power +1V8 at 215.9,64.77 net +1V8
 label / power +2V5 at 104.14,77.47 net +2V5
 label / power +2V5 at 132.08,64.77 net +2V5
 label / power +3V3 at 33.02,40.64 net +3V3
+label / power +3V3 at 33.02,121.92 net +3V3
 label / power +3V3 at 93.98,25.4 net +3V3
 label / power +5V at 20.32,77.47 net +5V
 label / power +5V at 48.26,64.77 net +5V
 label / power +12V at 33.02,25.4 net +12V
 label / power +12V at 48.26,87.63 net +12V
+label / power +12V at 96.52,119.38 net +12V
 label / power +12V at 154.94,25.4 net +12V
 label / power +12V at 215.9,25.4 net +12V
+label / power +12V at 233.68,119.38 net +12V
 label / power +12V at 276.86,25.4 net +12V
 label / power +12V at 337.82,25.4 net +12V
 label / power +12V at 355.6,64.77 net +12V
 label / power GND at 20.32,100.33 net GND
 label / power GND at 33.02,27.94 net GND
 label / power GND at 33.02,43.18 net GND
+label / power GND at 33.02,124.46 net GND
 label / power GND at 76.2,77.47 net GND
 label / power GND at 76.2,100.33 net GND
 label / power GND at 93.98,27.94 net GND
 label / power GND at 154.94,27.94 net GND
 label / power GND at 160.02,77.47 net GND
+label / power GND at 187.96,132.08 net GND
 label / power GND at 215.9,27.94 net GND
 label / power GND at 243.84,77.47 net GND
 label / power GND at 276.86,27.94 net GND
+label / power GND at 279.4,132.08 net GND
+label / power GND at 325.12,132.08 net GND
 label / power GND at 327.66,77.47 net GND
 label / power GND at 337.82,27.94 net GND
 net +1V2 class = Default @ sch pas-40_mixed_grades.kicad_sch note "effective net class"
@@ -83,10 +99,16 @@ net /SW_U3 class = Default @ sch pas-40_mixed_grades.kicad_sch note "effective n
 net /SW_U3 kind named
 net /SW_U4 class = Default @ sch pas-40_mixed_grades.kicad_sch note "effective net class"
 net /SW_U4 kind named
+net /TRIM3 class = Default @ sch pas-40_mixed_grades.kicad_sch note "effective net class"
+net /TRIM3 kind named
 net /VSENSE1 class = Default @ sch pas-40_mixed_grades.kicad_sch note "effective net class"
 net /VSENSE1 kind named
 net /VSENSE2 class = Default @ sch pas-40_mixed_grades.kicad_sch note "effective net class"
 net /VSENSE2 kind named
+net /VSENSE3 class = Default @ sch pas-40_mixed_grades.kicad_sch note "effective net class"
+net /VSENSE3 kind named
+net /VSENSE4 class = Default @ sch pas-40_mixed_grades.kicad_sch note "effective net class"
+net /VSENSE4 kind named
 net GND class = Default @ sch pas-40_mixed_grades.kicad_sch note "effective net class"
 net GND kind power
 part J1 field Value = Conn_01x02 @ sch pas-40_mixed_grades.kicad_sch
@@ -269,6 +291,72 @@ part R12 flag on_board = yes @ sch pas-40_mixed_grades.kicad_sch
 part R12 lib Device:R sheet / symbol Device:R
 part R12 unit 1 sheet / uuid 5a400000-0000-4000-8000-000000000214 line 626 at 76.2,93.98 rot 0
 part R12 value = text 10k @ sch pas-40_mixed_grades.kicad_sch note "from the Value field"
+part R13 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-40_mixed_grades.kicad_sch
+part R13 field Technology = "Thin film" @ sch pas-40_mixed_grades.kicad_sch
+part R13 field Tolerance = 0.1% @ sch pas-40_mixed_grades.kicad_sch
+part R13 field Value = 30k @ sch pas-40_mixed_grades.kicad_sch
+part R13 flag dnp = no @ sch pas-40_mixed_grades.kicad_sch
+part R13 flag exclude_from_sim = no @ sch pas-40_mixed_grades.kicad_sch
+part R13 flag in_bom = yes @ sch pas-40_mixed_grades.kicad_sch
+part R13 flag on_board = yes @ sch pas-40_mixed_grades.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid 5a400000-0000-4000-8000-000000000237 line 676 at 96.52,125.73 rot 0
+part R13 value = text 30k @ sch pas-40_mixed_grades.kicad_sch note "from the Value field"
+part R14 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-40_mixed_grades.kicad_sch
+part R14 field Technology = "Thin film" @ sch pas-40_mixed_grades.kicad_sch
+part R14 field Tolerance = 0.1% @ sch pas-40_mixed_grades.kicad_sch
+part R14 field Value = 9.09k @ sch pas-40_mixed_grades.kicad_sch
+part R14 flag dnp = no @ sch pas-40_mixed_grades.kicad_sch
+part R14 flag exclude_from_sim = no @ sch pas-40_mixed_grades.kicad_sch
+part R14 flag in_bom = yes @ sch pas-40_mixed_grades.kicad_sch
+part R14 flag on_board = yes @ sch pas-40_mixed_grades.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid 5a400000-0000-4000-8000-000000000245 line 696 at 142.24,125.73 rot 0
+part R14 value = text 9.09k @ sch pas-40_mixed_grades.kicad_sch note "from the Value field"
+part R15 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-40_mixed_grades.kicad_sch
+part R15 field Technology = "Thick film" @ sch pas-40_mixed_grades.kicad_sch
+part R15 field Tolerance = 1% @ sch pas-40_mixed_grades.kicad_sch
+part R15 field Value = 10 @ sch pas-40_mixed_grades.kicad_sch
+part R15 flag dnp = no @ sch pas-40_mixed_grades.kicad_sch
+part R15 flag exclude_from_sim = no @ sch pas-40_mixed_grades.kicad_sch
+part R15 flag in_bom = yes @ sch pas-40_mixed_grades.kicad_sch
+part R15 flag on_board = yes @ sch pas-40_mixed_grades.kicad_sch
+part R15 lib Device:R sheet / symbol Device:R
+part R15 unit 1 sheet / uuid 5a400000-0000-4000-8000-000000000252 line 710 at 187.96,125.73 rot 0
+part R15 value = text 10 @ sch pas-40_mixed_grades.kicad_sch note "from the Value field"
+part R16 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-40_mixed_grades.kicad_sch
+part R16 field Technology = "Thin film" @ sch pas-40_mixed_grades.kicad_sch
+part R16 field Tolerance = 0.1% @ sch pas-40_mixed_grades.kicad_sch
+part R16 field Value = 30k @ sch pas-40_mixed_grades.kicad_sch
+part R16 flag dnp = no @ sch pas-40_mixed_grades.kicad_sch
+part R16 flag exclude_from_sim = no @ sch pas-40_mixed_grades.kicad_sch
+part R16 flag in_bom = yes @ sch pas-40_mixed_grades.kicad_sch
+part R16 flag on_board = yes @ sch pas-40_mixed_grades.kicad_sch
+part R16 lib Device:R sheet / symbol Device:R
+part R16 unit 1 sheet / uuid 5a400000-0000-4000-8000-000000000260 line 730 at 233.68,125.73 rot 0
+part R16 value = text 30k @ sch pas-40_mixed_grades.kicad_sch note "from the Value field"
+part R17 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-40_mixed_grades.kicad_sch
+part R17 field Technology = "Thin film" @ sch pas-40_mixed_grades.kicad_sch
+part R17 field Tolerance = 0.1% @ sch pas-40_mixed_grades.kicad_sch
+part R17 field Value = 10k @ sch pas-40_mixed_grades.kicad_sch
+part R17 flag dnp = no @ sch pas-40_mixed_grades.kicad_sch
+part R17 flag exclude_from_sim = no @ sch pas-40_mixed_grades.kicad_sch
+part R17 flag in_bom = yes @ sch pas-40_mixed_grades.kicad_sch
+part R17 flag on_board = yes @ sch pas-40_mixed_grades.kicad_sch
+part R17 lib Device:R sheet / symbol Device:R
+part R17 unit 1 sheet / uuid 5a400000-0000-4000-8000-000000000268 line 750 at 279.4,125.73 rot 0
+part R17 value = text 10k @ sch pas-40_mixed_grades.kicad_sch note "from the Value field"
+part R18 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-40_mixed_grades.kicad_sch
+part R18 field Technology = "Thick film" @ sch pas-40_mixed_grades.kicad_sch
+part R18 field Tolerance = 1% @ sch pas-40_mixed_grades.kicad_sch
+part R18 field Value = 4.7M @ sch pas-40_mixed_grades.kicad_sch
+part R18 flag dnp = no @ sch pas-40_mixed_grades.kicad_sch
+part R18 flag exclude_from_sim = no @ sch pas-40_mixed_grades.kicad_sch
+part R18 flag in_bom = yes @ sch pas-40_mixed_grades.kicad_sch
+part R18 flag on_board = yes @ sch pas-40_mixed_grades.kicad_sch
+part R18 lib Device:R sheet / symbol Device:R
+part R18 unit 1 sheet / uuid 5a400000-0000-4000-8000-000000000276 line 770 at 325.12,125.73 rot 0
+part R18 value = text 4.7M @ sch pas-40_mixed_grades.kicad_sch note "from the Value field"
 part U1 field Value = TPS62130RGT @ sch pas-40_mixed_grades.kicad_sch
 part U1 flag dnp = no @ sch pas-40_mixed_grades.kicad_sch
 part U1 flag exclude_from_sim = no @ sch pas-40_mixed_grades.kicad_sch
@@ -309,6 +397,14 @@ part U5 flag on_board = yes @ sch pas-40_mixed_grades.kicad_sch
 part U5 lib MCU_Fixture:MCU_Test2 sheet / symbol MCU_Fixture:MCU_Test2
 part U5 unit 1 sheet / uuid 5a400000-0000-4000-8000-000000000079 line 304 at 50.8,40.64 rot 0
 part U5 value = text MCU_Test @ sch pas-40_mixed_grades.kicad_sch note "from the Value field"
+part U6 field Value = MCU_Test @ sch pas-40_mixed_grades.kicad_sch
+part U6 flag dnp = no @ sch pas-40_mixed_grades.kicad_sch
+part U6 flag exclude_from_sim = no @ sch pas-40_mixed_grades.kicad_sch
+part U6 flag in_bom = yes @ sch pas-40_mixed_grades.kicad_sch
+part U6 flag on_board = yes @ sch pas-40_mixed_grades.kicad_sch
+part U6 lib MCU_Fixture:MCU_Test2 sheet / symbol MCU_Fixture:MCU_Test2
+part U6 unit 1 sheet / uuid 5a400000-0000-4000-8000-000000000222 line 646 at 50.8,121.92 rot 0
+part U6 value = text MCU_Test @ sch pas-40_mixed_grades.kicad_sch note "from the Value field"
 pin J1 1 name Pin_1 unit 1 net +12V
 pin J1 1 type = passive @ sch pas-40_mixed_grades.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -381,6 +477,30 @@ pin R12 1 name "" unit 1 net /VSENSE2
 pin R12 1 type = passive @ sch pas-40_mixed_grades.kicad_sch
 pin R12 2 name "" unit 1 net GND
 pin R12 2 type = passive @ sch pas-40_mixed_grades.kicad_sch
+pin R13 1 name "" unit 1 net +12V
+pin R13 1 type = passive @ sch pas-40_mixed_grades.kicad_sch
+pin R13 2 name "" unit 1 net /VSENSE3
+pin R13 2 type = passive @ sch pas-40_mixed_grades.kicad_sch
+pin R14 1 name "" unit 1 net /VSENSE3
+pin R14 1 type = passive @ sch pas-40_mixed_grades.kicad_sch
+pin R14 2 name "" unit 1 net /TRIM3
+pin R14 2 type = passive @ sch pas-40_mixed_grades.kicad_sch
+pin R15 1 name "" unit 1 net /TRIM3
+pin R15 1 type = passive @ sch pas-40_mixed_grades.kicad_sch
+pin R15 2 name "" unit 1 net GND
+pin R15 2 type = passive @ sch pas-40_mixed_grades.kicad_sch
+pin R16 1 name "" unit 1 net +12V
+pin R16 1 type = passive @ sch pas-40_mixed_grades.kicad_sch
+pin R16 2 name "" unit 1 net /VSENSE4
+pin R16 2 type = passive @ sch pas-40_mixed_grades.kicad_sch
+pin R17 1 name "" unit 1 net /VSENSE4
+pin R17 1 type = passive @ sch pas-40_mixed_grades.kicad_sch
+pin R17 2 name "" unit 1 net GND
+pin R17 2 type = passive @ sch pas-40_mixed_grades.kicad_sch
+pin R18 1 name "" unit 1 net /VSENSE4
+pin R18 1 type = passive @ sch pas-40_mixed_grades.kicad_sch
+pin R18 2 name "" unit 1 net GND
+pin R18 2 type = passive @ sch pas-40_mixed_grades.kicad_sch
 pin U1 1 name VIN unit 1 net +12V
 pin U1 1 type = power_in @ sch pas-40_mixed_grades.kicad_sch
 pin U1 2 name GND unit 1 net GND
@@ -421,6 +541,14 @@ pin U5 3 name ADC_IN1 unit 1 net /VSENSE1
 pin U5 3 type = input @ sch pas-40_mixed_grades.kicad_sch
 pin U5 4 name ADC_IN2 unit 1 net /VSENSE2
 pin U5 4 type = input @ sch pas-40_mixed_grades.kicad_sch
+pin U6 1 name VDD unit 1 net +3V3
+pin U6 1 type = power_in @ sch pas-40_mixed_grades.kicad_sch
+pin U6 2 name VSS unit 1 net GND
+pin U6 2 type = power_in @ sch pas-40_mixed_grades.kicad_sch
+pin U6 3 name ADC_IN1 unit 1 net /VSENSE3
+pin U6 3 type = input @ sch pas-40_mixed_grades.kicad_sch
+pin U6 4 name ADC_IN2 unit 1 net /VSENSE4
+pin U6 4 type = input @ sch pas-40_mixed_grades.kicad_sch
 sheet / name "" file pas-40_mixed_grades.kicad_sch uuid /
 source file pas-40_mixed_grades.kicad_sch
 source tool kicad

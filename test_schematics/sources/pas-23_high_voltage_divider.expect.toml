@@ -2,7 +2,7 @@
 
 [[finding]]
 check = "BOM-1"
-subjects = ["part R1", "part R2", "part R3", "part R4", "part R8"]
+subjects = ["part R1", "part R10", "part R11", "part R12", "part R13", "part R2", "part R3", "part R4", "part R8"]
 
 [[finding]]
 check = "BOM-10"
@@ -18,7 +18,7 @@ subjects = ["part R6"]
 
 [[finding]]
 check = "DBG-3"
-subjects = ["part U1"]
+subjects = ["part U1", "part U2"]
 
 [[finding]]
 check = "DBG-4"
@@ -33,12 +33,25 @@ check = "DBG-4"
 subjects = ["net /HV_BUS"]
 
 [[finding]]
+check = "DBG-4"
+subjects = ["net /HV_NEG"]
+
+[[finding]]
 check = "DEC-1"
 subjects = ["net +3V3"]
 
 [[finding]]
+check = "NAME-11"
+subjects = ["net /HV_NEG"]
+
+[[finding]]
 check = "PAS-23"
 subjects = ["part R1", "part R2", "part R3", "part R4"]
+confidence = "estimate"
+
+[[finding]]
+check = "PAS-23"
+subjects = ["part R10", "part R11", "part R12", "part R13"]
 confidence = "estimate"
 
 [[finding]]
@@ -56,6 +69,10 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net /HV_BUS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /HV_NEG"]
 
 [[finding]]
 check = "TEST-4"

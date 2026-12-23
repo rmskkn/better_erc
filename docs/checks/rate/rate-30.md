@@ -26,7 +26,7 @@ The check says nothing about a capacitor without a stated `dv_dt` in the part da
 
 **Fix.** A pulse-rated polypropylene series or a film-foil construction, or a slower edge.
 
-**References.** Keys of the [PAS page](../pas/pas-1.md) reference list: VIS-FILM (du/dt definition and scaling).
+**References.** Keys of the [PAS page](../pas/index.md) reference list: VIS-FILM (du/dt definition and scaling).
 
 <!-- berc:generated (written by `just book`) -->
 

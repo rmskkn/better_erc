@@ -380,9 +380,10 @@ inventory::submit!(Registered(&Rail3));
 mod tests {
     #[test]
     fn wrong_voltages_in_names() {
-        // U1 TLV70233 on +1V8_LDO and behind FB1; U3 AMS1117-3.3 on +2V5; U5 a fixed 5 V buck; R3, R4 halve +5V.
+        // U1 TLV70233 on +1V8_LDO and behind FB1; U3 AMS1117-3.3 on +2V5; U5 a fixed 5 V buck; R3, R4 halve +5V; U9 a
+        // 5 V module on +3V3_M.
         // Right or not judged: U2, U4 (adjustable), U6 (its divider sets the output), U7 (the MPN over the Value),
-        // R5 and R6
+        // U8 (the same module on +5V0_M), R5 and R6
         let found = crate::testing::fingerprints(&super::Rail3, "rail-3_wrong_voltage_names");
         assert_eq!(
             found,
@@ -390,7 +391,8 @@ mod tests {
                 "RAIL-3:net +1V25_REF|part R3|part R4",
                 "RAIL-3:net +1V8_A|net +1V8_LDO|part U1",
                 "RAIL-3:net +2V5|part U3",
-                "RAIL-3:net +3V3_BUCK|part U5"
+                "RAIL-3:net +3V3_BUCK|part U5",
+                "RAIL-3:net +3V3_M|part U9",
             ],
             "{found:?}"
         );

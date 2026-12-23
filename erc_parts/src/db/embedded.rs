@@ -63,8 +63,16 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/aos/aoz1376di.toml"),
     ),
     (
+        "bosch/bno055.toml",
+        include_str!("../../parts/bosch/bno055.toml"),
+    ),
+    (
         "bourns/mf-msmf.toml",
         include_str!("../../parts/bourns/mf-msmf.toml"),
+    ),
+    (
+        "broadcom/bcm2835.toml",
+        include_str!("../../parts/broadcom/bcm2835.toml"),
     ),
     (
         "byte-semi/by25q40bs.toml",

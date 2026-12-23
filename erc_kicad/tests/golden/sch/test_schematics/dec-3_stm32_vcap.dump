@@ -1,11 +1,21 @@
 board dec-3_stm32_vcap
+label / local VCAP8 at 38.1,170.18 net /VCAP8
+label / local VCAP8 at 38.1,182.88 net /VCAP8
+label / local VCAP8 at 99.06,166.37 net /VCAP8
+label / local VCORE9 at 134.62,170.18 net /VCORE9
+label / local VCORE9 at 134.62,182.88 net /VCORE9
+label / local VCORE9 at 195.58,166.37 net /VCORE9
 label / power +1V2 at 48.26,121.92 net +1V2
 label / power +1V2 at 91.44,121.92 net +1V2
 label / power +1V2 at 104.14,121.92 net +1V2
+label / power +1V2 at 195.58,173.99 net +1V2
 label / power +1V2 at 454.66,40.64 net +1V2
 label / power +1V2 at 454.66,53.34 net +1V2
+label / power +3V3 at 38.1,195.58 net +3V3
 label / power +3V3 at 48.26,66.04 net +3V3
 label / power +3V3 at 48.26,134.62 net +3V3
+label / power +3V3 at 99.06,173.99 net +3V3
+label / power +3V3 at 134.62,195.58 net +3V3
 label / power +3V3 at 149.86,66.04 net +3V3
 label / power +3V3 at 251.46,66.04 net +3V3
 label / power +3V3 at 251.46,147.32 net +3V3
@@ -15,10 +25,12 @@ label / power +3V3 at 353.06,66.04 net +3V3
 label / power +3V3 at 454.66,66.04 net +3V3
 label / power GND at 35.56,40.64 net GND
 label / power GND at 35.56,53.34 net GND
+label / power GND at 38.1,208.28 net GND
 label / power GND at 48.26,78.74 net GND
 label / power GND at 48.26,147.32 net GND
 label / power GND at 91.44,129.54 net GND
 label / power GND at 104.14,129.54 net GND
+label / power GND at 134.62,208.28 net GND
 label / power GND at 137.16,40.64 net GND
 label / power GND at 137.16,53.34 net GND
 label / power GND at 149.86,78.74 net GND
@@ -33,6 +45,10 @@ net +1V2 class = Default @ sch dec-3_stm32_vcap.kicad_sch note "effective net cl
 net +1V2 kind power
 net +3V3 class = Default @ sch dec-3_stm32_vcap.kicad_sch note "effective net class"
 net +3V3 kind power
+net /VCAP8 class = Default @ sch dec-3_stm32_vcap.kicad_sch note "effective net class"
+net /VCAP8 kind named
+net /VCORE9 class = Default @ sch dec-3_stm32_vcap.kicad_sch note "effective net class"
+net /VCORE9 kind named
 net GND class = Default @ sch dec-3_stm32_vcap.kicad_sch note "effective net class"
 net GND kind power
 net Net-(C1-Pad2) class = Default @ sch dec-3_stm32_vcap.kicad_sch note "effective net class"
@@ -57,7 +73,7 @@ part C1 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
 part C1 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C1 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C1 lib Device:C sheet / symbol Device:C
-part C1 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000007 line 94 at 39.37,40.64 rot 90
+part C1 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000007 line 105 at 39.37,40.64 rot 90
 part C1 value = qty 0.0000022 F @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
 part C2 field Value = 2.2uF @ sch dec-3_stm32_vcap.kicad_sch
 part C2 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
@@ -65,7 +81,7 @@ part C2 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
 part C2 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C2 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C2 lib Device:C sheet / symbol Device:C
-part C2 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000013 line 106 at 39.37,53.34 rot 90
+part C2 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000013 line 117 at 39.37,53.34 rot 90
 part C2 value = qty 0.0000022 F @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
 part C3 field Value = 2.2uF @ sch dec-3_stm32_vcap.kicad_sch
 part C3 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
@@ -73,7 +89,7 @@ part C3 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
 part C3 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C3 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C3 lib Device:C sheet / symbol Device:C
-part C3 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000028 line 136 at 140.97,40.64 rot 90
+part C3 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000028 line 147 at 140.97,40.64 rot 90
 part C3 value = qty 0.0000022 F @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
 part C4 field Value = 100nF @ sch dec-3_stm32_vcap.kicad_sch
 part C4 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
@@ -81,7 +97,7 @@ part C4 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
 part C4 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C4 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C4 lib Device:C sheet / symbol Device:C
-part C4 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000034 line 148 at 140.97,53.34 rot 90
+part C4 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000034 line 159 at 140.97,53.34 rot 90
 part C4 value = qty 0.0000001 F @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
 part C5 field Value = 2.2uF @ sch dec-3_stm32_vcap.kicad_sch
 part C5 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
@@ -89,7 +105,7 @@ part C5 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
 part C5 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C5 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C5 lib Device:C sheet / symbol Device:C
-part C5 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000049 line 178 at 242.57,40.64 rot 90
+part C5 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000049 line 189 at 242.57,40.64 rot 90
 part C5 value = qty 0.0000022 F @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
 part C6 field Value = 100nF @ sch dec-3_stm32_vcap.kicad_sch
 part C6 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
@@ -97,7 +113,7 @@ part C6 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
 part C6 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C6 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C6 lib Device:C sheet / symbol Device:C
-part C6 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000094 line 277 at 91.44,125.73 rot 0
+part C6 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000094 line 288 at 91.44,125.73 rot 0
 part C6 value = qty 0.0000001 F @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
 part C7 field Value = 100nF @ sch dec-3_stm32_vcap.kicad_sch
 part C7 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
@@ -105,7 +121,7 @@ part C7 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
 part C7 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C7 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C7 lib Device:C sheet / symbol Device:C
-part C7 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000101 line 293 at 104.14,125.73 rot 0
+part C7 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000101 line 304 at 104.14,125.73 rot 0
 part C7 value = qty 0.0000001 F @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
 part C8 field Value = 2.2uF @ sch dec-3_stm32_vcap.kicad_sch
 part C8 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
@@ -113,7 +129,7 @@ part C8 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
 part C8 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C8 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C8 lib Device:C sheet / symbol Device:C
-part C8 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000114 line 318 at 242.57,121.92 rot 90
+part C8 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000114 line 329 at 242.57,121.92 rot 90
 part C8 value = qty 0.0000022 F @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
 part C9 field Value = 100nF @ sch dec-3_stm32_vcap.kicad_sch
 part C9 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
@@ -121,15 +137,31 @@ part C9 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
 part C9 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C9 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
 part C9 lib Device:C sheet / symbol Device:C
-part C9 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000120 line 330 at 242.57,134.62 rot 90
+part C9 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000120 line 341 at 242.57,134.62 rot 90
 part C9 value = qty 0.0000001 F @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
+part R1 field Value = 0R @ sch dec-3_stm32_vcap.kicad_sch
+part R1 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
+part R1 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
+part R1 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
+part R1 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000140 line 388 at 99.06,170.18 rot 0
+part R1 value = qty 0 ohm @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
+part R2 field Value = 0R @ sch dec-3_stm32_vcap.kicad_sch
+part R2 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
+part R2 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
+part R2 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
+part R2 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000157 line 430 at 195.58,170.18 rot 0
+part R2 value = qty 0 ohm @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
 part U1 field Value = STM32H743VIT6 @ sch dec-3_stm32_vcap.kicad_sch
 part U1 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
 part U1 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
 part U1 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
 part U1 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
 part U1 lib MCU_ST_STM32H7:STM32H743V_Test sheet / symbol MCU_ST_STM32H7:STM32H743V_Test
-part U1 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000001 line 85 at 60.96,40.64 rot 0
+part U1 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000001 line 96 at 60.96,40.64 rot 0
 part U1 value = text STM32H743VIT6 @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
 part U2 field Value = STM32H743VIT6 @ sch dec-3_stm32_vcap.kicad_sch
 part U2 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
@@ -137,7 +169,7 @@ part U2 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
 part U2 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
 part U2 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
 part U2 lib MCU_ST_STM32H7:STM32H743V_Test sheet / symbol MCU_ST_STM32H7:STM32H743V_Test
-part U2 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000022 line 127 at 162.56,40.64 rot 0
+part U2 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000022 line 138 at 162.56,40.64 rot 0
 part U2 value = text STM32H743VIT6 @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
 part U3 field Value = STM32H743VIT6 @ sch dec-3_stm32_vcap.kicad_sch
 part U3 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
@@ -145,7 +177,7 @@ part U3 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
 part U3 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
 part U3 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
 part U3 lib MCU_ST_STM32H7:STM32H743V_Test sheet / symbol MCU_ST_STM32H7:STM32H743V_Test
-part U3 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000043 line 169 at 264.16,40.64 rot 0
+part U3 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000043 line 180 at 264.16,40.64 rot 0
 part U3 value = text STM32H743VIT6 @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
 part U4 field Value = STM32H743VIT6 @ sch dec-3_stm32_vcap.kicad_sch
 part U4 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
@@ -153,7 +185,7 @@ part U4 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
 part U4 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
 part U4 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
 part U4 lib MCU_ST_STM32H7:STM32H743V_Test sheet / symbol MCU_ST_STM32H7:STM32H743V_Test
-part U4 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000058 line 199 at 365.76,40.64 rot 0
+part U4 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000058 line 210 at 365.76,40.64 rot 0
 part U4 value = text STM32H743VIT6 @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
 part U5 field Value = STM32H743VIT6 @ sch dec-3_stm32_vcap.kicad_sch
 part U5 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
@@ -161,7 +193,7 @@ part U5 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
 part U5 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
 part U5 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
 part U5 lib MCU_ST_STM32H7:STM32H743V_Test sheet / symbol MCU_ST_STM32H7:STM32H743V_Test
-part U5 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000071 line 227 at 467.36,40.64 rot 0
+part U5 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000071 line 238 at 467.36,40.64 rot 0
 part U5 value = text STM32H743VIT6 @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
 part U6 field Value = LDO_Test @ sch dec-3_stm32_vcap.kicad_sch
 part U6 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
@@ -169,7 +201,7 @@ part U6 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
 part U6 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
 part U6 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
 part U6 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U6 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000084 line 255 at 60.96,121.92 rot 0
+part U6 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000084 line 266 at 60.96,121.92 rot 0
 part U6 value = text LDO_Test @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
 part U7 field Value = STM32F407VGT6 @ sch dec-3_stm32_vcap.kicad_sch
 part U7 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
@@ -177,8 +209,24 @@ part U7 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
 part U7 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
 part U7 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
 part U7 lib MCU_ST_STM32F4:STM32F407V_Test sheet / symbol MCU_ST_STM32F4:STM32F407V_Test
-part U7 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000108 line 309 at 264.16,121.92 rot 0
+part U7 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000108 line 320 at 264.16,121.92 rot 0
 part U7 value = text STM32F407VGT6 @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
+part U8 field Value = STM32H743VIT6 @ sch dec-3_stm32_vcap.kicad_sch
+part U8 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
+part U8 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
+part U8 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
+part U8 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
+part U8 lib MCU_ST_STM32H7:STM32H743V_Test sheet / symbol MCU_ST_STM32H7:STM32H743V_Test
+part U8 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000129 line 362 at 50.8,170.18 rot 0
+part U8 value = text STM32H743VIT6 @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
+part U9 field Value = STM32H743VIT6 @ sch dec-3_stm32_vcap.kicad_sch
+part U9 flag dnp = no @ sch dec-3_stm32_vcap.kicad_sch
+part U9 flag exclude_from_sim = no @ sch dec-3_stm32_vcap.kicad_sch
+part U9 flag in_bom = yes @ sch dec-3_stm32_vcap.kicad_sch
+part U9 flag on_board = yes @ sch dec-3_stm32_vcap.kicad_sch
+part U9 lib MCU_ST_STM32H7:STM32H743V_Test sheet / symbol MCU_ST_STM32H7:STM32H743V_Test
+part U9 unit 1 sheet / uuid 7d03b001-0000-4000-8000-000000000146 line 404 at 147.32,170.18 rot 0
+part U9 value = text STM32H743VIT6 @ sch dec-3_stm32_vcap.kicad_sch note "from the Value field"
 pin C1 1 name "" unit 1 net GND
 pin C1 1 type = passive @ sch dec-3_stm32_vcap.kicad_sch
 pin C1 2 name "" unit 1 net Net-(C1-Pad2)
@@ -215,6 +263,14 @@ pin C9 1 name "" unit 1 net GND
 pin C9 1 type = passive @ sch dec-3_stm32_vcap.kicad_sch
 pin C9 2 name "" unit 1 net Net-(U7-VCAP_2)
 pin C9 2 type = passive @ sch dec-3_stm32_vcap.kicad_sch
+pin R1 1 name "" unit 1 net /VCAP8
+pin R1 1 type = passive @ sch dec-3_stm32_vcap.kicad_sch
+pin R1 2 name "" unit 1 net +3V3
+pin R1 2 type = passive @ sch dec-3_stm32_vcap.kicad_sch
+pin R2 1 name "" unit 1 net /VCORE9
+pin R2 1 type = passive @ sch dec-3_stm32_vcap.kicad_sch
+pin R2 2 name "" unit 1 net +1V2
+pin R2 2 type = passive @ sch dec-3_stm32_vcap.kicad_sch
 pin U1 48 name VCAP unit 1 net Net-(C1-Pad2)
 pin U1 48 type = power_out @ sch dec-3_stm32_vcap.kicad_sch
 pin U1 49 name VSS unit 1 net GND
@@ -269,6 +325,22 @@ pin U7 73 name VCAP_2 unit 1 net Net-(U7-VCAP_2)
 pin U7 73 type = power_out @ sch dec-3_stm32_vcap.kicad_sch
 pin U7 74 name VSS unit 1 net GND
 pin U7 74 type = power_in @ sch dec-3_stm32_vcap.kicad_sch
+pin U8 48 name VCAP unit 1 net /VCAP8
+pin U8 48 type = power_out @ sch dec-3_stm32_vcap.kicad_sch
+pin U8 49 name VSS unit 1 net GND
+pin U8 49 type = power_in @ sch dec-3_stm32_vcap.kicad_sch
+pin U8 50 name VDD unit 1 net +3V3
+pin U8 50 type = power_in @ sch dec-3_stm32_vcap.kicad_sch
+pin U8 73 name VCAP unit 1 net /VCAP8
+pin U8 73 type = power_out @ sch dec-3_stm32_vcap.kicad_sch
+pin U9 48 name VCAP unit 1 net /VCORE9
+pin U9 48 type = power_out @ sch dec-3_stm32_vcap.kicad_sch
+pin U9 49 name VSS unit 1 net GND
+pin U9 49 type = power_in @ sch dec-3_stm32_vcap.kicad_sch
+pin U9 50 name VDD unit 1 net +3V3
+pin U9 50 type = power_in @ sch dec-3_stm32_vcap.kicad_sch
+pin U9 73 name VCAP unit 1 net /VCORE9
+pin U9 73 type = power_out @ sch dec-3_stm32_vcap.kicad_sch
 sheet / name "" file dec-3_stm32_vcap.kicad_sch uuid /
 source file dec-3_stm32_vcap.kicad_sch
 source tool kicad
@@ -281,6 +353,14 @@ symbol Device:C hash 44903c860f3903ef
 symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
 symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
 symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
 symbol MCU_ST_STM32F4:STM32F407V_Test description "STM32F407V_Test, test symbol"
 symbol MCU_ST_STM32F4:STM32F407V_Test field Description "STM32F407V_Test, test symbol"
 symbol MCU_ST_STM32F4:STM32F407V_Test field Reference U

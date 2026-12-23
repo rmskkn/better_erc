@@ -41,6 +41,14 @@ check = "DEC-7"
 subjects = ["net +5V", "part U7"]
 
 [[finding]]
+check = "DEC-7"
+subjects = ["net +5V", "part U8"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V", "part U9"]
+
+[[finding]]
 check = "IO-1"
 subjects = ["net /TX1", "pin U1.4"]
 
@@ -77,6 +85,14 @@ check = "IO-16"
 subjects = ["net /RS4_B", "part R40", "part R41", "part R42"]
 
 [[finding]]
+check = "IO-16"
+subjects = ["net /RS8_A", "part R81", "part R82", "part R83", "part R84"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /RS8_B", "part R81", "part R82", "part R83", "part R84"]
+
+[[finding]]
 check = "LEAK-1"
 subjects = ["net +5V", "part R20", "part R21", "part R22"]
 
@@ -89,8 +105,20 @@ check = "LEAK-1"
 subjects = ["net +5V", "part R40", "part R41", "part R42"]
 
 [[finding]]
+check = "LEAK-1"
+subjects = ["net +5V", "part R81", "part R83", "part R84"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +5V", "part R82", "part R83", "part R84"]
+
+[[finding]]
 check = "NAME-5"
-subjects = ["part R10", "part R20", "part R22", "part R30", "part R32", "part R40", "part R42", "part R50", "part R60", "part R61", "part R70"]
+subjects = ["part C9", "part C90"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R10", "part R20", "part R22", "part R30", "part R32", "part R40", "part R42", "part R50", "part R60", "part R61", "part R70", "part R72", "part R81", "part R84", "part R91", "part R93"]
 
 [[finding]]
 check = "RAIL-5"
@@ -117,6 +145,10 @@ subjects = ["part U4"]
 [[finding]]
 check = "SER-10"
 subjects = ["part U6"]
+
+[[finding]]
+check = "SER-10"
+subjects = ["part U8"]
 
 [[finding]]
 check = "TEST-1"
@@ -147,6 +179,14 @@ check = "TEST-1"
 subjects = ["part U7", "pin U7.1", "pin U7.4"]
 
 [[finding]]
+check = "TEST-1"
+subjects = ["part U8", "pin U8.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U9", "pin U9.1"]
+
+[[finding]]
 check = "TEST-4"
 subjects = ["net +3V3"]
 
@@ -157,6 +197,14 @@ subjects = ["net +5V"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RO8", "pin U8.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RO9", "pin U9.1"]
 
 [[finding]]
 check = "WIRE-1"

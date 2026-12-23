@@ -71,17 +71,37 @@ fn against_the_pull(cx: &Ctx, port: &RomPort, pin: PinId) -> Option<Finding> {
         return None;
     }
     let pull = Level::strongest(&held.down)?;
-    let inputs = control_inputs(cx, net, pin, pull.ohms?);
+    let inputs = control_inputs(cx, &held, pin, pull.ohms?);
     (!inputs.is_empty()).then(|| finding(cx, port, pin, net, pull, &inputs))
 }
 
+/// The share of the pin's high level at a net `series` ohms away from it. The pull to ground measures `pull` ohms
+/// from the pin and `from_net` ohms from the net: only the resistance ahead of it takes a share, none when it sits
+/// at the pin.
+fn share(pull: f64, from_net: f64, series: f64) -> f64 {
+    if pull > 0.0 {
+        (pull + from_net - series) / (2.0 * pull)
+    } else {
+        0.0
+    }
+}
+
 /// The control inputs of other parts that the high level of `pin` reaches, with `pull` ohms between it and ground
-fn control_inputs(cx: &Ctx, net: NetId, pin: PinId, pull: f64) -> Vec<PinId> {
+fn control_inputs(cx: &Ctx, held: &Level, pin: PinId, pull: f64) -> Vec<PinId> {
     let b = cx.board();
-    let series_max = pull * (1.0 - cx.param(&META, "high_min"));
-    let mut out: Vec<PinId> = joined(cx, net, series_max)
-        .into_keys()
-        .flat_map(|n| net_pins(b, n))
+    let Some(net) = b.pin(pin).net else {
+        return Vec::new();
+    };
+    let high_min = cx.param(&META, "high_min");
+    let mut out: Vec<PinId> = joined(cx, net, f64::INFINITY)
+        .into_iter()
+        .filter(|(n, _)| held.nets.contains(n))
+        .filter(|(n, series)| {
+            Level::strongest(&level(cx, *n).down)
+                .and_then(|tie| tie.ohms)
+                .is_some_and(|ohms| share(pull, ohms, *series) >= high_min)
+        })
+        .flat_map(|(n, _)| net_pins(b, n))
         .filter(|p| b.pin(*p).part != b.pin(pin).part && cx.fitted(b.pin(*p).part))
         .filter(|p| cx.pins().what(*p).is_some_and(is_control))
         .collect();
@@ -148,7 +168,8 @@ inventory::submit!(Registered(&Io9));
 mod tests {
     #[test]
     fn controls_on_bootloader_outputs() {
-        // PA9 on the select of a switch, PD1 on the gate of a transistor behind 1 kΩ. Right: PA2 on an enable pulled
+        // PA9 on the select of a switch, PD1 on the gate of a transistor behind 1 kΩ, PA9 of U20 on a gate behind
+        // 4.7 kΩ with the pull-down at the pin. Right: PD1 of U20 with 10 kΩ ahead of a 10 kΩ pull-down, PA2 on an enable pulled
         // up, PC10 on a divider from a rail, PA6 on the enable of a part without a pull, PA10 (an input of the
         // bootloader) on a pulled-down enable, PB14 on a pulled-down logic input
         let found = crate::testing::fingerprints(&super::Io9, "io-9_bootloader_outputs");
@@ -156,6 +177,7 @@ mod tests {
             found,
             [
                 "IO-9:net /GATE_DRV|pin U1.39",
+                "IO-9:net /LOAD_ON|pin U20.29",
                 "IO-9:net /USB_SEL|pin U1.29"
             ],
             "{found:?}"

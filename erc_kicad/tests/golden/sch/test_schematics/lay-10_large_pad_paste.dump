@@ -14,6 +14,15 @@ fp J1 text F.SilkS J1 at 150,117.5 size 1
 fp J2 lib Fixture:Conn_1x02_NumberedTabs value Conn_01x02 side front at 165,120 rot 0 mount smd
 fp J2 text F.Fab Conn_01x02 at 165,122.5 size 1
 fp J2 text F.SilkS J2 at 165,117.5 size 1
+fp J3 lib Fixture:Conn_1x02_LongContacts value Conn_01x02 side front at 100,140 rot 0 mount smd
+fp J3 text F.Fab Conn_01x02 at 100,146 size 1
+fp J3 text F.SilkS J3 at 100,134 size 1
+fp J4 lib Fixture:Conn_1x02_OnePlate value Conn_01x02 side front at 130,140 rot 0 mount smd
+fp J4 text F.Fab Conn_01x02 at 130,146 size 1
+fp J4 text F.SilkS J4 at 130,134 size 1
+fp SW1 lib Fixture:SW_LongContacts value SW_Push side front at 115,140 rot 0 mount smd
+fp SW1 text F.Fab SW_Push at 115,146 size 1
+fp SW1 text F.SilkS SW1 at 115,134 size 1
 fp U1 lib Fixture:QFN-2-1EP_Full value IC3 side front at 100,100 rot 0 mount smd
 fp U1 text F.Fab IC3 at 100,102.5 size 1
 fp U1 text F.SilkS U1 at 100,97.5 size 1
@@ -29,7 +38,17 @@ fp U4 text F.SilkS U4 at 145,97.5 size 1
 fp U5 lib Fixture:QFN-2-1EP_Full value IC3 side front at 160,100 rot 0 mount smd
 fp U5 text F.Fab IC3 at 160,102.5 size 1
 fp U5 text F.SilkS U5 at 160,97.5 size 1
+label / local CELL_A at 40.64,149.86 net /CELL_A
+label / local CELL_A at 101.6,146.05 net /CELL_A
+label / local CELL_A at 142.24,149.86 net /CELL_A
+label / local CELL_B at 40.64,152.4 net /CELL_B
+label / local CELL_B at 101.6,158.75 net /CELL_B
+label / local CELL_B at 142.24,152.4 net /CELL_B
 layout file lay-10_large_pad_paste.kicad_pcb
+net /CELL_A class = Default @ sch lay-10_large_pad_paste.kicad_sch note "effective net class"
+net /CELL_A kind named
+net /CELL_B class = Default @ sch lay-10_large_pad_paste.kicad_sch note "effective net class"
+net /CELL_B kind named
 net unconnected-(D1-A-Pad2) class = Default @ sch lay-10_large_pad_paste.kicad_sch note "effective net class"
 net unconnected-(D1-A-Pad2) kind unconnected
 net unconnected-(D1-K-Pad1) class = Default @ sch lay-10_large_pad_paste.kicad_sch note "effective net class"
@@ -87,6 +106,14 @@ pad J2 2 kind smd shape rect at 165.5,117.15 rot 0 size 0.6,1.5 layers F.Cu,F.Pa
 pad J2 MP1 kind smd shape rect at 161.65,122.9 rot 0 size 1.5,3.4 layers F.Cu,F.Paste,F.Mask
 pad J2 MP2 kind smd shape rect at 168.35,122.9 rot 0 size 1.5,3.4 layers F.Cu,F.Paste,F.Mask
 pad J2 SH1 kind smd shape rect at 165,122.9 rot 0 size 2.5,2 layers F.Cu,F.Paste,F.Mask
+pad J3 1 kind smd shape rect at 98.73,140 rot 0 size 1.24,7 layers F.Cu,F.Paste,F.Mask
+pad J3 2 kind smd shape rect at 101.27,140 rot 0 size 1.24,7 layers F.Cu,F.Paste,F.Mask
+pad J3 MP kind smd shape rect at 95,140 rot 0 size 2,3 layers F.Cu,F.Paste,F.Mask
+pad J4 1 kind smd shape rect at 130,140 rot 0 size 3,3 layers F.Cu,F.Paste,F.Mask
+pad J4 2 kind smd shape rect at 134,140 rot 0 size 1,1 layers F.Cu,F.Paste,F.Mask
+pad SW1 1 kind smd shape rect at 112,140 rot 0 size 1.4,5 layers F.Cu,F.Paste,F.Mask
+pad SW1 2 kind smd shape rect at 118,140 rot 0 size 1.4,5 layers F.Cu,F.Paste,F.Mask
+pad SW1 SH kind smd shape rect at 115,144 rot 0 size 2.5,2 layers F.Cu,F.Paste,F.Mask
 pad U1 1 kind smd shape rect at 97.6,100 rot 0 size 0.8,0.3 layers F.Cu,F.Paste,F.Mask
 pad U1 2 kind smd shape rect at 102.4,100 rot 0 size 0.8,0.3 layers F.Cu,F.Paste,F.Mask
 pad U1 3 kind smd shape rect at 100,100 rot 0 size 2.7,2.7 layers F.Cu,F.Paste,F.Mask
@@ -114,7 +141,7 @@ part D1 flag exclude_from_sim = no @ sch lay-10_large_pad_paste.kicad_sch
 part D1 flag in_bom = yes @ sch lay-10_large_pad_paste.kicad_sch
 part D1 flag on_board = yes @ sch lay-10_large_pad_paste.kicad_sch
 part D1 lib Device:D sheet / symbol Device:D
-part D1 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000067 line 96 at 101.6,101.6 rot 0
+part D1 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000067 line 107 at 101.6,101.6 rot 0
 part D1 value = text SMC @ sch lay-10_large_pad_paste.kicad_sch note "from the Value field"
 part H1 field Footprint = Fixture:ScrewPad_M3 @ sch lay-10_large_pad_paste.kicad_sch
 part H1 field Value = M3 @ sch lay-10_large_pad_paste.kicad_sch
@@ -123,7 +150,7 @@ part H1 flag exclude_from_sim = no @ sch lay-10_large_pad_paste.kicad_sch
 part H1 flag in_bom = yes @ sch lay-10_large_pad_paste.kicad_sch
 part H1 flag on_board = yes @ sch lay-10_large_pad_paste.kicad_sch
 part H1 lib Mechanical:MountingHole_Pad sheet / symbol Mechanical:MountingHole_Pad
-part H1 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000057 line 90 at 50.8,101.6 rot 0
+part H1 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000057 line 101 at 50.8,101.6 rot 0
 part H1 value = text M3 @ sch lay-10_large_pad_paste.kicad_sch note "from the Value field"
 part J1 field Footprint = Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal @ sch lay-10_large_pad_paste.kicad_sch
 part J1 field Value = Conn_01x02 @ sch lay-10_large_pad_paste.kicad_sch
@@ -132,7 +159,7 @@ part J1 flag exclude_from_sim = no @ sch lay-10_large_pad_paste.kicad_sch
 part J1 flag in_bom = yes @ sch lay-10_large_pad_paste.kicad_sch
 part J1 flag on_board = yes @ sch lay-10_large_pad_paste.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000075 line 103 at 152.4,101.6 rot 0
+part J1 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000075 line 114 at 152.4,101.6 rot 0
 part J1 value = text Conn_01x02 @ sch lay-10_large_pad_paste.kicad_sch note "from the Value field"
 part J2 field Footprint = Fixture:Conn_1x02_NumberedTabs @ sch lay-10_large_pad_paste.kicad_sch
 part J2 field Value = Conn_01x02 @ sch lay-10_large_pad_paste.kicad_sch
@@ -141,8 +168,35 @@ part J2 flag exclude_from_sim = no @ sch lay-10_large_pad_paste.kicad_sch
 part J2 flag in_bom = yes @ sch lay-10_large_pad_paste.kicad_sch
 part J2 flag on_board = yes @ sch lay-10_large_pad_paste.kicad_sch
 part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J2 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000085 line 110 at 203.2,101.6 rot 0
+part J2 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000085 line 121 at 203.2,101.6 rot 0
 part J2 value = text Conn_01x02 @ sch lay-10_large_pad_paste.kicad_sch note "from the Value field"
+part J3 field Footprint = Fixture:Conn_1x02_LongContacts @ sch lay-10_large_pad_paste.kicad_sch
+part J3 field Value = Conn_01x02 @ sch lay-10_large_pad_paste.kicad_sch
+part J3 flag dnp = no @ sch lay-10_large_pad_paste.kicad_sch
+part J3 flag exclude_from_sim = no @ sch lay-10_large_pad_paste.kicad_sch
+part J3 flag in_bom = yes @ sch lay-10_large_pad_paste.kicad_sch
+part J3 flag on_board = yes @ sch lay-10_large_pad_paste.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000088 line 128 at 50.8,152.4 rot 0
+part J3 value = text Conn_01x02 @ sch lay-10_large_pad_paste.kicad_sch note "from the Value field"
+part J4 field Footprint = Fixture:Conn_1x02_OnePlate @ sch lay-10_large_pad_paste.kicad_sch
+part J4 field Value = Conn_01x02 @ sch lay-10_large_pad_paste.kicad_sch
+part J4 flag dnp = no @ sch lay-10_large_pad_paste.kicad_sch
+part J4 flag exclude_from_sim = no @ sch lay-10_large_pad_paste.kicad_sch
+part J4 flag in_bom = yes @ sch lay-10_large_pad_paste.kicad_sch
+part J4 flag on_board = yes @ sch lay-10_large_pad_paste.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000102 line 152 at 152.4,152.4 rot 0
+part J4 value = text Conn_01x02 @ sch lay-10_large_pad_paste.kicad_sch note "from the Value field"
+part SW1 field Footprint = Fixture:SW_LongContacts @ sch lay-10_large_pad_paste.kicad_sch
+part SW1 field Value = SW_Push @ sch lay-10_large_pad_paste.kicad_sch
+part SW1 flag dnp = no @ sch lay-10_large_pad_paste.kicad_sch
+part SW1 flag exclude_from_sim = no @ sch lay-10_large_pad_paste.kicad_sch
+part SW1 flag in_bom = yes @ sch lay-10_large_pad_paste.kicad_sch
+part SW1 flag on_board = yes @ sch lay-10_large_pad_paste.kicad_sch
+part SW1 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW1 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000095 line 140 at 101.6,152.4 rot 0
+part SW1 value = text SW_Push @ sch lay-10_large_pad_paste.kicad_sch note "from the Value field"
 part U1 field Footprint = Fixture:QFN-2-1EP_Full @ sch lay-10_large_pad_paste.kicad_sch
 part U1 field Value = IC3 @ sch lay-10_large_pad_paste.kicad_sch
 part U1 flag dnp = no @ sch lay-10_large_pad_paste.kicad_sch
@@ -150,7 +204,7 @@ part U1 flag exclude_from_sim = no @ sch lay-10_large_pad_paste.kicad_sch
 part U1 flag in_bom = yes @ sch lay-10_large_pad_paste.kicad_sch
 part U1 flag on_board = yes @ sch lay-10_large_pad_paste.kicad_sch
 part U1 lib Fixture:IC3 sheet / symbol Fixture:IC3
-part U1 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000002 line 50 at 50.8,50.8 rot 0
+part U1 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000002 line 61 at 50.8,50.8 rot 0
 part U1 value = text IC3 @ sch lay-10_large_pad_paste.kicad_sch note "from the Value field"
 part U2 field Footprint = Fixture:QFN-2-1EP_Panes @ sch lay-10_large_pad_paste.kicad_sch
 part U2 field Value = IC3 @ sch lay-10_large_pad_paste.kicad_sch
@@ -159,7 +213,7 @@ part U2 flag exclude_from_sim = no @ sch lay-10_large_pad_paste.kicad_sch
 part U2 flag in_bom = yes @ sch lay-10_large_pad_paste.kicad_sch
 part U2 flag on_board = yes @ sch lay-10_large_pad_paste.kicad_sch
 part U2 lib Fixture:IC3 sheet / symbol Fixture:IC3
-part U2 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000012 line 58 at 101.6,50.8 rot 0
+part U2 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000012 line 69 at 101.6,50.8 rot 0
 part U2 value = text IC3 @ sch lay-10_large_pad_paste.kicad_sch note "from the Value field"
 part U3 field Footprint = Fixture:QFN-2-1EP_Ratio @ sch lay-10_large_pad_paste.kicad_sch
 part U3 field Value = IC3 @ sch lay-10_large_pad_paste.kicad_sch
@@ -168,7 +222,7 @@ part U3 flag exclude_from_sim = no @ sch lay-10_large_pad_paste.kicad_sch
 part U3 flag in_bom = yes @ sch lay-10_large_pad_paste.kicad_sch
 part U3 flag on_board = yes @ sch lay-10_large_pad_paste.kicad_sch
 part U3 lib Fixture:IC3 sheet / symbol Fixture:IC3
-part U3 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000026 line 66 at 152.4,50.8 rot 0
+part U3 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000026 line 77 at 152.4,50.8 rot 0
 part U3 value = text IC3 @ sch lay-10_large_pad_paste.kicad_sch note "from the Value field"
 part U4 field Footprint = Fixture:QFN-2-1EP_OneOpening @ sch lay-10_large_pad_paste.kicad_sch
 part U4 field Value = IC3 @ sch lay-10_large_pad_paste.kicad_sch
@@ -177,7 +231,7 @@ part U4 flag exclude_from_sim = no @ sch lay-10_large_pad_paste.kicad_sch
 part U4 flag in_bom = yes @ sch lay-10_large_pad_paste.kicad_sch
 part U4 flag on_board = yes @ sch lay-10_large_pad_paste.kicad_sch
 part U4 lib Fixture:IC3 sheet / symbol Fixture:IC3
-part U4 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000036 line 74 at 203.2,50.8 rot 0
+part U4 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000036 line 85 at 203.2,50.8 rot 0
 part U4 value = text IC3 @ sch lay-10_large_pad_paste.kicad_sch note "from the Value field"
 part U5 field Footprint = Fixture:QFN-2-1EP_Full @ sch lay-10_large_pad_paste.kicad_sch
 part U5 field Value = IC3 @ sch lay-10_large_pad_paste.kicad_sch
@@ -186,7 +240,7 @@ part U5 flag exclude_from_sim = no @ sch lay-10_large_pad_paste.kicad_sch
 part U5 flag in_bom = yes @ sch lay-10_large_pad_paste.kicad_sch
 part U5 flag on_board = yes @ sch lay-10_large_pad_paste.kicad_sch
 part U5 lib Fixture:IC3 sheet / symbol Fixture:IC3
-part U5 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000047 line 82 at 254,50.8 rot 0
+part U5 unit 1 sheet / uuid 1a100000-0000-4000-8000-000000000047 line 93 at 254,50.8 rot 0
 part U5 value = text IC3 @ sch lay-10_large_pad_paste.kicad_sch note "from the Value field"
 pin D1 1 name K unit 1 net unconnected-(D1-K-Pad1)
 pin D1 1 type = passive @ sch lay-10_large_pad_paste.kicad_sch
@@ -202,6 +256,18 @@ pin J2 1 name Pin_1 unit 1 net unconnected-(J2-Pin_1-Pad1)
 pin J2 1 type = passive @ sch lay-10_large_pad_paste.kicad_sch
 pin J2 2 name Pin_2 unit 1 net unconnected-(J2-Pin_2-Pad2)
 pin J2 2 type = passive @ sch lay-10_large_pad_paste.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /CELL_A
+pin J3 1 type = passive @ sch lay-10_large_pad_paste.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /CELL_B
+pin J3 2 type = passive @ sch lay-10_large_pad_paste.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /CELL_A
+pin J4 1 type = passive @ sch lay-10_large_pad_paste.kicad_sch
+pin J4 2 name Pin_2 unit 1 net /CELL_B
+pin J4 2 type = passive @ sch lay-10_large_pad_paste.kicad_sch
+pin SW1 1 name "" unit 1 net /CELL_A
+pin SW1 1 type = passive @ sch lay-10_large_pad_paste.kicad_sch
+pin SW1 2 name "" unit 1 net /CELL_B
+pin SW1 2 type = passive @ sch lay-10_large_pad_paste.kicad_sch
 pin U1 1 name VDD unit 1 net unconnected-(U1-VDD-Pad1)
 pin U1 1 type = passive @ sch lay-10_large_pad_paste.kicad_sch
 pin U1 2 name IO unit 1 net unconnected-(U1-IO-Pad2)
@@ -269,3 +335,11 @@ symbol Mechanical:MountingHole_Pad field Value MountingHole_Pad
 symbol Mechanical:MountingHole_Pad hash c68f0734db463e9b
 symbol Mechanical:MountingHole_Pad pin 1 unit 1 body 1 name 1 type passive style line
 symbol Mechanical:MountingHole_Pad units 1
+symbol Switch:SW_Push description "Push button switch"
+symbol Switch:SW_Push field Description "Push button switch"
+symbol Switch:SW_Push field Reference SW
+symbol Switch:SW_Push field Value SW_Push
+symbol Switch:SW_Push hash 3694b3651a7123e3
+symbol Switch:SW_Push pin 1 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push pin 2 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push units 1

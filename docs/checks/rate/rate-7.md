@@ -20,7 +20,7 @@
 
 **Example.** Two LEDs in the same 1608 package from one vendor: the APT1608SGC (GaP green) gives 12 mcd typical at 20 mA; the APT1608LZGCK (InGaN green) gives 100 mcd typical at 2 mA. Swapping the second in for the first with the same 150 Ω resistor on 5 V (about 15 mA) makes an indicator several hundred millicandela bright.
 
-**How to check.** The current is the voltage across the path, less the typical forward voltage, over the series resistance, with every transistor in the path on and a pin at its supply or at 0 V. The intensity is taken to grow with the current from the datasheet's typical value. An LED above `brightness_max` (100 mcd) is reported.
+**How to check.** The current is the voltage across the path, less the typical forward voltage, over the series resistance, with every transistor in the path on and a pin at its supply or at 0 V. The intensity is taken to grow with the current from the datasheet's typical value. An LED above `brightness_max` (100 mcd) is reported. That limit is a chosen value: no standard gives one for indicators. An LED that [RATE-10](rate-10.md) reports is reported there only.
 
 The check says nothing about an LED without a luminous intensity in the part database, about LEDs that share a resistor, or about an LED without any resistor ([DRV-17](../drv/drv-17.md)). It does not know of a light pipe or of PWM, which both make an LED dimmer than its current says.
 

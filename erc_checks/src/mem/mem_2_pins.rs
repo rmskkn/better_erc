@@ -110,10 +110,13 @@ fn ends_negative(name: &str, words: &[String]) -> bool {
             .is_some_and(|w| matches!(w.as_str(), "N" | "C" | "B"))
 }
 
-/// Role, lane and a negative mark inside the word (`DQS0N`, `DQS_N0`)
+/// Role, lane and a negative mark inside the word (`DQS0N`, `DQSN0`, `DQS_N0`)
 fn line(word: &str, next: Option<&str>, dram: bool, known: bool) -> Option<(Role, u8, bool)> {
     let plain = |role: Role, lane: u8| Some((role, lane, false));
-    let bit = number(word, "DQ").or_else(|| known.then(|| number(word, "DATA")).flatten());
+    let bit = number(word, "DQ")
+        .or_else(|| known.then(|| number(word, "DATA")).flatten())
+        .or_else(|| (!dram).then(|| number(word, "SDQ")).flatten())
+        .or_else(|| (known && !dram).then(|| number(word, "D")).flatten());
     if let Some(bit) = bit {
         return plain(Role::Data, bit / 8);
     }
@@ -141,12 +144,19 @@ fn line(word: &str, next: Option<&str>, dram: bool, known: bool) -> Option<(Role
         "DM" | "DQM" => return dram.then_some((Role::Mask, 0, false)),
         _ => {}
     }
-    if let Some(lane) = number(word, "DM").or_else(|| number(word, "DQM")) {
+    let mask = ["DM", "DQM", "SDQM"].iter().find_map(|p| number(word, p));
+    if let Some(lane) = mask {
         return plain(Role::Mask, lane);
     }
     let strobe = word
         .strip_prefix("SDQS")
         .or_else(|| word.strip_prefix("DQS"))?;
+    if let Some(lane) = number(strobe, "N") {
+        return Some((Role::Strobe, lane, true));
+    }
+    if let Some(lane) = number(strobe, "P") {
+        return plain(Role::Strobe, lane);
+    }
     let lane = strobe.trim_end_matches(['P', 'T', 'N', 'C', 'B']);
     let mark = &strobe[lane.len()..];
     let lane = number(lane, "")?;
@@ -157,12 +167,17 @@ fn line(word: &str, next: Option<&str>, dram: bool, known: bool) -> Option<(Role
 pub(super) fn address(name: &str, dram: bool) -> Option<Vec<(&'static str, u8)>> {
     let mut out = Vec::new();
     for words in functions(name) {
-        if !dram && !of_dram_interface(&words) {
-            continue;
-        }
+        let known = dram || of_dram_interface(&words);
         for word in &words {
-            let bank = number(word, "BA").or_else(|| number(word, "SDBA"));
-            let line = number(word, "A").or_else(|| number(word, "ADDR"));
+            // `SA0` and `SBA0` say by themselves that they are of a DRAM interface
+            let of_controller = |prefix: &str| (!dram).then(|| number(word, prefix)).flatten();
+            let named = |prefix: &str| known.then(|| number(word, prefix)).flatten();
+            let bank = named("BA")
+                .or_else(|| named("SDBA"))
+                .or_else(|| of_controller("SBA"));
+            let line = named("A")
+                .or_else(|| named("ADDR"))
+                .or_else(|| of_controller("SA"));
             out.extend(bank.map(|n| ("BA", n)));
             out.extend(line.map(|n| ("A", n)));
         }
@@ -190,7 +205,13 @@ mod tests {
             read("PS_DDR_DQS_N1_502", false),
             Some((Role::Strobe, 1, true))
         );
+        assert_eq!(read("DDR_D9", false), Some((Role::Data, 1, false)));
+        assert_eq!(read("DDR_DQSn1", false), Some((Role::Strobe, 1, true)));
+        assert_eq!(read("SDQ9", false), Some((Role::Data, 1, false)));
+        assert_eq!(read("SDQM1", false), Some((Role::Mask, 1, false)));
         assert_eq!(read("DATA3", false), None);
+        assert_eq!(read("PD9", false), None);
+        assert_eq!(read("D9", false), None);
         assert_eq!(read("DQS", false), None);
         assert_eq!(read("CK", true), None);
     }
@@ -200,6 +221,8 @@ mod tests {
         assert_eq!(address("A10/AP", true), Some(vec![("A", 10)]));
         assert_eq!(address("~{RAS}/A16", true), Some(vec![("A", 16)]));
         assert_eq!(address("DDR_BA1", false), Some(vec![("BA", 1)]));
+        assert_eq!(address("SA3", false), Some(vec![("A", 3)]));
+        assert_eq!(address("SBA1", false), Some(vec![("BA", 1)]));
         assert_eq!(address("PA3", false), None);
         assert_eq!(address("A3", false), None);
     }

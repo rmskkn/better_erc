@@ -22,11 +22,11 @@
 
 **How to check.** The current is the stated `current` of the output rail for a step-down converter and of the rail for a filter inductor in series with a supply. In a step-up converter the inductor carries the output current times the output voltage over the lowest input voltage. The ripple current is left out, so the real RMS current is a little higher.
 
-The heating current must be at least `derating.inductor_irms` (1.25) times that current. With an `ambient` in the project file, the rise at the rated current times (I / Irms)² on top of the hottest ambient must also stay within the part's highest temperature. Each order code of the inductor is judged by itself. Core loss is not counted. Beads are left to [DEC-9](../dec/dec-9.md), and converters with several inductors at a switching node are left out.
+The heating current must be at least `derating.inductor_irms` (1.25, a chosen margin) times that current. With an `ambient` in the project file, the rise at the rated current times (I / Irms)² on top of the hottest ambient must also stay within the part's highest temperature. Each order code of the inductor is judged by itself. Core loss is not counted. Beads are left to [DEC-9](../dec/dec-9.md), and converters with several inductors at a switching node are left out.
 
 **Fix.** A part with a higher Irms or maximum temperature, a larger case, or less current.
 
-**References.** Keys of the [PAS page](../pas/pas-1.md) reference list: CCXAL (Coilcraft XAL4000 datasheet, doc. 806, [coilcraft.com](https://www.coilcraft.com/getmedia/6adcb47d-8b55-416c-976e-1e22e0d2848c/xal4000.pdf)); WE-MAPI; VI34244; MUbead.
+**References.** Keys of the [PAS page](../pas/index.md) reference list: CCXAL (Coilcraft XAL4000 datasheet, doc. 806, [coilcraft.com](https://www.coilcraft.com/getmedia/6adcb47d-8b55-416c-976e-1e22e0d2848c/xal4000.pdf)); WE-MAPI; VI34244; MUbead.
 
 <!-- berc:generated (written by `just book`) -->
 
@@ -69,5 +69,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: an inductor with less DC resistance and a higher heating current, a larger case, or less current
                             input in1:00646749b534ac79
 ```
+
+RATE-28 also fires on the test schematics of other checks: `pas-39_thermal_ageing`.
 
 <!-- berc:generated-end -->

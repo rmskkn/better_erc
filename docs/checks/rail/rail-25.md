@@ -20,11 +20,11 @@
 
 **Example.** An AP64060 (4.5-40 V, UVLO 3.8 V falling) runs from VBUS through a 1N5819W diode-OR: USB's 4.75 V VBUS minus a Schottky drop at load is near 4.3-4.4 V, below the 4.5 V the datasheet specifies though above UVLO, so the part keeps running out of its specified range on a weak port.
 
-**How to check.** Compare the lowest voltage of the input rail, minus the series drops of diodes and switches on the way, with the part's minimum Vin, then with its UVLO threshold.
+**How to check.** Compare the lowest voltage of the input rail, minus the series drops of diodes and switches on the way, with the part's minimum Vin, then with its UVLO threshold. `usb_vbus_min` is what a high-power USB port supplies at its connector; the cable takes up to 125 mV more, and a low-power port or a bus-powered hub may supply 4.40 V.
 
 **Fix.** A part with a lower minimum Vin, a buck-boost, an ideal diode instead of a Schottky in the OR, or an adjusted UVLO divider on EN where the source should be cut off (`PIN-16`).
 
-**References.** AP64060 "Adjusting Undervoltage Lockout (UVLO)" and Electrical Characteristics; TLV702 §7.3.4.
+**References.** AP64060 "Adjusting Undervoltage Lockout (UVLO)" and Electrical Characteristics; TLV702 §7.3.4; USB 2.0 §7.2.2 (voltage drop budget), table 7-7 (VBUS of a high-power port).
 
 <!-- berc:generated (written by `just book`) -->
 

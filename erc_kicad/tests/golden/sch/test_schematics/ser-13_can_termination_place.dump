@@ -59,6 +59,35 @@ label / local CAN7_MID at 241.3,135.89 net /CAN7_MID
 label / local CAN7_MID at 292.1,135.89 net /CAN7_MID
 label / local CAN7_RX at 81.28,139.7 net /CAN7_RX
 label / local CAN7_TX at 81.28,132.08 net /CAN7_TX
+label / local CAN8_H at 30.48,205.74 net /CAN8_H
+label / local CAN8_H at 46.99,190.5 net /CAN8_H
+label / local CAN8_H at 73.66,189.23 net /CAN8_H
+label / local CAN8_H at 90.17,189.23 net /CAN8_H
+label / local CAN8_L at 30.48,203.2 net /CAN8_L
+label / local CAN8_L at 46.99,193.04 net /CAN8_L
+label / local CAN8_L at 73.66,201.93 net /CAN8_L
+label / local CAN8_L at 90.17,201.93 net /CAN8_L
+label / local CAN9_H at 30.48,256.54 net /CAN9_H
+label / local CAN9_H at 46.99,241.3 net /CAN9_H
+label / local CAN9_H at 73.66,240.03 net /CAN9_H
+label / local CAN9_L at 30.48,254 net /CAN9_L
+label / local CAN9_L at 46.99,243.84 net /CAN9_L
+label / local CAN9_L at 73.66,252.73 net /CAN9_L
+label / local CAN10_H at 30.48,307.34 net /CAN10_H
+label / local CAN10_H at 46.99,292.1 net /CAN10_H
+label / local CAN10_H at 73.66,290.83 net /CAN10_H
+label / local CAN10_L at 30.48,304.8 net /CAN10_L
+label / local CAN10_L at 46.99,294.64 net /CAN10_L
+label / local CAN10_L at 73.66,303.53 net /CAN10_L
+label / local RXD8 at 30.48,198.12 net /RXD8
+label / local RXD9 at 30.48,248.92 net /RXD9
+label / local RXD10 at 30.48,299.72 net /RXD10
+label / local TXD8 at 30.48,190.5 net /TXD8
+label / local TXD9 at 30.48,241.3 net /TXD9
+label / local TXD10 at 30.48,292.1 net /TXD10
+label / power +3V3 at 17.78,200.66 net +3V3
+label / power +3V3 at 17.78,251.46 net +3V3
+label / power +3V3 at 17.78,302.26 net +3V3
 label / power +3V3 at 81.28,91.44 net +3V3
 label / power +3V3 at 81.28,142.24 net +3V3
 label / power +3V3 at 88.9,34.29 net +3V3
@@ -67,6 +96,9 @@ label / power +3V3 at 233.68,40.64 net +3V3
 label / power +3V3 at 233.68,91.44 net +3V3
 label / power +3V3 at 386.08,40.64 net +3V3
 label / power +3V3 at 487.68,91.44 net +3V3
+label / power +5V at 22.86,195.58 net +5V
+label / power +5V at 22.86,246.38 net +5V
+label / power +5V at 22.86,297.18 net +5V
 label / power +5V at 38.1,34.29 net +5V
 label / power +5V at 81.28,86.36 net +5V
 label / power +5V at 81.28,137.16 net +5V
@@ -75,8 +107,17 @@ label / power +5V at 233.68,35.56 net +5V
 label / power +5V at 233.68,86.36 net +5V
 label / power +5V at 386.08,35.56 net +5V
 label / power +5V at 487.68,86.36 net +5V
+label / power GND at 27.94,193.04 net GND
+label / power GND at 27.94,208.28 net GND
+label / power GND at 27.94,243.84 net GND
+label / power GND at 27.94,259.08 net GND
+label / power GND at 27.94,294.64 net GND
+label / power GND at 27.94,309.88 net GND
 label / power GND at 30.48,137.16 net GND
 label / power GND at 38.1,41.91 net GND
+label / power GND at 44.45,195.58 net GND
+label / power GND at 44.45,246.38 net GND
+label / power GND at 44.45,297.18 net GND
 label / power GND at 81.28,83.82 net GND
 label / power GND at 81.28,99.06 net GND
 label / power GND at 81.28,134.62 net GND
@@ -166,6 +207,30 @@ net /CAN7_RX class = Default @ sch ser-13_can_termination_place.kicad_sch note "
 net /CAN7_RX kind named
 net /CAN7_TX class = Default @ sch ser-13_can_termination_place.kicad_sch note "effective net class"
 net /CAN7_TX kind named
+net /CAN8_H class = Default @ sch ser-13_can_termination_place.kicad_sch note "effective net class"
+net /CAN8_H kind named
+net /CAN8_L class = Default @ sch ser-13_can_termination_place.kicad_sch note "effective net class"
+net /CAN8_L kind named
+net /CAN9_H class = Default @ sch ser-13_can_termination_place.kicad_sch note "effective net class"
+net /CAN9_H kind named
+net /CAN9_L class = Default @ sch ser-13_can_termination_place.kicad_sch note "effective net class"
+net /CAN9_L kind named
+net /CAN10_H class = Default @ sch ser-13_can_termination_place.kicad_sch note "effective net class"
+net /CAN10_H kind named
+net /CAN10_L class = Default @ sch ser-13_can_termination_place.kicad_sch note "effective net class"
+net /CAN10_L kind named
+net /RXD8 class = Default @ sch ser-13_can_termination_place.kicad_sch note "effective net class"
+net /RXD8 kind named
+net /RXD9 class = Default @ sch ser-13_can_termination_place.kicad_sch note "effective net class"
+net /RXD9 kind named
+net /RXD10 class = Default @ sch ser-13_can_termination_place.kicad_sch note "effective net class"
+net /RXD10 kind named
+net /TXD8 class = Default @ sch ser-13_can_termination_place.kicad_sch note "effective net class"
+net /TXD8 kind named
+net /TXD9 class = Default @ sch ser-13_can_termination_place.kicad_sch note "effective net class"
+net /TXD9 kind named
+net /TXD10 class = Default @ sch ser-13_can_termination_place.kicad_sch note "effective net class"
+net /TXD10 kind named
 net GND class = Default @ sch ser-13_can_termination_place.kicad_sch note "effective net class"
 net GND kind power
 part C5 field Value = 4n7 @ sch ser-13_can_termination_place.kicad_sch
@@ -256,6 +321,30 @@ part J7 flag on_board = yes @ sch ser-13_can_termination_place.kicad_sch
 part J7 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
 part J7 unit 1 sheet / uuid 5e130000-0000-4000-8000-000000000246 line 648 at 139.7,139.7 rot 0
 part J7 value = text Screw_Terminal_01x03 @ sch ser-13_can_termination_place.kicad_sch note "from the Value field"
+part J8 field Value = Screw_Terminal_01x03 @ sch ser-13_can_termination_place.kicad_sch
+part J8 flag dnp = no @ sch ser-13_can_termination_place.kicad_sch
+part J8 flag exclude_from_sim = no @ sch ser-13_can_termination_place.kicad_sch
+part J8 flag in_bom = yes @ sch ser-13_can_termination_place.kicad_sch
+part J8 flag on_board = yes @ sch ser-13_can_termination_place.kicad_sch
+part J8 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J8 unit 1 sheet / uuid 5e130000-0000-4000-8000-000000000300 line 757 at 57.15,198.12 rot 0
+part J8 value = text Screw_Terminal_01x03 @ sch ser-13_can_termination_place.kicad_sch note "from the Value field"
+part J9 field Value = Screw_Terminal_01x03 @ sch ser-13_can_termination_place.kicad_sch
+part J9 flag dnp = no @ sch ser-13_can_termination_place.kicad_sch
+part J9 flag exclude_from_sim = no @ sch ser-13_can_termination_place.kicad_sch
+part J9 flag in_bom = yes @ sch ser-13_can_termination_place.kicad_sch
+part J9 flag on_board = yes @ sch ser-13_can_termination_place.kicad_sch
+part J9 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J9 unit 1 sheet / uuid 5e130000-0000-4000-8000-000000000355 line 857 at 57.15,248.92 rot 0
+part J9 value = text Screw_Terminal_01x03 @ sch ser-13_can_termination_place.kicad_sch note "from the Value field"
+part J10 field Value = Screw_Terminal_01x03 @ sch ser-13_can_termination_place.kicad_sch
+part J10 flag dnp = no @ sch ser-13_can_termination_place.kicad_sch
+part J10 flag exclude_from_sim = no @ sch ser-13_can_termination_place.kicad_sch
+part J10 flag in_bom = yes @ sch ser-13_can_termination_place.kicad_sch
+part J10 flag on_board = yes @ sch ser-13_can_termination_place.kicad_sch
+part J10 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J10 unit 1 sheet / uuid 5e130000-0000-4000-8000-000000000403 line 945 at 57.15,299.72 rot 0
+part J10 value = text Screw_Terminal_01x03 @ sch ser-13_can_termination_place.kicad_sch note "from the Value field"
 part JP3 field Value = TERM @ sch ser-13_can_termination_place.kicad_sch
 part JP3 flag dnp = no @ sch ser-13_can_termination_place.kicad_sch
 part JP3 flag exclude_from_sim = no @ sch ser-13_can_termination_place.kicad_sch
@@ -320,6 +409,38 @@ part R8 flag on_board = yes @ sch ser-13_can_termination_place.kicad_sch
 part R8 lib Device:R sheet / symbol Device:R
 part R8 unit 1 sheet / uuid 5e130000-0000-4000-8000-000000000259 line 676 at 241.3,139.7 rot 0
 part R8 value = text 60.4 @ sch ser-13_can_termination_place.kicad_sch note "from the Value field"
+part R9 field Value = 240 @ sch ser-13_can_termination_place.kicad_sch
+part R9 flag dnp = no @ sch ser-13_can_termination_place.kicad_sch
+part R9 flag exclude_from_sim = no @ sch ser-13_can_termination_place.kicad_sch
+part R9 flag in_bom = yes @ sch ser-13_can_termination_place.kicad_sch
+part R9 flag on_board = yes @ sch ser-13_can_termination_place.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 5e130000-0000-4000-8000-000000000311 line 778 at 73.66,195.58 rot 0
+part R9 value = text 240 @ sch ser-13_can_termination_place.kicad_sch note "from the Value field"
+part R10 field Value = 240 @ sch ser-13_can_termination_place.kicad_sch
+part R10 flag dnp = no @ sch ser-13_can_termination_place.kicad_sch
+part R10 flag exclude_from_sim = no @ sch ser-13_can_termination_place.kicad_sch
+part R10 flag in_bom = yes @ sch ser-13_can_termination_place.kicad_sch
+part R10 flag on_board = yes @ sch ser-13_can_termination_place.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid 5e130000-0000-4000-8000-000000000318 line 790 at 90.17,195.58 rot 0
+part R10 value = text 240 @ sch ser-13_can_termination_place.kicad_sch note "from the Value field"
+part R11 field Value = 60 @ sch ser-13_can_termination_place.kicad_sch
+part R11 flag dnp = no @ sch ser-13_can_termination_place.kicad_sch
+part R11 flag exclude_from_sim = no @ sch ser-13_can_termination_place.kicad_sch
+part R11 flag in_bom = yes @ sch ser-13_can_termination_place.kicad_sch
+part R11 flag on_board = yes @ sch ser-13_can_termination_place.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 5e130000-0000-4000-8000-000000000366 line 878 at 73.66,246.38 rot 0
+part R11 value = text 60 @ sch ser-13_can_termination_place.kicad_sch note "from the Value field"
+part R12 field Value = 1.3k @ sch ser-13_can_termination_place.kicad_sch
+part R12 flag dnp = no @ sch ser-13_can_termination_place.kicad_sch
+part R12 flag exclude_from_sim = no @ sch ser-13_can_termination_place.kicad_sch
+part R12 flag in_bom = yes @ sch ser-13_can_termination_place.kicad_sch
+part R12 flag on_board = yes @ sch ser-13_can_termination_place.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 5e130000-0000-4000-8000-000000000414 line 966 at 73.66,297.18 rot 0
+part R12 value = text 1.3k @ sch ser-13_can_termination_place.kicad_sch note "from the Value field"
 part U1 field Value = TCAN1044VDR @ sch ser-13_can_termination_place.kicad_sch
 part U1 flag dnp = no @ sch ser-13_can_termination_place.kicad_sch
 part U1 flag exclude_from_sim = no @ sch ser-13_can_termination_place.kicad_sch
@@ -376,6 +497,30 @@ part U7 flag on_board = yes @ sch ser-13_can_termination_place.kicad_sch
 part U7 lib Interface_CAN_LIN:TCAN1044V sheet / symbol Interface_CAN_LIN:TCAN1044V
 part U7 unit 1 sheet / uuid 5e130000-0000-4000-8000-000000000225 line 602 at 88.9,139.7 rot 0
 part U7 value = text TCAN1044VDR @ sch ser-13_can_termination_place.kicad_sch note "from the Value field"
+part U8 field Value = TCAN1044VDR @ sch ser-13_can_termination_place.kicad_sch
+part U8 flag dnp = no @ sch ser-13_can_termination_place.kicad_sch
+part U8 flag exclude_from_sim = no @ sch ser-13_can_termination_place.kicad_sch
+part U8 flag in_bom = yes @ sch ser-13_can_termination_place.kicad_sch
+part U8 flag on_board = yes @ sch ser-13_can_termination_place.kicad_sch
+part U8 lib Interface_CAN_LIN:TCAN1044V sheet / symbol Interface_CAN_LIN:TCAN1044V
+part U8 unit 1 sheet / uuid 5e130000-0000-4000-8000-000000000271 line 703 at 40.64,198.12 rot 0
+part U8 value = text TCAN1044VDR @ sch ser-13_can_termination_place.kicad_sch note "from the Value field"
+part U9 field Value = TCAN1044VDR @ sch ser-13_can_termination_place.kicad_sch
+part U9 flag dnp = no @ sch ser-13_can_termination_place.kicad_sch
+part U9 flag exclude_from_sim = no @ sch ser-13_can_termination_place.kicad_sch
+part U9 flag in_bom = yes @ sch ser-13_can_termination_place.kicad_sch
+part U9 flag on_board = yes @ sch ser-13_can_termination_place.kicad_sch
+part U9 lib Interface_CAN_LIN:TCAN1044V sheet / symbol Interface_CAN_LIN:TCAN1044V
+part U9 unit 1 sheet / uuid 5e130000-0000-4000-8000-000000000326 line 803 at 40.64,248.92 rot 0
+part U9 value = text TCAN1044VDR @ sch ser-13_can_termination_place.kicad_sch note "from the Value field"
+part U10 field Value = TCAN1044VDR @ sch ser-13_can_termination_place.kicad_sch
+part U10 flag dnp = no @ sch ser-13_can_termination_place.kicad_sch
+part U10 flag exclude_from_sim = no @ sch ser-13_can_termination_place.kicad_sch
+part U10 flag in_bom = yes @ sch ser-13_can_termination_place.kicad_sch
+part U10 flag on_board = yes @ sch ser-13_can_termination_place.kicad_sch
+part U10 lib Interface_CAN_LIN:TCAN1044V sheet / symbol Interface_CAN_LIN:TCAN1044V
+part U10 unit 1 sheet / uuid 5e130000-0000-4000-8000-000000000374 line 891 at 40.64,299.72 rot 0
+part U10 value = text TCAN1044VDR @ sch ser-13_can_termination_place.kicad_sch note "from the Value field"
 pin C5 1 name "" unit 1 net /CAN5_MID
 pin C5 1 type = passive @ sch ser-13_can_termination_place.kicad_sch
 pin C5 2 name "" unit 1 net GND
@@ -434,6 +579,24 @@ pin J7 2 name Pin_2 unit 1 net /CAN7_L
 pin J7 2 type = passive @ sch ser-13_can_termination_place.kicad_sch
 pin J7 3 name Pin_3 unit 1 net GND
 pin J7 3 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin J8 1 name Pin_1 unit 1 net /CAN8_H
+pin J8 1 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin J8 2 name Pin_2 unit 1 net /CAN8_L
+pin J8 2 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin J8 3 name Pin_3 unit 1 net GND
+pin J8 3 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin J9 1 name Pin_1 unit 1 net /CAN9_H
+pin J9 1 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin J9 2 name Pin_2 unit 1 net /CAN9_L
+pin J9 2 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin J9 3 name Pin_3 unit 1 net GND
+pin J9 3 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin J10 1 name Pin_1 unit 1 net /CAN10_H
+pin J10 1 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin J10 2 name Pin_2 unit 1 net /CAN10_L
+pin J10 2 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin J10 3 name Pin_3 unit 1 net GND
+pin J10 3 type = passive @ sch ser-13_can_termination_place.kicad_sch
 pin JP3 1 name A unit 1 net /CAN3_T
 pin JP3 1 type = passive @ sch ser-13_can_termination_place.kicad_sch
 pin JP3 2 name B unit 1 net /CAN3_L
@@ -466,6 +629,22 @@ pin R8 1 name "" unit 1 net /CAN7_MID
 pin R8 1 type = passive @ sch ser-13_can_termination_place.kicad_sch
 pin R8 2 name "" unit 1 net /CAN7_L
 pin R8 2 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin R9 1 name "" unit 1 net /CAN8_H
+pin R9 1 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin R9 2 name "" unit 1 net /CAN8_L
+pin R9 2 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin R10 1 name "" unit 1 net /CAN8_H
+pin R10 1 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin R10 2 name "" unit 1 net /CAN8_L
+pin R10 2 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin R11 1 name "" unit 1 net /CAN9_H
+pin R11 1 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin R11 2 name "" unit 1 net /CAN9_L
+pin R11 2 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin R12 1 name "" unit 1 net /CAN10_H
+pin R12 1 type = passive @ sch ser-13_can_termination_place.kicad_sch
+pin R12 2 name "" unit 1 net /CAN10_L
+pin R12 2 type = passive @ sch ser-13_can_termination_place.kicad_sch
 pin U1 1 name TXD unit 1 net /CAN1_TX
 pin U1 1 type = input @ sch ser-13_can_termination_place.kicad_sch
 pin U1 2 name GND unit 1 net GND
@@ -578,6 +757,54 @@ pin U7 7 name CANH unit 1 net /CAN7_H
 pin U7 7 type = bidirectional @ sch ser-13_can_termination_place.kicad_sch
 pin U7 8 name STB unit 1 net GND
 pin U7 8 type = input @ sch ser-13_can_termination_place.kicad_sch
+pin U8 1 name TXD unit 1 net /TXD8
+pin U8 1 type = input @ sch ser-13_can_termination_place.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch ser-13_can_termination_place.kicad_sch
+pin U8 3 name VCC unit 1 net +5V
+pin U8 3 type = power_in @ sch ser-13_can_termination_place.kicad_sch
+pin U8 4 name RXD unit 1 net /RXD8
+pin U8 4 type = output @ sch ser-13_can_termination_place.kicad_sch
+pin U8 5 name VIO unit 1 net +3V3
+pin U8 5 type = power_in @ sch ser-13_can_termination_place.kicad_sch
+pin U8 6 name CANL unit 1 net /CAN8_L
+pin U8 6 type = bidirectional @ sch ser-13_can_termination_place.kicad_sch
+pin U8 7 name CANH unit 1 net /CAN8_H
+pin U8 7 type = bidirectional @ sch ser-13_can_termination_place.kicad_sch
+pin U8 8 name STB unit 1 net GND
+pin U8 8 type = input @ sch ser-13_can_termination_place.kicad_sch
+pin U9 1 name TXD unit 1 net /TXD9
+pin U9 1 type = input @ sch ser-13_can_termination_place.kicad_sch
+pin U9 2 name GND unit 1 net GND
+pin U9 2 type = power_in @ sch ser-13_can_termination_place.kicad_sch
+pin U9 3 name VCC unit 1 net +5V
+pin U9 3 type = power_in @ sch ser-13_can_termination_place.kicad_sch
+pin U9 4 name RXD unit 1 net /RXD9
+pin U9 4 type = output @ sch ser-13_can_termination_place.kicad_sch
+pin U9 5 name VIO unit 1 net +3V3
+pin U9 5 type = power_in @ sch ser-13_can_termination_place.kicad_sch
+pin U9 6 name CANL unit 1 net /CAN9_L
+pin U9 6 type = bidirectional @ sch ser-13_can_termination_place.kicad_sch
+pin U9 7 name CANH unit 1 net /CAN9_H
+pin U9 7 type = bidirectional @ sch ser-13_can_termination_place.kicad_sch
+pin U9 8 name STB unit 1 net GND
+pin U9 8 type = input @ sch ser-13_can_termination_place.kicad_sch
+pin U10 1 name TXD unit 1 net /TXD10
+pin U10 1 type = input @ sch ser-13_can_termination_place.kicad_sch
+pin U10 2 name GND unit 1 net GND
+pin U10 2 type = power_in @ sch ser-13_can_termination_place.kicad_sch
+pin U10 3 name VCC unit 1 net +5V
+pin U10 3 type = power_in @ sch ser-13_can_termination_place.kicad_sch
+pin U10 4 name RXD unit 1 net /RXD10
+pin U10 4 type = output @ sch ser-13_can_termination_place.kicad_sch
+pin U10 5 name VIO unit 1 net +3V3
+pin U10 5 type = power_in @ sch ser-13_can_termination_place.kicad_sch
+pin U10 6 name CANL unit 1 net /CAN10_L
+pin U10 6 type = bidirectional @ sch ser-13_can_termination_place.kicad_sch
+pin U10 7 name CANH unit 1 net /CAN10_H
+pin U10 7 type = bidirectional @ sch ser-13_can_termination_place.kicad_sch
+pin U10 8 name STB unit 1 net GND
+pin U10 8 type = input @ sch ser-13_can_termination_place.kicad_sch
 sheet / name "" file ser-13_can_termination_place.kicad_sch uuid /
 source file ser-13_can_termination_place.kicad_sch
 source tool kicad

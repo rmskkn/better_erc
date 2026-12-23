@@ -43,7 +43,7 @@ References used throughout:
 | [`LAY-21` Silk without revision, date code or a blank for serial and assembly revision](lay-21.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LAY-22` Copper or parts too close to the board edge or a V-score line (copper under 0.5 mm, parts under 3 mm)](lay-22.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LAY-23` Silk over pads or vias, text too small for the fab, bottom text not mirrored](lay-23.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
-| [`LAY-24` Fab notes without the stackup, controlled-impedance nets and targets, or an IPC-356 netlist (catches inverted inner layers)](lay-24.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`LAY-24` Fab notes without the stackup, controlled-impedance nets and targets, or an IPC-356 netlist (catches inverted inner layers)](lay-24.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LAY-25` Hot parts next to oscillators, references, ADCs or temperature sensors](lay-25.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 
 <!-- berc:checks-end -->

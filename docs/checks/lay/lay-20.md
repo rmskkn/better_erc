@@ -18,7 +18,7 @@
 
 **Example.** A board with four identical 6-pin sensor headers along one edge, three rotated 0° and one rotated 180° to ease routing: the fourth sensor gets its cable reversed at the first installation.
 
-**How to check.** Group the fitted connectors by footprint, board side and the direction their pins run, and split each group into rows: connectors that stand in line with their pins, at most `row` apart across. Where pin 1 is at one end on some and at the other end on the rest, report the fewer ones, or all of them when it is a tie. Connectors on facing board edges or at a right angle to each other are not compared: there the edge gives the reason. Connectors without a pad numbered `1` (USB-C) are left out.
+**How to check.** Group the fitted connectors by footprint, board side and the direction their pins run, and split each group into rows: connectors that stand in line with their pins, at most `row` apart across. Where pin 1 is at one end on some and at the other end on the rest, report the fewer ones, or all of them when it is a tie. Connectors on facing board edges or at a right angle to each other are not compared: there the edge gives the reason. Connectors without a pad numbered `1` (USB-C) are left out. The 3 mm of `row` is a chosen value.
 
 **Fix.** One orientation per connector type, or keyed connectors where routing forces a different orientation.
 

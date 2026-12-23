@@ -1,0 +1,135 @@
+# What better_erc finds on rate-26_electrolytic_life.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-12"
+subjects = ["part C4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R11"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R12"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U2"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R11", "part R12"]
+
+[[finding]]
+check = "BOM-20"
+subjects = ["part C1"]
+
+[[finding]]
+check = "BOM-20"
+subjects = ["part C2"]
+
+[[finding]]
+check = "BOM-20"
+subjects = ["part C3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +12V_B", "part U1"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V", "part U2"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW1", "part U1"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board rate-26_electrolytic_life"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V_B", "pin J2.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V_B", "pin J2.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V_B", "pin J2.1"]
+
+[[finding]]
+check = "RAIL-26"
+subjects = ["net /SW1", "part U1"]
+
+[[finding]]
+check = "RATE-1"
+subjects = ["part C4"]
+
+[[finding]]
+check = "RATE-25"
+subjects = ["part C3"]
+
+[[finding]]
+check = "RATE-26"
+subjects = ["part C1"]
+confidence = "estimate"
+
+[[finding]]
+check = "RATE-26"
+subjects = ["part C3"]
+confidence = "estimate"
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

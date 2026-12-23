@@ -18,7 +18,7 @@
 
 **Example.** A USB 2.0 sink with default power and no PD needs one 5.1 kΩ resistor to GND on CC1 and another on CC2. Leave them out and the board is dead on every C-to-C host.
 
-**How to check.** Find Type-C receptacles by symbol or pin names (CC1/CC2, A5/B5), follow each CC net: a resistor of 5.1 kΩ (±20 %, or ±10 % if the sink reads the advertised current) to a ground net, or a pin of a part that terminates CC itself, must be there.
+**How to check.** Find Type-C receptacles by symbol or pin names (CC1/CC2, A5/B5), follow each CC net: a resistor of 5.1 kΩ (±20 %, or ±10 % if the sink reads the advertised current) to a ground net, or a pin of a part that terminates CC itself (a PD controller, the UCPD of an STM32, a port protector), also behind a series resistor of up to 1 kΩ, must be there. Whether a UCPD shows its Rd while the MCU is unpowered is [`USB-20`](usb-20.md).
 
 **Fix.** One 5.1 kΩ to GND per CC pin (never one shared, see `USB-9`), or a PD controller or port protector with dead-battery Rd.
 
@@ -47,20 +47,32 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
+  error      USB-1 #dy8     Type-C receptacle J7: J7.A5 (CC1) on /CC1_7 has no resistor to ground and goes to no CC controller: a Type-C source never turns VBUS on
+                            net /CC1_7, part J7, pin J7.A5
+                            related: net /VBUS_7
+                            rd = 5.1 kΩ (derived USB-1 default)
+                            tolerance = 0.2 (derived USB-1 default)
+                            fix: one 5.1 kΩ to GND per CC pin, or a PD controller or port protector with dead-battery Rd
   error      USB-1 #nbd     Type-C receptacle J1: J1.A5 (CC1) on /CC1_J1 has no resistor to ground and goes to no CC controller: a Type-C source never turns VBUS on
                             net /CC1_J1, part J1, pin J1.A5
-                            related: net VBUS
+                            related: net VBUS_1
+                            rd = 5.1 kΩ (derived USB-1 default)
+                            tolerance = 0.2 (derived USB-1 default)
+                            fix: one 5.1 kΩ to GND per CC pin, or a PD controller or port protector with dead-battery Rd
+  error      USB-1 #b1e     Type-C receptacle J7: J7.B5 (CC2) on /CC2_7 has no resistor to ground and goes to no CC controller: a Type-C source never turns VBUS on
+                            net /CC2_7, part J7, pin J7.B5
+                            related: net /VBUS_7
                             rd = 5.1 kΩ (derived USB-1 default)
                             tolerance = 0.2 (derived USB-1 default)
                             fix: one 5.1 kΩ to GND per CC pin, or a PD controller or port protector with dead-battery Rd
   error      USB-1 #63m     Type-C receptacle J1: J1.B5 (CC2) on /CC2_J1 has only R1 10 kΩ to ground, not 5.1 kΩ and goes to no CC controller: a Type-C source never turns VBUS on
                             net /CC2_J1, part J1, pin J1.B5
-                            related: net VBUS, part R1
+                            related: net VBUS_1, part R1
                             rd = 5.1 kΩ (derived USB-1 default)
                             tolerance = 0.2 (derived USB-1 default)
                             fix: one 5.1 kΩ to GND per CC pin, or a PD controller or port protector with dead-battery Rd
 ```
 
-USB-1 also fires on the test schematics of other checks: `eth-10_powered_device`, `hs-12_lane_directions`, `hs-1_coupling_capacitors`, `hs-8_line_capacitance`, `pas-17_stiff_capacitors`, `rate-19_pd_vbus_ratings`, `usb-13_vbus_sense`, `usb-20_dead_battery`, `usb-3_sbu_pull_downs`, `usb-7_two_terminations`.
+USB-1 also fires on the test schematics of other checks: `eth-10_powered_device`, `hs-12_lane_directions`, `hs-1_coupling_capacitors`, `hs-8_line_capacitance`, `pas-17_stiff_capacitors`, `usb-13_vbus_sense`, `usb-3_sbu_pull_downs`.
 
 <!-- berc:generated-end -->

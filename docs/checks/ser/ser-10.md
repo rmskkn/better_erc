@@ -18,7 +18,7 @@
 
 **Example.** An SN75176B on a 5 V bus with 120 Ω at both ends: its datasheet's own design procedure adds external failsafe biasing for +200 mV. SLLA272 works the numbers: with 4.75 V minimum supply, 250 mV target and 120 Ω line, two 523 Ω bias resistors at one end.
 
-**How to check.** better_erc (`erc_checks/src/ser/ser_10.rs`) reads `receiver_threshold` from the [part data](../../part-database.md) (`CFG-5`): the voltage between A and B above which the receiver certainly reads high. Below 0 V the receiver is fail-safe on an idle bus, and the check is quiet; it is also quiet on a transceiver without this figure. The bias pair is searched on the lines behind chokes, fuses and small series resistors. A bias behind a jumper, a switch, a transistor or a controller's pin is not judged. With a termination on the board, the pair must leave at least the threshold across it at the rail's highest voltage; a termination at the other end halves the voltage and is not counted. If another node of the bus has the bias pair, waive the finding.
+**How to check.** better_erc (`erc_checks/src/ser/ser_10.rs`) reads `receiver_threshold` from the [part data](../../part-database.md) (`CFG-5`): the voltage between A and B above which the receiver certainly reads high. Below 0 V the receiver is fail-safe on an idle bus, and the check is quiet; it is also quiet on a transceiver without this figure. The bias pair is searched on the lines behind chokes, fuses and small series resistors. A bias behind a jumper, a switch, a transistor or a controller's pin is not judged. With a termination on the board, the pair must leave at least the threshold across it at the rail's highest voltage; a termination at the other end halves the voltage and is not counted. If another node of the bus has the bias pair, waive the finding. A termination behind a capacitor takes no current from the bias and does not count.
 
 **Fix.** Use a transceiver with built-in failsafe (THVD1450, SN65HVD72 class), or add the bias pair at one node only; its value per SLLA272 equation 2 or SLYT324.
 
@@ -68,6 +68,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             part U6
                             related: net /RS6_A, net /RS6_B, part R61
                             U6 certainly reads high above = 200 mV (partdb builtin:ti/sn75176b.toml SN75176B)
+                            fix: a transceiver with a fail-safe receiver, or at one node of the bus a resistor from A to the supply and one from B to ground
+  warning    SER-10 #jkm    RS-485 bus of U8: R83 and R84 hold A only 29.821 mV above B across the 120 Ω termination, where 200 mV is needed; on an idle bus its receiver output is undefined
+                            part U8
+                            related: net +5V, net /RS8_A, net /RS8_B, part R83, part R84
+                            U8 certainly reads high above = 200 mV (partdb builtin:ti/sn75176b.toml SN75176B)
+                            +5V = 5 V (derived voltage from the net name)
                             fix: a transceiver with a fail-safe receiver, or at one node of the bus a resistor from A to the supply and one from B to ground
 ```
 

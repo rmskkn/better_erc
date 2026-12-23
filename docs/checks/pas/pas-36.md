@@ -16,13 +16,15 @@
 
 **What it catches.** A common-mode choke on a differential interface whose differential-mode cut-off is below the signal's bandwidth (a CAN or power-line choke on USB 2 high speed), or whose leakage inductance distorts the signal. USB 3 and PCIe chokes in general are `HS-9`'s.
 
-**Why it matters.** A good signal choke passes the differential signal untouched (flux cancels) and only impedes what is common to both lines. Chokes made for CAN have tens of microhenries common-mode and a leakage (stray) inductance around 0.1 µH (TDK ACT45B) that is fine at 1 Mbit/s and destroys a 480 Mbit/s eye. Chokes for high-speed data list a differential cut-off of GHz.
+**Why it matters.** A good signal choke passes the differential signal untouched (flux cancels) and only impedes what is common to both lines. Chokes made for CAN have tens of microhenries common-mode and a leakage (stray) inductance around 0.1 µH (TDK ACT45B) that is fine at 1 Mbit/s and closes a 480 Mbit/s eye from about 0.13 µH up. Chokes for high-speed data list a differential cut-off of GHz.
 
 **Example.** A 51 µH CAN choke reused on a USB 2 port to save a part number: enumeration fails at high speed, full speed works.
 
 **How to check.** For chokes on a recognised bus, work out the cut-off frequency from the leakage inductance and the impedance of the pair, and compare it with half the bit rate.
 
-better_erc (`erc_checks/src/pas/pas_36.rs`) takes the bit rate from `speed` under `[nets]` in the project file, else for USB 2.0 from the part data of the transceivers on the pair. The stray inductance and the impedance of the pair (`pair_impedance`, 100 Ω) give a cut-off frequency, and a choke is reported when that is below half the bit rate, the fundamental of alternating bits. A choke without data, a pair of unknown rate and the current through the choke are not judged. Chokes on multi-gigabit lanes are reported by `HS-9`.
+better_erc (`erc_checks/src/pas/pas_36.rs`) takes the bit rate from `speed` under `[nets]` in the project file, else for USB 2.0 from the part data of the transceivers on the pair. The stray inductance and the impedance of the pair (`pair_impedance`, 100 Ω) give the cut-off frequency `2 Z / (2 π L)`: the inductance lies between a driver and a load that both have the impedance of the pair. A choke is reported when that is below half the bit rate, the fundamental of alternating bits. A choke without data, a pair of unknown rate and the current through the choke are not judged. Chokes on multi-gigabit lanes are reported by `HS-9`.
+
+The defaults of `pair_impedance` and `series_max` are chosen values: no source states them.
 
 **Fix.** A choke specified for the interface.
 
@@ -51,20 +53,20 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
-  warning    PAS-36 #x76    common-mode choke L1 puts 150 nH of leakage inductance in a pair for 480 Mbit/s: it cuts the signal off from 106.103 MHz, and half the bit rate has to pass
+  warning    PAS-36 #x76    common-mode choke L1 puts 150 nH of leakage inductance in a pair for 480 Mbit/s: it cuts the signal off from 212.207 MHz, and half the bit rate has to pass
                             part L1
                             related: net /A_CN, net /A_CP, net /A_N, net /A_P, part U1
                             leakage inductance = 150 nH (datasheet ACT45B p. 1, 51 µH type at 100 kHz)
                             bit rate = 480 Mbit/s (datasheet USB3315-2.1 p. 1, high speed)
                             fix: a common-mode choke that its datasheet specifies for this interface
                             input in1:98380b91796444e4
-  warning    PAS-36 #v65    common-mode choke L4 puts 80 nH of leakage inductance in a pair for 480 Mbit/s: it cuts the signal off from 198.944 MHz, and half the bit rate has to pass
+  warning    PAS-36 #v65    common-mode choke L4 puts 200 nH of leakage inductance in a pair for 480 Mbit/s: it cuts the signal off from 159.155 MHz, and half the bit rate has to pass
                             part L4
                             related: net /D_CN, net /D_CP, net /D_N, net /D_P
-                            leakage inductance = 80 nH (datasheet ACT45B p. 1, 22 µH type at 100 kHz)
+                            leakage inductance = 200 nH (datasheet ACT45B p. 1, 100 µH type at 100 kHz)
                             bit rate = 480 Mbit/s (derived the speed the project file states for the line)
                             fix: a common-mode choke that its datasheet specifies for this interface
-                            input in1:e5c8fd8dc6d06c82
+                            input in1:ca5096f5fe708ad1
 ```
 
 <!-- berc:generated-end -->

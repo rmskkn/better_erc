@@ -72,9 +72,17 @@ struct Supply {
     limiters: BTreeSet<PartId>,
 }
 
-/// Whether a link lets an inrush through: copper, a 0 Ω resistor, a ferrite, a fuse
+/// The least resistance taken to limit an inrush: a shunt of milliohms lets more through than the rail can give
+const LIMITS_FROM_OHMS: f64 = 1.0;
+
+/// Whether a link lets an inrush through: copper, a resistor below [`LIMITS_FROM_OHMS`], a ferrite, a fuse
 fn hard(l: &Link) -> bool {
-    l.transparent() || matches!(l.kind, LinkKind::Ferrite | LinkKind::Fuse)
+    l.transparent()
+        || match l.kind {
+            LinkKind::Ferrite | LinkKind::Fuse => true,
+            LinkKind::Resistor => l.ohms.is_some_and(|ohms| ohms < LIMITS_FROM_OHMS),
+            _ => false,
+        }
 }
 
 fn is_supply_name(name: &str) -> bool {
@@ -103,13 +111,15 @@ impl Supply {
         // On a rail with a regulator of its own such a link feeds something else
         if limiters.is_empty() && !made_here(cx, &nets) {
             let ohms_max = cx.param(&META, "max_series");
+            let from_outside = from_outside(cx, socket, &nets);
             limiters = nets
                 .iter()
                 .flat_map(|net| feeds.links_at(*net))
                 .filter(|link| match link.kind {
-                    LinkKind::Transistor => true,
+                    LinkKind::Transistor => !feeds_away(cx, link.part, &nets),
                     LinkKind::Resistor => {
-                        link.ohms.is_some_and(|r| r > 0.0 && r <= ohms_max)
+                        !from_outside
+                            && link.ohms.is_some_and(|r| r <= ohms_max)
                             && [link.a, link.b]
                                 .iter()
                                 .all(|net| nets.contains(net) || cx.power().is_rail(*net))
@@ -226,6 +236,21 @@ fn made_here(cx: &Ctx, nets: &BTreeSet<NetId>) -> bool {
         })
 }
 
+/// Whether power comes onto a rail through another connector: a resistor on it then leads to another load
+fn from_outside(cx: &Ctx, socket: PartId, nets: &BTreeSet<NetId>) -> bool {
+    nets.iter()
+        .filter(|net| cx.power().is_rail(**net))
+        .flat_map(|net| cx.feeds().sources_on(*net))
+        .any(|source| source.kind == SourceKind::Connector && source.part != socket)
+}
+
+/// Whether a transistor only takes power from the nets, for another load
+fn feeds_away(cx: &Ctx, part: PartId, nets: &BTreeSet<NetId>) -> bool {
+    let feeds = &cx.power_states().feeds;
+    let mut own = feeds.iter().filter(|feed| feed.part == part).peekable();
+    own.peek().is_some() && own.all(|feed| !nets.contains(&feed.to))
+}
+
 /// Whether a part makes one rail from another
 fn converts(cx: &Ctx, part: PartId) -> bool {
     cx.power_tree().of_part(part).next().is_some()
@@ -237,13 +262,16 @@ inventory::submit!(Registered(&Seq3));
 mod tests {
     #[test]
     fn card_supplies() {
-        // J1 on the MCU's +3V3, J2 behind a ferrite on it, J3 behind Q1 with the capacitor on the input side.
+        // J1 on the MCU's +3V3, J2 behind a ferrite on it, J3 behind Q1 with the capacitor on the input side,
+        // J21 on a rail from J20 whose Q21 and R23 lead to other loads, J22 behind a shunt of 10 mΩ.
         // Right: J4 behind Q2 and J5 behind 2.2 Ω, each with its capacitor at the socket
         let found = crate::testing::fingerprints(&super::Seq3, "seq-3_card_supply");
         assert_eq!(
             found,
             [
+                "SEQ-3:net +3V0|part J21",
                 "SEQ-3:net +3V3|part J1",
+                "SEQ-3:net /VDD_SD22|part J22",
                 "SEQ-3:net /VDD_SD2|part J2",
                 "SEQ-3:net /VDD_SD3|part J3",
             ],

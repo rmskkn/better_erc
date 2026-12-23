@@ -42,6 +42,18 @@ check = "DBG-4"
 subjects = ["net +60V"]
 
 [[finding]]
+check = "DBG-4"
+subjects = ["net +60V_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +60V_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +60V_D"]
+
+[[finding]]
 check = "DBG-6"
 subjects = ["net +5V"]
 
@@ -78,6 +90,10 @@ check = "NAME-13"
 subjects = ["net +1V6"]
 
 [[finding]]
+check = "NAME-13"
+subjects = ["net +60V"]
+
+[[finding]]
 check = "PAS-27"
 subjects = ["part RN1"]
 confidence = "estimate"
@@ -85,6 +101,16 @@ confidence = "estimate"
 [[finding]]
 check = "PAS-27"
 subjects = ["part RN2"]
+confidence = "estimate"
+
+[[finding]]
+check = "PAS-27"
+subjects = ["part RN6"]
+confidence = "estimate"
+
+[[finding]]
+check = "PAS-27"
+subjects = ["part RN8"]
 confidence = "estimate"
 
 [[finding]]
@@ -126,6 +152,18 @@ subjects = ["net +5V"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net +60V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +60V_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +60V_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +60V_D"]
 
 [[finding]]
 check = "TEST-4"

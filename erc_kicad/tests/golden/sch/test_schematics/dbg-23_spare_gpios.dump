@@ -1,4 +1,7 @@
 board dbg-23_spare_gpios
+label / local +3V3 at 52.07,201.93 net +3V3
+label / local GND at 52.07,204.47 net GND
+label / local GND at 139.7,200.66 net GND
 label / local IO1 at 93.98,53.34 net /IO1
 label / local IO1 at 152.4,46.99 net /IO1
 label / local IO2 at 50.8,82.55 net /IO2
@@ -41,6 +44,10 @@ label / local SPARE5 at 93.98,162.56 net /SPARE5
 label / local SPARE5 at 254,153.67 net /SPARE5
 label / local SPARE5_J at 254,161.29 net /SPARE5_J
 label / local SPARE5_J at 304.8,153.67 net /SPARE5_J
+label / local U6_LED at 52.07,207.01 net /U6_LED
+label / local U6_LED at 100.33,200.66 net /U6_LED
+label / local U6_LED_A at 100.33,208.28 net /U6_LED_A
+label / local U6_LED_A at 139.7,208.28 net /U6_LED_A
 label / power +3V3 at 50.8,46.99 net +3V3
 label / power +3V3 at 93.98,48.26 net +3V3
 label / power +3V3 at 93.98,154.94 net +3V3
@@ -107,6 +114,10 @@ net /SPARE5 class = Default @ sch dbg-23_spare_gpios.kicad_sch note "effective n
 net /SPARE5 kind named
 net /SPARE5_J class = Default @ sch dbg-23_spare_gpios.kicad_sch note "effective net class"
 net /SPARE5_J kind named
+net /U6_LED class = Default @ sch dbg-23_spare_gpios.kicad_sch note "effective net class"
+net /U6_LED kind named
+net /U6_LED_A class = Default @ sch dbg-23_spare_gpios.kicad_sch note "effective net class"
+net /U6_LED_A kind named
 net GND class = Default @ sch dbg-23_spare_gpios.kicad_sch note "effective net class"
 net GND kind power
 net unconnected-(U1-PA1-Pad4) class = Default @ sch dbg-23_spare_gpios.kicad_sch note "effective net class"
@@ -127,13 +138,19 @@ net unconnected-(U5-PA2-Pad5) class = Default @ sch dbg-23_spare_gpios.kicad_sch
 net unconnected-(U5-PA2-Pad5) kind unconnected
 net unconnected-(U5-PA3-Pad6) class = Default @ sch dbg-23_spare_gpios.kicad_sch note "effective net class"
 net unconnected-(U5-PA3-Pad6) kind unconnected
+net unconnected-(U6-PA1-Pad4) class = Default @ sch dbg-23_spare_gpios.kicad_sch note "effective net class"
+net unconnected-(U6-PA1-Pad4) kind unconnected
+net unconnected-(U6-PA2-Pad5) class = Default @ sch dbg-23_spare_gpios.kicad_sch note "effective net class"
+net unconnected-(U6-PA2-Pad5) kind unconnected
+net unconnected-(U6-PA3-Pad6) class = Default @ sch dbg-23_spare_gpios.kicad_sch note "effective net class"
+net unconnected-(U6-PA3-Pad6) kind unconnected
 part D1 field Value = GREEN @ sch dbg-23_spare_gpios.kicad_sch
 part D1 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
 part D1 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part D1 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D1 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D1 lib Device:LED sheet / symbol Device:LED
-part D1 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000026 line 144 at 203.2,50.8 rot 0
+part D1 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000026 line 151 at 203.2,50.8 rot 0
 part D1 value = text GREEN @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part D2 field Value = GREEN @ sch dbg-23_spare_gpios.kicad_sch
 part D2 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -141,7 +158,7 @@ part D2 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part D2 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D2 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D2 lib Device:LED sheet / symbol Device:LED
-part D2 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000037 line 170 at 304.8,50.8 rot 0
+part D2 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000037 line 177 at 304.8,50.8 rot 0
 part D2 value = text GREEN @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part D3 field Value = GREEN @ sch dbg-23_spare_gpios.kicad_sch
 part D3 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -149,7 +166,7 @@ part D3 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part D3 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D3 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D3 lib Device:LED sheet / symbol Device:LED
-part D3 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000061 line 224 at 101.6,86.36 rot 0
+part D3 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000061 line 231 at 101.6,86.36 rot 0
 part D3 value = text GREEN @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part D4 field Value = GREEN @ sch dbg-23_spare_gpios.kicad_sch
 part D4 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -157,7 +174,7 @@ part D4 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part D4 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D4 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D4 lib Device:LED sheet / symbol Device:LED
-part D4 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000087 line 285 at 304.8,86.36 rot 0
+part D4 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000087 line 292 at 304.8,86.36 rot 0
 part D4 value = text GREEN @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part D5 field Value = GREEN @ sch dbg-23_spare_gpios.kicad_sch
 part D5 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -165,7 +182,7 @@ part D5 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part D5 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D5 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D5 lib Device:LED sheet / symbol Device:LED
-part D5 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000113 line 341 at 101.6,121.92 rot 0
+part D5 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000113 line 348 at 101.6,121.92 rot 0
 part D5 value = text GREEN @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part D6 field Value = GREEN @ sch dbg-23_spare_gpios.kicad_sch
 part D6 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -173,7 +190,7 @@ part D6 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part D6 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D6 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D6 lib Device:LED sheet / symbol Device:LED
-part D6 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000124 line 367 at 203.2,121.92 rot 0
+part D6 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000124 line 374 at 203.2,121.92 rot 0
 part D6 value = text GREEN @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part D7 field Value = GREEN @ sch dbg-23_spare_gpios.kicad_sch
 part D7 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -181,7 +198,7 @@ part D7 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part D7 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D7 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D7 lib Device:LED sheet / symbol Device:LED
-part D7 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000135 line 393 at 304.8,121.92 rot 0
+part D7 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000135 line 400 at 304.8,121.92 rot 0
 part D7 value = text GREEN @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part D8 field Value = GREEN @ sch dbg-23_spare_gpios.kicad_sch
 part D8 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -189,7 +206,7 @@ part D8 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part D8 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D8 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D8 lib Device:LED sheet / symbol Device:LED
-part D8 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000146 line 419 at 50.8,157.48 rot 0
+part D8 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000146 line 426 at 50.8,157.48 rot 0
 part D8 value = text GREEN @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part D9 field Value = GREEN @ sch dbg-23_spare_gpios.kicad_sch
 part D9 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -197,15 +214,24 @@ part D9 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part D9 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D9 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part D9 lib Device:LED sheet / symbol Device:LED
-part D9 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000170 line 473 at 203.2,157.48 rot 0
+part D9 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000170 line 480 at 203.2,157.48 rot 0
 part D9 value = text GREEN @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
+part D10 field Description = "Light emitting diode" @ sch dbg-23_spare_gpios.kicad_sch
+part D10 field Value = GREEN @ sch dbg-23_spare_gpios.kicad_sch
+part D10 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
+part D10 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
+part D10 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
+part D10 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
+part D10 lib Device:LED sheet / symbol Device:LED
+part D10 unit 1 sheet / uuid 3c523012-0000-4000-8000-000000000000 line 546 at 139.7,204.47 rot 0
+part D10 value = text GREEN @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part J1 field Value = PWR @ sch dbg-23_spare_gpios.kicad_sch
 part J1 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
 part J1 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part J1 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part J1 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000001 line 84 at 50.8,50.8 rot 0
+part J1 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000001 line 91 at 50.8,50.8 rot 0
 part J1 value = text PWR @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part J2 field Value = SPARE @ sch dbg-23_spare_gpios.kicad_sch
 part J2 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -213,7 +239,7 @@ part J2 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part J2 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part J2 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J2 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000181 line 499 at 304.8,157.48 rot 0
+part J2 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000181 line 506 at 304.8,157.48 rot 0
 part J2 value = text SPARE @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part R1 field Value = 1k @ sch dbg-23_spare_gpios.kicad_sch
 part R1 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -221,7 +247,7 @@ part R1 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part R1 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R1 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000021 line 134 at 152.4,50.8 rot 0
+part R1 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000021 line 141 at 152.4,50.8 rot 0
 part R1 value = text 1k @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part R2 field Value = 1k @ sch dbg-23_spare_gpios.kicad_sch
 part R2 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -229,7 +255,7 @@ part R2 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part R2 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R2 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000032 line 160 at 254,50.8 rot 0
+part R2 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000032 line 167 at 254,50.8 rot 0
 part R2 value = text 1k @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part R3 field Value = 1k @ sch dbg-23_spare_gpios.kicad_sch
 part R3 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -237,7 +263,7 @@ part R3 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part R3 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R3 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000056 line 214 at 50.8,86.36 rot 0
+part R3 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000056 line 221 at 50.8,86.36 rot 0
 part R3 value = text 1k @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part R4 field Value = 1k @ sch dbg-23_spare_gpios.kicad_sch
 part R4 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -245,7 +271,7 @@ part R4 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part R4 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R4 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000082 line 275 at 254,86.36 rot 0
+part R4 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000082 line 282 at 254,86.36 rot 0
 part R4 value = text 1k @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part R5 field Value = 1k @ sch dbg-23_spare_gpios.kicad_sch
 part R5 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -253,7 +279,7 @@ part R5 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part R5 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R5 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000108 line 331 at 50.8,121.92 rot 0
+part R5 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000108 line 338 at 50.8,121.92 rot 0
 part R5 value = text 1k @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part R6 field Value = 1k @ sch dbg-23_spare_gpios.kicad_sch
 part R6 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -261,7 +287,7 @@ part R6 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part R6 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R6 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R6 lib Device:R sheet / symbol Device:R
-part R6 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000119 line 357 at 152.4,121.92 rot 0
+part R6 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000119 line 364 at 152.4,121.92 rot 0
 part R6 value = text 1k @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part R7 field Value = 1k @ sch dbg-23_spare_gpios.kicad_sch
 part R7 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -269,7 +295,7 @@ part R7 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part R7 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R7 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R7 lib Device:R sheet / symbol Device:R
-part R7 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000130 line 383 at 254,121.92 rot 0
+part R7 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000130 line 390 at 254,121.92 rot 0
 part R7 value = text 1k @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part R8 field Value = 1k @ sch dbg-23_spare_gpios.kicad_sch
 part R8 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -277,7 +303,7 @@ part R8 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part R8 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R8 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R8 lib Device:R sheet / symbol Device:R
-part R8 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000141 line 409 at 355.6,121.92 rot 0
+part R8 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000141 line 416 at 355.6,121.92 rot 0
 part R8 value = text 1k @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part R9 field Value = 1k @ sch dbg-23_spare_gpios.kicad_sch
 part R9 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -285,7 +311,7 @@ part R9 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part R9 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R9 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R9 lib Device:R sheet / symbol Device:R
-part R9 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000165 line 463 at 152.4,157.48 rot 0
+part R9 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000165 line 470 at 152.4,157.48 rot 0
 part R9 value = text 1k @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part R10 field Value = 100 @ sch dbg-23_spare_gpios.kicad_sch
 part R10 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
@@ -293,15 +319,24 @@ part R10 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part R10 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R10 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part R10 lib Device:R sheet / symbol Device:R
-part R10 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000176 line 489 at 254,157.48 rot 0
+part R10 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000176 line 496 at 254,157.48 rot 0
 part R10 value = text 100 @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
+part R11 field Description = Resistor @ sch dbg-23_spare_gpios.kicad_sch
+part R11 field Value = 1k @ sch dbg-23_spare_gpios.kicad_sch
+part R11 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
+part R11 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
+part R11 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
+part R11 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 3c52300d-0000-4000-8000-000000000000 line 536 at 100.33,204.47 rot 0
+part R11 value = text 1k @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part TP1 field Value = TestPoint @ sch dbg-23_spare_gpios.kicad_sch
 part TP1 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
 part TP1 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part TP1 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part TP1 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part TP1 lib Connector:TestPoint sheet / symbol Connector:TestPoint
-part TP1 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000067 line 240 at 152.4,86.36 rot 0
+part TP1 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000067 line 247 at 152.4,86.36 rot 0
 part TP1 value = text TestPoint @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part U1 field Footprint = Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm @ sch dbg-23_spare_gpios.kicad_sch
 part U1 field Value = MCU @ sch dbg-23_spare_gpios.kicad_sch
@@ -310,7 +345,7 @@ part U1 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part U1 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part U1 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part U1 lib MCU_ST_STM32G0:MCU_IO4_Test sheet / symbol MCU_ST_STM32G0:MCU_IO4_Test
-part U1 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000008 line 106 at 101.6,50.8 rot 0
+part U1 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000008 line 113 at 101.6,50.8 rot 0
 part U1 value = text MCU @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part U2 field Footprint = Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm @ sch dbg-23_spare_gpios.kicad_sch
 part U2 field Value = MCU @ sch dbg-23_spare_gpios.kicad_sch
@@ -319,7 +354,7 @@ part U2 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part U2 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part U2 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part U2 lib MCU_ST_STM32G0:MCU_IO4_Test sheet / symbol MCU_ST_STM32G0:MCU_IO4_Test
-part U2 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000043 line 186 at 355.6,50.8 rot 0
+part U2 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000043 line 193 at 355.6,50.8 rot 0
 part U2 value = text MCU @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part U3 field Footprint = Package_QFP:LQFP-48_7x7mm_P0.5mm @ sch dbg-23_spare_gpios.kicad_sch
 part U3 field Value = MCU @ sch dbg-23_spare_gpios.kicad_sch
@@ -328,7 +363,7 @@ part U3 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part U3 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part U3 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part U3 lib MCU_ST_STM32G0:MCU_IO4_Test sheet / symbol MCU_ST_STM32G0:MCU_IO4_Test
-part U3 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000070 line 248 at 203.2,86.36 rot 0
+part U3 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000070 line 255 at 203.2,86.36 rot 0
 part U3 value = text MCU @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part U4 field Footprint = Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm @ sch dbg-23_spare_gpios.kicad_sch
 part U4 field Value = MCU @ sch dbg-23_spare_gpios.kicad_sch
@@ -337,7 +372,7 @@ part U4 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part U4 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part U4 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part U4 lib MCU_ST_STM32G0:MCU_IO4_Test sheet / symbol MCU_ST_STM32G0:MCU_IO4_Test
-part U4 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000093 line 301 at 355.6,86.36 rot 0
+part U4 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000093 line 308 at 355.6,86.36 rot 0
 part U4 value = text MCU @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 part U5 field Footprint = Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm @ sch dbg-23_spare_gpios.kicad_sch
 part U5 field Value = MCU @ sch dbg-23_spare_gpios.kicad_sch
@@ -346,8 +381,18 @@ part U5 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
 part U5 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
 part U5 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
 part U5 lib MCU_ST_STM32G0:MCU_IO4_Test sheet / symbol MCU_ST_STM32G0:MCU_IO4_Test
-part U5 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000152 line 435 at 101.6,157.48 rot 0
+part U5 unit 1 sheet / uuid 3c523000-0000-4000-8000-000000000152 line 442 at 101.6,157.48 rot 0
 part U5 value = text MCU @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
+part U6 field Description = "Microcontroller, test symbol" @ sch dbg-23_spare_gpios.kicad_sch
+part U6 field Footprint = Package_SON:WSON-8-1EP_3x3mm_P0.5mm_EP1.6x2.0mm @ sch dbg-23_spare_gpios.kicad_sch
+part U6 field Value = STM32G0 @ sch dbg-23_spare_gpios.kicad_sch
+part U6 flag dnp = no @ sch dbg-23_spare_gpios.kicad_sch
+part U6 flag exclude_from_sim = no @ sch dbg-23_spare_gpios.kicad_sch
+part U6 flag in_bom = yes @ sch dbg-23_spare_gpios.kicad_sch
+part U6 flag on_board = yes @ sch dbg-23_spare_gpios.kicad_sch
+part U6 lib MCU_ST_STM32G0:MCU_IO4_Test sheet / symbol MCU_ST_STM32G0:MCU_IO4_Test
+part U6 unit 1 sheet / uuid 3c523004-0000-4000-8000-000000000000 line 522 at 59.69,204.47 rot 0
+part U6 value = text STM32G0 @ sch dbg-23_spare_gpios.kicad_sch note "from the Value field"
 pin D1 1 name K unit 1 net GND
 pin D1 1 type = passive @ sch dbg-23_spare_gpios.kicad_sch
 pin D1 2 name A unit 1 net /LED1
@@ -384,6 +429,10 @@ pin D9 1 name K unit 1 net GND
 pin D9 1 type = passive @ sch dbg-23_spare_gpios.kicad_sch
 pin D9 2 name A unit 1 net /LED9
 pin D9 2 type = passive @ sch dbg-23_spare_gpios.kicad_sch
+pin D10 1 name K unit 1 net GND
+pin D10 1 type = passive @ sch dbg-23_spare_gpios.kicad_sch
+pin D10 2 name A unit 1 net /U6_LED_A
+pin D10 2 type = passive @ sch dbg-23_spare_gpios.kicad_sch
 pin J1 1 name Pin_1 unit 1 net +3V3
 pin J1 1 type = passive @ sch dbg-23_spare_gpios.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -432,6 +481,10 @@ pin R10 1 name "" unit 1 net /SPARE5
 pin R10 1 type = passive @ sch dbg-23_spare_gpios.kicad_sch
 pin R10 2 name "" unit 1 net /SPARE5_J
 pin R10 2 type = passive @ sch dbg-23_spare_gpios.kicad_sch
+pin R11 1 name "" unit 1 net /U6_LED
+pin R11 1 type = passive @ sch dbg-23_spare_gpios.kicad_sch
+pin R11 2 name "" unit 1 net /U6_LED_A
+pin R11 2 type = passive @ sch dbg-23_spare_gpios.kicad_sch
 pin TP1 1 name 1 unit 1 net /SPARE2
 pin TP1 1 type = passive @ sch dbg-23_spare_gpios.kicad_sch
 pin U1 1 name VDD unit 1 net +3V3
@@ -494,6 +547,18 @@ pin U5 5 name PA2 unit 1 net unconnected-(U5-PA2-Pad5)
 pin U5 5 type = bidirectional @ sch dbg-23_spare_gpios.kicad_sch
 pin U5 6 name PA3 unit 1 net unconnected-(U5-PA3-Pad6)
 pin U5 6 type = bidirectional @ sch dbg-23_spare_gpios.kicad_sch
+pin U6 1 name VDD unit 1 net +3V3
+pin U6 1 type = power_in @ sch dbg-23_spare_gpios.kicad_sch
+pin U6 2 name VSS unit 1 net GND
+pin U6 2 type = power_in @ sch dbg-23_spare_gpios.kicad_sch
+pin U6 3 name PA0 unit 1 net /U6_LED
+pin U6 3 type = bidirectional @ sch dbg-23_spare_gpios.kicad_sch
+pin U6 4 name PA1 unit 1 net unconnected-(U6-PA1-Pad4)
+pin U6 4 type = bidirectional @ sch dbg-23_spare_gpios.kicad_sch
+pin U6 5 name PA2 unit 1 net unconnected-(U6-PA2-Pad5)
+pin U6 5 type = bidirectional @ sch dbg-23_spare_gpios.kicad_sch
+pin U6 6 name PA3 unit 1 net unconnected-(U6-PA3-Pad6)
+pin U6 6 type = bidirectional @ sch dbg-23_spare_gpios.kicad_sch
 sheet / name "" file dbg-23_spare_gpios.kicad_sch uuid /
 source file dbg-23_spare_gpios.kicad_sch
 source tool kicad

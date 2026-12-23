@@ -22,7 +22,7 @@
 
 **How to check.** For each I2C translator found by `NET-4`, an IC or a MOSFET per line, read VIH of every device on the high side (`NET-7`) and compare it with the low-side pull-up voltage minus `margin`. Also check that no high-side device needs its pull-up at its own VDD for some other reason (a 5 V tolerance limit on the low side is then irrelevant, as the bus never exceeds the low rail).
 
-The check reports nothing when a part on the high side has no VIH in the part database, when that side has a connector or a second translator, or when a side has no pull-up resistors on the board. Isolators are left out.
+The check reports nothing when a part on the high side has no VIH in the part database, when that side has a connector or a second translator, or when a side has no pull-up resistors on the board. Isolators are left out. The `margin` of 0.1 is a chosen value.
 
 **Fix.** Remove the translator, pull the whole bus to the lower rail, and note the threshold assumption in the schematic so a later part swap does not break it.
 

@@ -2,6 +2,12 @@ board bkf-11_vbus_on_rail
 label / local 3V3_1 at 195.58,48.26 net /3V3_1
 label / local 3V3_4 at 195.58,175.26 net /3V3_4
 label / local 3V3_7 at 195.58,302.26 net /3V3_7
+label / local 3V3_9 at 43.18,439.42 net /3V3_9
+label / local 3V3_9 at 139.7,426.72 net /3V3_9
+label / local 3V3_9 at 187.96,431.8 net /3V3_9
+label / local 3V3_9 at 243.84,430.53 net /3V3_9
+label / local 3V3_10 at 43.18,490.22 net /3V3_10
+label / local 3V3_10 at 91.44,502.92 net /3V3_10
 label / local 5V_3 at 88.9,113.03 net /5V_3
 label / local 5V_3 at 195.58,111.76 net /5V_3
 label / local 5V_6 at 88.9,232.41 net /5V_6
@@ -9,18 +15,35 @@ label / local 5V_6 at 195.58,238.76 net /5V_6
 label / local 12V_3 at 195.58,106.68 net /12V_3
 label / local 12V_6 at 195.58,233.68 net /12V_6
 label / local 12V_8 at 195.58,360.68 net /12V_8
+label / local 12V_9 at 43.18,431.8 net /12V_9
+label / local 12V_9 at 43.18,436.88 net /12V_9
+label / local 12V_9 at 99.06,430.53 net /12V_9
 label / local CC1_1 at 43.18,43.18 net /CC1_1
 label / local CC1_1 at 88.9,41.91 net /CC1_1
 label / local CC1_4 at 43.18,170.18 net /CC1_4
 label / local CC1_4 at 88.9,168.91 net /CC1_4
 label / local CC1_8 at 43.18,360.68 net /CC1_8
 label / local CC1_8 at 88.9,367.03 net /CC1_8
+label / local CC1_10 at 43.18,495.3 net /CC1_10
+label / local CC1_10 at 525.78,431.8 net /CC1_10
 label / local CC2_1 at 43.18,63.5 net /CC2_1
 label / local CC2_1 at 101.6,41.91 net /CC2_1
 label / local CC2_4 at 43.18,190.5 net /CC2_4
 label / local CC2_4 at 101.6,168.91 net /CC2_4
 label / local CC2_8 at 43.18,381 net /CC2_8
 label / local CC2_8 at 101.6,367.03 net /CC2_8
+label / local CC2_10 at 43.18,497.84 net /CC2_10
+label / local CC2_10 at 525.78,452.12 net /CC2_10
+label / local EN_9 at 139.7,431.8 net /EN_9
+label / local EN_9 at 187.96,436.88 net /EN_9
+label / local EN_9 at 388.62,430.53 net /EN_9
+label / local FB_9 at 187.96,441.96 net /FB_9
+label / local FB_9 at 292.1,438.15 net /FB_9
+label / local FB_9 at 340.36,430.53 net /FB_9
+label / local ID_9 at 139.7,434.34 net /ID_9
+label / local ID_9 at 429.26,434.34 net /ID_9
+label / local SW_9 at 187.96,439.42 net /SW_9
+label / local SW_9 at 243.84,438.15 net /SW_9
 label / local VBUS_1 at 43.18,40.64 net /VBUS_1
 label / local VBUS_1 at 43.18,53.34 net /VBUS_1
 label / local VBUS_1 at 43.18,60.96 net /VBUS_1
@@ -46,6 +69,16 @@ label / local VBUS_8 at 43.18,391.16 net /VBUS_8
 label / local VBUS_8 at 88.9,359.41 net /VBUS_8
 label / local VBUS_8 at 101.6,359.41 net /VBUS_8
 label / local VBUS_8 at 195.58,365.76 net /VBUS_8
+label / local VBUS_9 at 187.96,444.5 net /VBUS_9
+label / local VBUS_9 at 292.1,430.53 net /VBUS_9
+label / local VBUS_9 at 429.26,426.72 net /VBUS_9
+label / local VBUS_10 at 91.44,495.3 net /VBUS_10
+label / local VBUS_10 at 91.44,500.38 net /VBUS_10
+label / local VBUS_10 at 485.14,430.53 net /VBUS_10
+label / local VBUS_10 at 525.78,429.26 net /VBUS_10
+label / local VBUS_10 at 525.78,441.96 net /VBUS_10
+label / local VBUS_10 at 525.78,449.58 net /VBUS_10
+label / local VBUS_10 at 525.78,462.28 net /VBUS_10
 label / power GND at 43.18,38.1 net GND
 label / power GND at 43.18,55.88 net GND
 label / power GND at 43.18,58.42 net GND
@@ -67,25 +100,54 @@ label / power GND at 43.18,373.38 net GND
 label / power GND at 43.18,375.92 net GND
 label / power GND at 43.18,393.7 net GND
 label / power GND at 43.18,396.24 net GND
+label / power GND at 43.18,434.34 net GND
+label / power GND at 43.18,492.76 net GND
 label / power GND at 88.9,49.53 net GND
 label / power GND at 88.9,176.53 net GND
+label / power GND at 91.44,497.84 net GND
+label / power GND at 99.06,438.15 net GND
 label / power GND at 101.6,49.53 net GND
 label / power GND at 101.6,176.53 net GND
 label / power GND at 139.7,49.53 net GND
+label / power GND at 139.7,429.26 net GND
 label / power GND at 144.78,175.26 net GND
 label / power GND at 144.78,177.8 net GND
+label / power GND at 187.96,434.34 net GND
 label / power GND at 195.58,45.72 net GND
 label / power GND at 195.58,109.22 net GND
 label / power GND at 195.58,172.72 net GND
 label / power GND at 195.58,236.22 net GND
 label / power GND at 195.58,299.72 net GND
 label / power GND at 195.58,363.22 net GND
+label / power GND at 340.36,438.15 net GND
+label / power GND at 388.62,438.15 net GND
+label / power GND at 429.26,436.88 net GND
+label / power GND at 485.14,438.15 net GND
+label / power GND at 525.78,426.72 net GND
+label / power GND at 525.78,444.5 net GND
+label / power GND at 525.78,447.04 net GND
+label / power GND at 525.78,464.82 net GND
+label / power GND at 525.78,467.36 net GND
+nc / at 139.7,436.88 pin U10 5
+nc / at 429.26,429.26 pin J9 2
+nc / at 429.26,431.8 pin J9 3
+nc / at 429.26,439.42 pin J9 6
+nc / at 525.78,434.34 pin J10 A6
+nc / at 525.78,436.88 pin J10 A7
+nc / at 525.78,439.42 pin J10 A8
+nc / at 525.78,454.66 pin J10 B6
+nc / at 525.78,457.2 pin J10 B7
+nc / at 525.78,459.74 pin J10 B8
 net /3V3_1 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
 net /3V3_1 kind named
 net /3V3_4 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
 net /3V3_4 kind named
 net /3V3_7 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
 net /3V3_7 kind named
+net /3V3_9 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net /3V3_9 kind named
+net /3V3_10 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net /3V3_10 kind named
 net /5V_3 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
 net /5V_3 kind named
 net /5V_6 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
@@ -96,18 +158,32 @@ net /12V_6 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective n
 net /12V_6 kind named
 net /12V_8 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
 net /12V_8 kind named
+net /12V_9 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net /12V_9 kind named
 net /CC1_1 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
 net /CC1_1 kind named
 net /CC1_4 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
 net /CC1_4 kind named
 net /CC1_8 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
 net /CC1_8 kind named
+net /CC1_10 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net /CC1_10 kind named
 net /CC2_1 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
 net /CC2_1 kind named
 net /CC2_4 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
 net /CC2_4 kind named
 net /CC2_8 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
 net /CC2_8 kind named
+net /CC2_10 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net /CC2_10 kind named
+net /EN_9 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net /EN_9 kind named
+net /FB_9 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net /FB_9 kind named
+net /ID_9 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net /ID_9 kind named
+net /SW_9 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net /SW_9 kind named
 net /VBUS_1 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
 net /VBUS_1 kind named
 net /VBUS_3 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
@@ -120,6 +196,10 @@ net /VBUS_7 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective 
 net /VBUS_7 kind named
 net /VBUS_8 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
 net /VBUS_8 kind named
+net /VBUS_9 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net /VBUS_9 kind named
+net /VBUS_10 class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net /VBUS_10 kind named
 net GND class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
 net GND kind power
 net unconnected-(J1-D+-PadA6) class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
@@ -182,13 +262,33 @@ net unconnected-(J8-SBU1-PadA8) class = Default @ sch bkf-11_vbus_on_rail.kicad_
 net unconnected-(J8-SBU1-PadA8) kind unconnected
 net unconnected-(J8-SBU2-PadB8) class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
 net unconnected-(J8-SBU2-PadB8) kind unconnected
+net unconnected-(J9-D+-Pad3) class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net unconnected-(J9-D+-Pad3) kind unconnected
+net unconnected-(J9-D--Pad2) class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net unconnected-(J9-D--Pad2) kind unconnected
+net unconnected-(J9-Shield-Pad6) class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net unconnected-(J9-Shield-Pad6) kind unconnected
+net unconnected-(J10-D+-PadA6) class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net unconnected-(J10-D+-PadA6) kind unconnected
+net unconnected-(J10-D+-PadB6) class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net unconnected-(J10-D+-PadB6) kind unconnected
+net unconnected-(J10-D--PadA7) class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net unconnected-(J10-D--PadA7) kind unconnected
+net unconnected-(J10-D--PadB7) class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net unconnected-(J10-D--PadB7) kind unconnected
+net unconnected-(J10-SBU1-PadA8) class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net unconnected-(J10-SBU1-PadA8) kind unconnected
+net unconnected-(J10-SBU2-PadB8) class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net unconnected-(J10-SBU2-PadB8) kind unconnected
+net unconnected-(U10-PA2-Pad5) class = Default @ sch bkf-11_vbus_on_rail.kicad_sch note "effective net class"
+net unconnected-(U10-PA2-Pad5) kind unconnected
 part D6 field Value = SS14 @ sch bkf-11_vbus_on_rail.kicad_sch
 part D6 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part D6 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part D6 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part D6 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part D6 lib Device:D_Schottky sheet / symbol Device:D_Schottky
-part D6 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000168 line 471 at 88.9,236.22 rot 0
+part D6 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000168 line 552 at 88.9,236.22 rot 0
 part D6 value = text SS14 @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part F3 field Value = 500mA @ sch bkf-11_vbus_on_rail.kicad_sch
 part F3 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -196,7 +296,7 @@ part F3 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part F3 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part F3 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part F3 lib Device:Polyfuse sheet / symbol Device:Polyfuse
-part F3 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000075 line 273 at 88.9,109.22 rot 0
+part F3 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000075 line 354 at 88.9,109.22 rot 0
 part F3 value = qty 0.5 A @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part J1 field Value = USB_C_Receptacle @ sch bkf-11_vbus_on_rail.kicad_sch
 part J1 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -204,7 +304,7 @@ part J1 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part J1 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part J1 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part J1 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J1 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000002 line 115 at 50.8,45.72 rot 0
+part J1 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000002 line 196 at 50.8,45.72 rot 0
 part J1 value = text USB_C_Receptacle @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part J2 field Value = Barrel_Jack @ sch bkf-11_vbus_on_rail.kicad_sch
 part J2 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -212,7 +312,7 @@ part J2 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part J2 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part J2 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part J2 lib Connector:Barrel_Jack sheet / symbol Connector:Barrel_Jack
-part J2 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000048 line 211 at 139.7,45.72 rot 0
+part J2 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000048 line 292 at 139.7,45.72 rot 0
 part J2 value = text Barrel_Jack @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part J3 field Value = USB_B_Micro @ sch bkf-11_vbus_on_rail.kicad_sch
 part J3 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -220,7 +320,7 @@ part J3 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part J3 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part J3 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part J3 lib Connector:USB_B_Micro sheet / symbol Connector:USB_B_Micro
-part J3 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000063 line 246 at 50.8,109.22 rot 0
+part J3 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000063 line 327 at 50.8,109.22 rot 0
 part J3 value = text USB_B_Micro @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part J4 field Value = USB_C_Receptacle @ sch bkf-11_vbus_on_rail.kicad_sch
 part J4 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -228,7 +328,7 @@ part J4 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part J4 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part J4 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part J4 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J4 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000089 line 302 at 50.8,172.72 rot 0
+part J4 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000089 line 383 at 50.8,172.72 rot 0
 part J4 value = text USB_C_Receptacle @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part J5 field Value = USB_B_Micro @ sch bkf-11_vbus_on_rail.kicad_sch
 part J5 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -236,7 +336,7 @@ part J5 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part J5 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part J5 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part J5 lib Connector:USB_B_Micro sheet / symbol Connector:USB_B_Micro
-part J5 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000135 line 398 at 152.4,172.72 rot 0
+part J5 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000135 line 479 at 152.4,172.72 rot 0
 part J5 value = text USB_B_Micro @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part J6 field Value = USB_B_Micro @ sch bkf-11_vbus_on_rail.kicad_sch
 part J6 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -244,7 +344,7 @@ part J6 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part J6 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part J6 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part J6 lib Connector:USB_B_Micro sheet / symbol Connector:USB_B_Micro
-part J6 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000156 line 444 at 50.8,236.22 rot 0
+part J6 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000156 line 525 at 50.8,236.22 rot 0
 part J6 value = text USB_B_Micro @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part J7 field Value = USB_B_Micro @ sch bkf-11_vbus_on_rail.kicad_sch
 part J7 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -252,7 +352,7 @@ part J7 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part J7 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part J7 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part J7 lib Connector:USB_B_Micro sheet / symbol Connector:USB_B_Micro
-part J7 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000182 line 500 at 50.8,299.72 rot 0
+part J7 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000182 line 581 at 50.8,299.72 rot 0
 part J7 value = text USB_B_Micro @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part J8 field Value = USB_C_Receptacle @ sch bkf-11_vbus_on_rail.kicad_sch
 part J8 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -260,15 +360,55 @@ part J8 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part J8 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part J8 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part J8 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J8 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000203 line 546 at 50.8,363.22 rot 0
+part J8 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000203 line 627 at 50.8,363.22 rot 0
 part J8 value = text USB_C_Receptacle @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
+part J9 field Value = USB_Micro_AB @ sch bkf-11_vbus_on_rail.kicad_sch
+part J9 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part J9 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part J9 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part J9 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part J9 lib Connector:USB_Micro_AB sheet / symbol Connector:USB_Micro_AB
+part J9 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000325 line 863 at 436.88,434.34 rot 0
+part J9 value = text USB_Micro_AB @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
+part J10 field Value = USB_C @ sch bkf-11_vbus_on_rail.kicad_sch
+part J10 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part J10 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part J10 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part J10 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part J10 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
+part J10 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000356 line 903 at 533.4,434.34 rot 0
+part J10 value = text USB_C @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
+part J11 field Value = "5V in" @ sch bkf-11_vbus_on_rail.kicad_sch
+part J11 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part J11 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part J11 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part J11 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part J11 lib Connector:Barrel_Jack sheet / symbol Connector:Barrel_Jack
+part J11 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000335 line 887 at 485.14,434.34 rot 0
+part J11 value = qty 5 V @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
+part J12 field Value = "12V in" @ sch bkf-11_vbus_on_rail.kicad_sch
+part J12 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part J12 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part J12 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part J12 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part J12 lib Connector:Barrel_Jack sheet / symbol Connector:Barrel_Jack
+part J12 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000267 line 749 at 99.06,434.34 rot 0
+part J12 value = qty 12 V @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
+part L9 field Value = 1u @ sch bkf-11_vbus_on_rail.kicad_sch
+part L9 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part L9 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part L9 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part L9 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part L9 lib Device:L sheet / symbol Device:L
+part L9 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000299 line 811 at 243.84,434.34 rot 0
+part L9 value = text 1u @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part R11 field Value = 5k1 @ sch bkf-11_vbus_on_rail.kicad_sch
 part R11 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part R11 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part R11 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part R11 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part R11 lib Device:R sheet / symbol Device:R
-part R11 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000036 line 179 at 88.9,45.72 rot 0
+part R11 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000036 line 260 at 88.9,45.72 rot 0
 part R11 value = text 5k1 @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part R12 field Value = 5k1 @ sch bkf-11_vbus_on_rail.kicad_sch
 part R12 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -276,7 +416,7 @@ part R12 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part R12 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part R12 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part R12 lib Device:R sheet / symbol Device:R
-part R12 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000042 line 195 at 101.6,45.72 rot 0
+part R12 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000042 line 276 at 101.6,45.72 rot 0
 part R12 value = text 5k1 @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part R41 field Value = 5k1 @ sch bkf-11_vbus_on_rail.kicad_sch
 part R41 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -284,7 +424,7 @@ part R41 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part R41 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part R41 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part R41 lib Device:R sheet / symbol Device:R
-part R41 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000123 line 366 at 88.9,172.72 rot 0
+part R41 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000123 line 447 at 88.9,172.72 rot 0
 part R41 value = text 5k1 @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part R42 field Value = 5k1 @ sch bkf-11_vbus_on_rail.kicad_sch
 part R42 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -292,7 +432,7 @@ part R42 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part R42 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part R42 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part R42 lib Device:R sheet / symbol Device:R
-part R42 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000129 line 382 at 101.6,172.72 rot 0
+part R42 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000129 line 463 at 101.6,172.72 rot 0
 part R42 value = text 5k1 @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part R81 field Value = 56k @ sch bkf-11_vbus_on_rail.kicad_sch
 part R81 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -300,7 +440,7 @@ part R81 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part R81 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part R81 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part R81 lib Device:R sheet / symbol Device:R
-part R81 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000237 line 610 at 88.9,363.22 rot 0
+part R81 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000237 line 691 at 88.9,363.22 rot 0
 part R81 value = text 56k @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part R82 field Value = 56k @ sch bkf-11_vbus_on_rail.kicad_sch
 part R82 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -308,15 +448,39 @@ part R82 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part R82 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part R82 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part R82 lib Device:R sheet / symbol Device:R
-part R82 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000242 line 620 at 101.6,363.22 rot 0
+part R82 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000242 line 701 at 101.6,363.22 rot 0
 part R82 value = text 56k @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
+part R91 field Value = 732k @ sch bkf-11_vbus_on_rail.kicad_sch
+part R91 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part R91 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part R91 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part R91 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part R91 lib Device:R sheet / symbol Device:R
+part R91 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000304 line 821 at 292.1,434.34 rot 0
+part R91 value = text 732k @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
+part R92 field Value = 100k @ sch bkf-11_vbus_on_rail.kicad_sch
+part R92 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part R92 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part R92 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part R92 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part R92 lib Device:R sheet / symbol Device:R
+part R92 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000309 line 831 at 340.36,434.34 rot 0
+part R92 value = text 100k @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
+part R93 field Value = 100k @ sch bkf-11_vbus_on_rail.kicad_sch
+part R93 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part R93 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part R93 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part R93 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part R93 lib Device:R sheet / symbol Device:R
+part R93 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000315 line 847 at 388.62,434.34 rot 0
+part R93 value = text 100k @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part U1 field Value = LDO_Test @ sch bkf-11_vbus_on_rail.kicad_sch
 part U1 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part U1 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part U1 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part U1 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part U1 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U1 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000054 line 227 at 203.2,45.72 rot 0
+part U1 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000054 line 308 at 203.2,45.72 rot 0
 part U1 value = text LDO_Test @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part U3 field Value = LDO_Test @ sch bkf-11_vbus_on_rail.kicad_sch
 part U3 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -324,7 +488,7 @@ part U3 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part U3 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part U3 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part U3 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U3 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000080 line 283 at 203.2,109.22 rot 0
+part U3 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000080 line 364 at 203.2,109.22 rot 0
 part U3 value = text LDO_Test @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part U4 field Value = LDO_Test @ sch bkf-11_vbus_on_rail.kicad_sch
 part U4 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -332,7 +496,7 @@ part U4 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part U4 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part U4 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part U4 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U4 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000147 line 425 at 203.2,172.72 rot 0
+part U4 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000147 line 506 at 203.2,172.72 rot 0
 part U4 value = text LDO_Test @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part U6 field Value = LDO_Test @ sch bkf-11_vbus_on_rail.kicad_sch
 part U6 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -340,7 +504,7 @@ part U6 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part U6 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part U6 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part U6 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U6 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000173 line 481 at 203.2,236.22 rot 0
+part U6 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000173 line 562 at 203.2,236.22 rot 0
 part U6 value = text LDO_Test @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part U7 field Value = LDO_Test @ sch bkf-11_vbus_on_rail.kicad_sch
 part U7 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -348,7 +512,7 @@ part U7 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part U7 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part U7 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part U7 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U7 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000194 line 527 at 203.2,299.72 rot 0
+part U7 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000194 line 608 at 203.2,299.72 rot 0
 part U7 value = text LDO_Test @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 part U8 field Value = LDO_Test @ sch bkf-11_vbus_on_rail.kicad_sch
 part U8 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
@@ -356,8 +520,48 @@ part U8 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
 part U8 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part U8 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
 part U8 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U8 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000247 line 630 at 203.2,363.22 rot 0
+part U8 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000247 line 711 at 203.2,363.22 rot 0
 part U8 value = text LDO_Test @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
+part U9 field Value = "LDO 3.3V" @ sch bkf-11_vbus_on_rail.kicad_sch
+part U9 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part U9 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part U9 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part U9 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part U9 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U9 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000259 line 729 at 50.8,434.34 rot 0
+part U9 value = text "LDO 3.3V" @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
+part U10 field Value = MCU_IO3 @ sch bkf-11_vbus_on_rail.kicad_sch
+part U10 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part U10 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part U10 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part U10 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part U10 lib MCU_Fixture:MCU_IO3 sheet / symbol MCU_Fixture:MCU_IO3
+part U10 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000276 line 765 at 147.32,434.34 rot 0
+part U10 value = text MCU_IO3 @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
+part U11 field Value = TPS61023 @ sch bkf-11_vbus_on_rail.kicad_sch
+part U11 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part U11 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part U11 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part U11 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part U11 lib Regulator_Switching:Boost_EN_Test sheet / symbol Regulator_Switching:Boost_EN_Test
+part U11 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000289 line 787 at 195.58,434.34 rot 0
+part U11 value = text TPS61023 @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
+part U12 field Value = FUSB302B @ sch bkf-11_vbus_on_rail.kicad_sch
+part U12 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part U12 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part U12 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part U12 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part U12 lib Interface_USB:FUSB302B sheet / symbol Interface_USB:FUSB302B
+part U12 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000383 line 973 at 50.8,497.84 rot 0
+part U12 value = text FUSB302B @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
+part U13 field Value = "LDO 3.3V" @ sch bkf-11_vbus_on_rail.kicad_sch
+part U13 flag dnp = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part U13 flag exclude_from_sim = no @ sch bkf-11_vbus_on_rail.kicad_sch
+part U13 flag in_bom = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part U13 flag on_board = yes @ sch bkf-11_vbus_on_rail.kicad_sch
+part U13 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U13 unit 1 sheet / uuid bf110000-0000-4000-8000-000000000393 line 993 at 99.06,497.84 rot 0
+part U13 value = text "LDO 3.3V" @ sch bkf-11_vbus_on_rail.kicad_sch note "from the Value field"
 pin D6 1 name K unit 1 net /5V_6
 pin D6 1 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
 pin D6 2 name A unit 1 net /VBUS_6
@@ -520,6 +724,64 @@ pin J8 B12 name GND unit 1 net GND
 pin J8 B12 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
 pin J8 S1 name SHIELD unit 1 net GND
 pin J8 S1 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J9 1 name VBUS unit 1 net /VBUS_9
+pin J9 1 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J9 2 name D- unit 1 nc net unconnected-(J9-D--Pad2)
+pin J9 2 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J9 3 name D+ unit 1 nc net unconnected-(J9-D+-Pad3)
+pin J9 3 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J9 4 name ID unit 1 net /ID_9
+pin J9 4 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J9 5 name GND unit 1 net GND
+pin J9 5 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J9 6 name Shield unit 1 nc net unconnected-(J9-Shield-Pad6)
+pin J9 6 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 A1 name GND unit 1 net GND
+pin J10 A1 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 A4 name VBUS unit 1 net /VBUS_10
+pin J10 A4 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 A5 name CC1 unit 1 net /CC1_10
+pin J10 A5 type = bidirectional @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 A6 name D+ unit 1 nc net unconnected-(J10-D+-PadA6)
+pin J10 A6 type = bidirectional @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 A7 name D- unit 1 nc net unconnected-(J10-D--PadA7)
+pin J10 A7 type = bidirectional @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 A8 name SBU1 unit 1 nc net unconnected-(J10-SBU1-PadA8)
+pin J10 A8 type = bidirectional @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 A9 name VBUS unit 1 net /VBUS_10
+pin J10 A9 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 A12 name GND unit 1 net GND
+pin J10 A12 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 B1 name GND unit 1 net GND
+pin J10 B1 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 B4 name VBUS unit 1 net /VBUS_10
+pin J10 B4 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 B5 name CC2 unit 1 net /CC2_10
+pin J10 B5 type = bidirectional @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 B6 name D+ unit 1 nc net unconnected-(J10-D+-PadB6)
+pin J10 B6 type = bidirectional @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 B7 name D- unit 1 nc net unconnected-(J10-D--PadB7)
+pin J10 B7 type = bidirectional @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 B8 name SBU2 unit 1 nc net unconnected-(J10-SBU2-PadB8)
+pin J10 B8 type = bidirectional @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 B9 name VBUS unit 1 net /VBUS_10
+pin J10 B9 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 B12 name GND unit 1 net GND
+pin J10 B12 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J10 S1 name SHIELD unit 1 net GND
+pin J10 S1 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J11 1 name "" unit 1 net /VBUS_10
+pin J11 1 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J11 2 name "" unit 1 net GND
+pin J11 2 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J12 1 name "" unit 1 net /12V_9
+pin J12 1 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin J12 2 name "" unit 1 net GND
+pin J12 2 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin L9 1 name "" unit 1 net /3V3_9
+pin L9 1 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin L9 2 name "" unit 1 net /SW_9
+pin L9 2 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
 pin R11 1 name "" unit 1 net /CC1_1
 pin R11 1 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
 pin R11 2 name "" unit 1 net GND
@@ -544,6 +806,18 @@ pin R82 1 name "" unit 1 net /VBUS_8
 pin R82 1 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
 pin R82 2 name "" unit 1 net /CC2_8
 pin R82 2 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin R91 1 name "" unit 1 net /VBUS_9
+pin R91 1 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin R91 2 name "" unit 1 net /FB_9
+pin R91 2 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin R92 1 name "" unit 1 net /FB_9
+pin R92 1 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin R92 2 name "" unit 1 net GND
+pin R92 2 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin R93 1 name "" unit 1 net /EN_9
+pin R93 1 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
+pin R93 2 name "" unit 1 net GND
+pin R93 2 type = passive @ sch bkf-11_vbus_on_rail.kicad_sch
 pin U1 1 name VIN unit 1 net /VBUS_1
 pin U1 1 type = power_in @ sch bkf-11_vbus_on_rail.kicad_sch
 pin U1 2 name GND unit 1 net GND
@@ -580,6 +854,52 @@ pin U8 2 name GND unit 1 net GND
 pin U8 2 type = power_in @ sch bkf-11_vbus_on_rail.kicad_sch
 pin U8 3 name VOUT unit 1 net /VBUS_8
 pin U8 3 type = power_out @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U9 1 name IN unit 1 net /12V_9
+pin U9 1 type = power_in @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U9 2 name GND unit 1 net GND
+pin U9 2 type = power_in @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U9 3 name EN unit 1 net /12V_9
+pin U9 3 type = input @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U9 4 name OUT unit 1 net /3V3_9
+pin U9 4 type = power_out @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U10 1 name VDD unit 1 net /3V3_9
+pin U10 1 type = power_in @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U10 2 name VSS unit 1 net GND
+pin U10 2 type = power_in @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U10 3 name PA0 unit 1 net /EN_9
+pin U10 3 type = bidirectional @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U10 4 name PA1 unit 1 net /ID_9
+pin U10 4 type = bidirectional @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U10 5 name PA2 unit 1 nc net unconnected-(U10-PA2-Pad5)
+pin U10 5 type = bidirectional @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U11 1 name VIN unit 1 net /3V3_9
+pin U11 1 type = power_in @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U11 2 name GND unit 1 net GND
+pin U11 2 type = power_in @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U11 3 name EN unit 1 net /EN_9
+pin U11 3 type = input @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U11 4 name SW unit 1 net /SW_9
+pin U11 4 type = output @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U11 5 name FB unit 1 net /FB_9
+pin U11 5 type = input @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U11 6 name VOUT unit 1 net /VBUS_9
+pin U11 6 type = power_out @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U12 1 name VDD unit 1 net /3V3_10
+pin U12 1 type = power_in @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U12 2 name GND unit 1 net GND
+pin U12 2 type = power_in @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U12 3 name CC1 unit 1 net /CC1_10
+pin U12 3 type = bidirectional @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U12 4 name CC2 unit 1 net /CC2_10
+pin U12 4 type = bidirectional @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U13 1 name IN unit 1 net /VBUS_10
+pin U13 1 type = power_in @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U13 2 name GND unit 1 net GND
+pin U13 2 type = power_in @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U13 3 name EN unit 1 net /VBUS_10
+pin U13 3 type = input @ sch bkf-11_vbus_on_rail.kicad_sch
+pin U13 4 name OUT unit 1 net /3V3_10
+pin U13 4 type = power_out @ sch bkf-11_vbus_on_rail.kicad_sch
 sheet / name "" file bkf-11_vbus_on_rail.kicad_sch uuid /
 source file bkf-11_vbus_on_rail.kicad_sch
 source tool kicad
@@ -628,6 +948,18 @@ symbol Connector:USB_C_Receptacle_USB2.0_16P pin B9 unit 1 body 1 name VBUS type
 symbol Connector:USB_C_Receptacle_USB2.0_16P pin B12 unit 1 body 1 name GND type passive style line
 symbol Connector:USB_C_Receptacle_USB2.0_16P pin S1 unit 1 body 1 name SHIELD type passive style line
 symbol Connector:USB_C_Receptacle_USB2.0_16P units 1
+symbol Connector:USB_Micro_AB description "USB Micro-AB receptacle"
+symbol Connector:USB_Micro_AB field Description "USB Micro-AB receptacle"
+symbol Connector:USB_Micro_AB field Reference J
+symbol Connector:USB_Micro_AB field Value USB_Micro_AB
+symbol Connector:USB_Micro_AB hash ddeaf93d1985bf3d
+symbol Connector:USB_Micro_AB pin 1 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_Micro_AB pin 2 unit 1 body 1 name D- type passive style line
+symbol Connector:USB_Micro_AB pin 3 unit 1 body 1 name D+ type passive style line
+symbol Connector:USB_Micro_AB pin 4 unit 1 body 1 name ID type passive style line
+symbol Connector:USB_Micro_AB pin 5 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_Micro_AB pin 6 unit 1 body 1 name Shield type passive style line
+symbol Connector:USB_Micro_AB units 1
 symbol Device:D_Schottky description "Schottky diode"
 symbol Device:D_Schottky field Description "Schottky diode"
 symbol Device:D_Schottky field Reference D
@@ -636,6 +968,14 @@ symbol Device:D_Schottky hash 6555ff281469d822
 symbol Device:D_Schottky pin 1 unit 1 body 1 name K type passive style line
 symbol Device:D_Schottky pin 2 unit 1 body 1 name A type passive style line
 symbol Device:D_Schottky units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
 symbol Device:Polyfuse description "Resettable fuse, polymeric positive temperature coefficient"
 symbol Device:Polyfuse field Description "Resettable fuse, polymeric positive temperature coefficient"
 symbol Device:Polyfuse field Reference F
@@ -652,6 +992,37 @@ symbol Device:R hash 8d4237cb2cb756ad
 symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
 symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
 symbol Device:R units 1
+symbol Interface_USB:FUSB302B description "USB Type-C controller with PD"
+symbol Interface_USB:FUSB302B field Description "USB Type-C controller with PD"
+symbol Interface_USB:FUSB302B field Reference U
+symbol Interface_USB:FUSB302B field Value FUSB302B
+symbol Interface_USB:FUSB302B hash 9946ded46c71410f
+symbol Interface_USB:FUSB302B pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Interface_USB:FUSB302B pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_USB:FUSB302B pin 3 unit 1 body 1 name CC1 type bidirectional style line
+symbol Interface_USB:FUSB302B pin 4 unit 1 body 1 name CC2 type bidirectional style line
+symbol Interface_USB:FUSB302B units 1
+symbol MCU_Fixture:MCU_IO3 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO3 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO3 field Reference U
+symbol MCU_Fixture:MCU_IO3 field Value MCU_IO3
+symbol MCU_Fixture:MCU_IO3 hash baae4eea9f830e69
+symbol MCU_Fixture:MCU_IO3 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO3 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO3 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO3 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO3 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO3 units 1
+symbol Regulator_Linear:LDO_EN_Test description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Reference U
+symbol Regulator_Linear:LDO_EN_Test field Value LDO_EN_Test
+symbol Regulator_Linear:LDO_EN_Test hash 1397a0b6fd00f81b
+symbol Regulator_Linear:LDO_EN_Test pin 1 unit 1 body 1 name IN type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Linear:LDO_EN_Test pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Regulator_Linear:LDO_EN_Test units 1
 symbol Regulator_Linear:LDO_Test description "Low dropout regulator, test symbol"
 symbol Regulator_Linear:LDO_Test field Description "Low dropout regulator, test symbol"
 symbol Regulator_Linear:LDO_Test field Reference U
@@ -661,6 +1032,18 @@ symbol Regulator_Linear:LDO_Test pin 1 unit 1 body 1 name VIN type power_in styl
 symbol Regulator_Linear:LDO_Test pin 2 unit 1 body 1 name GND type power_in style line
 symbol Regulator_Linear:LDO_Test pin 3 unit 1 body 1 name VOUT type power_out style line
 symbol Regulator_Linear:LDO_Test units 1
+symbol Regulator_Switching:Boost_EN_Test description "Step-up converter with enable, test symbol"
+symbol Regulator_Switching:Boost_EN_Test field Description "Step-up converter with enable, test symbol"
+symbol Regulator_Switching:Boost_EN_Test field Reference U
+symbol Regulator_Switching:Boost_EN_Test field Value Boost_EN_Test
+symbol Regulator_Switching:Boost_EN_Test hash 0890a46de9b05a2b
+symbol Regulator_Switching:Boost_EN_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Boost_EN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Boost_EN_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Switching:Boost_EN_Test pin 4 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Boost_EN_Test pin 5 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:Boost_EN_Test pin 6 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Switching:Boost_EN_Test units 1
 symbol power:GND description "Power symbol GND"
 symbol power:GND field Description "Power symbol GND"
 symbol power:GND field Reference "#PWR"

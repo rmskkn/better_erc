@@ -22,6 +22,8 @@
 
 **How to check.** Compute the LED current from the drive voltage, the forward voltage and the series resistor. Compute the output current from the pull-up and the supply on the output side. Compare the two with the minimum CTR or the trigger current from the datasheet, and the LED current with its maximum. The check uses the CTR as the datasheet gives it, at its test current and 25 °C, so leave a margin for ageing, for temperature and for a lower LED current.
 
+`low_level` (0.3 of the supply) is a chosen value, the usual input low level of CMOS logic.
+
 **Fix.** More LED current within its rating, a larger output pull-up, a part with a higher CTR bin, or a digital isolator where speed and lifetime matter.
 
 **References.** Wikipedia, Opto-isolator (current transfer ratio by type) ([en.wikipedia.org/wiki/Opto-isolator](https://en.wikipedia.org/wiki/Opto-isolator)).

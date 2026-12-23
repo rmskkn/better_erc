@@ -1,0 +1,130 @@
+board draw-14_two_connectors
+label / power GND at 139.7,106.68 net GND
+label / power GND at 228.6,106.68 net GND
+nc / at 93.98,55.88 pin J2 3
+nc / at 93.98,58.42 pin J2 4
+nc / at 93.98,104.14 pin J1 2
+nc / at 93.98,106.68 pin J1 3
+nc / at 93.98,109.22 pin J1 4
+nc / at 190.5,104.14 pin J3 2
+nc / at 190.5,106.68 pin J3 3
+nc / at 190.5,109.22 pin J3 4
+net GND class = Default @ sch draw-14_two_connectors.kicad_sch note "effective net class"
+net GND kind power
+net Net-(J1-Pin_1) class = Default @ sch draw-14_two_connectors.kicad_sch note "effective net class"
+net Net-(J1-Pin_1) kind auto
+net Net-(J2-Pin_2) class = Default @ sch draw-14_two_connectors.kicad_sch note "effective net class"
+net Net-(J2-Pin_2) kind auto
+net Net-(J3-Pin_1) class = Default @ sch draw-14_two_connectors.kicad_sch note "effective net class"
+net Net-(J3-Pin_1) kind auto
+net unconnected-(J1-Pin_2-Pad2) class = Default @ sch draw-14_two_connectors.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_2-Pad2) kind unconnected
+net unconnected-(J1-Pin_3-Pad3) class = Default @ sch draw-14_two_connectors.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_3-Pad3) kind unconnected
+net unconnected-(J1-Pin_4-Pad4) class = Default @ sch draw-14_two_connectors.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_4-Pad4) kind unconnected
+net unconnected-(J2-Pin_3-Pad3) class = Default @ sch draw-14_two_connectors.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_3-Pad3) kind unconnected
+net unconnected-(J2-Pin_4-Pad4) class = Default @ sch draw-14_two_connectors.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_4-Pad4) kind unconnected
+net unconnected-(J3-Pin_2-Pad2) class = Default @ sch draw-14_two_connectors.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_2-Pad2) kind unconnected
+net unconnected-(J3-Pin_3-Pad3) class = Default @ sch draw-14_two_connectors.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_3-Pad3) kind unconnected
+net unconnected-(J3-Pin_4-Pad4) class = Default @ sch draw-14_two_connectors.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_4-Pad4) kind unconnected
+part J1 field Value = HEADER @ sch draw-14_two_connectors.kicad_sch
+part J1 flag dnp = no @ sch draw-14_two_connectors.kicad_sch
+part J1 flag exclude_from_sim = no @ sch draw-14_two_connectors.kicad_sch
+part J1 flag in_bom = yes @ sch draw-14_two_connectors.kicad_sch
+part J1 flag on_board = yes @ sch draw-14_two_connectors.kicad_sch
+part J1 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J1 unit 1 sheet / uuid d1410000-0000-4000-8000-000000000002 line 2 at 101.6,101.6 rot 0
+part J1 value = text HEADER @ sch draw-14_two_connectors.kicad_sch note "from the Value field"
+part J2 field Value = BUS @ sch draw-14_two_connectors.kicad_sch
+part J2 flag dnp = no @ sch draw-14_two_connectors.kicad_sch
+part J2 flag exclude_from_sim = no @ sch draw-14_two_connectors.kicad_sch
+part J2 flag in_bom = yes @ sch draw-14_two_connectors.kicad_sch
+part J2 flag on_board = yes @ sch draw-14_two_connectors.kicad_sch
+part J2 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J2 unit 1 sheet / uuid d1410000-0000-4000-8000-000000000003 line 3 at 101.6,50.8 rot 0
+part J2 value = text BUS @ sch draw-14_two_connectors.kicad_sch note "from the Value field"
+part J3 field Value = SENSOR @ sch draw-14_two_connectors.kicad_sch
+part J3 flag dnp = no @ sch draw-14_two_connectors.kicad_sch
+part J3 flag exclude_from_sim = no @ sch draw-14_two_connectors.kicad_sch
+part J3 flag in_bom = yes @ sch draw-14_two_connectors.kicad_sch
+part J3 flag on_board = yes @ sch draw-14_two_connectors.kicad_sch
+part J3 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J3 unit 1 sheet / uuid d1410000-0000-4000-8000-00000000000d line 13 at 198.12,101.6 rot 0
+part J3 value = text SENSOR @ sch draw-14_two_connectors.kicad_sch note "from the Value field"
+part R1 field Value = 120 @ sch draw-14_two_connectors.kicad_sch
+part R1 flag dnp = no @ sch draw-14_two_connectors.kicad_sch
+part R1 flag exclude_from_sim = no @ sch draw-14_two_connectors.kicad_sch
+part R1 flag in_bom = yes @ sch draw-14_two_connectors.kicad_sch
+part R1 flag on_board = yes @ sch draw-14_two_connectors.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d1410000-0000-4000-8000-00000000000b line 11 at 139.7,101.6 rot 0
+part R1 value = text 120 @ sch draw-14_two_connectors.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch draw-14_two_connectors.kicad_sch
+part R2 flag dnp = no @ sch draw-14_two_connectors.kicad_sch
+part R2 flag exclude_from_sim = no @ sch draw-14_two_connectors.kicad_sch
+part R2 flag in_bom = yes @ sch draw-14_two_connectors.kicad_sch
+part R2 flag on_board = yes @ sch draw-14_two_connectors.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d1410000-0000-4000-8000-000000000012 line 18 at 228.6,101.6 rot 0
+part R2 value = text 10k @ sch draw-14_two_connectors.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net Net-(J1-Pin_1)
+pin J1 1 type = passive @ sch draw-14_two_connectors.kicad_sch
+pin J1 2 name Pin_2 unit 1 nc net unconnected-(J1-Pin_2-Pad2)
+pin J1 2 type = passive @ sch draw-14_two_connectors.kicad_sch
+pin J1 3 name Pin_3 unit 1 nc net unconnected-(J1-Pin_3-Pad3)
+pin J1 3 type = passive @ sch draw-14_two_connectors.kicad_sch
+pin J1 4 name Pin_4 unit 1 nc net unconnected-(J1-Pin_4-Pad4)
+pin J1 4 type = passive @ sch draw-14_two_connectors.kicad_sch
+pin J2 1 name Pin_1 unit 1 net Net-(J1-Pin_1)
+pin J2 1 type = passive @ sch draw-14_two_connectors.kicad_sch
+pin J2 2 name Pin_2 unit 1 net Net-(J2-Pin_2)
+pin J2 2 type = passive @ sch draw-14_two_connectors.kicad_sch
+pin J2 3 name Pin_3 unit 1 nc net unconnected-(J2-Pin_3-Pad3)
+pin J2 3 type = passive @ sch draw-14_two_connectors.kicad_sch
+pin J2 4 name Pin_4 unit 1 nc net unconnected-(J2-Pin_4-Pad4)
+pin J2 4 type = passive @ sch draw-14_two_connectors.kicad_sch
+pin J3 1 name Pin_1 unit 1 net Net-(J3-Pin_1)
+pin J3 1 type = passive @ sch draw-14_two_connectors.kicad_sch
+pin J3 2 name Pin_2 unit 1 nc net unconnected-(J3-Pin_2-Pad2)
+pin J3 2 type = passive @ sch draw-14_two_connectors.kicad_sch
+pin J3 3 name Pin_3 unit 1 nc net unconnected-(J3-Pin_3-Pad3)
+pin J3 3 type = passive @ sch draw-14_two_connectors.kicad_sch
+pin J3 4 name Pin_4 unit 1 nc net unconnected-(J3-Pin_4-Pad4)
+pin J3 4 type = passive @ sch draw-14_two_connectors.kicad_sch
+pin R1 1 name "" unit 1 net Net-(J2-Pin_2)
+pin R1 1 type = passive @ sch draw-14_two_connectors.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch draw-14_two_connectors.kicad_sch
+pin R2 1 name "" unit 1 net Net-(J3-Pin_1)
+pin R2 1 type = passive @ sch draw-14_two_connectors.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch draw-14_two_connectors.kicad_sch
+sheet / name "" file draw-14_two_connectors.kicad_sch uuid /
+source file draw-14_two_connectors.kicad_sch
+source tool kicad
+source version 9.0
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash 833fdddb15c6dc91
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 3e34c61bed684ede
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 62ac23a24984b272
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -22,6 +22,8 @@
 
 **How to check.** For each op-amp input, take the voltage of its net, from the project file (`CFG-2`: one voltage or a range) or a rail name (`NET-5`), or that of the net at the end of up to `max_chain` series resistors. A net on the way that holds anything but op-amp inputs, capacitors and test points (a divider, a clamp, a feedback resistor) ends the search: the input's voltage is then not known. Flag the input when the voltage goes beyond the highest positive or lowest negative supply by more than `margin` and no resistance is in the way, or so little that the current through the clamp exceeds `max_input_current`. An input whose source has no stated voltage, such as a bare connector pin, is not judged, nor is a part whose description says its inputs are protected. An op-amp whose own supply is off while its inputs are driven waits for power states (`NET-8`).
 
+The defaults of `margin` and `max_chain` are chosen values, not datasheet figures.
+
 **Fix.** A series resistor sized for the fault voltage (1-10 kΩ, within the noise budget), external clamps to the rails or a Zener, a part with over-voltage-protected inputs; keep the op-amp powered whenever its inputs can be.
 
 **References.** MT-036 (output phase reversal, input over-voltage protection); TLV9004 §7.1 (input current ±10 mA, note 2: inputs diode-clamped to the rails); AoE3 chapter 4.

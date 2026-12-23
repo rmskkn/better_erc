@@ -12,7 +12,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** Each 0 Ω resistor in series with a supply whose current the project file states. The current is compared with the lowest rated current among its MPNs in the parts snapshot. Without one, it is compared with the usual rating of the case: `rated_0201` up to 0201, `rated_0402` for 0402 and 0603, and `rated_0805` for larger cases. A finding that rests on the case is an estimate. The check is quiet without a stated current or a known case, and where two jumpers in parallel share the current.
+**Looks at.** Each 0 Ω resistor in series with a supply whose current the project file states. The current is compared with the lowest rated current among its MPNs in the parts snapshot. Without one, it is compared with the usual rating of the case: `rated_0201` up to 0201, `rated_0402` for 0402 and 0603, and `rated_0805` for larger cases. The defaults of 0.5 A, 1 A and 2 A are what Panasonic (ERJ-U and ERJ-S) and Yageo (AF) state. A finding that rests on the case is an estimate. The check is quiet without a stated current or a known case, and where two jumpers in parallel share the current.
 
 **What it catches.** A 0 Ω resistor used as a jumper, option link or net bridge in a power path whose current exceeds the jumper's rating for its case size.
 
@@ -24,7 +24,7 @@
 
 **Fix.** A larger case, two in parallel, a wide-terminal jumper, or a copper bridge or solder jumper.
 
-**References.** Keys of the [PAS page](../pas/pas-1.md) reference list: V-CRCW; P-ERJS; Y-AF; R-LTR.
+**References.** Keys of the [PAS page](../pas/index.md) reference list: V-CRCW; P-ERJS; Y-AF; R-LTR.
 
 <!-- berc:generated (written by `just book`) -->
 

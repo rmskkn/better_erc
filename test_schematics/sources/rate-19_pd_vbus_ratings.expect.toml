@@ -175,30 +175,6 @@ check = "TEST-4"
 subjects = ["net GND"]
 
 [[finding]]
-check = "USB-1"
-subjects = ["net /CC1_1", "part J1", "pin J1.A5"]
-
-[[finding]]
-check = "USB-1"
-subjects = ["net /CC1_2", "part J2", "pin J2.A5"]
-
-[[finding]]
-check = "USB-1"
-subjects = ["net /CC1_5", "part J5", "pin J5.A5"]
-
-[[finding]]
-check = "USB-1"
-subjects = ["net /CC2_1", "part J1", "pin J1.B5"]
-
-[[finding]]
-check = "USB-1"
-subjects = ["net /CC2_2", "part J2", "pin J2.B5"]
-
-[[finding]]
-check = "USB-1"
-subjects = ["net /CC2_5", "part J5", "pin J5.B5"]
-
-[[finding]]
 check = "USB-2"
 subjects = ["part J1", "part U1", "pin J1.A5", "pin J1.B5"]
 confidence = "estimate"

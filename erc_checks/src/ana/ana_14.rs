@@ -115,17 +115,17 @@ fn finding(cx: &Ctx, part: PartId, over: &Over, pins: &[PinId]) -> Finding {
     let bus = &b.net(over.bus).name;
     let volts = format_si(over.volts, Unit::Volt);
     let limit = format_si(over.limit, Unit::Volt);
-    let (what, harm) = if over.absolute {
-        ("absolute maximum", "the inputs are damaged")
+    let (article, what, harm) = if over.absolute {
+        ("an", "absolute maximum", "the inputs are damaged")
     } else {
-        ("common-mode maximum", "the reading is wrong")
+        ("a", "common-mode maximum", "the reading is wrong")
     };
     cx.finding(&META)
         .part(part)
         .net(over.bus)
         .related_pins(pins.iter().copied())
         .message(format!(
-            "{who} senses the current of {bus}, up to {volts}, with a {what} of {limit} at {}: {harm}",
+            "{who} senses the current of {bus}, up to {volts}, with {article} {what} of {limit} at {}: {harm}",
             pin_list(cx, pins)
         ))
         .fact(format!("{bus} highest voltage"), &volts, over.source.clone())

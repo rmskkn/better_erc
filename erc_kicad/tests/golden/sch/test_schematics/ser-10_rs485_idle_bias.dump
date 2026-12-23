@@ -1,4 +1,6 @@
 board ser-10_rs485_idle_bias
+label / local RO8 at 30.48,233.68 net /RO8
+label / local RO9 at 30.48,284.48 net /RO9
 label / local RS1_A at 132.08,43.18 net /RS1_A
 label / local RS1_A at 182.88,30.48 net /RS1_A
 label / local RS1_A at 241.3,34.29 net /RS1_A
@@ -52,6 +54,26 @@ label / local RS7_B at 436.88,134.62 net /RS7_B
 label / local RS7_B at 495.3,143.51 net /RS7_B
 label / local RS7_BIAS at 38.1,186.69 net /RS7_BIAS
 label / local RS7_BIAS at 88.9,194.31 net /RS7_BIAS
+label / local RS8_A at 30.48,246.38 net /RS8_A
+label / local RS8_A at 46.99,233.68 net /RS8_A
+label / local RS8_A at 73.66,232.41 net /RS8_A
+label / local RS8_A at 90.17,232.41 net /RS8_A
+label / local RS8_A at 106.68,232.41 net /RS8_A
+label / local RS8_B at 30.48,248.92 net /RS8_B
+label / local RS8_B at 46.99,236.22 net /RS8_B
+label / local RS8_B at 73.66,245.11 net /RS8_B
+label / local RS8_B at 90.17,245.11 net /RS8_B
+label / local RS8_B at 123.19,232.41 net /RS8_B
+label / local RS9_A at 30.48,297.18 net /RS9_A
+label / local RS9_A at 46.99,284.48 net /RS9_A
+label / local RS9_A at 73.66,283.21 net /RS9_A
+label / local RS9_A at 106.68,283.21 net /RS9_A
+label / local RS9_B at 30.48,299.72 net /RS9_B
+label / local RS9_B at 46.99,287.02 net /RS9_B
+label / local RS9_B at 90.17,295.91 net /RS9_B
+label / local RS9_B at 123.19,283.21 net /RS9_B
+label / local RS9_T at 73.66,295.91 net /RS9_T
+label / local RS9_T at 90.17,283.21 net /RS9_T
 label / local RX1 at 132.08,30.48 net /RX1
 label / local RX2 at 284.48,30.48 net /RX2
 label / local RX3 at 30.48,81.28 net /RX3
@@ -68,9 +90,13 @@ label / local TX6 at 182.88,139.7 net /TX6
 label / local TX7 at 386.08,139.7 net /TX7
 label / power +3V3 at 30.48,149.86 net +3V3
 label / power +3V3 at 88.9,34.29 net +3V3
+label / power +5V at 22.86,251.46 net +5V
+label / power +5V at 22.86,302.26 net +5V
 label / power +5V at 30.48,99.06 net +5V
 label / power +5V at 38.1,34.29 net +5V
 label / power +5V at 88.9,186.69 net +5V
+label / power +5V at 106.68,245.11 net +5V
+label / power +5V at 106.68,295.91 net +5V
 label / power +5V at 132.08,48.26 net +5V
 label / power +5V at 182.88,149.86 net +5V
 label / power +5V at 190.5,85.09 net +5V
@@ -80,6 +106,14 @@ label / power +5V at 342.9,135.89 net +5V
 label / power +5V at 386.08,149.86 net +5V
 label / power +5V at 444.5,34.29 net +5V
 label / power +5V at 444.5,85.09 net +5V
+label / power GND at 17.78,241.3 net GND
+label / power GND at 17.78,292.1 net GND
+label / power GND at 22.86,238.76 net GND
+label / power GND at 22.86,289.56 net GND
+label / power GND at 27.94,236.22 net GND
+label / power GND at 27.94,243.84 net GND
+label / power GND at 27.94,287.02 net GND
+label / power GND at 27.94,294.64 net GND
 label / power GND at 30.48,83.82 net GND
 label / power GND at 30.48,86.36 net GND
 label / power GND at 30.48,91.44 net GND
@@ -87,9 +121,13 @@ label / power GND at 30.48,134.62 net GND
 label / power GND at 30.48,137.16 net GND
 label / power GND at 30.48,142.24 net GND
 label / power GND at 38.1,41.91 net GND
+label / power GND at 44.45,238.76 net GND
+label / power GND at 44.45,289.56 net GND
 label / power GND at 81.28,86.36 net GND
 label / power GND at 81.28,137.16 net GND
 label / power GND at 88.9,41.91 net GND
+label / power GND at 123.19,245.11 net GND
+label / power GND at 123.19,295.91 net GND
 label / power GND at 132.08,33.02 net GND
 label / power GND at 132.08,35.56 net GND
 label / power GND at 132.08,40.64 net GND
@@ -118,6 +156,10 @@ net +3V3 class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effective 
 net +3V3 kind power
 net +5V class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effective net class"
 net +5V kind power
+net /RO8 class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effective net class"
+net /RO8 kind named
+net /RO9 class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effective net class"
+net /RO9 kind named
 net /RS1_A class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effective net class"
 net /RS1_A kind named
 net /RS1_B class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effective net class"
@@ -148,6 +190,16 @@ net /RS7_B class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effectiv
 net /RS7_B kind named
 net /RS7_BIAS class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effective net class"
 net /RS7_BIAS kind named
+net /RS8_A class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effective net class"
+net /RS8_A kind named
+net /RS8_B class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effective net class"
+net /RS8_B kind named
+net /RS9_A class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effective net class"
+net /RS9_A kind named
+net /RS9_B class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effective net class"
+net /RS9_B kind named
+net /RS9_T class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effective net class"
+net /RS9_T kind named
 net /RX1 class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effective net class"
 net /RX1 kind named
 net /RX2 class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effective net class"
@@ -178,6 +230,14 @@ net /TX7 class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effective 
 net /TX7 kind named
 net GND class = Default @ sch ser-10_rs485_idle_bias.kicad_sch note "effective net class"
 net GND kind power
+part C9 field Value = 1n @ sch ser-10_rs485_idle_bias.kicad_sch
+part C9 flag dnp = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part C9 flag exclude_from_sim = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part C9 flag in_bom = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part C9 flag on_board = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part C9 lib Device:C sheet / symbol Device:C
+part C9 unit 1 sheet / uuid 5e100000-0000-4000-8000-000000000433 line 1067 at 90.17,289.56 rot 0
+part C9 value = text 1n @ sch ser-10_rs485_idle_bias.kicad_sch note "from the Value field"
 part C90 field Value = 100n @ sch ser-10_rs485_idle_bias.kicad_sch
 part C90 flag dnp = no @ sch ser-10_rs485_idle_bias.kicad_sch
 part C90 flag exclude_from_sim = no @ sch ser-10_rs485_idle_bias.kicad_sch
@@ -250,6 +310,22 @@ part J7 flag on_board = yes @ sch ser-10_rs485_idle_bias.kicad_sch
 part J7 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
 part J7 unit 1 sheet / uuid 5e100000-0000-4000-8000-000000000282 line 761 at 444.5,139.7 rot 0
 part J7 value = text Screw_Terminal_01x03 @ sch ser-10_rs485_idle_bias.kicad_sch note "from the Value field"
+part J8 field Value = Screw_Terminal_01x03 @ sch ser-10_rs485_idle_bias.kicad_sch
+part J8 flag dnp = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part J8 flag exclude_from_sim = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part J8 flag in_bom = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part J8 flag on_board = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part J8 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J8 unit 1 sheet / uuid 5e100000-0000-4000-8000-000000000343 line 892 at 57.15,241.3 rot 0
+part J8 value = text Screw_Terminal_01x03 @ sch ser-10_rs485_idle_bias.kicad_sch note "from the Value field"
+part J9 field Value = Screw_Terminal_01x03 @ sch ser-10_rs485_idle_bias.kicad_sch
+part J9 flag dnp = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part J9 flag exclude_from_sim = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part J9 flag in_bom = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part J9 flag on_board = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part J9 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J9 unit 1 sheet / uuid 5e100000-0000-4000-8000-000000000415 line 1034 at 57.15,292.1 rot 0
+part J9 value = text Screw_Terminal_01x03 @ sch ser-10_rs485_idle_bias.kicad_sch note "from the Value field"
 part JP7 field Value = BIAS @ sch ser-10_rs485_idle_bias.kicad_sch
 part JP7 flag dnp = no @ sch ser-10_rs485_idle_bias.kicad_sch
 part JP7 flag exclude_from_sim = no @ sch ser-10_rs485_idle_bias.kicad_sch
@@ -386,6 +462,62 @@ part R72 flag on_board = yes @ sch ser-10_rs485_idle_bias.kicad_sch
 part R72 lib Device:R sheet / symbol Device:R
 part R72 unit 1 sheet / uuid 5e100000-0000-4000-8000-000000000306 line 815 at 139.7,190.5 rot 0
 part R72 value = text 523 @ sch ser-10_rs485_idle_bias.kicad_sch note "from the Value field"
+part R81 field Value = 240 @ sch ser-10_rs485_idle_bias.kicad_sch
+part R81 flag dnp = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part R81 flag exclude_from_sim = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part R81 flag in_bom = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part R81 flag on_board = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part R81 lib Device:R sheet / symbol Device:R
+part R81 unit 1 sheet / uuid 5e100000-0000-4000-8000-000000000354 line 913 at 73.66,238.76 rot 0
+part R81 value = text 240 @ sch ser-10_rs485_idle_bias.kicad_sch note "from the Value field"
+part R82 field Value = 240 @ sch ser-10_rs485_idle_bias.kicad_sch
+part R82 flag dnp = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part R82 flag exclude_from_sim = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part R82 flag in_bom = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part R82 flag on_board = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part R82 lib Device:R sheet / symbol Device:R
+part R82 unit 1 sheet / uuid 5e100000-0000-4000-8000-000000000361 line 925 at 90.17,238.76 rot 0
+part R82 value = text 240 @ sch ser-10_rs485_idle_bias.kicad_sch note "from the Value field"
+part R83 field Value = 10k @ sch ser-10_rs485_idle_bias.kicad_sch
+part R83 flag dnp = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part R83 flag exclude_from_sim = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part R83 flag in_bom = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part R83 flag on_board = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part R83 lib Device:R sheet / symbol Device:R
+part R83 unit 1 sheet / uuid 5e100000-0000-4000-8000-000000000368 line 937 at 106.68,238.76 rot 0
+part R83 value = text 10k @ sch ser-10_rs485_idle_bias.kicad_sch note "from the Value field"
+part R84 field Value = 10k @ sch ser-10_rs485_idle_bias.kicad_sch
+part R84 flag dnp = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part R84 flag exclude_from_sim = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part R84 flag in_bom = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part R84 flag on_board = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part R84 lib Device:R sheet / symbol Device:R
+part R84 unit 1 sheet / uuid 5e100000-0000-4000-8000-000000000376 line 955 at 123.19,238.76 rot 0
+part R84 value = text 10k @ sch ser-10_rs485_idle_bias.kicad_sch note "from the Value field"
+part R91 field Value = 120 @ sch ser-10_rs485_idle_bias.kicad_sch
+part R91 flag dnp = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part R91 flag exclude_from_sim = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part R91 flag in_bom = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part R91 flag on_board = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part R91 lib Device:R sheet / symbol Device:R
+part R91 unit 1 sheet / uuid 5e100000-0000-4000-8000-000000000426 line 1055 at 73.66,289.56 rot 0
+part R91 value = text 120 @ sch ser-10_rs485_idle_bias.kicad_sch note "from the Value field"
+part R93 field Value = 10k @ sch ser-10_rs485_idle_bias.kicad_sch
+part R93 flag dnp = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part R93 flag exclude_from_sim = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part R93 flag in_bom = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part R93 flag on_board = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part R93 lib Device:R sheet / symbol Device:R
+part R93 unit 1 sheet / uuid 5e100000-0000-4000-8000-000000000440 line 1079 at 106.68,289.56 rot 0
+part R93 value = text 10k @ sch ser-10_rs485_idle_bias.kicad_sch note "from the Value field"
+part R94 field Value = 10k @ sch ser-10_rs485_idle_bias.kicad_sch
+part R94 flag dnp = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part R94 flag exclude_from_sim = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part R94 flag in_bom = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part R94 flag on_board = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part R94 lib Device:R sheet / symbol Device:R
+part R94 unit 1 sheet / uuid 5e100000-0000-4000-8000-000000000448 line 1097 at 123.19,289.56 rot 0
+part R94 value = text 10k @ sch ser-10_rs485_idle_bias.kicad_sch note "from the Value field"
 part U1 field Value = SN75176BDR @ sch ser-10_rs485_idle_bias.kicad_sch
 part U1 flag dnp = no @ sch ser-10_rs485_idle_bias.kicad_sch
 part U1 flag exclude_from_sim = no @ sch ser-10_rs485_idle_bias.kicad_sch
@@ -442,6 +574,26 @@ part U7 flag on_board = yes @ sch ser-10_rs485_idle_bias.kicad_sch
 part U7 lib Interface_UART:SN75176BD sheet / symbol Interface_UART:SN75176BD
 part U7 unit 1 sheet / uuid 5e100000-0000-4000-8000-000000000261 line 715 at 393.7,139.7 rot 0
 part U7 value = text SN75176BDR @ sch ser-10_rs485_idle_bias.kicad_sch note "from the Value field"
+part U8 field Value = SN75176BDR @ sch ser-10_rs485_idle_bias.kicad_sch
+part U8 flag dnp = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part U8 flag exclude_from_sim = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part U8 flag in_bom = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part U8 flag on_board = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part U8 lib Interface_UART:SN75176BD sheet / symbol Interface_UART:SN75176BD
+part U8 unit 1 sheet / uuid 5e100000-0000-4000-8000-000000000313 line 832 at 40.64,241.3 rot 0
+part U8 value = text SN75176BDR @ sch ser-10_rs485_idle_bias.kicad_sch note "from the Value field"
+part U9 field Value = SN75176BDR @ sch ser-10_rs485_idle_bias.kicad_sch
+part U9 flag dnp = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part U9 flag exclude_from_sim = no @ sch ser-10_rs485_idle_bias.kicad_sch
+part U9 flag in_bom = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part U9 flag on_board = yes @ sch ser-10_rs485_idle_bias.kicad_sch
+part U9 lib Interface_UART:SN75176BD sheet / symbol Interface_UART:SN75176BD
+part U9 unit 1 sheet / uuid 5e100000-0000-4000-8000-000000000385 line 974 at 40.64,292.1 rot 0
+part U9 value = text SN75176BDR @ sch ser-10_rs485_idle_bias.kicad_sch note "from the Value field"
+pin C9 1 name "" unit 1 net /RS9_T
+pin C9 1 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin C9 2 name "" unit 1 net /RS9_B
+pin C9 2 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
 pin C90 1 name "" unit 1 net +5V
 pin C90 1 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
 pin C90 2 name "" unit 1 net GND
@@ -492,6 +644,18 @@ pin J7 2 name Pin_2 unit 1 net /RS7_B
 pin J7 2 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
 pin J7 3 name Pin_3 unit 1 net GND
 pin J7 3 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin J8 1 name Pin_1 unit 1 net /RS8_A
+pin J8 1 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin J8 2 name Pin_2 unit 1 net /RS8_B
+pin J8 2 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin J8 3 name Pin_3 unit 1 net GND
+pin J8 3 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin J9 1 name Pin_1 unit 1 net /RS9_A
+pin J9 1 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin J9 2 name Pin_2 unit 1 net /RS9_B
+pin J9 2 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin J9 3 name Pin_3 unit 1 net GND
+pin J9 3 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
 pin JP7 1 name A unit 1 net +5V
 pin JP7 1 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
 pin JP7 2 name B unit 1 net /RS7_BIAS
@@ -560,6 +724,34 @@ pin R72 1 name "" unit 1 net /RS7_B
 pin R72 1 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
 pin R72 2 name "" unit 1 net GND
 pin R72 2 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin R81 1 name "" unit 1 net /RS8_A
+pin R81 1 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin R81 2 name "" unit 1 net /RS8_B
+pin R81 2 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin R82 1 name "" unit 1 net /RS8_A
+pin R82 1 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin R82 2 name "" unit 1 net /RS8_B
+pin R82 2 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin R83 1 name "" unit 1 net /RS8_A
+pin R83 1 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin R83 2 name "" unit 1 net +5V
+pin R83 2 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin R84 1 name "" unit 1 net /RS8_B
+pin R84 1 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin R84 2 name "" unit 1 net GND
+pin R84 2 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin R91 1 name "" unit 1 net /RS9_A
+pin R91 1 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin R91 2 name "" unit 1 net /RS9_T
+pin R91 2 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin R93 1 name "" unit 1 net /RS9_A
+pin R93 1 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin R93 2 name "" unit 1 net +5V
+pin R93 2 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin R94 1 name "" unit 1 net /RS9_B
+pin R94 1 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
+pin R94 2 name "" unit 1 net GND
+pin R94 2 type = passive @ sch ser-10_rs485_idle_bias.kicad_sch
 pin U1 1 name R unit 1 net /RX1
 pin U1 1 type = output @ sch ser-10_rs485_idle_bias.kicad_sch
 pin U1 2 name ~{RE} unit 1 net GND
@@ -672,6 +864,38 @@ pin U7 7 name B unit 1 net /RS7_B
 pin U7 7 type = bidirectional @ sch ser-10_rs485_idle_bias.kicad_sch
 pin U7 8 name VCC unit 1 net +5V
 pin U7 8 type = power_in @ sch ser-10_rs485_idle_bias.kicad_sch
+pin U8 1 name R unit 1 net /RO8
+pin U8 1 type = output @ sch ser-10_rs485_idle_bias.kicad_sch
+pin U8 2 name ~{RE} unit 1 net GND
+pin U8 2 type = input @ sch ser-10_rs485_idle_bias.kicad_sch
+pin U8 3 name DE unit 1 net GND
+pin U8 3 type = input @ sch ser-10_rs485_idle_bias.kicad_sch
+pin U8 4 name D unit 1 net GND
+pin U8 4 type = input @ sch ser-10_rs485_idle_bias.kicad_sch
+pin U8 5 name GND unit 1 net GND
+pin U8 5 type = power_in @ sch ser-10_rs485_idle_bias.kicad_sch
+pin U8 6 name A unit 1 net /RS8_A
+pin U8 6 type = bidirectional @ sch ser-10_rs485_idle_bias.kicad_sch
+pin U8 7 name B unit 1 net /RS8_B
+pin U8 7 type = bidirectional @ sch ser-10_rs485_idle_bias.kicad_sch
+pin U8 8 name VCC unit 1 net +5V
+pin U8 8 type = power_in @ sch ser-10_rs485_idle_bias.kicad_sch
+pin U9 1 name R unit 1 net /RO9
+pin U9 1 type = output @ sch ser-10_rs485_idle_bias.kicad_sch
+pin U9 2 name ~{RE} unit 1 net GND
+pin U9 2 type = input @ sch ser-10_rs485_idle_bias.kicad_sch
+pin U9 3 name DE unit 1 net GND
+pin U9 3 type = input @ sch ser-10_rs485_idle_bias.kicad_sch
+pin U9 4 name D unit 1 net GND
+pin U9 4 type = input @ sch ser-10_rs485_idle_bias.kicad_sch
+pin U9 5 name GND unit 1 net GND
+pin U9 5 type = power_in @ sch ser-10_rs485_idle_bias.kicad_sch
+pin U9 6 name A unit 1 net /RS9_A
+pin U9 6 type = bidirectional @ sch ser-10_rs485_idle_bias.kicad_sch
+pin U9 7 name B unit 1 net /RS9_B
+pin U9 7 type = bidirectional @ sch ser-10_rs485_idle_bias.kicad_sch
+pin U9 8 name VCC unit 1 net +5V
+pin U9 8 type = power_in @ sch ser-10_rs485_idle_bias.kicad_sch
 sheet / name "" file ser-10_rs485_idle_bias.kicad_sch uuid /
 source file ser-10_rs485_idle_bias.kicad_sch
 source tool kicad

@@ -1,4 +1,6 @@
 board dbg-9_switch_bypass
+label / local +3V3 at 19.05,199.39 net +3V3
+label / local +3V3 at 111.76,201.93 net +3V3
 label / local EN_A at 144.78,58.42 net /EN_A
 label / local EN_A at 246.38,88.9 net /EN_A
 label / local EN_A at 304.8,82.55 net /EN_A
@@ -9,6 +11,9 @@ label / local EN_C at 144.78,63.5 net /EN_C
 label / local EN_C at 246.38,124.46 net /EN_C
 label / local EN_C at 304.8,118.11 net /EN_C
 label / local EN_C at 355.6,121.92 net /EN_C
+label / local EN_EXP at 59.69,199.39 net /EN_EXP
+label / local EN_EXP at 85.09,200.66 net /EN_EXP
+label / local EN_EXP at 111.76,207.01 net /EN_EXP
 label / local EN_PORT at 93.98,160.02 net /EN_PORT
 label / local EN_PORT at 144.78,66.04 net /EN_PORT
 label / local EN_PORT at 152.4,153.67 net /EN_PORT
@@ -21,11 +26,20 @@ label / local EN_SENS at 152.4,82.55 net /EN_SENS
 label / local GATE1 at 50.8,90.17 net /GATE1
 label / local GATE1 at 93.98,88.9 net /GATE1
 label / local GATE1 at 347.98,48.26 net /GATE1
+label / local GND at 19.05,201.93 net GND
+label / local GND at 85.09,208.28 net GND
+label / local GND at 111.76,204.47 net GND
+label / local GND at 177.8,204.47 net GND
 label / local S3 at 297.18,53.34 net /S3
 label / local S4 at 195.58,88.9 net /S4
 label / local S6 at 43.18,124.46 net /S6
 label / local S8 at 195.58,124.46 net /S8
 label / local S10 at 43.18,160.02 net /S10
+label / local S15 at 177.8,207.01 net /S15
+label / local SCL at 19.05,204.47 net /SCL
+label / local SDA at 19.05,207.01 net /SDA
+label / local VDD_EXP at 111.76,209.55 net /VDD_EXP
+label / local VDD_EXP at 177.8,201.93 net /VDD_EXP
 label / power +3V3 at 93.98,55.88 net +3V3
 label / power +3V3 at 93.98,119.38 net +3V3
 label / power +3V3 at 144.78,48.26 net +3V3
@@ -73,6 +87,7 @@ label / power GND at 254,54.61 net GND
 label / power GND at 297.18,50.8 net GND
 label / power GND at 304.8,90.17 net GND
 label / power GND at 304.8,125.73 net GND
+nc / at 59.69,201.93 pin U13 6
 net +3V3 class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective net class"
 net +3V3 kind power
 net +3V3_A class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective net class"
@@ -95,6 +110,8 @@ net /EN_B class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective ne
 net /EN_B kind named
 net /EN_C class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective net class"
 net /EN_C kind named
+net /EN_EXP class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective net class"
+net /EN_EXP kind named
 net /EN_PORT class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective net class"
 net /EN_PORT kind named
 net /EN_RF class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective net class"
@@ -113,19 +130,29 @@ net /S8 class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective net 
 net /S8 kind named
 net /S10 class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective net class"
 net /S10 kind named
+net /S15 class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective net class"
+net /S15 kind named
+net /SCL class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective net class"
+net /SCL kind named
+net /SDA class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective net class"
+net /SDA kind named
+net /VDD_EXP class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective net class"
+net /VDD_EXP kind named
 net GND class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective net class"
 net GND kind power
 net unconnected-(U1-PA6-Pad9) class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective net class"
 net unconnected-(U1-PA6-Pad9) kind unconnected
 net unconnected-(U1-PA7-Pad10) class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective net class"
 net unconnected-(U1-PA7-Pad10) kind unconnected
+net unconnected-(U13-P1-Pad6) class = Default @ sch dbg-9_switch_bypass.kicad_sch note "effective net class"
+net unconnected-(U13-P1-Pad6) kind unconnected
 part J1 field Value = PWR @ sch dbg-9_switch_bypass.kicad_sch
 part J1 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
 part J1 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part J1 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part J1 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000001 line 209 at 50.8,50.8 rot 0
+part J1 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000001 line 240 at 50.8,50.8 rot 0
 part J1 value = text PWR @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part J2 field Value = PORT @ sch dbg-9_switch_bypass.kicad_sch
 part J2 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -133,7 +160,7 @@ part J2 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part J2 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part J2 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J2 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000216 line 769 at 203.2,157.48 rot 0
+part J2 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000216 line 800 at 203.2,157.48 rot 0
 part J2 value = text PORT @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part Q1 field Value = PMOS @ sch dbg-9_switch_bypass.kicad_sch
 part Q1 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -141,7 +168,7 @@ part Q1 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part Q1 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part Q1 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part Q1 lib Transistor_FET:Q_PMOS_Test sheet / symbol Transistor_FET:Q_PMOS_Test
-part Q1 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000069 line 377 at 355.6,50.8 rot 0
+part Q1 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000069 line 408 at 355.6,50.8 rot 0
 part Q1 value = text PMOS @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part Q2 field Value = NMOS @ sch dbg-9_switch_bypass.kicad_sch
 part Q2 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -149,7 +176,7 @@ part Q2 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part Q2 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part Q2 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part Q2 lib Transistor_FET:Q_NMOS_Test sheet / symbol Transistor_FET:Q_NMOS_Test
-part Q2 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000084 line 417 at 101.6,86.36 rot 0
+part Q2 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000084 line 448 at 101.6,86.36 rot 0
 part Q2 value = text NMOS @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part R1 field Value = 100k @ sch dbg-9_switch_bypass.kicad_sch
 part R1 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -157,7 +184,7 @@ part R1 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part R1 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part R1 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000054 line 337 at 254,50.8 rot 0
+part R1 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000054 line 368 at 254,50.8 rot 0
 part R1 value = text 100k @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part R2 field Value = 100k @ sch dbg-9_switch_bypass.kicad_sch
 part R2 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -165,7 +192,7 @@ part R2 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part R2 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part R2 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000078 line 401 at 50.8,86.36 rot 0
+part R2 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000078 line 432 at 50.8,86.36 rot 0
 part R2 value = text 100k @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part R3 field Value = 100k @ sch dbg-9_switch_bypass.kicad_sch
 part R3 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -173,7 +200,7 @@ part R3 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part R3 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part R3 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000092 line 435 at 152.4,86.36 rot 0
+part R3 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000092 line 466 at 152.4,86.36 rot 0
 part R3 value = text 100k @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part R4 field Value = 100k @ sch dbg-9_switch_bypass.kicad_sch
 part R4 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -181,7 +208,7 @@ part R4 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part R4 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part R4 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000119 line 507 at 304.8,86.36 rot 0
+part R4 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000119 line 538 at 304.8,86.36 rot 0
 part R4 value = text 100k @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part R5 field Value = 0 @ sch dbg-9_switch_bypass.kicad_sch
 part R5 flag dnp = yes @ sch dbg-9_switch_bypass.kicad_sch
@@ -189,7 +216,7 @@ part R5 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part R5 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part R5 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000125 line 523 at 355.6,86.36 rot 0
+part R5 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000125 line 554 at 355.6,86.36 rot 0
 part R5 value = text 0 @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part R6 field Value = 100k @ sch dbg-9_switch_bypass.kicad_sch
 part R6 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -197,7 +224,7 @@ part R6 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part R6 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part R6 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part R6 lib Device:R sheet / symbol Device:R
-part R6 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000153 line 601 at 152.4,121.92 rot 0
+part R6 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000153 line 632 at 152.4,121.92 rot 0
 part R6 value = text 100k @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part R7 field Value = 100k @ sch dbg-9_switch_bypass.kicad_sch
 part R7 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -205,7 +232,7 @@ part R7 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part R7 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part R7 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part R7 lib Device:R sheet / symbol Device:R
-part R7 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000180 line 673 at 304.8,121.92 rot 0
+part R7 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000180 line 704 at 304.8,121.92 rot 0
 part R7 value = text 100k @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part R8 field Value = 100k @ sch dbg-9_switch_bypass.kicad_sch
 part R8 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -213,15 +240,24 @@ part R8 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part R8 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part R8 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part R8 lib Device:R sheet / symbol Device:R
-part R8 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000210 line 753 at 152.4,157.48 rot 0
+part R8 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000210 line 784 at 152.4,157.48 rot 0
 part R8 value = text 100k @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
+part R9 field Description = Resistor @ sch dbg-9_switch_bypass.kicad_sch
+part R9 field Value = 100k @ sch dbg-9_switch_bypass.kicad_sch
+part R9 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
+part R9 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
+part R9 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
+part R9 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 3c509010-0000-4000-8000-000000000000 line 836 at 85.09,204.47 rot 0
+part R9 value = text 100k @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part TP1 field Value = TestPoint @ sch dbg-9_switch_bypass.kicad_sch
 part TP1 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
 part TP1 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part TP1 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part TP1 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part TP1 lib Connector:TestPoint sheet / symbol Connector:TestPoint
-part TP1 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000186 line 689 at 355.6,121.92 rot 0
+part TP1 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000186 line 720 at 355.6,121.92 rot 0
 part TP1 value = text TestPoint @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part U1 field Value = MCU @ sch dbg-9_switch_bypass.kicad_sch
 part U1 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -229,7 +265,7 @@ part U1 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part U1 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U1 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U1 lib MCU_ST_STM32G0:MCU_IO8_Test sheet / symbol MCU_ST_STM32G0:MCU_IO8_Test
-part U1 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000021 line 269 at 152.4,50.8 rot 0
+part U1 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000021 line 300 at 152.4,50.8 rot 0
 part U1 value = text MCU @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part U2 field Value = SWITCH @ sch dbg-9_switch_bypass.kicad_sch
 part U2 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -237,7 +273,7 @@ part U2 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part U2 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U2 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U2 lib Power_Management:LoadSwitch_Test sheet / symbol Power_Management:LoadSwitch_Test
-part U2 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000042 line 305 at 203.2,50.8 rot 0
+part U2 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000042 line 336 at 203.2,50.8 rot 0
 part U2 value = text SWITCH @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part U3 field Value = SENSOR @ sch dbg-9_switch_bypass.kicad_sch
 part U3 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -245,7 +281,7 @@ part U3 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part U3 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U3 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U3 lib Sensor_Fixture:Sensor_Test sheet / symbol Sensor_Fixture:Sensor_Test
-part U3 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000060 line 353 at 304.8,50.8 rot 0
+part U3 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000060 line 384 at 304.8,50.8 rot 0
 part U3 value = text SENSOR @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part U4 field Value = SENSOR @ sch dbg-9_switch_bypass.kicad_sch
 part U4 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -253,7 +289,7 @@ part U4 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part U4 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U4 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U4 lib Sensor_Fixture:Sensor_Test sheet / symbol Sensor_Fixture:Sensor_Test
-part U4 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000098 line 451 at 203.2,86.36 rot 0
+part U4 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000098 line 482 at 203.2,86.36 rot 0
 part U4 value = text SENSOR @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part U5 field Value = SWITCH @ sch dbg-9_switch_bypass.kicad_sch
 part U5 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -261,7 +297,7 @@ part U5 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part U5 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U5 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U5 lib Power_Management:LoadSwitch_Test sheet / symbol Power_Management:LoadSwitch_Test
-part U5 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000107 line 475 at 254,86.36 rot 0
+part U5 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000107 line 506 at 254,86.36 rot 0
 part U5 value = text SWITCH @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part U6 field Value = SENSOR @ sch dbg-9_switch_bypass.kicad_sch
 part U6 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -269,7 +305,7 @@ part U6 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part U6 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U6 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U6 lib Sensor_Fixture:Sensor_Test sheet / symbol Sensor_Fixture:Sensor_Test
-part U6 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000132 line 545 at 50.8,121.92 rot 0
+part U6 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000132 line 576 at 50.8,121.92 rot 0
 part U6 value = text SENSOR @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part U7 field Value = SWITCH @ sch dbg-9_switch_bypass.kicad_sch
 part U7 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -277,7 +313,7 @@ part U7 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part U7 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U7 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U7 lib Power_Management:LoadSwitch_Test sheet / symbol Power_Management:LoadSwitch_Test
-part U7 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000141 line 569 at 101.6,121.92 rot 0
+part U7 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000141 line 600 at 101.6,121.92 rot 0
 part U7 value = text SWITCH @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part U8 field Value = SENSOR @ sch dbg-9_switch_bypass.kicad_sch
 part U8 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -285,7 +321,7 @@ part U8 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part U8 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U8 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U8 lib Sensor_Fixture:Sensor_Test sheet / symbol Sensor_Fixture:Sensor_Test
-part U8 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000159 line 617 at 203.2,121.92 rot 0
+part U8 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000159 line 648 at 203.2,121.92 rot 0
 part U8 value = text SENSOR @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part U9 field Value = SWITCH @ sch dbg-9_switch_bypass.kicad_sch
 part U9 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -293,7 +329,7 @@ part U9 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part U9 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U9 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U9 lib Power_Management:LoadSwitch_Test sheet / symbol Power_Management:LoadSwitch_Test
-part U9 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000168 line 641 at 254,121.92 rot 0
+part U9 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000168 line 672 at 254,121.92 rot 0
 part U9 value = text SWITCH @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part U10 field Value = SENSOR @ sch dbg-9_switch_bypass.kicad_sch
 part U10 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -301,7 +337,7 @@ part U10 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part U10 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U10 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U10 lib Sensor_Fixture:Sensor_Test sheet / symbol Sensor_Fixture:Sensor_Test
-part U10 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000189 line 697 at 50.8,157.48 rot 0
+part U10 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000189 line 728 at 50.8,157.48 rot 0
 part U10 value = text SENSOR @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part U11 field Value = SWITCH @ sch dbg-9_switch_bypass.kicad_sch
 part U11 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -309,7 +345,7 @@ part U11 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part U11 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U11 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U11 lib Power_Management:LoadSwitch_Test sheet / symbol Power_Management:LoadSwitch_Test
-part U11 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000198 line 721 at 101.6,157.48 rot 0
+part U11 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000198 line 752 at 101.6,157.48 rot 0
 part U11 value = text SWITCH @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 part U12 field Value = LDO @ sch dbg-9_switch_bypass.kicad_sch
 part U12 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
@@ -317,8 +353,35 @@ part U12 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
 part U12 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U12 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
 part U12 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
-part U12 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000008 line 231 at 101.6,50.8 rot 0
+part U12 unit 1 sheet / uuid 3c509000-0000-4000-8000-000000000008 line 262 at 101.6,50.8 rot 0
 part U12 value = text LDO @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
+part U13 field Description = "I2C I/O expander, 2 ports" @ sch dbg-9_switch_bypass.kicad_sch
+part U13 field Value = Expander_IO2 @ sch dbg-9_switch_bypass.kicad_sch
+part U13 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
+part U13 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
+part U13 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
+part U13 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
+part U13 lib Interface_Expansion:Expander_IO2_Test sheet / symbol Interface_Expansion:Expander_IO2_Test
+part U13 unit 1 sheet / uuid 3c509007-0000-4000-8000-000000000000 line 822 at 39.37,204.47 rot 0
+part U13 value = text Expander_IO2 @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
+part U14 field Description = "Load switch, test symbol" @ sch dbg-9_switch_bypass.kicad_sch
+part U14 field Value = LoadSwitch @ sch dbg-9_switch_bypass.kicad_sch
+part U14 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
+part U14 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
+part U14 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
+part U14 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
+part U14 lib Power_Management:LoadSwitch_Test sheet / symbol Power_Management:LoadSwitch_Test
+part U14 unit 1 sheet / uuid 3c509017-0000-4000-8000-000000000000 line 846 at 119.38,204.47 rot 0
+part U14 value = text LoadSwitch @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
+part U15 field Description = "Pressure sensor, test symbol" @ sch dbg-9_switch_bypass.kicad_sch
+part U15 field Value = Sensor @ sch dbg-9_switch_bypass.kicad_sch
+part U15 flag dnp = no @ sch dbg-9_switch_bypass.kicad_sch
+part U15 flag exclude_from_sim = no @ sch dbg-9_switch_bypass.kicad_sch
+part U15 flag in_bom = yes @ sch dbg-9_switch_bypass.kicad_sch
+part U15 flag on_board = yes @ sch dbg-9_switch_bypass.kicad_sch
+part U15 lib Sensor_Fixture:Sensor_Test sheet / symbol Sensor_Fixture:Sensor_Test
+part U15 unit 1 sheet / uuid 3c50901f-0000-4000-8000-000000000000 line 858 at 185.42,204.47 rot 0
+part U15 value = text Sensor @ sch dbg-9_switch_bypass.kicad_sch note "from the Value field"
 pin J1 1 name Pin_1 unit 1 net +5V
 pin J1 1 type = passive @ sch dbg-9_switch_bypass.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -371,6 +434,10 @@ pin R8 1 name "" unit 1 net /EN_PORT
 pin R8 1 type = passive @ sch dbg-9_switch_bypass.kicad_sch
 pin R8 2 name "" unit 1 net GND
 pin R8 2 type = passive @ sch dbg-9_switch_bypass.kicad_sch
+pin R9 1 name "" unit 1 net /EN_EXP
+pin R9 1 type = passive @ sch dbg-9_switch_bypass.kicad_sch
+pin R9 2 name "" unit 1 net GND
+pin R9 2 type = passive @ sch dbg-9_switch_bypass.kicad_sch
 pin TP1 1 name 1 unit 1 net /EN_C
 pin TP1 1 type = passive @ sch dbg-9_switch_bypass.kicad_sch
 pin U1 1 name VDD unit 1 net +3V3
@@ -471,6 +538,32 @@ pin U12 3 name EN unit 1 net +5V
 pin U12 3 type = input @ sch dbg-9_switch_bypass.kicad_sch
 pin U12 4 name OUT unit 1 net +3V3
 pin U12 4 type = power_out @ sch dbg-9_switch_bypass.kicad_sch
+pin U13 1 name VCC unit 1 net +3V3
+pin U13 1 type = power_in @ sch dbg-9_switch_bypass.kicad_sch
+pin U13 2 name GND unit 1 net GND
+pin U13 2 type = power_in @ sch dbg-9_switch_bypass.kicad_sch
+pin U13 3 name SCL unit 1 net /SCL
+pin U13 3 type = input @ sch dbg-9_switch_bypass.kicad_sch
+pin U13 4 name SDA unit 1 net /SDA
+pin U13 4 type = bidirectional @ sch dbg-9_switch_bypass.kicad_sch
+pin U13 5 name P0 unit 1 net /EN_EXP
+pin U13 5 type = bidirectional @ sch dbg-9_switch_bypass.kicad_sch
+pin U13 6 name P1 unit 1 nc net unconnected-(U13-P1-Pad6)
+pin U13 6 type = bidirectional @ sch dbg-9_switch_bypass.kicad_sch
+pin U14 1 name IN unit 1 net +3V3
+pin U14 1 type = power_in @ sch dbg-9_switch_bypass.kicad_sch
+pin U14 2 name GND unit 1 net GND
+pin U14 2 type = power_in @ sch dbg-9_switch_bypass.kicad_sch
+pin U14 3 name EN unit 1 net /EN_EXP
+pin U14 3 type = input @ sch dbg-9_switch_bypass.kicad_sch
+pin U14 4 name OUT unit 1 net /VDD_EXP
+pin U14 4 type = power_out @ sch dbg-9_switch_bypass.kicad_sch
+pin U15 1 name VDD unit 1 net /VDD_EXP
+pin U15 1 type = power_in @ sch dbg-9_switch_bypass.kicad_sch
+pin U15 2 name GND unit 1 net GND
+pin U15 2 type = power_in @ sch dbg-9_switch_bypass.kicad_sch
+pin U15 3 name OUT unit 1 net /S15
+pin U15 3 type = output @ sch dbg-9_switch_bypass.kicad_sch
 sheet / name "" file dbg-9_switch_bypass.kicad_sch uuid /
 source file dbg-9_switch_bypass.kicad_sch
 source tool kicad
@@ -498,6 +591,18 @@ symbol Device:R hash 7be2b59127b371a9
 symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
 symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
 symbol Device:R units 1
+symbol Interface_Expansion:Expander_IO2_Test description "I2C I/O expander, 2 ports"
+symbol Interface_Expansion:Expander_IO2_Test field Description "I2C I/O expander, 2 ports"
+symbol Interface_Expansion:Expander_IO2_Test field Reference U
+symbol Interface_Expansion:Expander_IO2_Test field Value Expander_IO2_Test
+symbol Interface_Expansion:Expander_IO2_Test hash 8a2238a067996428
+symbol Interface_Expansion:Expander_IO2_Test pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Interface_Expansion:Expander_IO2_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_Expansion:Expander_IO2_Test pin 3 unit 1 body 1 name SCL type input style line
+symbol Interface_Expansion:Expander_IO2_Test pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Interface_Expansion:Expander_IO2_Test pin 5 unit 1 body 1 name P0 type bidirectional style line
+symbol Interface_Expansion:Expander_IO2_Test pin 6 unit 1 body 1 name P1 type bidirectional style line
+symbol Interface_Expansion:Expander_IO2_Test units 1
 symbol MCU_ST_STM32G0:MCU_IO8_Test description "Microcontroller, test symbol"
 symbol MCU_ST_STM32G0:MCU_IO8_Test field Description "Microcontroller, test symbol"
 symbol MCU_ST_STM32G0:MCU_IO8_Test field Reference U

@@ -1,0 +1,103 @@
+board draw-10_bent_wire
+label / local A at 76.2,50.8 net /A
+label / local A at 76.2,101.6 net /A
+label / local B at 76.2,53.34 net /B
+label / local B at 76.2,104.14 net /B
+label / local BEND at 78.74,58.42 net /BEND
+label / local C at 76.2,55.88 net /C
+label / local C at 76.2,106.68 net /C
+label / local FREE at 78.74,109.22 net /FREE
+label / local FREE at 139.7,104.14 net /FREE
+label / power GND at 78.74,81.28 net GND
+label / power GND at 139.7,114.3 net GND
+net /A class = Default @ sch draw-10_bent_wire.kicad_sch note "effective net class"
+net /A kind named
+net /B class = Default @ sch draw-10_bent_wire.kicad_sch note "effective net class"
+net /B kind named
+net /BEND class = Default @ sch draw-10_bent_wire.kicad_sch note "effective net class"
+net /BEND kind named
+net /C class = Default @ sch draw-10_bent_wire.kicad_sch note "effective net class"
+net /C kind named
+net /FREE class = Default @ sch draw-10_bent_wire.kicad_sch note "effective net class"
+net /FREE kind named
+net GND class = Default @ sch draw-10_bent_wire.kicad_sch note "effective net class"
+net GND kind power
+part J1 field Value = BOARD @ sch draw-10_bent_wire.kicad_sch
+part J1 flag dnp = no @ sch draw-10_bent_wire.kicad_sch
+part J1 flag exclude_from_sim = no @ sch draw-10_bent_wire.kicad_sch
+part J1 flag in_bom = yes @ sch draw-10_bent_wire.kicad_sch
+part J1 flag on_board = yes @ sch draw-10_bent_wire.kicad_sch
+part J1 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J1 unit 1 sheet / uuid d1010000-0000-4000-8000-000000000002 line 2 at 101.6,50.8 rot 0
+part J1 value = text BOARD @ sch draw-10_bent_wire.kicad_sch note "from the Value field"
+part J2 field Value = CABLE @ sch draw-10_bent_wire.kicad_sch
+part J2 flag dnp = no @ sch draw-10_bent_wire.kicad_sch
+part J2 flag exclude_from_sim = no @ sch draw-10_bent_wire.kicad_sch
+part J2 flag in_bom = yes @ sch draw-10_bent_wire.kicad_sch
+part J2 flag on_board = yes @ sch draw-10_bent_wire.kicad_sch
+part J2 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J2 unit 1 sheet / uuid d1010000-0000-4000-8000-000000000003 line 3 at 101.6,101.6 rot 0
+part J2 value = text CABLE @ sch draw-10_bent_wire.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch draw-10_bent_wire.kicad_sch
+part R1 flag dnp = no @ sch draw-10_bent_wire.kicad_sch
+part R1 flag exclude_from_sim = no @ sch draw-10_bent_wire.kicad_sch
+part R1 flag in_bom = yes @ sch draw-10_bent_wire.kicad_sch
+part R1 flag on_board = yes @ sch draw-10_bent_wire.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d1010000-0000-4000-8000-000000000013 line 19 at 78.74,76.2 rot 0
+part R1 value = text 10k @ sch draw-10_bent_wire.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch draw-10_bent_wire.kicad_sch
+part R2 flag dnp = no @ sch draw-10_bent_wire.kicad_sch
+part R2 flag exclude_from_sim = no @ sch draw-10_bent_wire.kicad_sch
+part R2 flag in_bom = yes @ sch draw-10_bent_wire.kicad_sch
+part R2 flag on_board = yes @ sch draw-10_bent_wire.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d1010000-0000-4000-8000-000000000017 line 23 at 139.7,109.22 rot 0
+part R2 value = text 10k @ sch draw-10_bent_wire.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net /A
+pin J1 1 type = passive @ sch draw-10_bent_wire.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /B
+pin J1 2 type = passive @ sch draw-10_bent_wire.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /C
+pin J1 3 type = passive @ sch draw-10_bent_wire.kicad_sch
+pin J1 4 name Pin_4 unit 1 net /BEND
+pin J1 4 type = passive @ sch draw-10_bent_wire.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /A
+pin J2 1 type = passive @ sch draw-10_bent_wire.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /B
+pin J2 2 type = passive @ sch draw-10_bent_wire.kicad_sch
+pin J2 3 name Pin_3 unit 1 net /C
+pin J2 3 type = passive @ sch draw-10_bent_wire.kicad_sch
+pin J2 4 name Pin_4 unit 1 net /FREE
+pin J2 4 type = passive @ sch draw-10_bent_wire.kicad_sch
+pin R1 1 name "" unit 1 net /BEND
+pin R1 1 type = passive @ sch draw-10_bent_wire.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch draw-10_bent_wire.kicad_sch
+pin R2 1 name "" unit 1 net /FREE
+pin R2 1 type = passive @ sch draw-10_bent_wire.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch draw-10_bent_wire.kicad_sch
+sheet / name "" file draw-10_bent_wire.kicad_sch uuid /
+source file draw-10_bent_wire.kicad_sch
+source tool kicad
+source version 9.0
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash 833fdddb15c6dc91
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 3e34c61bed684ede
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 62ac23a24984b272
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

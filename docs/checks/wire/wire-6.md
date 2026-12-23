@@ -22,6 +22,8 @@
 
 Cases that other checks report are left out: a net with fewer than two pins (`WIRE-1`), a net whose name differs from another's only in case, separators or markers (`WIRE-2`), and a text that is also a local or hierarchical label or a power symbol (`WIRE-5`, `WIRE-12`).
 
+The default of `max_edits` (2) is a chosen value, not taken from a standard.
+
 **Fix.** Fix the spelling on the other sheet, or make it a local label if it is meant to stay on one sheet.
 
 **References.** KiCad "Global label only appears once in the schematic" (`single_global_label`, off by default: severity Ignore).
@@ -62,5 +64,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             net VDIV_MID, label VDIV_MID
                             fix: make it a local label, or give the label on the other sheet the same name
 ```
+
+WIRE-6 also fires on the test schematics of other checks: `i2c-11_sensors_on_second_sheet`.
 
 <!-- berc:generated-end -->

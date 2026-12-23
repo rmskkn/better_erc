@@ -20,6 +20,8 @@
 
 **How to check.** For each FET, the high level of the gate net (the driving pin's VOH, `NET-7`, or the rail the gate is pulled to, `NET-5`) against VGS(th) max from the part data. The drive has to be at least `threshold_margin` (0.2 V) above it. A transistor that clears this limit goes on to `DRV-20`, which checks RDS(on), so each transistor gets one finding. The check reports nothing when something on the gate net has a level that is not known, such as a connector or an analog output, when the source is on no rail or ground with a known voltage, or when the part database has no figure for the transistor. A P-channel MOSFET whose gate only resistors hold is left to `PIN-17`.
 
+The default of `threshold_margin` is a chosen value, not a datasheet figure.
+
 **Fix.** A logic-level FET specified at the available drive, or a gate driver or level shifter.
 
 **References.** AN11158 §2.6.1 "Static characteristics" (Table 5, Fig. 6 VGS(th) over temperature, Fig. 7 subthreshold current); SLVA716 §2.3 "Vth Voltage Disadvantage"; AoE3 chapter 3.

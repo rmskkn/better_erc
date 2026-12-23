@@ -1,0 +1,89 @@
+# What better_erc finds on eth-2_rgmii_delay.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board eth-2_rgmii_delay"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-16"
+subjects = ["part D7"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "ETH-2"
+subjects = ["part U1"]
+
+[[finding]]
+check = "ETH-2"
+subjects = ["part U3"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /LINK_C", "part R31", "part R32"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /LINK_D", "part R41", "part R42"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /SKEW_C", "part R33", "part R34"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /SKEW_D", "part R43", "part R44"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R31", "part R32"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R33", "part R34"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R41", "part R42"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R43", "part R44"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R31", "part R34", "part R41", "part R44", "part R7", "part R71"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U10", "part U7"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /LINK_C", "pin U3.46"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /LINK_D", "pin U4.46"]

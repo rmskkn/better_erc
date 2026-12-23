@@ -24,6 +24,8 @@
 
 better_erc (`erc_checks/src/pas/pas_21.rs`) takes the mains nets from the net class `Mains` and the two sides of a barrier from the isolators, isolated converters, transformers and optocouplers between them. A capacitor across the mains needs an order code of class X or Y, the others one of class Y. Each order code is judged on its own, and the finding names those that fail. A code counts as not rated when the document of its series was read and names no safety class; a code of an unknown series says nothing. The severity is a warning for a barrier when no net is mains and `isolation_voltage` under `[intent]` is not set: such a barrier may be there against noise alone. A capacitor that states less than 1 kV (`min_barrier_voltage`) in its Value or Voltage field is left to `GND-5`, and whether class Y2 or Y1 is needed is not judged.
 
+The default of `min_barrier_voltage` is a chosen value: no source states it.
+
 **Fix.** An X2 film capacitor across the line, a Y1 or Y2 ceramic or film capacitor (film, single-disc ceramic or safety-certified MLCC families) across the barrier.
 
 **References.** IEC 60384-14 (classes X1 to X3 and Y1 to Y4); Vishay, *Safety Capacitors: Film, Ceramic Single Disc, and MLCC Technologies*, document 45023, approvals and the 8 kV impulse of class Y1 (p. 2, [vishay.com](https://www.vishay.com/docs/45023/vishaysafetycapacitors.pdf)); KEMET F881 data sheet, class Y2, 5 kV surge pulses of the flammability test; Murata reference sheet GA342QR7GD221KW01, 2.5 kV impulse test of class Y3.

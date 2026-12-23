@@ -107,22 +107,21 @@ fn on_line(cx: &Ctx, network: &Network, out: &mut Vec<Crossing>) {
         if super::bkf_7::line_powered(cx, clamp) {
             continue;
         }
-        if matches!(
-            cx.pins().drive(clamp),
-            Some(Drive::PushPull | Drive::Tristate)
-        ) {
-            continue;
-        }
         let Some(leads) = supply(cx, clamp) else {
             continue;
         };
+        // No powered part drives a line that this output drives: only a pull-up can feed it
+        let output = matches!(
+            cx.pins().drive(clamp),
+            Some(Drive::PushPull | Drive::Tristate)
+        );
         let drives_low = cx.pins().drive(clamp) == Some(Drive::OpenDrain);
         let listens = cx.pins().drive(clamp) == Some(Drive::Input);
         let mut held = false;
         for (holder, drive, rail) in &holders {
             // A port beside an open-drain output reads it
             let reads = drives_low && *drive == Drive::Bidirectional;
-            if reads || b.pin(*holder).part == b.pin(clamp).part {
+            if output || reads || b.pin(*holder).part == b.pin(clamp).part {
                 continue;
             }
             let from = b.pin(*holder).net.map(|net| (net, rail.volts));

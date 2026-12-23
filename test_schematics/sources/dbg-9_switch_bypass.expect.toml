@@ -5,6 +5,14 @@ check = "BOM-14"
 subjects = ["board dbg-9_switch_bypass"]
 
 [[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL", "net /SDA"]
+
+[[finding]]
 check = "DBG-3"
 subjects = ["part U1"]
 
@@ -41,6 +49,10 @@ check = "DBG-4"
 subjects = ["net +5V_SENS"]
 
 [[finding]]
+check = "DBG-4"
+subjects = ["net /VDD_EXP"]
+
+[[finding]]
 check = "DBG-7"
 subjects = ["net +5V", "pin U12.3"]
 
@@ -58,6 +70,10 @@ subjects = ["net /EN_C", "pin U9.3"]
 
 [[finding]]
 check = "DBG-7"
+subjects = ["net /EN_EXP", "pin U14.3"]
+
+[[finding]]
+check = "DBG-7"
 subjects = ["net /EN_PORT", "pin U11.3"]
 
 [[finding]]
@@ -67,6 +83,10 @@ subjects = ["net /EN_RF", "pin U2.3"]
 [[finding]]
 check = "DBG-9"
 subjects = ["part Q1"]
+
+[[finding]]
+check = "DBG-9"
+subjects = ["part U14"]
 
 [[finding]]
 check = "DBG-9"
@@ -101,6 +121,18 @@ check = "DEC-1"
 subjects = ["net +5V_SENS"]
 
 [[finding]]
+check = "DEC-1"
+subjects = ["net /VDD_EXP"]
+
+[[finding]]
+check = "I2C-1"
+subjects = ["net /SCL", "net /SDA"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /SCL", "pin U13.3"]
+
+[[finding]]
 check = "NAME-13"
 subjects = ["net +3V3"]
 
@@ -119,6 +151,14 @@ subjects = ["net +5V", "pin J1.1"]
 [[finding]]
 check = "TEST-1"
 subjects = ["part U10", "pin U10.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U13", "pin U13.3", "pin U13.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U15", "pin U15.3"]
 
 [[finding]]
 check = "TEST-1"
@@ -170,7 +210,19 @@ subjects = ["net +5V_SENS"]
 
 [[finding]]
 check = "TEST-4"
+subjects = ["net /VDD_EXP"]
+
+[[finding]]
+check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA"]
 
 [[finding]]
 check = "TEST-6"
@@ -179,6 +231,10 @@ subjects = ["net /EN_A"]
 [[finding]]
 check = "TEST-6"
 subjects = ["net /EN_B"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /EN_EXP"]
 
 [[finding]]
 check = "TEST-6"
@@ -191,6 +247,10 @@ subjects = ["net /EN_RF"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /S10", "pin U10.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /S15", "pin U15.3"]
 
 [[finding]]
 check = "WIRE-1"
@@ -207,6 +267,14 @@ subjects = ["net /S6", "pin U6.3"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /S8", "pin U8.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SCL", "pin U13.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SDA", "pin U13.4"]
 
 [[finding]]
 check = "WIRE-8"

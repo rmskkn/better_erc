@@ -71,6 +71,7 @@ mod links;
 mod measure;
 pub mod nets;
 pub mod part_files;
+pub mod rgmii;
 pub mod waiver;
 
 use crate::catalogue::catalogue;
@@ -79,7 +80,7 @@ use crate::meta::Severity;
 use crate::units::Units;
 use derating::{Derating, SetError};
 use erc_model::{Time, Unit};
-use nets::{NetFacts, NetUse, NetVoltage, toml_key};
+use nets::{NetFacts, NetUse, NetVoltage, SleepLevel, toml_key};
 use std::collections::BTreeMap;
 use std::fmt;
 use toml::{Table, Value};
@@ -353,6 +354,16 @@ fn read_nets(
                     })?);
                 }
                 "speed" => facts.speed = Some(measure::speed(r, &path, v)?),
+                "sleep" => {
+                    let name = r.string(&path, v)?;
+                    facts.sleep = Some(
+                        SleepLevel::from_name(name)
+                            .ok_or_else(|| r.err(&path, format!("low or high, not {name:?}")))?,
+                    );
+                }
+                "impedance" => {
+                    facts.impedance = Some(measure::positive(r, &path, v, Unit::Ohm)?);
+                }
                 _ => r.unknown(&path),
             }
         }
@@ -645,6 +656,7 @@ fn read_part(
                 });
             }
             "cable" => s.cable = Some(read_cable(r, &p, v)?),
+            "rgmii_delay" => s.rgmii_delay = Some(rgmii::read(r, &p, v)?),
             "pins" => {
                 for (n, v) in r.table(&p, v)? {
                     let pin = crate::internals::def::read_pin(&format!("{p}.{}", toml_key(n)), v)

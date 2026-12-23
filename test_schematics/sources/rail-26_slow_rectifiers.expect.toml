@@ -53,6 +53,10 @@ check = "DBG-4"
 subjects = ["net +5V_H"]
 
 [[finding]]
+check = "DBG-4"
+subjects = ["net +5V_J"]
+
+[[finding]]
 check = "DBG-7"
 subjects = ["net +12V", "pin U7.3"]
 
@@ -97,6 +101,10 @@ check = "DRV-7"
 subjects = ["net /SW8", "part U8"]
 
 [[finding]]
+check = "DRV-7"
+subjects = ["net /SW9", "part U9"]
+
+[[finding]]
 check = "NAME-5"
 subjects = ["part D2", "part D4", "part D7"]
 
@@ -127,6 +135,10 @@ subjects = ["net /SW5", "part Q5", "part U5"]
 [[finding]]
 check = "RAIL-26"
 subjects = ["net /SW7", "part D7", "part U7"]
+
+[[finding]]
+check = "RAIL-26"
+subjects = ["net /SW9", "part D9", "part U9"]
 
 [[finding]]
 check = "SHORT-1"
@@ -167,6 +179,10 @@ subjects = ["net +5V_E"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net +5V_H"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_J"]
 
 [[finding]]
 check = "TEST-4"

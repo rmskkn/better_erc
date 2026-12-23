@@ -1,10 +1,40 @@
 board seq-3_card_supply
+label / local CK_21 at 91.44,228.6 net /CK_21
+label / local CK_21 at 139.7,236.22 net /CK_21
+label / local CK_22 at 43.18,287.02 net /CK_22
+label / local CK_22 at 525.78,228.6 net /CK_22
+label / local CMD_21 at 91.44,223.52 net /CMD_21
+label / local CMD_21 at 139.7,233.68 net /CMD_21
+label / local CMD_22 at 43.18,284.48 net /CMD_22
+label / local CMD_22 at 525.78,223.52 net /CMD_22
+label / local D0_21 at 91.44,233.68 net /D0_21
+label / local D0_21 at 139.7,223.52 net /D0_21
+label / local D0_22 at 43.18,274.32 net /D0_22
+label / local D0_22 at 525.78,233.68 net /D0_22
+label / local D1_21 at 91.44,236.22 net /D1_21
+label / local D1_21 at 139.7,226.06 net /D1_21
+label / local D1_22 at 43.18,276.86 net /D1_22
+label / local D1_22 at 525.78,236.22 net /D1_22
+label / local D2_21 at 91.44,218.44 net /D2_21
+label / local D2_21 at 139.7,228.6 net /D2_21
+label / local D2_22 at 43.18,279.4 net /D2_22
+label / local D2_22 at 525.78,218.44 net /D2_22
+label / local D3_21 at 91.44,220.98 net /D3_21
+label / local D3_21 at 139.7,231.14 net /D3_21
+label / local D3_22 at 43.18,281.94 net /D3_22
+label / local D3_22 at 525.78,220.98 net /D3_22
+label / local ON21 at 139.7,238.76 net /ON21
+label / local ON21 at 236.22,218.44 net /ON21
+label / local ON21 at 292.1,222.25 net /ON21
+label / local ON22 at 43.18,289.56 net /ON22
 label / local SD3_EN at 142.24,52.07 net /SD3_EN
 label / local SD3_EN at 332.74,92.71 net /SD3_EN
 label / local SD3_EN at 361.95,104.14 net /SD3_EN
 label / local SD4_EN at 72.39,162.56 net /SD4_EN
 label / local SD4_EN at 101.6,173.99 net /SD4_EN
 label / local SD4_EN at 142.24,54.61 net /SD4_EN
+label / local VDD_FILTERED at 436.88,229.87 net /VDD_FILTERED
+label / local VDD_FILTERED at 485.14,222.25 net /VDD_FILTERED
 label / local VDD_SD2 at 162.56,100.33 net /VDD_SD2
 label / local VDD_SD2 at 204.47,104.14 net /VDD_SD2
 label / local VDD_SD2 at 251.46,96.52 net /VDD_SD2
@@ -16,10 +46,25 @@ label / local VDD_SD4 at 121.92,166.37 net /VDD_SD4
 label / local VDD_SD5 at 162.56,170.18 net /VDD_SD5
 label / local VDD_SD5 at 204.47,173.99 net /VDD_SD5
 label / local VDD_SD5 at 251.46,166.37 net /VDD_SD5
+label / local VDD_SD22 at 99.06,280.67 net /VDD_SD22
+label / local VDD_SD22 at 147.32,273.05 net /VDD_SD22
+label / local VDD_SD22 at 525.78,226.06 net /VDD_SD22
+label / local VDD_SENSOR at 236.22,223.52 net /VDD_SENSOR
+label / local VDD_SENSOR at 340.36,222.25 net /VDD_SENSOR
+label / local VDD_SENSOR at 388.62,222.25 net /VDD_SENSOR
+label / power +3V0 at 50.8,222.25 net +3V0
+label / power +3V0 at 91.44,226.06 net +3V0
+label / power +3V0 at 139.7,218.44 net +3V0
+label / power +3V0 at 195.58,222.25 net +3V0
+label / power +3V0 at 236.22,220.98 net +3V0
+label / power +3V0 at 292.1,229.87 net +3V0
+label / power +3V0 at 436.88,222.25 net +3V0
 label / power +3V3 at 31.75,39.37 net +3V3
 label / power +3V3 at 31.75,100.33 net +3V3
+label / power +3V3 at 43.18,269.24 net +3V3
 label / power +3V3 at 72.39,165.1 net +3V3
 label / power +3V3 at 80.01,35.56 net +3V3
+label / power +3V3 at 99.06,273.05 net +3V3
 label / power +3V3 at 101.6,166.37 net +3V3
 label / power +3V3 at 121.92,96.52 net +3V3
 label / power +3V3 at 142.24,31.75 net +3V3
@@ -35,20 +80,32 @@ label / power GND at 31.75,105.41 net GND
 label / power GND at 31.75,113.03 net GND
 label / power GND at 31.75,175.26 net GND
 label / power GND at 31.75,182.88 net GND
+label / power GND at 43.18,271.78 net GND
+label / power GND at 50.8,229.87 net GND
 label / power GND at 80.01,43.18 net GND
+label / power GND at 91.44,231.14 net GND
+label / power GND at 91.44,238.76 net GND
 label / power GND at 110.49,43.18 net GND
 label / power GND at 121.92,104.14 net GND
 label / power GND at 121.92,173.99 net GND
+label / power GND at 139.7,220.98 net GND
 label / power GND at 142.24,34.29 net GND
+label / power GND at 147.32,280.67 net GND
 label / power GND at 162.56,105.41 net GND
 label / power GND at 162.56,113.03 net GND
 label / power GND at 162.56,175.26 net GND
 label / power GND at 162.56,182.88 net GND
+label / power GND at 195.58,229.87 net GND
 label / power GND at 251.46,104.14 net GND
 label / power GND at 251.46,173.99 net GND
 label / power GND at 292.1,105.41 net GND
 label / power GND at 292.1,113.03 net GND
+label / power GND at 340.36,229.87 net GND
 label / power GND at 382.27,104.14 net GND
+label / power GND at 388.62,229.87 net GND
+label / power GND at 485.14,229.87 net GND
+label / power GND at 525.78,231.14 net GND
+label / power GND at 525.78,238.76 net GND
 nc / at 31.75,92.71 pin J1 1
 nc / at 31.75,95.25 pin J1 2
 nc / at 31.75,97.79 pin J1 3
@@ -61,6 +118,8 @@ nc / at 31.75,167.64 pin J4 3
 nc / at 31.75,172.72 pin J4 5
 nc / at 31.75,177.8 pin J4 7
 nc / at 31.75,180.34 pin J4 8
+nc / at 43.18,292.1 pin U22 10
+nc / at 139.7,241.3 pin U21 10
 nc / at 142.24,36.83 pin U2 3
 nc / at 142.24,39.37 pin U2 4
 nc / at 142.24,41.91 pin U2 5
@@ -85,14 +144,46 @@ nc / at 292.1,97.79 pin J3 3
 nc / at 292.1,102.87 pin J3 5
 nc / at 292.1,107.95 pin J3 7
 nc / at 292.1,110.49 pin J3 8
+net +3V0 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net +3V0 kind power
 net +3V3 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
 net +3V3 kind power
 net +5V class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
 net +5V kind power
+net /CK_21 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /CK_21 kind named
+net /CK_22 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /CK_22 kind named
+net /CMD_21 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /CMD_21 kind named
+net /CMD_22 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /CMD_22 kind named
+net /D0_21 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /D0_21 kind named
+net /D0_22 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /D0_22 kind named
+net /D1_21 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /D1_21 kind named
+net /D1_22 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /D1_22 kind named
+net /D2_21 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /D2_21 kind named
+net /D2_22 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /D2_22 kind named
+net /D3_21 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /D3_21 kind named
+net /D3_22 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /D3_22 kind named
+net /ON21 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /ON21 kind named
+net /ON22 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /ON22 kind named
 net /SD3_EN class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
 net /SD3_EN kind named
 net /SD4_EN class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
 net /SD4_EN kind named
+net /VDD_FILTERED class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /VDD_FILTERED kind named
 net /VDD_SD2 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
 net /VDD_SD2 kind named
 net /VDD_SD3 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
@@ -101,6 +192,10 @@ net /VDD_SD4 class = Default @ sch seq-3_card_supply.kicad_sch note "effective n
 net /VDD_SD4 kind named
 net /VDD_SD5 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
 net /VDD_SD5 kind named
+net /VDD_SD22 class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /VDD_SD22 kind named
+net /VDD_SENSOR class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net /VDD_SENSOR kind named
 net GND class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
 net GND kind power
 net unconnected-(J1-CLK-Pad5) class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
@@ -175,13 +270,17 @@ net unconnected-(U2-PC12{slash}SDMMC1_CK-Pad8) class = Default @ sch seq-3_card_
 net unconnected-(U2-PC12{slash}SDMMC1_CK-Pad8) kind unconnected
 net unconnected-(U2-PD2{slash}SDMMC1_CMD-Pad7) class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
 net unconnected-(U2-PD2{slash}SDMMC1_CMD-Pad7) kind unconnected
+net unconnected-(U21-PA1-Pad10) class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net unconnected-(U21-PA1-Pad10) kind unconnected
+net unconnected-(U22-PA1-Pad10) class = Default @ sch seq-3_card_supply.kicad_sch note "effective net class"
+net unconnected-(U22-PA1-Pad10) kind unconnected
 part C1 field Value = 22uF @ sch seq-3_card_supply.kicad_sch
 part C1 flag dnp = no @ sch seq-3_card_supply.kicad_sch
 part C1 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part C1 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part C1 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part C1 lib Device:C sheet / symbol Device:C
-part C1 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000011 line 160 at 80.01,39.37 rot 0
+part C1 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000011 line 181 at 80.01,39.37 rot 0
 part C1 value = qty 0.000022 F @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part C2 field Value = 10uF @ sch seq-3_card_supply.kicad_sch
 part C2 flag dnp = no @ sch seq-3_card_supply.kicad_sch
@@ -189,7 +288,7 @@ part C2 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part C2 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part C2 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part C2 lib Device:C sheet / symbol Device:C
-part C2 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000018 line 182 at 110.49,39.37 rot 0
+part C2 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000018 line 203 at 110.49,39.37 rot 0
 part C2 value = qty 0.00001 F @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part C3 field Value = 4.7uF @ sch seq-3_card_supply.kicad_sch
 part C3 flag dnp = no @ sch seq-3_card_supply.kicad_sch
@@ -197,7 +296,7 @@ part C3 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part C3 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part C3 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part C3 lib Device:C sheet / symbol Device:C
-part C3 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000071 line 285 at 121.92,100.33 rot 0
+part C3 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000071 line 306 at 121.92,100.33 rot 0
 part C3 value = qty 0.0000047 F @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part C4 field Value = 4.7uF @ sch seq-3_card_supply.kicad_sch
 part C4 flag dnp = no @ sch seq-3_card_supply.kicad_sch
@@ -205,7 +304,7 @@ part C4 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part C4 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part C4 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part C4 lib Device:C sheet / symbol Device:C
-part C4 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000106 line 360 at 251.46,100.33 rot 0
+part C4 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000106 line 381 at 251.46,100.33 rot 0
 part C4 value = qty 0.0000047 F @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part C5 field Value = 4.7uF @ sch seq-3_card_supply.kicad_sch
 part C5 flag dnp = no @ sch seq-3_card_supply.kicad_sch
@@ -213,7 +312,7 @@ part C5 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part C5 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part C5 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part C5 lib Device:C sheet / symbol Device:C
-part C5 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000148 line 447 at 382.27,100.33 rot 0
+part C5 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000148 line 468 at 382.27,100.33 rot 0
 part C5 value = qty 0.0000047 F @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part C6 field Value = 4.7uF @ sch seq-3_card_supply.kicad_sch
 part C6 flag dnp = no @ sch seq-3_card_supply.kicad_sch
@@ -221,7 +320,7 @@ part C6 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part C6 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part C6 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part C6 lib Device:C sheet / symbol Device:C
-part C6 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000191 line 540 at 121.92,170.18 rot 0
+part C6 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000191 line 561 at 121.92,170.18 rot 0
 part C6 value = qty 0.0000047 F @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part C7 field Value = 4.7uF @ sch seq-3_card_supply.kicad_sch
 part C7 flag dnp = no @ sch seq-3_card_supply.kicad_sch
@@ -229,15 +328,47 @@ part C7 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part C7 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part C7 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part C7 lib Device:C sheet / symbol Device:C
-part C7 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000225 line 609 at 251.46,170.18 rot 0
+part C7 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000225 line 630 at 251.46,170.18 rot 0
 part C7 value = qty 0.0000047 F @ sch seq-3_card_supply.kicad_sch note "from the Value field"
+part C21 field Value = 10u @ sch seq-3_card_supply.kicad_sch
+part C21 flag dnp = no @ sch seq-3_card_supply.kicad_sch
+part C21 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
+part C21 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
+part C21 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
+part C21 lib Device:C sheet / symbol Device:C
+part C21 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000285 line 748 at 195.58,226.06 rot 0
+part C21 value = text 10u @ sch seq-3_card_supply.kicad_sch note "from the Value field"
+part C22 field Value = 1u @ sch seq-3_card_supply.kicad_sch
+part C22 flag dnp = no @ sch seq-3_card_supply.kicad_sch
+part C22 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
+part C22 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
+part C22 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
+part C22 lib Device:C sheet / symbol Device:C
+part C22 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000306 line 804 at 340.36,226.06 rot 0
+part C22 value = text 1u @ sch seq-3_card_supply.kicad_sch note "from the Value field"
+part C23 field Value = 1u @ sch seq-3_card_supply.kicad_sch
+part C23 flag dnp = no @ sch seq-3_card_supply.kicad_sch
+part C23 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
+part C23 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
+part C23 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
+part C23 lib Device:C sheet / symbol Device:C
+part C23 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000324 line 852 at 485.14,226.06 rot 0
+part C23 value = text 1u @ sch seq-3_card_supply.kicad_sch note "from the Value field"
+part C24 field Value = 10u @ sch seq-3_card_supply.kicad_sch
+part C24 flag dnp = no @ sch seq-3_card_supply.kicad_sch
+part C24 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
+part C24 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
+part C24 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
+part C24 lib Device:C sheet / symbol Device:C
+part C24 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000380 line 958 at 147.32,276.86 rot 0
+part C24 value = text 10u @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part FB1 field Value = 600R @ sch seq-3_card_supply.kicad_sch
 part FB1 flag dnp = no @ sch seq-3_card_supply.kicad_sch
 part FB1 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part FB1 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part FB1 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part FB1 lib Device:FerriteBead sheet / symbol Device:FerriteBead
-part FB1 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000100 line 344 at 204.47,100.33 rot 0
+part FB1 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000100 line 365 at 204.47,100.33 rot 0
 part FB1 value = qty 600 ohm @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part J1 field Value = Micro_SD_Card @ sch seq-3_card_supply.kicad_sch
 part J1 flag dnp = no @ sch seq-3_card_supply.kicad_sch
@@ -245,7 +376,7 @@ part J1 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part J1 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part J1 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part J1 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
-part J1 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000049 line 243 at 39.37,100.33 rot 0
+part J1 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000049 line 264 at 39.37,100.33 rot 0
 part J1 value = text Micro_SD_Card @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part J2 field Value = Micro_SD_Card @ sch seq-3_card_supply.kicad_sch
 part J2 flag dnp = no @ sch seq-3_card_supply.kicad_sch
@@ -253,7 +384,7 @@ part J2 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part J2 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part J2 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part J2 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
-part J2 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000079 line 308 at 170.18,100.33 rot 0
+part J2 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000079 line 329 at 170.18,100.33 rot 0
 part J2 value = text Micro_SD_Card @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part J3 field Value = Micro_SD_Card @ sch seq-3_card_supply.kicad_sch
 part J3 flag dnp = no @ sch seq-3_card_supply.kicad_sch
@@ -261,7 +392,7 @@ part J3 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part J3 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part J3 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part J3 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
-part J3 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000113 line 377 at 299.72,100.33 rot 0
+part J3 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000113 line 398 at 299.72,100.33 rot 0
 part J3 value = text Micro_SD_Card @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part J4 field Value = Micro_SD_Card @ sch seq-3_card_supply.kicad_sch
 part J4 flag dnp = no @ sch seq-3_card_supply.kicad_sch
@@ -269,7 +400,7 @@ part J4 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part J4 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part J4 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part J4 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
-part J4 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000156 line 470 at 39.37,170.18 rot 0
+part J4 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000156 line 491 at 39.37,170.18 rot 0
 part J4 value = text Micro_SD_Card @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part J5 field Value = Micro_SD_Card @ sch seq-3_card_supply.kicad_sch
 part J5 flag dnp = no @ sch seq-3_card_supply.kicad_sch
@@ -277,15 +408,39 @@ part J5 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part J5 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part J5 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part J5 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
-part J5 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000198 line 557 at 170.18,170.18 rot 0
+part J5 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000198 line 578 at 170.18,170.18 rot 0
 part J5 value = text Micro_SD_Card @ sch seq-3_card_supply.kicad_sch note "from the Value field"
+part J20 field Value = 3V0_IN @ sch seq-3_card_supply.kicad_sch
+part J20 flag dnp = no @ sch seq-3_card_supply.kicad_sch
+part J20 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
+part J20 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
+part J20 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
+part J20 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J20 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000233 line 646 at 50.8,226.06 rot 0
+part J20 value = text 3V0_IN @ sch seq-3_card_supply.kicad_sch note "from the Value field"
+part J21 field Value = Micro_SD_Card @ sch seq-3_card_supply.kicad_sch
+part J21 flag dnp = no @ sch seq-3_card_supply.kicad_sch
+part J21 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
+part J21 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
+part J21 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
+part J21 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
+part J21 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000247 line 668 at 99.06,226.06 rot 0
+part J21 value = text Micro_SD_Card @ sch seq-3_card_supply.kicad_sch note "from the Value field"
+part J22 field Value = Micro_SD_Card @ sch seq-3_card_supply.kicad_sch
+part J22 flag dnp = no @ sch seq-3_card_supply.kicad_sch
+part J22 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
+part J22 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
+part J22 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
+part J22 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
+part J22 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000337 line 868 at 533.4,226.06 rot 0
+part J22 value = text Micro_SD_Card @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part Q1 field Value = AO3401A @ sch seq-3_card_supply.kicad_sch
 part Q1 flag dnp = no @ sch seq-3_card_supply.kicad_sch
 part Q1 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part Q1 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part Q1 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part Q1 lib Transistor_FET:AO3401A sheet / symbol Transistor_FET:AO3401A
-part Q1 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000134 line 413 at 340.36,100.33 rot 0
+part Q1 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000134 line 434 at 340.36,100.33 rot 0
 part Q1 value = text AO3401A @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part Q2 field Value = AO3401A @ sch seq-3_card_supply.kicad_sch
 part Q2 flag dnp = no @ sch seq-3_card_supply.kicad_sch
@@ -293,15 +448,23 @@ part Q2 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part Q2 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part Q2 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part Q2 lib Transistor_FET:AO3401A sheet / symbol Transistor_FET:AO3401A
-part Q2 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000177 line 506 at 80.01,170.18 rot 0
+part Q2 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000177 line 527 at 80.01,170.18 rot 0
 part Q2 value = text AO3401A @ sch seq-3_card_supply.kicad_sch note "from the Value field"
+part Q21 field Value = AO3401A @ sch seq-3_card_supply.kicad_sch
+part Q21 flag dnp = no @ sch seq-3_card_supply.kicad_sch
+part Q21 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
+part Q21 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
+part Q21 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
+part Q21 lib Transistor_FET:AO3401A sheet / symbol Transistor_FET:AO3401A
+part Q21 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000293 line 770 at 243.84,226.06 rot 0
+part Q21 value = text AO3401A @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part R1 field Value = 10k @ sch seq-3_card_supply.kicad_sch
 part R1 flag dnp = no @ sch seq-3_card_supply.kicad_sch
 part R1 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part R1 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part R1 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000142 line 431 at 361.95,100.33 rot 0
+part R1 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000142 line 452 at 361.95,100.33 rot 0
 part R1 value = text 10k @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part R2 field Value = 10k @ sch seq-3_card_supply.kicad_sch
 part R2 flag dnp = no @ sch seq-3_card_supply.kicad_sch
@@ -309,7 +472,7 @@ part R2 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part R2 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part R2 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000185 line 524 at 101.6,170.18 rot 0
+part R2 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000185 line 545 at 101.6,170.18 rot 0
 part R2 value = text 10k @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part R3 field Value = 2R2 @ sch seq-3_card_supply.kicad_sch
 part R3 flag dnp = no @ sch seq-3_card_supply.kicad_sch
@@ -317,15 +480,47 @@ part R3 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part R3 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part R3 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000219 line 593 at 204.47,170.18 rot 0
+part R3 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000219 line 614 at 204.47,170.18 rot 0
 part R3 value = qty 2.2 ohm @ sch seq-3_card_supply.kicad_sch note "from the Value field"
+part R21 field Value = 100k @ sch seq-3_card_supply.kicad_sch
+part R21 flag dnp = no @ sch seq-3_card_supply.kicad_sch
+part R21 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
+part R21 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
+part R21 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
+part R21 lib Device:R sheet / symbol Device:R
+part R21 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000300 line 788 at 292.1,226.06 rot 0
+part R21 value = text 100k @ sch seq-3_card_supply.kicad_sch note "from the Value field"
+part R22 field Value = 1k @ sch seq-3_card_supply.kicad_sch
+part R22 flag dnp = no @ sch seq-3_card_supply.kicad_sch
+part R22 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
+part R22 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
+part R22 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
+part R22 lib Device:R sheet / symbol Device:R
+part R22 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000312 line 820 at 388.62,226.06 rot 0
+part R22 value = text 1k @ sch seq-3_card_supply.kicad_sch note "from the Value field"
+part R23 field Value = 2.2 @ sch seq-3_card_supply.kicad_sch
+part R23 flag dnp = no @ sch seq-3_card_supply.kicad_sch
+part R23 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
+part R23 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
+part R23 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
+part R23 lib Device:R sheet / symbol Device:R
+part R23 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000318 line 836 at 436.88,226.06 rot 0
+part R23 value = text 2.2 @ sch seq-3_card_supply.kicad_sch note "from the Value field"
+part R24 field Value = 0.01 @ sch seq-3_card_supply.kicad_sch
+part R24 flag dnp = no @ sch seq-3_card_supply.kicad_sch
+part R24 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
+part R24 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
+part R24 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
+part R24 lib Device:R sheet / symbol Device:R
+part R24 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000374 line 942 at 99.06,276.86 rot 0
+part R24 value = text 0.01 @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part U1 field Value = AMS1117-3.3 @ sch seq-3_card_supply.kicad_sch
 part U1 flag dnp = no @ sch seq-3_card_supply.kicad_sch
 part U1 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part U1 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part U1 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part U1 lib Regulator_Linear:AMS1117-3.3 sheet / symbol Regulator_Linear:AMS1117-3.3
-part U1 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000001 line 130 at 39.37,39.37 rot 0
+part U1 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000001 line 151 at 39.37,39.37 rot 0
 part U1 value = text AMS1117-3.3 @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 part U2 field Value = MCU_SDMMC @ sch seq-3_card_supply.kicad_sch
 part U2 flag dnp = no @ sch seq-3_card_supply.kicad_sch
@@ -333,8 +528,24 @@ part U2 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
 part U2 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
 part U2 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
 part U2 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
-part U2 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000025 line 204 at 149.86,39.37 rot 0
+part U2 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000025 line 225 at 149.86,39.37 rot 0
 part U2 value = text MCU_SDMMC @ sch seq-3_card_supply.kicad_sch note "from the Value field"
+part U21 field Value = MCU_SDMMC @ sch seq-3_card_supply.kicad_sch
+part U21 flag dnp = no @ sch seq-3_card_supply.kicad_sch
+part U21 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
+part U21 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
+part U21 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
+part U21 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
+part U21 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000270 line 710 at 147.32,226.06 rot 0
+part U21 value = text MCU_SDMMC @ sch seq-3_card_supply.kicad_sch note "from the Value field"
+part U22 field Value = MCU_SDMMC @ sch seq-3_card_supply.kicad_sch
+part U22 flag dnp = no @ sch seq-3_card_supply.kicad_sch
+part U22 flag exclude_from_sim = no @ sch seq-3_card_supply.kicad_sch
+part U22 flag in_bom = yes @ sch seq-3_card_supply.kicad_sch
+part U22 flag on_board = yes @ sch seq-3_card_supply.kicad_sch
+part U22 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
+part U22 unit 1 sheet / uuid cd87b91d-0000-4000-8000-000000000359 line 904 at 50.8,276.86 rot 0
+part U22 value = text MCU_SDMMC @ sch seq-3_card_supply.kicad_sch note "from the Value field"
 pin C1 1 name "" unit 1 net +3V3
 pin C1 1 type = passive @ sch seq-3_card_supply.kicad_sch
 pin C1 2 name "" unit 1 net GND
@@ -363,6 +574,22 @@ pin C7 1 name "" unit 1 net /VDD_SD5
 pin C7 1 type = passive @ sch seq-3_card_supply.kicad_sch
 pin C7 2 name "" unit 1 net GND
 pin C7 2 type = passive @ sch seq-3_card_supply.kicad_sch
+pin C21 1 name "" unit 1 net +3V0
+pin C21 1 type = passive @ sch seq-3_card_supply.kicad_sch
+pin C21 2 name "" unit 1 net GND
+pin C21 2 type = passive @ sch seq-3_card_supply.kicad_sch
+pin C22 1 name "" unit 1 net /VDD_SENSOR
+pin C22 1 type = passive @ sch seq-3_card_supply.kicad_sch
+pin C22 2 name "" unit 1 net GND
+pin C22 2 type = passive @ sch seq-3_card_supply.kicad_sch
+pin C23 1 name "" unit 1 net /VDD_FILTERED
+pin C23 1 type = passive @ sch seq-3_card_supply.kicad_sch
+pin C23 2 name "" unit 1 net GND
+pin C23 2 type = passive @ sch seq-3_card_supply.kicad_sch
+pin C24 1 name "" unit 1 net /VDD_SD22
+pin C24 1 type = passive @ sch seq-3_card_supply.kicad_sch
+pin C24 2 name "" unit 1 net GND
+pin C24 2 type = passive @ sch seq-3_card_supply.kicad_sch
 pin FB1 1 name "" unit 1 net +3V3
 pin FB1 1 type = passive @ sch seq-3_card_supply.kicad_sch
 pin FB1 2 name "" unit 1 net /VDD_SD2
@@ -457,6 +684,46 @@ pin J5 8 name DAT1 unit 1 nc net unconnected-(J5-DAT1-Pad8)
 pin J5 8 type = passive @ sch seq-3_card_supply.kicad_sch
 pin J5 9 name SHIELD unit 1 net GND
 pin J5 9 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J20 1 name Pin_1 unit 1 net +3V0
+pin J20 1 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J20 2 name Pin_2 unit 1 net GND
+pin J20 2 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J21 1 name DAT2 unit 1 net /D2_21
+pin J21 1 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J21 2 name DAT3/CD unit 1 net /D3_21
+pin J21 2 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J21 3 name CMD unit 1 net /CMD_21
+pin J21 3 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J21 4 name VDD unit 1 net +3V0
+pin J21 4 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J21 5 name CLK unit 1 net /CK_21
+pin J21 5 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J21 6 name VSS unit 1 net GND
+pin J21 6 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J21 7 name DAT0 unit 1 net /D0_21
+pin J21 7 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J21 8 name DAT1 unit 1 net /D1_21
+pin J21 8 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J21 9 name SHIELD unit 1 net GND
+pin J21 9 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J22 1 name DAT2 unit 1 net /D2_22
+pin J22 1 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J22 2 name DAT3/CD unit 1 net /D3_22
+pin J22 2 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J22 3 name CMD unit 1 net /CMD_22
+pin J22 3 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J22 4 name VDD unit 1 net /VDD_SD22
+pin J22 4 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J22 5 name CLK unit 1 net /CK_22
+pin J22 5 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J22 6 name VSS unit 1 net GND
+pin J22 6 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J22 7 name DAT0 unit 1 net /D0_22
+pin J22 7 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J22 8 name DAT1 unit 1 net /D1_22
+pin J22 8 type = passive @ sch seq-3_card_supply.kicad_sch
+pin J22 9 name SHIELD unit 1 net GND
+pin J22 9 type = passive @ sch seq-3_card_supply.kicad_sch
 pin Q1 1 name G unit 1 net /SD3_EN
 pin Q1 1 type = input @ sch seq-3_card_supply.kicad_sch
 pin Q1 2 name S unit 1 net +3V3
@@ -469,6 +736,12 @@ pin Q2 2 name S unit 1 net +3V3
 pin Q2 2 type = passive @ sch seq-3_card_supply.kicad_sch
 pin Q2 3 name D unit 1 net /VDD_SD4
 pin Q2 3 type = passive @ sch seq-3_card_supply.kicad_sch
+pin Q21 1 name G unit 1 net /ON21
+pin Q21 1 type = input @ sch seq-3_card_supply.kicad_sch
+pin Q21 2 name S unit 1 net +3V0
+pin Q21 2 type = passive @ sch seq-3_card_supply.kicad_sch
+pin Q21 3 name D unit 1 net /VDD_SENSOR
+pin Q21 3 type = passive @ sch seq-3_card_supply.kicad_sch
 pin R1 1 name "" unit 1 net +3V3
 pin R1 1 type = passive @ sch seq-3_card_supply.kicad_sch
 pin R1 2 name "" unit 1 net /SD3_EN
@@ -481,6 +754,22 @@ pin R3 1 name "" unit 1 net +3V3
 pin R3 1 type = passive @ sch seq-3_card_supply.kicad_sch
 pin R3 2 name "" unit 1 net /VDD_SD5
 pin R3 2 type = passive @ sch seq-3_card_supply.kicad_sch
+pin R21 1 name "" unit 1 net /ON21
+pin R21 1 type = passive @ sch seq-3_card_supply.kicad_sch
+pin R21 2 name "" unit 1 net +3V0
+pin R21 2 type = passive @ sch seq-3_card_supply.kicad_sch
+pin R22 1 name "" unit 1 net /VDD_SENSOR
+pin R22 1 type = passive @ sch seq-3_card_supply.kicad_sch
+pin R22 2 name "" unit 1 net GND
+pin R22 2 type = passive @ sch seq-3_card_supply.kicad_sch
+pin R23 1 name "" unit 1 net +3V0
+pin R23 1 type = passive @ sch seq-3_card_supply.kicad_sch
+pin R23 2 name "" unit 1 net /VDD_FILTERED
+pin R23 2 type = passive @ sch seq-3_card_supply.kicad_sch
+pin R24 1 name "" unit 1 net +3V3
+pin R24 1 type = passive @ sch seq-3_card_supply.kicad_sch
+pin R24 2 name "" unit 1 net /VDD_SD22
+pin R24 2 type = passive @ sch seq-3_card_supply.kicad_sch
 pin U1 1 name GND unit 1 net GND
 pin U1 1 type = power_in @ sch seq-3_card_supply.kicad_sch
 pin U1 2 name VO unit 1 net +3V3
@@ -507,6 +796,46 @@ pin U2 9 name PA0 unit 1 net /SD3_EN
 pin U2 9 type = bidirectional @ sch seq-3_card_supply.kicad_sch
 pin U2 10 name PA1 unit 1 net /SD4_EN
 pin U2 10 type = bidirectional @ sch seq-3_card_supply.kicad_sch
+pin U21 1 name VDD unit 1 net +3V0
+pin U21 1 type = power_in @ sch seq-3_card_supply.kicad_sch
+pin U21 2 name GND unit 1 net GND
+pin U21 2 type = power_in @ sch seq-3_card_supply.kicad_sch
+pin U21 3 name PC8/SDMMC1_D0 unit 1 net /D0_21
+pin U21 3 type = bidirectional @ sch seq-3_card_supply.kicad_sch
+pin U21 4 name PC9/SDMMC1_D1 unit 1 net /D1_21
+pin U21 4 type = bidirectional @ sch seq-3_card_supply.kicad_sch
+pin U21 5 name PC10/SDMMC1_D2 unit 1 net /D2_21
+pin U21 5 type = bidirectional @ sch seq-3_card_supply.kicad_sch
+pin U21 6 name PC11/SDMMC1_D3 unit 1 net /D3_21
+pin U21 6 type = bidirectional @ sch seq-3_card_supply.kicad_sch
+pin U21 7 name PD2/SDMMC1_CMD unit 1 net /CMD_21
+pin U21 7 type = bidirectional @ sch seq-3_card_supply.kicad_sch
+pin U21 8 name PC12/SDMMC1_CK unit 1 net /CK_21
+pin U21 8 type = output @ sch seq-3_card_supply.kicad_sch
+pin U21 9 name PA0 unit 1 net /ON21
+pin U21 9 type = bidirectional @ sch seq-3_card_supply.kicad_sch
+pin U21 10 name PA1 unit 1 nc net unconnected-(U21-PA1-Pad10)
+pin U21 10 type = bidirectional @ sch seq-3_card_supply.kicad_sch
+pin U22 1 name VDD unit 1 net +3V3
+pin U22 1 type = power_in @ sch seq-3_card_supply.kicad_sch
+pin U22 2 name GND unit 1 net GND
+pin U22 2 type = power_in @ sch seq-3_card_supply.kicad_sch
+pin U22 3 name PC8/SDMMC1_D0 unit 1 net /D0_22
+pin U22 3 type = bidirectional @ sch seq-3_card_supply.kicad_sch
+pin U22 4 name PC9/SDMMC1_D1 unit 1 net /D1_22
+pin U22 4 type = bidirectional @ sch seq-3_card_supply.kicad_sch
+pin U22 5 name PC10/SDMMC1_D2 unit 1 net /D2_22
+pin U22 5 type = bidirectional @ sch seq-3_card_supply.kicad_sch
+pin U22 6 name PC11/SDMMC1_D3 unit 1 net /D3_22
+pin U22 6 type = bidirectional @ sch seq-3_card_supply.kicad_sch
+pin U22 7 name PD2/SDMMC1_CMD unit 1 net /CMD_22
+pin U22 7 type = bidirectional @ sch seq-3_card_supply.kicad_sch
+pin U22 8 name PC12/SDMMC1_CK unit 1 net /CK_22
+pin U22 8 type = output @ sch seq-3_card_supply.kicad_sch
+pin U22 9 name PA0 unit 1 net /ON22
+pin U22 9 type = bidirectional @ sch seq-3_card_supply.kicad_sch
+pin U22 10 name PA1 unit 1 nc net unconnected-(U22-PA1-Pad10)
+pin U22 10 type = bidirectional @ sch seq-3_card_supply.kicad_sch
 sheet / name "" file seq-3_card_supply.kicad_sch uuid /
 source file seq-3_card_supply.kicad_sch
 source tool kicad
@@ -526,6 +855,14 @@ symbol Connector:Micro_SD_Card pin 7 unit 1 body 1 name DAT0 type passive style 
 symbol Connector:Micro_SD_Card pin 8 unit 1 body 1 name DAT1 type passive style line
 symbol Connector:Micro_SD_Card pin 9 unit 1 body 1 name SHIELD type passive style line
 symbol Connector:Micro_SD_Card units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 0711e142aa29a066
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
 symbol Device:C description "Unpolarized capacitor"
 symbol Device:C field Description "Unpolarized capacitor"
 symbol Device:C field Reference C
@@ -584,6 +921,13 @@ symbol Transistor_FET:AO3401A pin 1 unit 1 body 1 name G type input style line
 symbol Transistor_FET:AO3401A pin 2 unit 1 body 1 name S type passive style line
 symbol Transistor_FET:AO3401A pin 3 unit 1 body 1 name D type passive style line
 symbol Transistor_FET:AO3401A units 1
+symbol power:+3V0 description "Power symbol +3V0"
+symbol power:+3V0 field Description "Power symbol +3V0"
+symbol power:+3V0 field Reference "#PWR"
+symbol power:+3V0 field Value +3V0
+symbol power:+3V0 hash df06ecd0a2a2fde8
+symbol power:+3V0 pin 1 unit 1 body 1 name +3V0 type power_in style line
+symbol power:+3V0 units 1 power global
 symbol power:+3V3 description "Power symbol +3V3"
 symbol power:+3V3 field Description "Power symbol +3V3"
 symbol power:+3V3 field Reference "#PWR"

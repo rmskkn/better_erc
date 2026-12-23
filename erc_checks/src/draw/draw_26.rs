@@ -38,27 +38,43 @@ const CALCULATED: [PassiveRole; 6] = [
 const NAMED: usize = 4;
 
 /// What a prefix of a unit may be, none included
-const PREFIXES: [&str; 10] = ["", "p", "n", "u", "µ", "μ", "m", "k", "K", "M"];
+const PREFIXES: [&str; 11] = ["", "p", "n", "u", "µ", "μ", "m", "k", "K", "M", "G"];
 
-/// The units a calculation on a schematic is in
-const UNITS: [&str; 10] = ["V", "A", "W", "F", "H", "Hz", "s", "R", "Ω", "Ohm"];
+/// The units a calculation on a schematic is in, but for ohm written out
+const UNITS: [&str; 11] = [
+    "V", "A", "W", "F", "H", "Hz", "s", "R", "Ω", "\u{2126}", "dB",
+];
 
-/// Whether a word starts with a unit: `V`, `mA,`, `kHz)`, `K`, `V3` of `3V3`, `%`
+/// What may follow volts and amperes: `VDC`, `Vpp`, `Arms`
+const KINDS: [&str; 9] = ["DC", "AC", "dc", "ac", "pp", "p", "pk", "rms", "RMS"];
+
+/// Whether letters are a unit without its prefix
+fn is_unit(letters: &str) -> bool {
+    let kind = letters.strip_prefix(['V', 'A']);
+    UNITS.contains(&letters)
+        || kind.is_some_and(|k| KINDS.contains(&k))
+        || ["ohm", "ohms"]
+            .iter()
+            .any(|o| letters.eq_ignore_ascii_case(o))
+}
+
+/// Whether a word starts with a unit: `V`, `mA,`, `kHz)`, `K`, `V3` of `3V3`, `VDC`, `%`
 fn starts_with_unit(word: &str) -> bool {
     if word.starts_with('%') {
         return true;
     }
     let end = word.find(|c: char| !c.is_alphabetic());
     let unit = &word[..end.unwrap_or(word.len())];
-    let prefixed = |p: &str| unit.strip_prefix(p).is_some_and(|u| UNITS.contains(&u));
+    let prefixed = |p: &str| unit.strip_prefix(p).is_some_and(is_unit);
     matches!(unit, "k" | "K" | "M") || PREFIXES.iter().any(|p| prefixed(p))
 }
 
-/// Whether a text gives a quantity: a number with a unit (`3.3 V`, `10K`, `4k7`, `1 %`) or a result (`Gain = 50`)
+/// Whether a text gives a quantity: a number with a unit (`3.3 V`, `10K`, `4k7`, `1 %`), or a result or a ratio
+/// (`Gain = 50`, `Gain: 50`, `1:6`)
 fn gives_a_quantity(text: &str) -> bool {
     let digit = |c: char| c.is_ascii_digit();
     let result = text
-        .split('=')
+        .split(['=', ':'])
         .skip(1)
         .map(|r| r.trim_start_matches([' ', '~', '+', '-']))
         .any(|r| r.starts_with(digit));
@@ -181,6 +197,14 @@ mod tests {
             "Trips at 5A.",
             "Load (0.5 W) on the board",
             "Within 1 %",
+            "Gain 20 dB",
+            "10 kohm over 4.7 kohm",
+            "Drops 5 Ohms",
+            "Set to 3.3VDC",
+            "Swings 5 Vpp",
+            "Filters 2.4 GHz",
+            "Gain: 50",
+            "Ratio 1:6",
         ] {
             assert!(gives_a_quantity(t), "{t}");
         }
@@ -190,6 +214,8 @@ mod tests {
             "2 of 4 fitted",
             "See the TLV9004 datasheet",
             "OE = high",
+            "Note: see the datasheet",
+            "3 dBus nodes",
             "",
         ] {
             assert!(!gives_a_quantity(t), "{t}");

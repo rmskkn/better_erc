@@ -1,4 +1,7 @@
 board io-9_bootloader_outputs
+label / local +3V3 at 52.07,232.41 net +3V3
+label / local +3V3 at 234.95,233.68 net +3V3
+label / local +3V3 at 234.95,269.24 net +3V3
 label / local A_N at 71.12,40.64 net /A_N
 label / local A_P at 71.12,38.1 net /A_P
 label / local B_N at 71.12,45.72 net /B_N
@@ -22,8 +25,20 @@ label / local GATE at 223.52,26.67 net /GATE
 label / local GATE at 264.16,22.86 net /GATE
 label / local GATE_DRV at 22.86,68.58 net /GATE_DRV
 label / local GATE_DRV at 175.26,26.67 net /GATE_DRV
+label / local GND at 52.07,234.95 net GND
+label / local GND at 139.7,233.68 net GND
+label / local GND at 139.7,269.24 net GND
+label / local GND at 191.77,224.79 net GND
+label / local GND at 191.77,260.35 net GND
 label / local LOAD at 264.16,27.94 net /LOAD
 label / local LOAD at 320.04,34.29 net /LOAD
+label / local LOAD_ON at 52.07,265.43 net /LOAD_ON
+label / local LOAD_ON at 139.7,226.06 net /LOAD_ON
+label / local LOAD_ON at 165.1,226.06 net /LOAD_ON
+label / local LOAD_ON_D at 191.77,227.33 net /LOAD_ON_D
+label / local LOAD_ON_D at 234.95,226.06 net /LOAD_ON_D
+label / local LOAD_ON_G at 165.1,233.68 net /LOAD_ON_G
+label / local LOAD_ON_G at 191.77,222.25 net /LOAD_ON_G
 label / local LOGIC_IN at 22.86,50.8 net /LOGIC_IN
 label / local LOGIC_IN at 215.9,99.06 net /LOGIC_IN
 label / local LOGIC_IN at 271.78,95.25 net /LOGIC_IN
@@ -34,6 +49,13 @@ label / local OUT9 at 71.12,167.64 net /OUT9
 label / local USB_SEL at 22.86,55.88 net /USB_SEL
 label / local USB_SEL at 71.12,27.94 net /USB_SEL
 label / local USB_SEL at 127,26.67 net /USB_SEL
+label / local WEAK_ON at 52.07,278.13 net /WEAK_ON
+label / local WEAK_ON at 165.1,261.62 net /WEAK_ON
+label / local WEAK_ON_D at 191.77,262.89 net /WEAK_ON_D
+label / local WEAK_ON_D at 234.95,261.62 net /WEAK_ON_D
+label / local WEAK_ON_G at 139.7,261.62 net /WEAK_ON_G
+label / local WEAK_ON_G at 165.1,269.24 net /WEAK_ON_G
+label / local WEAK_ON_G at 191.77,257.81 net /WEAK_ON_G
 label / local Y6 at 215.9,101.6 net /Y6
 label / power +3V3 at 22.86,22.86 net +3V3
 label / power +3V3 at 30.48,95.25 net +3V3
@@ -121,6 +143,12 @@ net /GATE_DRV class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effe
 net /GATE_DRV kind named
 net /LOAD class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
 net /LOAD kind named
+net /LOAD_ON class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net /LOAD_ON kind named
+net /LOAD_ON_D class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net /LOAD_ON_D kind named
+net /LOAD_ON_G class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net /LOAD_ON_G kind named
 net /LOGIC_IN class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
 net /LOGIC_IN kind named
 net /OUT3 class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
@@ -133,6 +161,12 @@ net /OUT9 class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effectiv
 net /OUT9 kind named
 net /USB_SEL class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
 net /USB_SEL kind named
+net /WEAK_ON class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net /WEAK_ON kind named
+net /WEAK_ON_D class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net /WEAK_ON_D kind named
+net /WEAK_ON_G class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net /WEAK_ON_G kind named
 net /Y6 class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
 net /Y6 kind named
 net GND class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
@@ -191,13 +225,43 @@ net unconnected-(U8-PD0-Pad38) class = Default @ sch io-9_bootloader_outputs.kic
 net unconnected-(U8-PD0-Pad38) kind unconnected
 net unconnected-(U8-PD1-Pad39) class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
 net unconnected-(U8-PD1-Pad39) kind unconnected
+net unconnected-(U20-PA2-Pad13) class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net unconnected-(U20-PA2-Pad13) kind unconnected
+net unconnected-(U20-PA3-Pad14) class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net unconnected-(U20-PA3-Pad14) kind unconnected
+net unconnected-(U20-PA4-Pad15) class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net unconnected-(U20-PA4-Pad15) kind unconnected
+net unconnected-(U20-PA5-Pad16) class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net unconnected-(U20-PA5-Pad16) kind unconnected
+net unconnected-(U20-PA6-Pad17) class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net unconnected-(U20-PA6-Pad17) kind unconnected
+net unconnected-(U20-PA7-Pad18) class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net unconnected-(U20-PA7-Pad18) kind unconnected
+net unconnected-(U20-PA10-Pad32) class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net unconnected-(U20-PA10-Pad32) kind unconnected
+net unconnected-(U20-PA11_[PA9]-Pad33) class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net unconnected-(U20-PA11_[PA9]-Pad33) kind unconnected
+net unconnected-(U20-PA12_[PA10]-Pad34) class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net unconnected-(U20-PA12_[PA10]-Pad34) kind unconnected
+net unconnected-(U20-PB12-Pad24) class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net unconnected-(U20-PB12-Pad24) kind unconnected
+net unconnected-(U20-PB13-Pad25) class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net unconnected-(U20-PB13-Pad25) kind unconnected
+net unconnected-(U20-PB14-Pad26) class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net unconnected-(U20-PB14-Pad26) kind unconnected
+net unconnected-(U20-PB15-Pad27) class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net unconnected-(U20-PB15-Pad27) kind unconnected
+net unconnected-(U20-PC13-Pad1) class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net unconnected-(U20-PC13-Pad1) kind unconnected
+net unconnected-(U20-PD0-Pad38) class = Default @ sch io-9_bootloader_outputs.kicad_sch note "effective net class"
+net unconnected-(U20-PD0-Pad38) kind unconnected
 part J1 field Value = Conn_01x02 @ sch io-9_bootloader_outputs.kicad_sch
 part J1 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
 part J1 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part J1 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part J1 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000226 line 594 at 127,167.64 rot 0
+part J1 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000226 line 616 at 127,167.64 rot 0
 part J1 value = text Conn_01x02 @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part Q1 field Value = Q_NMOS_GSD @ sch io-9_bootloader_outputs.kicad_sch
 part Q1 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
@@ -205,15 +269,33 @@ part Q1 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part Q1 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part Q1 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part Q1 lib Transistor_FET:Q_NMOS_GSD sheet / symbol Transistor_FET:Q_NMOS_GSD
-part Q1 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000083 line 286 at 271.78,30.48 rot 0
+part Q1 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000083 line 308 at 271.78,30.48 rot 0
 part Q1 value = text Q_NMOS_GSD @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
+part Q20 field Description = "N-MOSFET transistor" @ sch io-9_bootloader_outputs.kicad_sch
+part Q20 field Value = BSS138 @ sch io-9_bootloader_outputs.kicad_sch
+part Q20 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
+part Q20 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
+part Q20 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
+part Q20 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
+part Q20 lib Transistor_FET:Q_NMOS_GSD sheet / symbol Transistor_FET:Q_NMOS_GSD
+part Q20 unit 1 sheet / uuid feecf2d9-0000-4000-8000-000000000000 line 685 at 199.39,229.87 rot 0
+part Q20 value = text BSS138 @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
+part Q21 field Description = "N-MOSFET transistor" @ sch io-9_bootloader_outputs.kicad_sch
+part Q21 field Value = BSS138 @ sch io-9_bootloader_outputs.kicad_sch
+part Q21 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
+part Q21 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
+part Q21 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
+part Q21 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
+part Q21 lib Transistor_FET:Q_NMOS_GSD sheet / symbol Transistor_FET:Q_NMOS_GSD
+part Q21 unit 1 sheet / uuid feecf2ef-0000-4000-8000-000000000000 line 726 at 199.39,265.43 rot 0
+part Q21 value = text BSS138 @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part R1 field Value = 10k @ sch io-9_bootloader_outputs.kicad_sch
 part R1 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
 part R1 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part R1 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R1 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000066 line 244 at 127,30.48 rot 0
+part R1 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000066 line 266 at 127,30.48 rot 0
 part R1 value = text 10k @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part R2 field Value = 1k @ sch io-9_bootloader_outputs.kicad_sch
 part R2 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
@@ -221,7 +303,7 @@ part R2 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part R2 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R2 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000072 line 260 at 175.26,30.48 rot 0
+part R2 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000072 line 282 at 175.26,30.48 rot 0
 part R2 value = text 1k @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part R3 field Value = 100k @ sch io-9_bootloader_outputs.kicad_sch
 part R3 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
@@ -229,7 +311,7 @@ part R3 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part R3 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R3 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000077 line 270 at 223.52,30.48 rot 0
+part R3 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000077 line 292 at 223.52,30.48 rot 0
 part R3 value = text 100k @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part R4 field Value = 10k @ sch io-9_bootloader_outputs.kicad_sch
 part R4 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
@@ -237,7 +319,7 @@ part R4 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part R4 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R4 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000108 line 346 at 30.48,99.06 rot 0
+part R4 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000108 line 368 at 30.48,99.06 rot 0
 part R4 value = text 10k @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part R5 field Value = 10k @ sch io-9_bootloader_outputs.kicad_sch
 part R5 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
@@ -245,7 +327,7 @@ part R5 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part R5 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R5 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000125 line 388 at 127,99.06 rot 0
+part R5 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000125 line 410 at 127,99.06 rot 0
 part R5 value = text 10k @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part R6 field Value = 10k @ sch io-9_bootloader_outputs.kicad_sch
 part R6 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
@@ -253,7 +335,7 @@ part R6 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part R6 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R6 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R6 lib Device:R sheet / symbol Device:R
-part R6 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000156 line 464 at 271.78,99.06 rot 0
+part R6 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000156 line 486 at 271.78,99.06 rot 0
 part R6 value = text 10k @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part R7 field Value = 100k @ sch io-9_bootloader_outputs.kicad_sch
 part R7 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
@@ -261,7 +343,7 @@ part R7 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part R7 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R7 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R7 lib Device:R sheet / symbol Device:R
-part R7 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000203 line 536 at 368.3,99.06 rot 0
+part R7 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000203 line 558 at 368.3,99.06 rot 0
 part R7 value = text 100k @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part R8 field Value = 10k @ sch io-9_bootloader_outputs.kicad_sch
 part R8 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
@@ -269,7 +351,7 @@ part R8 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part R8 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R8 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R8 lib Device:R sheet / symbol Device:R
-part R8 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000209 line 552 at 30.48,167.64 rot 0
+part R8 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000209 line 574 at 30.48,167.64 rot 0
 part R8 value = text 10k @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part R9 field Value = 1k @ sch io-9_bootloader_outputs.kicad_sch
 part R9 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
@@ -277,15 +359,69 @@ part R9 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part R9 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R9 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part R9 lib Device:R sheet / symbol Device:R
-part R9 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000091 line 304 at 320.04,30.48 rot 0
+part R9 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000091 line 326 at 320.04,30.48 rot 0
 part R9 value = text 1k @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
+part R200 field Description = Resistor @ sch io-9_bootloader_outputs.kicad_sch
+part R200 field Value = 10k @ sch io-9_bootloader_outputs.kicad_sch
+part R200 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
+part R200 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
+part R200 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
+part R200 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
+part R200 lib Device:R sheet / symbol Device:R
+part R200 unit 1 sheet / uuid feecf2ce-0000-4000-8000-000000000000 line 665 at 139.7,229.87 rot 0
+part R200 value = text 10k @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
+part R201 field Description = Resistor @ sch io-9_bootloader_outputs.kicad_sch
+part R201 field Value = 4.7k @ sch io-9_bootloader_outputs.kicad_sch
+part R201 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
+part R201 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
+part R201 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
+part R201 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
+part R201 lib Device:R sheet / symbol Device:R
+part R201 unit 1 sheet / uuid feecf2d3-0000-4000-8000-000000000000 line 675 at 165.1,229.87 rot 0
+part R201 value = text 4.7k @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
+part R202 field Description = Resistor @ sch io-9_bootloader_outputs.kicad_sch
+part R202 field Value = 10k @ sch io-9_bootloader_outputs.kicad_sch
+part R202 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
+part R202 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
+part R202 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
+part R202 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
+part R202 lib Device:R sheet / symbol Device:R
+part R202 unit 1 sheet / uuid feecf2df-0000-4000-8000-000000000000 line 696 at 234.95,229.87 rot 0
+part R202 value = text 10k @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
+part R210 field Description = Resistor @ sch io-9_bootloader_outputs.kicad_sch
+part R210 field Value = 10k @ sch io-9_bootloader_outputs.kicad_sch
+part R210 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
+part R210 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
+part R210 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
+part R210 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
+part R210 lib Device:R sheet / symbol Device:R
+part R210 unit 1 sheet / uuid feecf2e4-0000-4000-8000-000000000000 line 706 at 139.7,265.43 rot 0
+part R210 value = text 10k @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
+part R211 field Description = Resistor @ sch io-9_bootloader_outputs.kicad_sch
+part R211 field Value = 10k @ sch io-9_bootloader_outputs.kicad_sch
+part R211 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
+part R211 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
+part R211 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
+part R211 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
+part R211 lib Device:R sheet / symbol Device:R
+part R211 unit 1 sheet / uuid feecf2e9-0000-4000-8000-000000000000 line 716 at 165.1,265.43 rot 0
+part R211 value = text 10k @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
+part R212 field Description = Resistor @ sch io-9_bootloader_outputs.kicad_sch
+part R212 field Value = 10k @ sch io-9_bootloader_outputs.kicad_sch
+part R212 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
+part R212 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
+part R212 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
+part R212 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
+part R212 lib Device:R sheet / symbol Device:R
+part R212 unit 1 sheet / uuid feecf2f5-0000-4000-8000-000000000000 line 737 at 234.95,265.43 rot 0
+part R212 value = text 10k @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part U1 field Value = STM32G0B1CBT6 @ sch io-9_bootloader_outputs.kicad_sch
 part U1 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
 part U1 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part U1 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part U1 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part U1 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
-part U1 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000001 line 144 at 30.48,30.48 rot 0
+part U1 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000001 line 166 at 30.48,30.48 rot 0
 part U1 value = text STM32G0B1CBT6 @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part U2 field Value = TS3USB221ARSER @ sch io-9_bootloader_outputs.kicad_sch
 part U2 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
@@ -293,7 +429,7 @@ part U2 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part U2 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part U2 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part U2 lib Analog_Switch:TS3USB221A sheet / symbol Analog_Switch:TS3USB221A
-part U2 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000042 line 200 at 78.74,30.48 rot 0
+part U2 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000042 line 222 at 78.74,30.48 rot 0
 part U2 value = text TS3USB221ARSER @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part U3 field Value = SW_HIGH @ sch io-9_bootloader_outputs.kicad_sch
 part U3 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
@@ -301,7 +437,7 @@ part U3 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part U3 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part U3 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part U3 lib Power_Fixture:SW_HIGH sheet / symbol Power_Fixture:SW_HIGH
-part U3 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000097 line 320 at 368.3,30.48 rot 0
+part U3 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000097 line 342 at 368.3,30.48 rot 0
 part U3 value = text SW_HIGH @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part U4 field Value = SW_HIGH @ sch io-9_bootloader_outputs.kicad_sch
 part U4 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
@@ -309,7 +445,7 @@ part U4 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part U4 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part U4 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part U4 lib Power_Fixture:SW_HIGH sheet / symbol Power_Fixture:SW_HIGH
-part U4 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000114 line 362 at 78.74,99.06 rot 0
+part U4 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000114 line 384 at 78.74,99.06 rot 0
 part U4 value = text SW_HIGH @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part U5 field Value = SW_HIGH @ sch io-9_bootloader_outputs.kicad_sch
 part U5 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
@@ -317,7 +453,7 @@ part U5 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part U5 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part U5 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part U5 lib Power_Fixture:SW_HIGH sheet / symbol Power_Fixture:SW_HIGH
-part U5 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000131 line 404 at 175.26,99.06 rot 0
+part U5 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000131 line 426 at 175.26,99.06 rot 0
 part U5 value = text SW_HIGH @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part U6 field Value = 74LVC1G125 @ sch io-9_bootloader_outputs.kicad_sch
 part U6 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
@@ -325,7 +461,7 @@ part U6 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part U6 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part U6 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part U6 lib 74xGxx:74LVC1G125 sheet / symbol 74xGxx:74LVC1G125
-part U6 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000142 line 430 at 223.52,99.06 rot 0
+part U6 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000142 line 452 at 223.52,99.06 rot 0
 part U6 value = text 74LVC1G125 @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part U8 field Value = STM32G0B1CBT6 @ sch io-9_bootloader_outputs.kicad_sch
 part U8 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
@@ -333,7 +469,7 @@ part U8 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part U8 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part U8 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part U8 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
-part U8 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000162 line 480 at 320.04,99.06 rot 0
+part U8 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000162 line 502 at 320.04,99.06 rot 0
 part U8 value = text STM32G0B1CBT6 @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 part U9 field Value = SW_HIGH @ sch io-9_bootloader_outputs.kicad_sch
 part U9 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
@@ -341,8 +477,17 @@ part U9 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
 part U9 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
 part U9 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
 part U9 lib Power_Fixture:SW_HIGH sheet / symbol Power_Fixture:SW_HIGH
-part U9 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000215 line 568 at 78.74,167.64 rot 0
+part U9 unit 1 sheet / uuid feecf2b3-0000-4000-8000-000000000215 line 590 at 78.74,167.64 rot 0
 part U9 value = text SW_HIGH @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
+part U20 field Description = "Fixture microcontroller, part of its ports" @ sch io-9_bootloader_outputs.kicad_sch
+part U20 field Value = STM32G0B1CETx @ sch io-9_bootloader_outputs.kicad_sch
+part U20 flag dnp = no @ sch io-9_bootloader_outputs.kicad_sch
+part U20 flag exclude_from_sim = no @ sch io-9_bootloader_outputs.kicad_sch
+part U20 flag in_bom = yes @ sch io-9_bootloader_outputs.kicad_sch
+part U20 flag on_board = yes @ sch io-9_bootloader_outputs.kicad_sch
+part U20 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U20 unit 1 sheet / uuid feecf2b8-0000-4000-8000-000000000000 line 638 at 59.69,240.03 rot 0
+part U20 value = text STM32G0B1CETx @ sch io-9_bootloader_outputs.kicad_sch note "from the Value field"
 pin J1 1 name Pin_1 unit 1 net +5V
 pin J1 1 type = passive @ sch io-9_bootloader_outputs.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -353,6 +498,18 @@ pin Q1 2 name S unit 1 net GND
 pin Q1 2 type = passive @ sch io-9_bootloader_outputs.kicad_sch
 pin Q1 3 name D unit 1 net /LOAD
 pin Q1 3 type = passive @ sch io-9_bootloader_outputs.kicad_sch
+pin Q20 1 name G unit 1 net /LOAD_ON_G
+pin Q20 1 type = input @ sch io-9_bootloader_outputs.kicad_sch
+pin Q20 2 name S unit 1 net GND
+pin Q20 2 type = passive @ sch io-9_bootloader_outputs.kicad_sch
+pin Q20 3 name D unit 1 net /LOAD_ON_D
+pin Q20 3 type = passive @ sch io-9_bootloader_outputs.kicad_sch
+pin Q21 1 name G unit 1 net /WEAK_ON_G
+pin Q21 1 type = input @ sch io-9_bootloader_outputs.kicad_sch
+pin Q21 2 name S unit 1 net GND
+pin Q21 2 type = passive @ sch io-9_bootloader_outputs.kicad_sch
+pin Q21 3 name D unit 1 net /WEAK_ON_D
+pin Q21 3 type = passive @ sch io-9_bootloader_outputs.kicad_sch
 pin R1 1 name "" unit 1 net /USB_SEL
 pin R1 1 type = passive @ sch io-9_bootloader_outputs.kicad_sch
 pin R1 2 name "" unit 1 net GND
@@ -389,6 +546,30 @@ pin R9 1 name "" unit 1 net +5V
 pin R9 1 type = passive @ sch io-9_bootloader_outputs.kicad_sch
 pin R9 2 name "" unit 1 net /LOAD
 pin R9 2 type = passive @ sch io-9_bootloader_outputs.kicad_sch
+pin R200 1 name "" unit 1 net /LOAD_ON
+pin R200 1 type = passive @ sch io-9_bootloader_outputs.kicad_sch
+pin R200 2 name "" unit 1 net GND
+pin R200 2 type = passive @ sch io-9_bootloader_outputs.kicad_sch
+pin R201 1 name "" unit 1 net /LOAD_ON
+pin R201 1 type = passive @ sch io-9_bootloader_outputs.kicad_sch
+pin R201 2 name "" unit 1 net /LOAD_ON_G
+pin R201 2 type = passive @ sch io-9_bootloader_outputs.kicad_sch
+pin R202 1 name "" unit 1 net /LOAD_ON_D
+pin R202 1 type = passive @ sch io-9_bootloader_outputs.kicad_sch
+pin R202 2 name "" unit 1 net +3V3
+pin R202 2 type = passive @ sch io-9_bootloader_outputs.kicad_sch
+pin R210 1 name "" unit 1 net /WEAK_ON_G
+pin R210 1 type = passive @ sch io-9_bootloader_outputs.kicad_sch
+pin R210 2 name "" unit 1 net GND
+pin R210 2 type = passive @ sch io-9_bootloader_outputs.kicad_sch
+pin R211 1 name "" unit 1 net /WEAK_ON
+pin R211 1 type = passive @ sch io-9_bootloader_outputs.kicad_sch
+pin R211 2 name "" unit 1 net /WEAK_ON_G
+pin R211 2 type = passive @ sch io-9_bootloader_outputs.kicad_sch
+pin R212 1 name "" unit 1 net /WEAK_ON_D
+pin R212 1 type = passive @ sch io-9_bootloader_outputs.kicad_sch
+pin R212 2 name "" unit 1 net +3V3
+pin R212 2 type = passive @ sch io-9_bootloader_outputs.kicad_sch
 pin U1 1 name PC13 unit 1 nc net unconnected-(U1-PC13-Pad1)
 pin U1 1 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
 pin U1 6 name VDD unit 1 net +3V3
@@ -527,6 +708,44 @@ pin U9 3 name EN unit 1 net /EN_DIV
 pin U9 3 type = input @ sch io-9_bootloader_outputs.kicad_sch
 pin U9 4 name OUT unit 1 net /OUT9
 pin U9 4 type = power_out @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 1 name PC13 unit 1 net unconnected-(U20-PC13-Pad1)
+pin U20 1 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 6 name VDD unit 1 net +3V3
+pin U20 6 type = power_in @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 7 name VSS unit 1 net GND
+pin U20 7 type = power_in @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 13 name PA2 unit 1 net unconnected-(U20-PA2-Pad13)
+pin U20 13 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 14 name PA3 unit 1 net unconnected-(U20-PA3-Pad14)
+pin U20 14 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 15 name PA4 unit 1 net unconnected-(U20-PA4-Pad15)
+pin U20 15 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 16 name PA5 unit 1 net unconnected-(U20-PA5-Pad16)
+pin U20 16 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 17 name PA6 unit 1 net unconnected-(U20-PA6-Pad17)
+pin U20 17 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 18 name PA7 unit 1 net unconnected-(U20-PA7-Pad18)
+pin U20 18 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 24 name PB12 unit 1 net unconnected-(U20-PB12-Pad24)
+pin U20 24 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 25 name PB13 unit 1 net unconnected-(U20-PB13-Pad25)
+pin U20 25 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 26 name PB14 unit 1 net unconnected-(U20-PB14-Pad26)
+pin U20 26 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 27 name PB15 unit 1 net unconnected-(U20-PB15-Pad27)
+pin U20 27 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 29 name PA9 unit 1 net /LOAD_ON
+pin U20 29 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 32 name PA10 unit 1 net unconnected-(U20-PA10-Pad32)
+pin U20 32 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 33 name PA11_[PA9] unit 1 net unconnected-(U20-PA11_[PA9]-Pad33)
+pin U20 33 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 34 name PA12_[PA10] unit 1 net unconnected-(U20-PA12_[PA10]-Pad34)
+pin U20 34 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 38 name PD0 unit 1 net unconnected-(U20-PD0-Pad38)
+pin U20 38 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
+pin U20 39 name PD1 unit 1 net /WEAK_ON
+pin U20 39 type = bidirectional @ sch io-9_bootloader_outputs.kicad_sch
 sheet / name "" file io-9_bootloader_outputs.kicad_sch uuid /
 source file io-9_bootloader_outputs.kicad_sch
 source tool kicad

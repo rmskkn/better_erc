@@ -236,7 +236,13 @@ fn followed(cx: &Ctx, output: PinId) -> Option<(BTreeSet<NetId>, f64)> {
 impl Seen {
     /// Whether a diode on the board holds the inputs at `limit` or below, with at least `ohms` in front of it
     pub fn clamped(&self, cx: &Ctx, limit: f64, ohms: f64) -> bool {
-        self.ohms >= ohms && self.pins.iter().any(|pin| clamped(cx, *pin, limit))
+        let driven = self
+            .amp
+            .as_ref()
+            .and_then(|amp| Some((cx.board().pin(amp.output).net?, self.volts)));
+        self.pins
+            .iter()
+            .any(|pin| clamped(cx, *pin, driven, limit, ohms))
     }
 
     /// `+12V puts 6 V on U1.11 (PA0)`, `U2 on +5V can put 5 V on U1.12 (PA1)`

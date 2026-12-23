@@ -24,7 +24,7 @@ static META: CheckMeta = CheckMeta {
 const NAMES_MAX: usize = 6;
 
 /// Values that say a part is not fitted, as its DNP flag does
-const NOT_FITTED: [&str; 4] = ["DNP", "DNF", "DNM", "NF"];
+const NOT_FITTED: [&str; 6] = ["DNP", "DNF", "DNM", "DNI", "NF", "NP"];
 
 /// What disagrees, one finding each
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
@@ -220,7 +220,8 @@ inventory::submit!(Registered(&Bom13));
 mod tests {
     // Two variants. R1, R2: fitted in the base design, in neither variant. R3: the other way round. R4: not fitted
     // in one variant, which gives it another value. R5: fitted in it with its MPN emptied. Right: R6 left out by one
-    // variant, R7 with another value in one, R8 left out with its base value stated again, R9 fitted nowhere.
+    // variant, R7 with another value in one, R8 left out with its base value stated again, R9 fitted nowhere,
+    // R10 left out with DNI as its MPN.
     #[test]
     fn flags_and_fields() {
         assert_eq!(

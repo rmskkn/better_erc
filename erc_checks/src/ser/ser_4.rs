@@ -2,6 +2,7 @@
 
 use super::bus_termination::{Ohms, Way, is_connector, unfitted, unread, ways};
 use super::bus_transceiver::wired;
+use super::line_resistance::{Current, between};
 use crate::meta::*;
 use crate::text::{designators, pin_list};
 use crate::{Ctx, Finding};
@@ -147,6 +148,8 @@ fn judge(cx: &Ctx, pair: &Pair, receivers: &[Receiver], series_max: f64) -> Opti
     if ways(cx, pair, ohms)
         .iter()
         .any(|way| terminates(cx, way, ohms))
+        || between(cx, pair, Current::Edge)
+            .is_some_and(|all| (ohms.min..=ohms.max).contains(&all.ohms))
     {
         return None;
     }
@@ -235,7 +238,8 @@ mod tests {
     #[test]
     fn receiver_inputs() {
         // U1 has no resistor, U4 one that is not fitted, U7 none beside the terminated pair on the same connector.
-        // Right: U2 with its resistor, U3 with one inside, U5 beside the self-terminated U6, U8 with an open input
+        // Right: U2 with its resistor, U3 with one inside, U5 beside the self-terminated U6, U8 with an open input,
+        // U9 with two 200 Ω in parallel
         let found = crate::testing::fingerprints(&super::Ser4, "ser-4_lvds_termination");
         assert_eq!(
             found,

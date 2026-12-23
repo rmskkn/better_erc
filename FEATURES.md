@@ -19,7 +19,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [IMP-4 Altium EDIF and WireList](features/imp/IMP-4-altium-edif-and-wirelist.md): Altium EDIF netlist and WireList combined, the WireList's pin type winning.
 - ✅ [IMP-5 PnP files](features/imp/IMP-5-pnp-files.md): PnP CSV from KiCad, Altium and Allegro as a layout of footprints.
 - ✅ [IMP-6 Passive values](features/imp/IMP-6-passive-values.md): Passive values: units, prefixes, tolerance and ratings, E-series E3 to E192.
-- ✅ [IMP-7 Import tab](features/imp/IMP-7-import-tab.md): Import tab in the app: open any design the importer registry reads and see its report.
+- ✅ [IMP-7 Open designs in the app](features/imp/IMP-7-import-tab.md): *File → Open* in the app: any design the importer registry reads, also one whose files are picked one by one.
 - 📋 [IMP-8 OrCAD BOM per variant](features/imp/IMP-8-orcad-bom-per-variant.md): OrCAD: one BOM per variant.
 - 📋 [IMP-9 Pinmux from Excel](features/imp/IMP-9-pinmux-from-excel.md): Pinmux import from Excel.
 - 📋 [IMP-10 Xilinx bank info](features/imp/IMP-10-xilinx-bank-info.md): Xilinx bank info from pin names or Xilinx ASCII pin files.
@@ -40,7 +40,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [NET-1 One board model](features/net/NET-1-one-board-model.md): One model for every importer: the board model (`NET-17`).
 - ✅ [NET-2 Graph queries](features/net/NET-2-graph-queries.md): Graph queries: nets of parts, parts on nets, chains of parts between two nets.
 - ✅ [NET-3 Shared analysis results](features/net/NET-3-shared-analysis-results.md): Analysis results per board in the engine's context, built lazily.
-- ✅ [NET-4 I2C bus finder](features/net/NET-4-i2c-bus-finder.md): I2C bus finder: segments, translators, isolators, pull-ups per segment.
+- ✅ [NET-4 I2C bus finder](features/net/NET-4-i2c-bus-finder.md): I2C bus finder: segments, translators, isolators, pull-ups per segment, buses over a link between boards.
 - 🚧 [NET-5 Power structure](features/net/NET-5-power-structure.md): Power structure: rails and grounds, converters with their enables and outputs, rail voltages with what set them, the parts each rail feeds.
 - 🚧 [NET-6 Switching node finder](features/net/NET-6-switching-node-finder.md): Switching node finder by part class.
 - 🚧 [NET-7 Pin model](features/net/NET-7-pin-model.md): Pin model: what each pin is for, how it drives, its supply, pulls, thresholds and limits, each with its source.
@@ -147,6 +147,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [BAT-2 Charger thermistor pin floating or tied so it disables charging](features/bat/BAT-2-charger-thermistor-pin-floating-or.md): Charger thermistor pin floating or tied in a way that disables charging.
 - ✅ [BAT-3 Charger without power path while the system load sits on the battery](features/bat/BAT-3-charger-without-power-path-while.md): Charger without power path while the system load sits on the battery.
 - ✅ [BAT-4 Primary cell with a path that can charge it](features/bat/BAT-4-primary-cell-with-a-path.md): Primary cell with a path that can charge it.
+- ✅ [BAT-5 Battery connector polarity vs the common convention](features/bat/BAT-5-battery-connector-polarity-vs-the-common.md): Battery connector polarity vs the common convention.
 - ✅ [BAT-6 Regulator or boost running from a battery without undervoltage lockout](features/bat/BAT-6-regulator-or-boost-running-from.md): Regulator or boost running from a battery without undervoltage lockout.
 - 🚧 [BAT-7 Fuel gauge sense resistor not in the leg the gauge expects](features/bat/BAT-7-fuel-gauge-sense-resistor-not.md): Fuel gauge sense resistor not in the leg the gauge expects.
 
@@ -220,6 +221,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 🚧 [PAS-35 Ferrite bead feeding a low-ESR ceramic-only load: undamped resonance](features/pas/PAS-35-ferrite-bead-feeding-a-low.md): Ferrite bead feeding a low-ESR ceramic-only load: undamped resonance.
 - 🚧 [PAS-36 Common-mode choke wrong for the interface it sits on](features/pas/PAS-36-common-mode-choke-wrong-for.md): Common-mode choke whose leakage inductance is too much for the bit rate of its pair.
 - 🚧 [PAS-38 Inductor DCR current sensing without temperature compensation](features/pas/PAS-38-inductor-dcr-current-sensing-without.md): Inductor DCR current sensing without temperature compensation.
+- 🚧 [PAS-39 Iron-powder inductor run hot: thermal ageing](features/pas/PAS-39-iron-powder-inductor-run-hot-thermal-ageing.md): Iron-powder inductor run hot: thermal ageing.
 - 🚧 [PAS-40 One precision circuit mixing precision and general-grade passives](features/pas/PAS-40-one-precision-circuit-mixing-precision.md): One precision circuit mixing precision and general-grade passives.
 - 🚧 [PAS-41 Precision passives where the circuit does not need them](features/pas/PAS-41-precision-passives-where-the-circuit.md): Precision passives where the circuit does not need them.
 
@@ -304,6 +306,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 🚧 [LEAK-3 NC pins: set them to analog or pull them](features/leak/LEAK-3-nc-pins-set-them-to.md): NC pins: set them to analog or pull them.
 - ✅ [LEAK-4 Divider or pull through a normally closed switch](features/leak/LEAK-4-divider-or-pull-through-a.md): Resistor divider or pull through a normally closed button or switch.
 - ✅ [LEAK-5 Indicator LED permanently on a battery rail](features/leak/LEAK-5-indicator-led-permanently-on-a.md): Indicator LED permanently on a battery rail.
+- 🚧 [LEAK-6 Pull-up on a line held low in sleep](features/leak/LEAK-6-pull-up-on-a-line-held-low.md): Pull-up on a line held low in sleep.
 - ✅ [LEAK-7 Battery measurement divider always connected](features/leak/LEAK-7-battery-measurement-divider-always-connected.md): Battery measurement divider always connected.
 
 ## Checks: Logic levels and IO banks (`LVL`)
@@ -340,6 +343,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [IO-15 Flag without a pull-up](features/io/IO-15-flag-without-a-pull.md): Open-drain interrupt, fault or power-good flag with no pull-up.
 - ✅ [IO-16 Pull-up and pull-down on a net](features/io/IO-16-pull-up-and-pull.md): Signal net with both a pull-up and a pull-down.
 - ✅ [IO-17 Pull value too weak for the leakage, or too strong for the driver](features/io/IO-17-pull-value-too-weak-for.md): Pull value too weak for the leakage on the net, or too strong for the driver.
+- 🚧 [IO-18 Button without a debounce capacitor where the firmware assumes an RC filter](features/io/IO-18-button-without-a-debounce-capacitor-where.md): Button without a debounce capacitor where the firmware assumes an RC filter.
 
 ## Checks: Pin logic and fan-out (`LOGIC`)
 
@@ -418,6 +422,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [I2C-17 Address straps floating](features/i2c/I2C-17-address-straps-floating.md): Address straps (A0-A2, ADDR, SA0) floating: the address is undefined.
 - ✅ [I2C-18 Segment without pull-ups](features/i2c/I2C-18-segment-without-pull-ups.md): Segment behind a translator, buffer or isolator without its own pull-ups (muxes not recognised yet).
 - 🚧 [I2C-19 Segment pull-ups to a rail that can be off](features/i2c/I2C-19-segment-pull-ups-to-a.md): Pull-ups of a segment to a rail that can be off while the rest of the bus is on.
+- 🚧 [I2C-20 Clock-stretching device on a master that cannot stretch](features/i2c/I2C-20-clock-stretching-device-on-a-master-that.md): Clock-stretching device on a master that cannot stretch.
 - ✅ [I2C-21 Bus capacitance over 400 pF](features/i2c/I2C-21-bus-capacitance-over-400-pf.md): Bus capacitance over 400 pF.
 - 🚧 [I2C-22 Several masters on one bus](features/i2c/I2C-22-several-masters-on-one-bus.md): Several masters on one bus.
 
@@ -455,6 +460,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 ## Checks: Ethernet (`ETH`)
 
 - 🚧 [ETH-1 Magnetics centre taps terminated for the wrong PHY type](features/eth/ETH-1-magnetics-centre-taps-terminated-for.md): Magnetics centre taps terminated for the wrong PHY type.
+- 🚧 [ETH-2 RGMII delay missing or doubled](features/eth/ETH-2-rgmii-delay-missing-or-doubled.md): RGMII delay missing or doubled.
 - ✅ [ETH-3 MDIO pull-up](features/eth/ETH-3-mdio-pull-up.md): MDIO line without a proper pull-up.
 - ✅ [ETH-4 PHY address straps unset, duplicate or 0](features/eth/ETH-4-phy-address-straps-unset-duplicate.md): PHY address straps unset, duplicate or 0.
 - 🚧 [ETH-5 Unused pairs and centre taps without Bob Smith termination](features/eth/ETH-5-unused-pairs-and-centre-taps.md): Unused pairs and centre taps without Bob Smith termination.
@@ -602,6 +608,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 🚧 [RATE-23 Optocoupler LED current vs its CTR at the load](features/rate/RATE-23-optocoupler-led-current-vs-its.md): Optocoupler LED current vs its CTR at the load.
 - ✅ [RATE-24 LED reverse voltage exceeded](features/rate/RATE-24-led-reverse-voltage-exceeded.md): LED reverse voltage exceeded.
 - 🚧 [RATE-25 Capacitor ripple current rating below the RMS current it carries](features/rate/RATE-25-capacitor-ripple-current-rating-below.md): Capacitor ripple current rating below the RMS current it carries.
+- 🚧 [RATE-26 Electrolytic capacitor lifetime at the board's temperature below the product's life](features/rate/RATE-26-electrolytic-capacitor-lifetime-at-the-boards.md): Electrolytic capacitor lifetime at the board's temperature below the product's life.
 - 🚧 [RATE-27 Resistor pulse energy above its pulse rating](features/rate/RATE-27-resistor-pulse-energy-above-its.md): Resistor pulse energy above its pulse rating.
 - 🚧 [RATE-28 Inductor RMS current above its thermal rating, or temperature rise beyond its maximum](features/rate/RATE-28-inductor-rms-current-above-its.md): Inductor current above its heating (Irms) rating, or an inductor hotter than it may get.
 - 🚧 [RATE-29 Zero-ohm jumper or bridge carrying more than its current rating](features/rate/RATE-29-zero-ohm-jumper-or-bridge.md): Zero-ohm jumper or bridge carrying more than its current rating.
@@ -637,6 +644,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 - ✅ [TEST-1 Unconnected pins per IC](features/test/TEST-1-unconnected-pins-per-ic.md): Report table per IC of the pins that connect to nothing.
 - ✅ [TEST-2 Several test points on a net](features/test/TEST-2-several-test-points-on.md): Two or more test points on one net.
+- ✅ [TEST-3 All harness connector pins self-testable](features/test/TEST-3-all-harness-connector-pins-self-testable.md): All harness connector pins self-testable.
 - ✅ [TEST-4 Rail without a test point](features/test/TEST-4-rail-without-a-test.md): Rail or ground with no test point.
 - ✅ [TEST-5 Bring-up line without access](features/test/TEST-5-bring-up-line-without.md): Bring-up line (UART, SWD, I2C, SPI) with no test point or header pin.
 - ✅ [TEST-6 Clock, reset or enable net without a test point](features/test/TEST-6-clock-reset-or-enable-net.md): Clock, reset or enable net without a test point.
@@ -798,6 +806,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 🚧 [LAY-21 Silk without revision, date code or serial blank](features/lay/LAY-21-silk-without-revision-date-code.md): Silk without revision, date code or a blank for serial and assembly revision.
 - 🚧 [LAY-22 Copper or parts too close to the board edge or a V-score](features/lay/LAY-22-copper-or-parts-too-close.md): Copper or parts too close to the board edge or a V-score line.
 - 🚧 [LAY-23 Silk over pads, text too small, bottom text not mirrored](features/lay/LAY-23-silk-over-pads-text-too.md): Silk over pads or vias, text too small for the fab, bottom text not mirrored.
+- 🚧 [LAY-24 Fab notes without stackup, impedance targets or IPC-356 netlist](features/lay/LAY-24-fab-notes-without-stackup-impedance-targets.md): Fab notes without stackup, impedance targets or IPC-356 netlist.
 - 🚧 [LAY-25 Hot parts next to sensitive ones](features/lay/LAY-25-hot-parts-next-to-sensitive.md): Hot parts next to oscillators, references, ADCs or temperature sensors.
 
 ## Configuration and waivers (`CFG`)
@@ -828,7 +837,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 📋 [RPT-10 Op-amp report](features/rpt/RPT-10-op-amp-report.md): Op-amp: gain, mode, rail-to-rail, leakage, offset, transfer function.
 - 📋 [RPT-11 Shunt ranges](features/rpt/RPT-11-shunt-ranges.md): Shunt voltages with optional amplifier: resulting values and current ranges.
 - 📋 [RPT-12 Resistance between nets](features/rpt/RPT-12-resistance-between-nets.md): Resistance between two nets through connectors, resistors, FETs, switches, zeners.
-- 📋 [RPT-13 Programmer report](features/rpt/RPT-13-programmer-report.md): Programmer report: GPIO constraints, direction, drive strength, alternate configs, I2C addresses.
+- 🚧 [RPT-13 Programmer report](features/rpt/RPT-13-programmer-report.md): Programmer report: a controller's pins, conflicts, free pins, I2C addresses, limits and alternate functions as Markdown.
 - 📋 [RPT-14 Logic truth tables](features/rpt/RPT-14-logic-truth-tables.md): Logic ICs: truth tables across several ICs.
 - 📋 [RPT-15 Test point coverage](features/rpt/RPT-15-test-point-coverage.md): Test points vs nets: power nets and buses without a test point.
 - 🚧 [RPT-16 Netlist change report](features/rpt/RPT-16-netlist-change-report.md): Netlist change report: `berc diff --nets A B` between two files.
@@ -847,20 +856,17 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 ## Views (`VIEW`)
 
-- 🚧 [VIEW-1 Nets tab](features/view/VIEW-1-nets-tab.md): Nets tab: power rails with voltage, grounds, switching nodes, all nets.
-- 🚧 [VIEW-2 I2C tab](features/view/VIEW-2-i2c-tab.md): I2C tab: the I2C findings and the buses as text.
-- 🚧 [VIEW-3 Style tab](features/view/VIEW-3-style-tab.md): Style tab: the BOM and LIB findings.
-- 🚧 [VIEW-4 Inputs tab](features/view/VIEW-4-inputs-tab.md): Inputs tab: input and power input pins per symbol.
+- 🚧 [VIEW-1 Nets view](features/view/VIEW-1-nets-tab.md): Nets view: every net with its voltage, supply, pins and class, filtered by text or to the power nets.
 - 📋 [VIEW-5 One-pin and unnamed nets](features/view/VIEW-5-one-pin-and-unnamed.md): One-pin nets and unnamed nets, click to see where they go.
-- 📋 [VIEW-6 Signal tracing](features/view/VIEW-6-signal-tracing.md): Signal tracing: pick a net, follow it through parts (needs `NET-10`).
-- 📋 [VIEW-7 Power diagram](features/view/VIEW-7-power-diagram.md): Power diagram.
+- 🚧 [VIEW-6 Signal tracing](features/view/VIEW-6-signal-tracing.md): Signal trace: the selected net or pin followed through series parts, switches, translators and connectors to its ends, across linked boards.
+- 🚧 [VIEW-7 Power diagram](features/view/VIEW-7-power-diagram.md): Power diagram: sources, converters, switches, rails and loads across linked boards, with backfeed paths and SVG export.
 - 📋 [VIEW-8 I2C device map](features/view/VIEW-8-i2c-device-map.md): I2C device map.
 - 📋 [VIEW-9 Block diagram](features/view/VIEW-9-block-diagram.md): Block diagram: collapse sections into black boxes, virtual harnesses.
-- 📋 [VIEW-10 Board-to-board diagram](features/view/VIEW-10-board-to-board-diagram.md): Board-to-board diagram and connector analyzer.
-- 📋 [VIEW-11 Flipped insertion visualiser](features/view/VIEW-11-flipped-insertion-visualiser.md): Reverse or flipped insertion visualiser: which net lands where.
+- 🚧 [VIEW-10 Board-to-board diagram](features/view/VIEW-10-board-to-board-diagram.md): Boards view: the linked boards with their connectors, each link with the pins that meet, their nets and what clashes.
+- 🚧 [VIEW-11 Flipped insertion visualiser](features/view/VIEW-11-flipped-insertion-visualiser.md): Reverse or flipped insertion visualiser: which net lands where, and what then clashes.
 - 📋 [VIEW-12 Interface list](features/view/VIEW-12-interface-list.md): List of interfaces.
 - 📋 [VIEW-13 Schematic viewer](features/view/VIEW-13-schematic-viewer.md): Schematic viewer from the netlist, or on top of the imported schematic.
-- 📋 [VIEW-14 Power state view](features/view/VIEW-14-power-state-view.md): Power state view: shade parts that are off.
+- 🚧 [VIEW-14 Power state view](features/view/VIEW-14-power-state-view.md): Power state view: a click on a switch shows a state, what goes down is grey with the reason on hover.
 - 📋 [VIEW-15 Parasitics](features/view/VIEW-15-parasitics.md): Parasitics and internal circuitry (transformers, transistors, passives, IC pins).
 - 📋 [VIEW-16 Alterations](features/view/VIEW-16-alterations.md): Alterations: parts recognised as MCUs, pins converted to tristate, changes from config files.
 - 📋 [VIEW-17 Pedantic review mode](features/view/VIEW-17-pedantic-review-mode.md): Pedantic review mode: each net with its interface, approve or reject, comments by audience.
@@ -886,16 +892,21 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [VIEW-37 Keys without a selection](features/view/VIEW-37-keys-without-a-selection.md): Footprint review: keys and the puck act on what the pointer is over, no selection needed.
 - ✅ [VIEW-38 Projection menu](features/view/VIEW-38-projection-menu.md): Footprint review: add and remove projections from a right-click menu.
 - ✅ [VIEW-39 Datasheet links by part number](features/view/VIEW-39-datasheet-links-by-part.md): Footprint review: `mx3:` datasheet links search by the part numbers they name.
+- 🚧 [VIEW-41 Findings view](features/view/VIEW-41-findings-view.md): Findings view: grouped, filtered findings; the open one shows its fix, items, figures with sources and the check's page.
+- 🚧 [VIEW-42 MCU pins view](features/view/VIEW-42-mcu-pins.md): MCU pins view: each controller's pins with function, levels before firmware, pulls and far ends, conflicts first.
+- ✅ [VIEW-43 Parts view](features/view/VIEW-43-parts-view.md): Parts view: every part with its findings, class, value, order code, footprint, sheet, supply and whether it is fitted, filtered and in any order.
 
 ## App (`APP`)
 
-- ✅ [APP-1 App window](features/app/APP-1-app-window.md): Egui app with tiles, tabs, menu bar and debug window, on the vhrd_egui stack.
-- 📋 [APP-2 Sidebar and status bar](features/app/APP-2-sidebar-and-status-bar.md): Sidebar with view switching; netlist load and watch status in a status bar.
-- 📋 [APP-3 App version](features/app/APP-3-app-version.md): `better_erc --version` with version, git SHA and commit time, as `berc` has.
-- ✅ [APP-4 The vhrd look](features/app/APP-4-the-vhrd-look.md): The vhrd look in the whole app (`ve_theme::setup`), dark and light.
-- ✅ [APP-5 Desktop theme colours](features/app/APP-5-desktop-theme-colours.md): Colours follow the desktop theme, chosen in the *Colours* menu.
+- ✅ [APP-1 App window](features/app/APP-1-app-window.md): Desktop app on the `ve_app` shell of vhrd_egui: bars, side panels, tiles of views, settings, about and debug windows.
+- ✅ [APP-2 Workspace panel and status bar](features/app/APP-2-sidebar-and-status-bar.md): The open projects with their boards, links and findings in the left panel. Load and check progress as jobs, failures as messages in the status bar.
+- ✅ [APP-3 App version](features/app/APP-3-app-version.md): `better_erc --version` with version, git SHA and commit time, as `berc` has.
+- ✅ [APP-4 The vhrd look](features/app/APP-4-the-vhrd-look.md): The vhrd look in the whole app, dark and light, through the `ve_app` shell.
+- ✅ [APP-5 Desktop theme colours](features/app/APP-5-desktop-theme-colours.md): Colours follow the desktop theme, chosen in the *Settings* window.
 - ✅ [APP-6 Desktop launcher](features/app/APP-6-desktop-launcher.md): Desktop launcher entry and icon, installed by `just install`.
-- ✅ [APP-7 Brand strip](features/app/APP-7-brand-strip.md): Brand strip at the start of the menu bar, with the app menu.
+- ✅ [APP-7 Brand strip](features/app/APP-7-brand-strip.md): Brand strip at the start of the top bar, with the app menu.
+- 🚧 [APP-8 Shared selection and hover](features/app/APP-8-shared-selection.md): One selection and one hover for all views: a name lights the same item everywhere, and a click selects it.
+- ✅ [APP-9 Power state picker](features/app/APP-9-power-state-picker.md): The power state of each project, picked in the top bar, applies to every view.
 
 ## Tools (`TOOL`)
 
@@ -938,3 +949,9 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 💡 [BIZ-2 Previous revisions](features/biz/BIZ-2-previous-revisions.md): Previous revisions: who reviewed what, likes and dislikes.
 - 💡 [BIZ-3 Paid reports](features/biz/BIZ-3-paid-reports.md): Advanced reports in a paid tier.
 - 💡 [BIZ-4 Paid part database](features/biz/BIZ-4-paid-part-database.md): Paid tier with more parts in the database.
+
+## Dropped and superseded
+
+- ❌ [VIEW-2 I2C tab](features/view/VIEW-2-i2c-tab.md): I2C tab: the I2C findings and the buses as text. `VIEW-8` replaces it.
+- ❌ [VIEW-3 Style tab](features/view/VIEW-3-style-tab.md): Style tab: the BOM and LIB findings. The findings view replaces it.
+- ❌ [VIEW-4 Inputs tab](features/view/VIEW-4-inputs-tab.md): Inputs tab: input and power input pins per symbol. The parts and inspector views replace it.

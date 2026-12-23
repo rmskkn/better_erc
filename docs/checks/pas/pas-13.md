@@ -24,6 +24,8 @@
 
 better_erc (`erc_checks/src/pas/pas_13.rs`) judges switching converters whose part file has an [`output_select`](../../part-database.md#the-output-capacitors-of-a-switching-regulator) table for the technology. It takes the capacitors from the output to ground, those behind a ferrite bead too. One that is of a named kind is enough. The finding comes when the technology of every one is known, from its order code, part data or footprint, and none is of a named kind. A capacitor behind a resistor up to 10 Ω (`max_series`) keeps the check quiet, because the resistor stands in for the series resistance. So does a second inductor behind the output. A regulator without such a table is not judged: most datasheets recommend a kind and do not exclude the others.
 
+The default of `max_series` is a chosen value: no source states it.
+
 **Fix.** The capacitor technology the design was compensated for, a different compensation network, or ripple injection for COT parts.
 
 **References.** LM2596 data sheet, SNVS124G, section 9.1.3, output capacitor (p. 17: an ESR with an upper and a lower limit, and an unstable loop below it) ([ti.com](https://www.ti.com/lit/ds/symlink/lm2596.pdf)); the regulator's datasheet, output capacitor section.

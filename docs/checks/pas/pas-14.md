@@ -24,6 +24,8 @@
 
 better_erc (`erc_checks/src/pas/pas_14.rs`) judges the roles output capacitor, input capacitor, input bulk, bulk and hold. Each order code whose technology is wet aluminium is judged on its own with what the series table or a part file states: the lowest temperature (`temperature_min`) and the largest impedance ratios at −25 °C and −40 °C (`cold_ratio_25`, `cold_ratio_40`), which depend on the rated voltage. The ratio used is the one at the coldest of these temperatures that the ambient reaches, so between −25 °C and −40 °C the real impedance is higher than the finding says. All capacitors of one order code are one finding. A series without these figures is not judged.
 
+The default of `impedance_ratio` is a chosen value: no source states it.
+
 **Fix.** A low-temperature series, a polymer or hybrid capacitor, or ceramics where the value allows.
 
 **References.** Nichicon UUR data sheet, category temperature range and stability at low temperature ([nichicon.co.jp](https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-uur.pdf)); LM2596 data sheet, SNVS124G, section 9.1.3 (p. 17: aluminium electrolytic output capacitors below −25 °C) ([ti.com](https://www.ti.com/lit/ds/symlink/lm2596.pdf)).

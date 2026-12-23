@@ -191,17 +191,21 @@ inventory::submit!(Registered(&Drv16));
 mod tests {
     #[test]
     fn bootstrap_parts() {
-        // U1 without a capacitor, U2 without its external diode, U3 with the diode reversed, U4 without both, U7 (by
-        // its pin names) without a capacitor. Right: U5 with both, U6 with the diode inside, U8 with an unused high side
+        // U1 without a capacitor, U2 without its external diode, U3 with the diode reversed, U4 without both, U7, U9,
+        // U10 and U12 (by their pin names) without a capacitor. Right: U5 with both, U6 with the diode inside, U8 with
+        // an unused high side, U11 (by its pin names) with a capacitor
         let found = crate::testing::fingerprints(&super::Drv16, "drv-16_bootstrap");
         assert_eq!(
             found,
             [
                 "DRV-16:pin U1.8",
+                "DRV-16:pin U10.8",
+                "DRV-16:pin U12.8",
                 "DRV-16:pin U2.8",
                 "DRV-16:pin U3.8",
                 "DRV-16:pin U4.8",
-                "DRV-16:pin U7.8"
+                "DRV-16:pin U7.8",
+                "DRV-16:pin U9.8"
             ],
             "{found:?}"
         );

@@ -20,7 +20,7 @@
 
 **How to check.** The zener takes the current that the resistors let through at the highest voltage of the rail, with no load beside it: (Vmax − Vz) / R. A second resistor to ground is counted as a divider, and a transistor in the path is taken as switched on. Of the zener voltages that the tolerance allows, the one with the highest power counts. The power must not exceed the rating.
 
-For a clamp on an input, the schematic does not show the highest voltage that the other side can apply. State it as the `voltage` of the connector's net in the project file, and the check uses it. The check says nothing about a zener without a voltage and a power rating in the part database, or behind a net of unknown voltage. The rating is the one at 25 °C, so a hot board needs more margin.
+For a clamp on an input, the schematic does not show the highest voltage that the other side can apply. State it as the `voltage` of the connector's net in the project file, and the check uses it. The check says nothing about a zener without a voltage and a power rating in the part database, about two zeners in series, or behind a net of unknown voltage. The rating is the one at 25 °C, so a hot board needs more margin.
 
 **Fix.** A larger series resistor, a zener in a bigger package, or a clamp to a rail through a Schottky where the rail can absorb the current.
 

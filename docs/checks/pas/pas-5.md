@@ -24,6 +24,8 @@
 
 Pull resistors, gate bias and the dividers of enable pins are not judged: they need a level, not an accurate voltage. The input current of the pin is not compared with the current of the network.
 
+The default of `ohms_max` is a chosen value: no source states it.
+
 **Fix.** Lower the impedance (switch the divider if quiescent current was the reason: `LEAK-7`), buffer the node, use thin-film high-value parts, guard and coat the node.
 
 **References.** VPG-TN110 (moisture and shunting); K-RK73B and P-ERJS (TCR of high values); ANA-5 for the pin's input current; LT3045 p. 15 to 16 for guard rings and humidity on high-impedance nodes.
@@ -62,6 +64,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:3dc70fd39a3487f7
 ```
 
-PAS-5 also fires on the test schematics of other checks: `rail-7_feedback_dividers`.
+PAS-5 also fires on the test schematics of other checks: `pas-40_mixed_grades`, `rail-7_feedback_dividers`.
 
 <!-- berc:generated-end -->

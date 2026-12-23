@@ -1,0 +1,57 @@
+# What better_erc finds on test-3_harness_pins.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board test-3_harness_pins"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN_RX", "pin U1.6", "pin U2.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN_TX", "pin U1.5", "pin U2.1"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "HS-4"
+subjects = ["net /CAN_H", "net /CAN_L", "part J1", "part J2"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /DRIVE", "part Q1"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part J2", "part J9"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J9.1"]
+
+[[finding]]
+check = "TEST-3"
+subjects = ["pin J1.5", "pin J1.6"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

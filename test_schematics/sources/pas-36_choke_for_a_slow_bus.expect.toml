@@ -26,6 +26,11 @@ subjects = ["part L5"]
 confidence = "estimate"
 
 [[finding]]
+check = "BOM-10"
+subjects = ["part L6"]
+confidence = "estimate"
+
+[[finding]]
 check = "BOM-14"
 subjects = ["part C1"]
 
@@ -59,6 +64,10 @@ subjects = ["part J7"]
 
 [[finding]]
 check = "BOM-14"
+subjects = ["part J8"]
+
+[[finding]]
+check = "BOM-14"
 subjects = ["part L3"]
 
 [[finding]]
@@ -68,6 +77,14 @@ subjects = ["part U2"]
 [[finding]]
 check = "BOM-14"
 subjects = ["part U4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U6"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
 
 [[finding]]
 check = "DBG-11"
@@ -98,13 +115,17 @@ check = "DEC-7"
 subjects = ["net +3V3", "part U5"]
 
 [[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U6"]
+
+[[finding]]
 check = "IO-10"
 subjects = ["net /CAN_TX", "pin U2.1"]
 also = ["IO-6"]
 
 [[finding]]
 check = "NAME-2"
-subjects = ["net /A_CN", "net /A_CP", "net /B_CN", "net /B_CP", "net /C_CN", "net /C_CP", "net /D_CN", "net /D_CP", "net /E_CN", "net /E_CP"]
+subjects = ["net /A_CN", "net /A_CP", "net /B_CN", "net /B_CP", "net /C_CN", "net /C_CP", "net /D_CN", "net /D_CP", "net /E_CN", "net /E_CP", "net /F_CN", "net /F_CP"]
 
 [[finding]]
 check = "PAS-36"
@@ -133,3 +154,11 @@ subjects = ["net /D_N", "pin U4.4"]
 [[finding]]
 check = "WIRE-13"
 subjects = ["net /D_P", "pin U4.3"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /F_N", "pin U6.4"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /F_P", "pin U6.3"]

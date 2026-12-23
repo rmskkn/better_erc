@@ -22,6 +22,8 @@
 
 **Not reported.** A body diode that conducts on purpose: a reverse-polarity FET (its gate is tied to a rail or ground), an ideal diode (its controller drives the gate), a bidirectional level shifter (its gate is on a rail) and a back-to-back pair. Also not reported: a FET whose load side has another source, a connector or an IC pin of unknown use, since the board does not say which way power flows, and one that joins two rails of different voltage, which is [`SHORT-9`](../short/short-9.md).
 
+The default of `feed_ohms` is a chosen value, not a datasheet figure.
+
 **Fix.** Swap source and drain (PMOS high-side switch: source on the supply), or use a back-to-back pair (`DRV-6`).
 
 **References.** AN11158 §2.2 "Pinning information", §2.6.2.4 "Diode characteristics"; SLVA139 Figure 3 "PMOS FET in the Power Path"; SLVAE57 §4.1.

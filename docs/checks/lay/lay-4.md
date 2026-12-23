@@ -20,7 +20,7 @@
 
 **Example.** A 4-layer board stacked signal / ground / 3.3 V / signal, with the 3.3 V plane split into 3.3 V, 1.8 V and 5 V areas: bottom-layer signals that cross the splits have no continuous return. With SGGS the same board has a solid reference under every layer.
 
-**How to check.** A layer is a signal layer if it carries at least `signal_share` of the board's track length, and a ground plane if ground zones cover at least `plane_share` of the area between the pads of the board. Where zones overlap, the one with the higher priority counts. Each signal layer needs a ground plane on the layer above or below. A board on which no layer has a plane yet is not reported. The distances between the layers are not judged.
+**How to check.** A layer is a signal layer if it carries at least `signal_share` of the board's track length, and a ground plane if ground zones cover at least `plane_share` of the area between the pads of the board. Where zones overlap, the one with the higher priority counts. Each signal layer needs a ground plane on the layer above or below. A board on which no layer has a plane yet is not reported. The distances between the layers are not judged. The 50 % of `plane_share` and the 10 % of `signal_share` are chosen values.
 
 **Fix.** For 4 layers, SGGS with power on the outer layers as pours and wide traces; for more layers, every signal layer next to a ground plane.
 

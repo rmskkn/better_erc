@@ -1,0 +1,15 @@
+# The parts snapshot of rate-26_electrolytic_life.kicad_sch: C4 is a polymer capacitor
+version = 1
+source = "file parts.toml"
+keys = ["capacitance", "case_eia", "core", "dielectric", "inductance", "irms", "irms_rise", "lifetime", "power", "rated_voltage", "resistance", "technology", "temperature_max", "thermal_ageing", "tolerance"]
+unknown_keys = []
+
+[[part]]
+mpn = "POLY-100U-16V"
+match = "found"
+missing = []
+facts = [
+    { key = "technology", text = "al_polymer", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+    { key = "lifetime", value = 1000, unit = "h", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+    { key = "temperature_max", value = 105, unit = "°C", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]

@@ -22,6 +22,8 @@
 
 **How to check.** For a follower, an inverting or a non-inverting stage whose inputs have known levels (rails, dividers, nets with a `voltage` range in the project file), work out the output range and compare it with the output swing in the part data (`out_footroom`, `out_headroom`). Up to `shortfall` (25 mV) out of reach is accepted. For an output right on a logic input, compare the top of the swing with the input's high threshold. The range an ADC or a comparator needs is for the reviewer.
 
+The defaults of `shortfall` and `ttl_high` are chosen values, not datasheet figures.
+
 **Fix.** Offset the signal off the rail (REF slightly above ground, a mid-rail bias), a negative supply or charge pump for true zero, a part with a better output, or accept and calibrate the dead zone.
 
 **References.** INA181 §7.3.5 (rail-to-rail output swing, offset × gain), §8.1.2 (Equations 3 and 4); TLV9004 §8.3.3 (rail-to-rail output); MT-035 "Output stages".

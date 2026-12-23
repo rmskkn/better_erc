@@ -4,6 +4,7 @@ use crate::meta::*;
 use crate::{Ctx, Finding};
 use erc_analysis::graph::net_pins;
 use erc_analysis::passive_role::PassiveRole;
+use erc_analysis::pins::PinUse;
 use erc_analysis::value::format_si;
 use erc_model::class::ThermistorKind;
 use erc_model::{NetId, PartClass, PartId, Unit};
@@ -24,6 +25,7 @@ static META: CheckMeta = CheckMeta {
         Need::Rails,
         Need::Conduction,
         Need::PassiveRoles,
+        Need::PinRoles,
     ],
     overlaps: &[],
     params: &[],
@@ -73,24 +75,40 @@ impl Check for Pas29 {
     }
 }
 
-/// Whether a fitted part other than a passive has pins on both nets
+/// Whether a fitted part that can carry the supply current past the limiter has pins on both nets
 fn is_bridged(cx: &Ctx, limiter: PartId, from: NetId, to: NetId) -> bool {
     let b = cx.board();
     let on = |net: NetId| -> BTreeSet<PartId> {
         net_pins(b, net)
             .map(|p| b.pin(p).part)
             .filter(|p| *p != limiter && cx.fitted(*p) && !is_passive(cx.classes().get(*p)))
+            .filter(|p| !cx.classes().get(*p).is_ic() || !only_measures(cx, *p, net))
             .collect()
     };
     on(from).intersection(&on(to)).next().is_some()
 }
 
-/// A part that carries no supply current past the limiter: a connector only brings both nets out
+/// A part that carries no supply current past the limiter: a connector only brings both nets out, and a TVS, an LED or
+/// another diode conducts at best a diode drop later
 fn is_passive(class: PartClass) -> bool {
     class.is_resistor()
         || class.is_capacitor()
         || class.is_connector()
-        || matches!(class, PartClass::Thermistor { .. } | PartClass::TestPoint)
+        || matches!(
+            class,
+            PartClass::Thermistor { .. }
+                | PartClass::TestPoint
+                | PartClass::Diode { .. }
+                | PartClass::Opamp
+                | PartClass::Comparator
+        )
+}
+
+/// Whether an IC only measures the net: a current monitor over the limiter
+fn only_measures(cx: &Ctx, ic: PartId, net: NetId) -> bool {
+    net_pins(cx.board(), net)
+        .filter(|p| cx.board().pin(*p).part == ic)
+        .all(|p| matches!(cx.pins().what(p), Some(PinUse::Sense | PinUse::AnalogInput)))
 }
 
 inventory::submit!(Registered(&Pas29));
@@ -99,8 +117,15 @@ inventory::submit!(Registered(&Pas29));
 mod tests {
     #[test]
     fn a_limiter_that_stays_in_the_path() {
-        // TH1 between +48V and VBUS_F. Right: TH2 with a relay contact across it, TH3 with a MOSFET across it
+        // TH1 between +48V and VBUS_F, TH4 with a TVS, TH5 with a current monitor and TH6 with an LED across it. Right:
+        // TH2 with a relay contact across it, TH3 with a MOSFET across it
         let found = crate::testing::fingerprints(&super::Pas29, "pas-29_inrush_bypass");
-        assert_eq!(found, ["PAS-29:part TH1"], "{found:?}");
+        let expected = [
+            "PAS-29:part TH1",
+            "PAS-29:part TH4",
+            "PAS-29:part TH5",
+            "PAS-29:part TH6",
+        ];
+        assert_eq!(found, expected, "{found:?}");
     }
 }

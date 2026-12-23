@@ -58,6 +58,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: justify the label so its text lies along the wire, on a stub longer than the text
 ```
 
-DRAW-28 also fires on the test schematics of other checks: `draw-36_loop_and_stub_labels`, `draw-37_note_without_leader`, `draw-38_leader_crossings`, `draw-3_off_grid`, `draw-40_part_placement`, `draw-40_wire_through_label`, `draw-41_pin_lead`, `draw-42_touching_colours`, `draw-4_t_without_junction`, `draw-52_label_islands`, `draw-53_label_share`, `draw-54_scattered_parts`, `draw-56_whole_part`, `draw-56_wire_would_do`, `draw-5_diagonal_wire`, `draw-6_doubled_wire`.
+DRAW-28 also fires on the test schematics of other checks: `draw-10_bent_wire`, `draw-36_loop_and_stub_labels`, `draw-37_note_without_leader`, `draw-38_leader_crossings`, `draw-3_off_grid`, `draw-40_part_placement`, `draw-40_wire_through_label`, `draw-41_pin_lead`, `draw-42_touching_colours`, `draw-4_t_without_junction`, `draw-52_label_islands`, `draw-53_label_share`, `draw-54_scattered_parts`, `draw-56_whole_part`, `draw-56_wire_would_do`, `draw-5_diagonal_wire`, `draw-6_doubled_wire`.
 
 <!-- berc:generated-end -->

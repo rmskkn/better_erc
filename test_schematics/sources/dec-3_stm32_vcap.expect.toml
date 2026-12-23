@@ -10,7 +10,7 @@ subjects = ["net +3V3"]
 
 [[finding]]
 check = "DBG-3"
-subjects = ["part U1", "part U2", "part U3", "part U4", "part U5", "part U7"]
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U5", "part U7", "part U8", "part U9"]
 
 [[finding]]
 check = "DBG-4"
@@ -19,6 +19,14 @@ subjects = ["net +1V2"]
 [[finding]]
 check = "DBG-4"
 subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VCAP8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VCORE9"]
 
 [[finding]]
 check = "DBG-4"
@@ -62,6 +70,10 @@ subjects = ["net +3V3", "pin U4.48", "pin U4.73"]
 
 [[finding]]
 check = "DEC-3"
+subjects = ["net +3V3", "pin U8.48", "pin U8.73"]
+
+[[finding]]
+check = "DEC-3"
 subjects = ["part C4", "pin U2.73"]
 
 [[finding]]
@@ -79,6 +91,14 @@ subjects = ["net +1V2"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VCAP8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VCORE9"]
 
 [[finding]]
 check = "TEST-4"

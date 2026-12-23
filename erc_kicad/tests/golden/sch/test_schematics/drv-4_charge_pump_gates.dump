@@ -16,12 +16,26 @@ label / local GATE3 at 144.78,119.38 net /GATE3
 label / local GATE4 at 195.58,129.54 net /GATE4
 label / local GATE4 at 246.38,119.38 net /GATE4
 label / local GATE4 at 297.18,119.38 net /GATE4
+label / local GATE5 at 114.3,182.88 net /GATE5
+label / local GATE5 at 175.26,172.72 net /GATE5
+label / local GATE5 at 236.22,172.72 net /GATE5
+label / local GATE5 at 304.8,172.72 net /GATE5
+label / local GATE6 at 114.3,215.9 net /GATE6
+label / local GATE6 at 175.26,205.74 net /GATE6
+label / local GATE6 at 236.22,205.74 net /GATE6
+label / local GATE6 at 304.8,205.74 net /GATE6
 label / power +12V at 93.98,86.36 net +12V
 label / power +12V at 93.98,132.08 net +12V
+label / power +12V at 114.3,185.42 net +12V
+label / power +12V at 114.3,218.44 net +12V
 label / power +12V at 144.78,86.36 net +12V
 label / power +12V at 144.78,121.92 net +12V
+label / power +12V at 175.26,175.26 net +12V
+label / power +12V at 175.26,208.28 net +12V
 label / power +12V at 195.58,96.52 net +12V
 label / power +12V at 195.58,132.08 net +12V
+label / power +12V at 236.22,175.26 net +12V
+label / power +12V at 236.22,208.28 net +12V
 label / power +12V at 246.38,86.36 net +12V
 label / power +12V at 246.38,121.92 net +12V
 label / power +12V at 254,46.99 net +12V
@@ -49,10 +63,28 @@ label / power +12V_D at 195.58,127 net +12V_D
 label / power +12V_D at 203.2,46.99 net +12V_D
 label / power +12V_D at 246.38,124.46 net +12V_D
 label / power +12V_D at 297.18,124.46 net +12V_D
+label / power +12V_E at 60.96,172.72 net +12V_E
+label / power +12V_E at 114.3,172.72 net +12V_E
+label / power +12V_E at 114.3,180.34 net +12V_E
+label / power +12V_E at 175.26,177.8 net +12V_E
+label / power +12V_E at 236.22,177.8 net +12V_E
+label / power +12V_E at 304.8,180.34 net +12V_E
+label / power +12V_F at 60.96,205.74 net +12V_F
+label / power +12V_F at 114.3,205.74 net +12V_F
+label / power +12V_F at 114.3,213.36 net +12V_F
+label / power +12V_F at 175.26,210.82 net +12V_F
+label / power +12V_F at 236.22,210.82 net +12V_F
+label / power +12V_F at 304.8,213.36 net +12V_F
 label / power GND at 50.8,54.61 net GND
+label / power GND at 60.96,180.34 net GND
+label / power GND at 60.96,213.36 net GND
 label / power GND at 93.98,121.92 net GND
 label / power GND at 93.98,124.46 net GND
 label / power GND at 101.6,54.61 net GND
+label / power GND at 114.3,175.26 net GND
+label / power GND at 114.3,177.8 net GND
+label / power GND at 114.3,208.28 net GND
+label / power GND at 114.3,210.82 net GND
 label / power GND at 152.4,54.61 net GND
 label / power GND at 195.58,86.36 net GND
 label / power GND at 195.58,88.9 net GND
@@ -72,6 +104,10 @@ net +12V_C class = Default @ sch drv-4_charge_pump_gates.kicad_sch note "effecti
 net +12V_C kind power
 net +12V_D class = Default @ sch drv-4_charge_pump_gates.kicad_sch note "effective net class"
 net +12V_D kind power
+net +12V_E class = Default @ sch drv-4_charge_pump_gates.kicad_sch note "effective net class"
+net +12V_E kind power
+net +12V_F class = Default @ sch drv-4_charge_pump_gates.kicad_sch note "effective net class"
+net +12V_F kind power
 net /G1 class = Default @ sch drv-4_charge_pump_gates.kicad_sch note "effective net class"
 net /G1 kind named
 net /G2 class = Default @ sch drv-4_charge_pump_gates.kicad_sch note "effective net class"
@@ -84,6 +120,10 @@ net /GATE3 class = Default @ sch drv-4_charge_pump_gates.kicad_sch note "effecti
 net /GATE3 kind named
 net /GATE4 class = Default @ sch drv-4_charge_pump_gates.kicad_sch note "effective net class"
 net /GATE4 kind named
+net /GATE5 class = Default @ sch drv-4_charge_pump_gates.kicad_sch note "effective net class"
+net /GATE5 kind named
+net /GATE6 class = Default @ sch drv-4_charge_pump_gates.kicad_sch note "effective net class"
+net /GATE6 kind named
 net GND class = Default @ sch drv-4_charge_pump_gates.kicad_sch note "effective net class"
 net GND kind power
 part J1 field Value = PWR @ sch drv-4_charge_pump_gates.kicad_sch
@@ -92,7 +132,7 @@ part J1 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part J1 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part J1 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000001 line 115 at 50.8,50.8 rot 0
+part J1 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000001 line 135 at 50.8,50.8 rot 0
 part J1 value = text PWR @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part J2 field Value = PWR @ sch drv-4_charge_pump_gates.kicad_sch
 part J2 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
@@ -100,7 +140,7 @@ part J2 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part J2 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part J2 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J2 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000008 line 137 at 101.6,50.8 rot 0
+part J2 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000008 line 157 at 101.6,50.8 rot 0
 part J2 value = text PWR @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part J3 field Value = PWR @ sch drv-4_charge_pump_gates.kicad_sch
 part J3 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
@@ -108,7 +148,7 @@ part J3 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part J3 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part J3 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J3 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000015 line 159 at 152.4,50.8 rot 0
+part J3 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000015 line 179 at 152.4,50.8 rot 0
 part J3 value = text PWR @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part J4 field Value = PWR @ sch drv-4_charge_pump_gates.kicad_sch
 part J4 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
@@ -116,7 +156,7 @@ part J4 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part J4 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part J4 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J4 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000022 line 181 at 203.2,50.8 rot 0
+part J4 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000022 line 201 at 203.2,50.8 rot 0
 part J4 value = text PWR @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part J5 field Value = LOAD @ sch drv-4_charge_pump_gates.kicad_sch
 part J5 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
@@ -124,15 +164,31 @@ part J5 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part J5 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part J5 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J5 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000029 line 203 at 254,50.8 rot 0
+part J5 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000029 line 223 at 254,50.8 rot 0
 part J5 value = text LOAD @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
+part J6 field Value = PWR @ sch drv-4_charge_pump_gates.kicad_sch
+part J6 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
+part J6 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
+part J6 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part J6 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part J6 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J6 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000193 line 657 at 60.96,176.53 rot 0
+part J6 value = text PWR @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
+part J7 field Value = PWR @ sch drv-4_charge_pump_gates.kicad_sch
+part J7 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
+part J7 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
+part J7 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part J7 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part J7 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J7 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000242 line 791 at 60.96,209.55 rot 0
+part J7 value = text PWR @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part Q1 field Value = IRLZ44N @ sch drv-4_charge_pump_gates.kicad_sch
 part Q1 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
 part Q1 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part Q1 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part Q1 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part Q1 lib Device:Q_NMOS_Test sheet / symbol Device:Q_NMOS_Test
-part Q1 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000064 line 293 at 101.6,86.36 rot 0
+part Q1 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000064 line 313 at 101.6,86.36 rot 0
 part Q1 value = text IRLZ44N @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part Q2 field Value = IRLZ44N @ sch drv-4_charge_pump_gates.kicad_sch
 part Q2 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
@@ -140,7 +196,7 @@ part Q2 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part Q2 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part Q2 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part Q2 lib Device:Q_NMOS_Test sheet / symbol Device:Q_NMOS_Test
-part Q2 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000073 line 317 at 152.4,86.36 rot 0
+part Q2 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000073 line 337 at 152.4,86.36 rot 0
 part Q2 value = text IRLZ44N @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part Q3 field Value = AO3400A @ sch drv-4_charge_pump_gates.kicad_sch
 part Q3 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
@@ -148,7 +204,7 @@ part Q3 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part Q3 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part Q3 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part Q3 lib Device:Q_NMOS_Test sheet / symbol Device:Q_NMOS_Test
-part Q3 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000100 line 389 at 254,86.36 rot 0
+part Q3 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000100 line 409 at 254,86.36 rot 0
 part Q3 value = text AO3400A @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part Q4 field Value = AO3400A @ sch drv-4_charge_pump_gates.kicad_sch
 part Q4 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
@@ -156,7 +212,7 @@ part Q4 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part Q4 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part Q4 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part Q4 lib Device:Q_NMOS_Test sheet / symbol Device:Q_NMOS_Test
-part Q4 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000109 line 413 at 304.8,86.36 rot 0
+part Q4 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000109 line 433 at 304.8,86.36 rot 0
 part Q4 value = text AO3400A @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part Q5 field Value = IRLZ44N @ sch drv-4_charge_pump_gates.kicad_sch
 part Q5 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
@@ -164,7 +220,7 @@ part Q5 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part Q5 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part Q5 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part Q5 lib Device:Q_NMOS_Test sheet / symbol Device:Q_NMOS_Test
-part Q5 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000148 line 517 at 152.4,121.92 rot 0
+part Q5 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000148 line 537 at 152.4,121.92 rot 0
 part Q5 value = text IRLZ44N @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part Q6 field Value = AO3400A @ sch drv-4_charge_pump_gates.kicad_sch
 part Q6 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
@@ -172,7 +228,7 @@ part Q6 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part Q6 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part Q6 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part Q6 lib Device:Q_NMOS_Test sheet / symbol Device:Q_NMOS_Test
-part Q6 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000175 line 589 at 254,121.92 rot 0
+part Q6 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000175 line 609 at 254,121.92 rot 0
 part Q6 value = text AO3400A @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part Q7 field Value = AO3400A @ sch drv-4_charge_pump_gates.kicad_sch
 part Q7 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
@@ -180,15 +236,47 @@ part Q7 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part Q7 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part Q7 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part Q7 lib Device:Q_NMOS_Test sheet / symbol Device:Q_NMOS_Test
-part Q7 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000184 line 613 at 304.8,121.92 rot 0
+part Q7 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000184 line 633 at 304.8,121.92 rot 0
 part Q7 value = text AO3400A @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
+part Q8 field Value = AO3400A @ sch drv-4_charge_pump_gates.kicad_sch
+part Q8 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
+part Q8 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
+part Q8 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part Q8 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part Q8 lib Device:Q_NMOS_Test sheet / symbol Device:Q_NMOS_Test
+part Q8 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000218 line 727 at 182.88,175.26 rot 0
+part Q8 value = text AO3400A @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
+part Q9 field Value = AO3400A @ sch drv-4_charge_pump_gates.kicad_sch
+part Q9 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
+part Q9 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
+part Q9 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part Q9 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part Q9 lib Device:Q_NMOS_Test sheet / symbol Device:Q_NMOS_Test
+part Q9 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000227 line 751 at 243.84,175.26 rot 0
+part Q9 value = text AO3400A @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
+part Q10 field Value = AO3400A @ sch drv-4_charge_pump_gates.kicad_sch
+part Q10 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
+part Q10 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
+part Q10 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part Q10 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part Q10 lib Device:Q_NMOS_Test sheet / symbol Device:Q_NMOS_Test
+part Q10 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000267 line 861 at 182.88,208.28 rot 0
+part Q10 value = text AO3400A @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
+part Q11 field Value = AO3400A @ sch drv-4_charge_pump_gates.kicad_sch
+part Q11 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
+part Q11 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
+part Q11 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part Q11 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part Q11 lib Device:Q_NMOS_Test sheet / symbol Device:Q_NMOS_Test
+part Q11 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000276 line 885 at 243.84,208.28 rot 0
+part Q11 value = text AO3400A @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part R1 field Value = 10 @ sch drv-4_charge_pump_gates.kicad_sch
 part R1 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
 part R1 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part R1 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part R1 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000054 line 273 at 355.6,50.8 rot 0
+part R1 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000054 line 293 at 355.6,50.8 rot 0
 part R1 value = text 10 @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part R2 field Value = 10 @ sch drv-4_charge_pump_gates.kicad_sch
 part R2 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
@@ -196,7 +284,7 @@ part R2 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part R2 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part R2 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000059 line 283 at 50.8,86.36 rot 0
+part R2 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000059 line 303 at 50.8,86.36 rot 0
 part R2 value = text 10 @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part R3 field Value = 100k @ sch drv-4_charge_pump_gates.kicad_sch
 part R3 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
@@ -204,7 +292,7 @@ part R3 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part R3 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part R3 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000118 line 437 at 355.6,86.36 rot 0
+part R3 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000118 line 457 at 355.6,86.36 rot 0
 part R3 value = text 100k @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part R4 field Value = 100k @ sch drv-4_charge_pump_gates.kicad_sch
 part R4 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
@@ -212,15 +300,31 @@ part R4 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part R4 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part R4 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000124 line 453 at 50.8,121.92 rot 0
+part R4 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000124 line 473 at 50.8,121.92 rot 0
 part R4 value = text 100k @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
+part R5 field Value = 1M @ sch drv-4_charge_pump_gates.kicad_sch
+part R5 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
+part R5 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
+part R5 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part R5 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000236 line 775 at 304.8,176.53 rot 0
+part R5 value = text 1M @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
+part R6 field Value = 2M2 @ sch drv-4_charge_pump_gates.kicad_sch
+part R6 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
+part R6 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
+part R6 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part R6 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000285 line 909 at 304.8,209.55 rot 0
+part R6 value = text 2M2 @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part U1 field Value = LM5050MK-1 @ sch drv-4_charge_pump_gates.kicad_sch
 part U1 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
 part U1 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part U1 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part U1 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part U1 lib Power_Management:Gate_Controller_Test sheet / symbol Power_Management:Gate_Controller_Test
-part U1 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000036 line 225 at 304.8,50.8 rot 0
+part U1 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000036 line 245 at 304.8,50.8 rot 0
 part U1 value = text LM5050MK-1 @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part U2 field Value = LM5050MK-1 @ sch drv-4_charge_pump_gates.kicad_sch
 part U2 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
@@ -228,7 +332,7 @@ part U2 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part U2 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part U2 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part U2 lib Power_Management:Gate_Controller_Test sheet / symbol Power_Management:Gate_Controller_Test
-part U2 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000082 line 341 at 203.2,86.36 rot 0
+part U2 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000082 line 361 at 203.2,86.36 rot 0
 part U2 value = text LM5050MK-1 @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part U3 field Value = LM5050MK-1 @ sch drv-4_charge_pump_gates.kicad_sch
 part U3 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
@@ -236,7 +340,7 @@ part U3 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part U3 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part U3 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part U3 lib Power_Management:Gate_Controller_Test sheet / symbol Power_Management:Gate_Controller_Test
-part U3 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000130 line 469 at 101.6,121.92 rot 0
+part U3 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000130 line 489 at 101.6,121.92 rot 0
 part U3 value = text LM5050MK-1 @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 part U4 field Value = LM5050MK-1 @ sch drv-4_charge_pump_gates.kicad_sch
 part U4 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
@@ -244,8 +348,24 @@ part U4 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
 part U4 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part U4 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
 part U4 lib Power_Management:Gate_Controller_Test sheet / symbol Power_Management:Gate_Controller_Test
-part U4 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000157 line 541 at 203.2,121.92 rot 0
+part U4 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000157 line 561 at 203.2,121.92 rot 0
 part U4 value = text LM5050MK-1 @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
+part U5 field Value = LM5050MK-1 @ sch drv-4_charge_pump_gates.kicad_sch
+part U5 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
+part U5 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
+part U5 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part U5 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part U5 lib Power_Management:Gate_Controller_Test sheet / symbol Power_Management:Gate_Controller_Test
+part U5 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000200 line 679 at 121.92,175.26 rot 0
+part U5 value = text LM5050MK-1 @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
+part U6 field Value = LM5050MK-1 @ sch drv-4_charge_pump_gates.kicad_sch
+part U6 flag dnp = no @ sch drv-4_charge_pump_gates.kicad_sch
+part U6 flag exclude_from_sim = no @ sch drv-4_charge_pump_gates.kicad_sch
+part U6 flag in_bom = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part U6 flag on_board = yes @ sch drv-4_charge_pump_gates.kicad_sch
+part U6 lib Power_Management:Gate_Controller_Test sheet / symbol Power_Management:Gate_Controller_Test
+part U6 unit 1 sheet / uuid 3d404000-0000-4000-8000-000000000249 line 813 at 121.92,208.28 rot 0
+part U6 value = text LM5050MK-1 @ sch drv-4_charge_pump_gates.kicad_sch note "from the Value field"
 pin J1 1 name Pin_1 unit 1 net +12V_A
 pin J1 1 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -266,6 +386,14 @@ pin J5 1 name Pin_1 unit 1 net +12V
 pin J5 1 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
 pin J5 2 name Pin_2 unit 1 net GND
 pin J5 2 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
+pin J6 1 name Pin_1 unit 1 net +12V_E
+pin J6 1 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
+pin J6 2 name Pin_2 unit 1 net GND
+pin J6 2 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
+pin J7 1 name Pin_1 unit 1 net +12V_F
+pin J7 1 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
+pin J7 2 name Pin_2 unit 1 net GND
+pin J7 2 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
 pin Q1 1 name G unit 1 net /G1
 pin Q1 1 type = input @ sch drv-4_charge_pump_gates.kicad_sch
 pin Q1 2 name D unit 1 net +12V
@@ -308,6 +436,30 @@ pin Q7 2 name D unit 1 net +12V
 pin Q7 2 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
 pin Q7 3 name S unit 1 net +12V_D
 pin Q7 3 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
+pin Q8 1 name G unit 1 net /GATE5
+pin Q8 1 type = input @ sch drv-4_charge_pump_gates.kicad_sch
+pin Q8 2 name D unit 1 net +12V
+pin Q8 2 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
+pin Q8 3 name S unit 1 net +12V_E
+pin Q8 3 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
+pin Q9 1 name G unit 1 net /GATE5
+pin Q9 1 type = input @ sch drv-4_charge_pump_gates.kicad_sch
+pin Q9 2 name D unit 1 net +12V
+pin Q9 2 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
+pin Q9 3 name S unit 1 net +12V_E
+pin Q9 3 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
+pin Q10 1 name G unit 1 net /GATE6
+pin Q10 1 type = input @ sch drv-4_charge_pump_gates.kicad_sch
+pin Q10 2 name D unit 1 net +12V
+pin Q10 2 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
+pin Q10 3 name S unit 1 net +12V_F
+pin Q10 3 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
+pin Q11 1 name G unit 1 net /GATE6
+pin Q11 1 type = input @ sch drv-4_charge_pump_gates.kicad_sch
+pin Q11 2 name D unit 1 net +12V
+pin Q11 2 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
+pin Q11 3 name S unit 1 net +12V_F
+pin Q11 3 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
 pin R1 1 name "" unit 1 net /GATE1
 pin R1 1 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
 pin R1 2 name "" unit 1 net /G1
@@ -324,6 +476,14 @@ pin R4 1 name "" unit 1 net /GATE2
 pin R4 1 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
 pin R4 2 name "" unit 1 net +12V_B
 pin R4 2 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
+pin R5 1 name "" unit 1 net /GATE5
+pin R5 1 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
+pin R5 2 name "" unit 1 net +12V_E
+pin R5 2 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
+pin R6 1 name "" unit 1 net /GATE6
+pin R6 1 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
+pin R6 2 name "" unit 1 net +12V_F
+pin R6 2 type = passive @ sch drv-4_charge_pump_gates.kicad_sch
 pin U1 1 name VS unit 1 net +12V_A
 pin U1 1 type = power_in @ sch drv-4_charge_pump_gates.kicad_sch
 pin U1 2 name GND unit 1 net GND
@@ -372,6 +532,30 @@ pin U4 5 name GATE unit 1 net /GATE4
 pin U4 5 type = output @ sch drv-4_charge_pump_gates.kicad_sch
 pin U4 6 name OUT unit 1 net +12V
 pin U4 6 type = input @ sch drv-4_charge_pump_gates.kicad_sch
+pin U5 1 name VS unit 1 net +12V_E
+pin U5 1 type = power_in @ sch drv-4_charge_pump_gates.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch drv-4_charge_pump_gates.kicad_sch
+pin U5 3 name OFF unit 1 net GND
+pin U5 3 type = input @ sch drv-4_charge_pump_gates.kicad_sch
+pin U5 4 name IN unit 1 net +12V_E
+pin U5 4 type = input @ sch drv-4_charge_pump_gates.kicad_sch
+pin U5 5 name GATE unit 1 net /GATE5
+pin U5 5 type = output @ sch drv-4_charge_pump_gates.kicad_sch
+pin U5 6 name OUT unit 1 net +12V
+pin U5 6 type = input @ sch drv-4_charge_pump_gates.kicad_sch
+pin U6 1 name VS unit 1 net +12V_F
+pin U6 1 type = power_in @ sch drv-4_charge_pump_gates.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch drv-4_charge_pump_gates.kicad_sch
+pin U6 3 name OFF unit 1 net GND
+pin U6 3 type = input @ sch drv-4_charge_pump_gates.kicad_sch
+pin U6 4 name IN unit 1 net +12V_F
+pin U6 4 type = input @ sch drv-4_charge_pump_gates.kicad_sch
+pin U6 5 name GATE unit 1 net /GATE6
+pin U6 5 type = output @ sch drv-4_charge_pump_gates.kicad_sch
+pin U6 6 name OUT unit 1 net +12V
+pin U6 6 type = input @ sch drv-4_charge_pump_gates.kicad_sch
 sheet / name "" file drv-4_charge_pump_gates.kicad_sch uuid /
 source file drv-4_charge_pump_gates.kicad_sch
 source tool kicad
@@ -448,6 +632,20 @@ symbol power:+12V_D field Value +12V_D
 symbol power:+12V_D hash 731ddbd16ac2918d
 symbol power:+12V_D pin 1 unit 1 body 1 name +12V_D type power_in style line
 symbol power:+12V_D units 1 power global
+symbol power:+12V_E description "Power symbol +12V_E"
+symbol power:+12V_E field Description "Power symbol +12V_E"
+symbol power:+12V_E field Reference "#PWR"
+symbol power:+12V_E field Value +12V_E
+symbol power:+12V_E hash f4f015f2cdd1fd04
+symbol power:+12V_E pin 1 unit 1 body 1 name +12V_E type power_in style line
+symbol power:+12V_E units 1 power global
+symbol power:+12V_F description "Power symbol +12V_F"
+symbol power:+12V_F field Description "Power symbol +12V_F"
+symbol power:+12V_F field Reference "#PWR"
+symbol power:+12V_F field Value +12V_F
+symbol power:+12V_F hash 07187011dee3231f
+symbol power:+12V_F pin 1 unit 1 body 1 name +12V_F type power_in style line
+symbol power:+12V_F units 1 power global
 symbol power:GND description "Power symbol GND"
 symbol power:GND field Description "Power symbol GND"
 symbol power:GND field Reference "#PWR"

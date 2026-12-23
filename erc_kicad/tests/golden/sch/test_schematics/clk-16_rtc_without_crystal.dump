@@ -8,44 +8,63 @@ label / local +3V3 at 40.64,149.86 net /+3V3
 label / local CELL at 40.64,111.76 net /CELL
 label / local CELL at 104.14,116.84 net /CELL
 label / local CELL at 167.64,114.3 net /CELL
-label / local GND at 40.64,45.72 net /GND
-label / local GND at 40.64,81.28 net /GND
-label / local GND at 40.64,116.84 net /GND
-label / local GND at 40.64,152.4 net /GND
-label / local GND at 104.14,48.26 net /GND
-label / local GND at 104.14,83.82 net /GND
-label / local GND at 104.14,119.38 net /GND
-label / local GND at 167.64,116.84 net /GND
+label / local CELL4 at 81.28,254 net /CELL4
+label / local CELL4 at 152.4,257.81 net /CELL4
+label / local GND at 40.64,45.72 net GND
+label / local GND at 40.64,81.28 net GND
+label / local GND at 40.64,116.84 net GND
+label / local GND at 40.64,152.4 net GND
+label / local GND at 104.14,48.26 net GND
+label / local GND at 104.14,83.82 net GND
+label / local GND at 104.14,119.38 net GND
+label / local GND at 167.64,116.84 net GND
 label / local VBAT1 at 40.64,40.64 net /VBAT1
 label / local VBAT1 at 104.14,45.72 net /VBAT1
 label / local VBAT2 at 40.64,76.2 net /VBAT2
 label / local VBAT2 at 104.14,81.28 net /VBAT2
+label / local VBAT_OR at 152.4,250.19 net /VBAT_OR
+label / local VBAT_OR at 203.2,250.19 net /VBAT_OR
+label / local VBAT_OR at 233.68,248.92 net /VBAT_OR
 label / local XIN at 40.64,83.82 net /XIN
 label / local XIN at 154.94,77.47 net /XIN
 label / local XOUT at 40.64,86.36 net /XOUT
 label / local XOUT at 154.94,85.09 net /XOUT
+label / power +3V6 at 50.8,250.19 net +3V6
+label / power +3V6 at 203.2,257.81 net +3V6
+label / power +3V6 at 233.68,251.46 net +3V6
+label / power GND at 50.8,257.81 net GND
+label / power GND at 81.28,256.54 net GND
+label / power GND at 233.68,254 net GND
 nc / at 40.64,48.26 pin U1 3
 nc / at 40.64,50.8 pin U1 4
 nc / at 40.64,119.38 pin U3 3
 nc / at 40.64,121.92 pin U3 4
 nc / at 40.64,154.94 pin U4 3
 nc / at 40.64,157.48 pin U4 4
+nc / at 233.68,256.54 pin U6 3
+nc / at 233.68,259.08 pin U6 4
+net +3V6 class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
+net +3V6 kind power
 net /+3V0 class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
 net /+3V0 kind named
 net /+3V3 class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
 net /+3V3 kind named
 net /CELL class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
 net /CELL kind named
-net /GND class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
-net /GND kind named
+net /CELL4 class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
+net /CELL4 kind named
 net /VBAT1 class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
 net /VBAT1 kind named
 net /VBAT2 class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
 net /VBAT2 kind named
+net /VBAT_OR class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
+net /VBAT_OR kind named
 net /XIN class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
 net /XIN kind named
 net /XOUT class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
 net /XOUT kind named
+net GND class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
+net GND kind power
 net unconnected-(U1-PC14-Pad3) class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
 net unconnected-(U1-PC14-Pad3) kind unconnected
 net unconnected-(U1-PC15-Pad4) class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
@@ -58,6 +77,10 @@ net unconnected-(U4-PC14-Pad3) class = Default @ sch clk-16_rtc_without_crystal.
 net unconnected-(U4-PC14-Pad3) kind unconnected
 net unconnected-(U4-PC15-Pad4) class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
 net unconnected-(U4-PC15-Pad4) kind unconnected
+net unconnected-(U6-PC14-Pad3) class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U6-PC14-Pad3) kind unconnected
+net unconnected-(U6-PC15-Pad4) class = Default @ sch clk-16_rtc_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U6-PC15-Pad4) kind unconnected
 part BT1 field Description = "Single-cell battery" @ sch clk-16_rtc_without_crystal.kicad_sch
 part BT1 field Value = CR2032 @ sch clk-16_rtc_without_crystal.kicad_sch
 part BT1 flag dnp = no @ sch clk-16_rtc_without_crystal.kicad_sch
@@ -65,7 +88,7 @@ part BT1 flag exclude_from_sim = no @ sch clk-16_rtc_without_crystal.kicad_sch
 part BT1 flag in_bom = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part BT1 flag on_board = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part BT1 lib Fixture:Battery_Cell sheet / symbol Fixture:Battery_Cell
-part BT1 unit 1 sheet / uuid 7a160030-0000-4000-8000-000000000000 line 157 at 124.46,45.72 rot 0
+part BT1 unit 1 sheet / uuid 7a160030-0000-4000-8000-000000000000 line 199 at 124.46,45.72 rot 0
 part BT1 value = text CR2032 @ sch clk-16_rtc_without_crystal.kicad_sch note "from the Value field"
 part BT2 field Description = "Single-cell battery" @ sch clk-16_rtc_without_crystal.kicad_sch
 part BT2 field Value = CR2032 @ sch clk-16_rtc_without_crystal.kicad_sch
@@ -74,7 +97,7 @@ part BT2 flag exclude_from_sim = no @ sch clk-16_rtc_without_crystal.kicad_sch
 part BT2 flag in_bom = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part BT2 flag on_board = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part BT2 lib Fixture:Battery_Cell sheet / symbol Fixture:Battery_Cell
-part BT2 unit 1 sheet / uuid 7a160035-0000-4000-8000-000000000000 line 167 at 124.46,81.28 rot 0
+part BT2 unit 1 sheet / uuid 7a160035-0000-4000-8000-000000000000 line 209 at 124.46,81.28 rot 0
 part BT2 value = text CR2032 @ sch clk-16_rtc_without_crystal.kicad_sch note "from the Value field"
 part BT3 field Description = "Single-cell battery" @ sch clk-16_rtc_without_crystal.kicad_sch
 part BT3 field Value = CR123A @ sch clk-16_rtc_without_crystal.kicad_sch
@@ -83,8 +106,40 @@ part BT3 flag exclude_from_sim = no @ sch clk-16_rtc_without_crystal.kicad_sch
 part BT3 flag in_bom = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part BT3 flag on_board = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part BT3 lib Fixture:Battery_Cell sheet / symbol Fixture:Battery_Cell
-part BT3 unit 1 sheet / uuid 7a16003a-0000-4000-8000-000000000000 line 177 at 124.46,116.84 rot 0
+part BT3 unit 1 sheet / uuid 7a16003a-0000-4000-8000-000000000000 line 219 at 124.46,116.84 rot 0
 part BT3 value = text CR123A @ sch clk-16_rtc_without_crystal.kicad_sch note "from the Value field"
+part BT4 field Value = CR2032 @ sch clk-16_rtc_without_crystal.kicad_sch
+part BT4 flag dnp = no @ sch clk-16_rtc_without_crystal.kicad_sch
+part BT4 flag exclude_from_sim = no @ sch clk-16_rtc_without_crystal.kicad_sch
+part BT4 flag in_bom = yes @ sch clk-16_rtc_without_crystal.kicad_sch
+part BT4 flag on_board = yes @ sch clk-16_rtc_without_crystal.kicad_sch
+part BT4 lib Fixture:Battery_Cell sheet / symbol Fixture:Battery_Cell
+part BT4 unit 1 sheet / uuid 7a160001-0000-4000-8000-000000000008 line 272 at 101.6,254 rot 0
+part BT4 value = text CR2032 @ sch clk-16_rtc_without_crystal.kicad_sch note "from the Value field"
+part D1 field Value = BAT54 @ sch clk-16_rtc_without_crystal.kicad_sch
+part D1 flag dnp = no @ sch clk-16_rtc_without_crystal.kicad_sch
+part D1 flag exclude_from_sim = no @ sch clk-16_rtc_without_crystal.kicad_sch
+part D1 flag in_bom = yes @ sch clk-16_rtc_without_crystal.kicad_sch
+part D1 flag on_board = yes @ sch clk-16_rtc_without_crystal.kicad_sch
+part D1 lib Device:D sheet / symbol Device:D
+part D1 unit 1 sheet / uuid 7a160001-0000-4000-8000-000000000014 line 288 at 152.4,254 rot 0
+part D1 value = text BAT54 @ sch clk-16_rtc_without_crystal.kicad_sch note "from the Value field"
+part D2 field Value = BAT54 @ sch clk-16_rtc_without_crystal.kicad_sch
+part D2 flag dnp = no @ sch clk-16_rtc_without_crystal.kicad_sch
+part D2 flag exclude_from_sim = no @ sch clk-16_rtc_without_crystal.kicad_sch
+part D2 flag in_bom = yes @ sch clk-16_rtc_without_crystal.kicad_sch
+part D2 flag on_board = yes @ sch clk-16_rtc_without_crystal.kicad_sch
+part D2 lib Device:D sheet / symbol Device:D
+part D2 unit 1 sheet / uuid 7a160001-0000-4000-8000-000000000019 line 298 at 203.2,254 rot 0
+part D2 value = text BAT54 @ sch clk-16_rtc_without_crystal.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch clk-16_rtc_without_crystal.kicad_sch
+part J1 flag dnp = no @ sch clk-16_rtc_without_crystal.kicad_sch
+part J1 flag exclude_from_sim = no @ sch clk-16_rtc_without_crystal.kicad_sch
+part J1 flag in_bom = yes @ sch clk-16_rtc_without_crystal.kicad_sch
+part J1 flag on_board = yes @ sch clk-16_rtc_without_crystal.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 7a160001-0000-4000-8000-000000000001 line 250 at 50.8,254 rot 0
+part J1 value = text PWR @ sch clk-16_rtc_without_crystal.kicad_sch note "from the Value field"
 part U1 field Description = Microcontroller @ sch clk-16_rtc_without_crystal.kicad_sch
 part U1 field Value = STM32F103RCT6 @ sch clk-16_rtc_without_crystal.kicad_sch
 part U1 flag dnp = no @ sch clk-16_rtc_without_crystal.kicad_sch
@@ -92,7 +147,7 @@ part U1 flag exclude_from_sim = no @ sch clk-16_rtc_without_crystal.kicad_sch
 part U1 flag in_bom = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part U1 flag on_board = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part U1 lib Fixture:F103RC sheet / symbol Fixture:F103RC
-part U1 unit 1 sheet / uuid 7a160007-0000-4000-8000-000000000000 line 105 at 60.96,45.72 rot 0
+part U1 unit 1 sheet / uuid 7a160007-0000-4000-8000-000000000000 line 147 at 60.96,45.72 rot 0
 part U1 value = text STM32F103RCT6 @ sch clk-16_rtc_without_crystal.kicad_sch note "from the Value field"
 part U2 field Description = Microcontroller @ sch clk-16_rtc_without_crystal.kicad_sch
 part U2 field Value = STM32F103RCT6 @ sch clk-16_rtc_without_crystal.kicad_sch
@@ -101,7 +156,7 @@ part U2 flag exclude_from_sim = no @ sch clk-16_rtc_without_crystal.kicad_sch
 part U2 flag in_bom = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part U2 flag on_board = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part U2 lib Fixture:F103RC sheet / symbol Fixture:F103RC
-part U2 unit 1 sheet / uuid 7a160012-0000-4000-8000-000000000000 line 118 at 60.96,81.28 rot 0
+part U2 unit 1 sheet / uuid 7a160012-0000-4000-8000-000000000000 line 160 at 60.96,81.28 rot 0
 part U2 value = text STM32F103RCT6 @ sch clk-16_rtc_without_crystal.kicad_sch note "from the Value field"
 part U3 field Description = Microcontroller @ sch clk-16_rtc_without_crystal.kicad_sch
 part U3 field Value = STM32F103RCT6 @ sch clk-16_rtc_without_crystal.kicad_sch
@@ -110,7 +165,7 @@ part U3 flag exclude_from_sim = no @ sch clk-16_rtc_without_crystal.kicad_sch
 part U3 flag in_bom = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part U3 flag on_board = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part U3 lib Fixture:F103RC sheet / symbol Fixture:F103RC
-part U3 unit 1 sheet / uuid 7a16001d-0000-4000-8000-000000000000 line 131 at 60.96,116.84 rot 0
+part U3 unit 1 sheet / uuid 7a16001d-0000-4000-8000-000000000000 line 173 at 60.96,116.84 rot 0
 part U3 value = text STM32F103RCT6 @ sch clk-16_rtc_without_crystal.kicad_sch note "from the Value field"
 part U4 field Description = Microcontroller @ sch clk-16_rtc_without_crystal.kicad_sch
 part U4 field Value = STM32F103RCT6 @ sch clk-16_rtc_without_crystal.kicad_sch
@@ -119,7 +174,7 @@ part U4 flag exclude_from_sim = no @ sch clk-16_rtc_without_crystal.kicad_sch
 part U4 flag in_bom = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part U4 flag on_board = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part U4 lib Fixture:F103RC sheet / symbol Fixture:F103RC
-part U4 unit 1 sheet / uuid 7a160028-0000-4000-8000-000000000000 line 144 at 60.96,152.4 rot 0
+part U4 unit 1 sheet / uuid 7a160028-0000-4000-8000-000000000000 line 186 at 60.96,152.4 rot 0
 part U4 value = text STM32F103RCT6 @ sch clk-16_rtc_without_crystal.kicad_sch note "from the Value field"
 part U5 field Description = "Low dropout regulator" @ sch clk-16_rtc_without_crystal.kicad_sch
 part U5 field Value = "LDO 3.0V" @ sch clk-16_rtc_without_crystal.kicad_sch
@@ -128,8 +183,16 @@ part U5 flag exclude_from_sim = no @ sch clk-16_rtc_without_crystal.kicad_sch
 part U5 flag in_bom = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part U5 flag on_board = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part U5 lib Fixture:LDO sheet / symbol Fixture:LDO
-part U5 unit 1 sheet / uuid 7a160045-0000-4000-8000-000000000000 line 197 at 187.96,116.84 rot 0
+part U5 unit 1 sheet / uuid 7a160045-0000-4000-8000-000000000000 line 239 at 187.96,116.84 rot 0
 part U5 value = text "LDO 3.0V" @ sch clk-16_rtc_without_crystal.kicad_sch note "from the Value field"
+part U6 field Value = STM32F103RCT6 @ sch clk-16_rtc_without_crystal.kicad_sch
+part U6 flag dnp = no @ sch clk-16_rtc_without_crystal.kicad_sch
+part U6 flag exclude_from_sim = no @ sch clk-16_rtc_without_crystal.kicad_sch
+part U6 flag in_bom = yes @ sch clk-16_rtc_without_crystal.kicad_sch
+part U6 flag on_board = yes @ sch clk-16_rtc_without_crystal.kicad_sch
+part U6 lib Fixture:F103RC sheet / symbol Fixture:F103RC
+part U6 unit 1 sheet / uuid 7a160001-0000-4000-8000-000000000025 line 314 at 254,254 rot 0
+part U6 value = text STM32F103RCT6 @ sch clk-16_rtc_without_crystal.kicad_sch note "from the Value field"
 part Y1 field Description = Crystal @ sch clk-16_rtc_without_crystal.kicad_sch
 part Y1 field Value = 32.768kHz @ sch clk-16_rtc_without_crystal.kicad_sch
 part Y1 flag dnp = no @ sch clk-16_rtc_without_crystal.kicad_sch
@@ -137,27 +200,43 @@ part Y1 flag exclude_from_sim = no @ sch clk-16_rtc_without_crystal.kicad_sch
 part Y1 flag in_bom = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part Y1 flag on_board = yes @ sch clk-16_rtc_without_crystal.kicad_sch
 part Y1 lib Fixture:XTAL sheet / symbol Fixture:XTAL
-part Y1 unit 1 sheet / uuid 7a16003f-0000-4000-8000-000000000000 line 187 at 154.94,81.28 rot 0
+part Y1 unit 1 sheet / uuid 7a16003f-0000-4000-8000-000000000000 line 229 at 154.94,81.28 rot 0
 part Y1 value = qty 32768 Hz @ sch clk-16_rtc_without_crystal.kicad_sch note "from the Value field"
 pin BT1 1 name + unit 1 net /VBAT1
 pin BT1 1 type = passive @ sch clk-16_rtc_without_crystal.kicad_sch
-pin BT1 2 name - unit 1 net /GND
+pin BT1 2 name - unit 1 net GND
 pin BT1 2 type = passive @ sch clk-16_rtc_without_crystal.kicad_sch
 pin BT2 1 name + unit 1 net /VBAT2
 pin BT2 1 type = passive @ sch clk-16_rtc_without_crystal.kicad_sch
-pin BT2 2 name - unit 1 net /GND
+pin BT2 2 name - unit 1 net GND
 pin BT2 2 type = passive @ sch clk-16_rtc_without_crystal.kicad_sch
 pin BT3 1 name + unit 1 net /CELL
 pin BT3 1 type = passive @ sch clk-16_rtc_without_crystal.kicad_sch
-pin BT3 2 name - unit 1 net /GND
+pin BT3 2 name - unit 1 net GND
 pin BT3 2 type = passive @ sch clk-16_rtc_without_crystal.kicad_sch
+pin BT4 1 name + unit 1 net /CELL4
+pin BT4 1 type = passive @ sch clk-16_rtc_without_crystal.kicad_sch
+pin BT4 2 name - unit 1 net GND
+pin BT4 2 type = passive @ sch clk-16_rtc_without_crystal.kicad_sch
+pin D1 1 name K unit 1 net /VBAT_OR
+pin D1 1 type = passive @ sch clk-16_rtc_without_crystal.kicad_sch
+pin D1 2 name A unit 1 net /CELL4
+pin D1 2 type = passive @ sch clk-16_rtc_without_crystal.kicad_sch
+pin D2 1 name K unit 1 net /VBAT_OR
+pin D2 1 type = passive @ sch clk-16_rtc_without_crystal.kicad_sch
+pin D2 2 name A unit 1 net +3V6
+pin D2 2 type = passive @ sch clk-16_rtc_without_crystal.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +3V6
+pin J1 1 type = passive @ sch clk-16_rtc_without_crystal.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch clk-16_rtc_without_crystal.kicad_sch
 pin U1 1 name VBAT unit 1 net /VBAT1
 pin U1 1 type = power_in @ sch clk-16_rtc_without_crystal.kicad_sch
 pin U1 3 name PC14 unit 1 nc net unconnected-(U1-PC14-Pad3)
 pin U1 3 type = bidirectional @ sch clk-16_rtc_without_crystal.kicad_sch
 pin U1 4 name PC15 unit 1 nc net unconnected-(U1-PC15-Pad4)
 pin U1 4 type = bidirectional @ sch clk-16_rtc_without_crystal.kicad_sch
-pin U1 63 name VSS unit 1 net /GND
+pin U1 63 name VSS unit 1 net GND
 pin U1 63 type = power_in @ sch clk-16_rtc_without_crystal.kicad_sch
 pin U1 64 name VDD unit 1 net /+3V3
 pin U1 64 type = power_in @ sch clk-16_rtc_without_crystal.kicad_sch
@@ -167,7 +246,7 @@ pin U2 3 name PC14 unit 1 net /XIN
 pin U2 3 type = bidirectional @ sch clk-16_rtc_without_crystal.kicad_sch
 pin U2 4 name PC15 unit 1 net /XOUT
 pin U2 4 type = bidirectional @ sch clk-16_rtc_without_crystal.kicad_sch
-pin U2 63 name VSS unit 1 net /GND
+pin U2 63 name VSS unit 1 net GND
 pin U2 63 type = power_in @ sch clk-16_rtc_without_crystal.kicad_sch
 pin U2 64 name VDD unit 1 net /+3V3
 pin U2 64 type = power_in @ sch clk-16_rtc_without_crystal.kicad_sch
@@ -177,7 +256,7 @@ pin U3 3 name PC14 unit 1 nc net unconnected-(U3-PC14-Pad3)
 pin U3 3 type = bidirectional @ sch clk-16_rtc_without_crystal.kicad_sch
 pin U3 4 name PC15 unit 1 nc net unconnected-(U3-PC15-Pad4)
 pin U3 4 type = bidirectional @ sch clk-16_rtc_without_crystal.kicad_sch
-pin U3 63 name VSS unit 1 net /GND
+pin U3 63 name VSS unit 1 net GND
 pin U3 63 type = power_in @ sch clk-16_rtc_without_crystal.kicad_sch
 pin U3 64 name VDD unit 1 net /+3V0
 pin U3 64 type = power_in @ sch clk-16_rtc_without_crystal.kicad_sch
@@ -187,16 +266,26 @@ pin U4 3 name PC14 unit 1 nc net unconnected-(U4-PC14-Pad3)
 pin U4 3 type = bidirectional @ sch clk-16_rtc_without_crystal.kicad_sch
 pin U4 4 name PC15 unit 1 nc net unconnected-(U4-PC15-Pad4)
 pin U4 4 type = bidirectional @ sch clk-16_rtc_without_crystal.kicad_sch
-pin U4 63 name VSS unit 1 net /GND
+pin U4 63 name VSS unit 1 net GND
 pin U4 63 type = power_in @ sch clk-16_rtc_without_crystal.kicad_sch
 pin U4 64 name VDD unit 1 net /+3V3
 pin U4 64 type = power_in @ sch clk-16_rtc_without_crystal.kicad_sch
-pin U5 1 name GND unit 1 net /GND
+pin U5 1 name GND unit 1 net GND
 pin U5 1 type = power_in @ sch clk-16_rtc_without_crystal.kicad_sch
 pin U5 2 name VO unit 1 net /+3V0
 pin U5 2 type = power_out @ sch clk-16_rtc_without_crystal.kicad_sch
 pin U5 3 name VI unit 1 net /CELL
 pin U5 3 type = power_in @ sch clk-16_rtc_without_crystal.kicad_sch
+pin U6 1 name VBAT unit 1 net /VBAT_OR
+pin U6 1 type = power_in @ sch clk-16_rtc_without_crystal.kicad_sch
+pin U6 3 name PC14 unit 1 nc net unconnected-(U6-PC14-Pad3)
+pin U6 3 type = bidirectional @ sch clk-16_rtc_without_crystal.kicad_sch
+pin U6 4 name PC15 unit 1 nc net unconnected-(U6-PC15-Pad4)
+pin U6 4 type = bidirectional @ sch clk-16_rtc_without_crystal.kicad_sch
+pin U6 63 name VSS unit 1 net GND
+pin U6 63 type = power_in @ sch clk-16_rtc_without_crystal.kicad_sch
+pin U6 64 name VDD unit 1 net +3V6
+pin U6 64 type = power_in @ sch clk-16_rtc_without_crystal.kicad_sch
 pin Y1 1 name "" unit 1 net /XIN
 pin Y1 1 type = passive @ sch clk-16_rtc_without_crystal.kicad_sch
 pin Y1 2 name "" unit 1 net /XOUT
@@ -205,6 +294,22 @@ sheet / name "" file clk-16_rtc_without_crystal.kicad_sch uuid /
 source file clk-16_rtc_without_crystal.kicad_sch
 source tool kicad
 source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 0711e142aa29a066
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:D description Diode
+symbol Device:D field Description Diode
+symbol Device:D field Reference D
+symbol Device:D field Value D
+symbol Device:D hash bf1f831fcfef1133
+symbol Device:D pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D units 1
 symbol Fixture:Battery_Cell description "Single-cell battery"
 symbol Fixture:Battery_Cell field Description "Single-cell battery"
 symbol Fixture:Battery_Cell field Reference BT
@@ -249,3 +354,17 @@ symbol Fixture:XTAL hash b2a993390ae56481
 symbol Fixture:XTAL pin 1 unit 1 body 1 name "" type passive style line
 symbol Fixture:XTAL pin 2 unit 1 body 1 name "" type passive style line
 symbol Fixture:XTAL units 1
+symbol power:+3V6 description "Power symbol +3V6"
+symbol power:+3V6 field Description "Power symbol +3V6"
+symbol power:+3V6 field Reference "#PWR"
+symbol power:+3V6 field Value +3V6
+symbol power:+3V6 hash 1d573901ca96616e
+symbol power:+3V6 pin 1 unit 1 body 1 name +3V6 type power_in style line
+symbol power:+3V6 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

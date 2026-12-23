@@ -35,6 +35,10 @@ net /IN8 class = Default @ sch bom-13_variant_flags.kicad_sch note "effective ne
 net /IN8 kind named
 net /IN9 class = Default @ sch bom-13_variant_flags.kicad_sch note "effective net class"
 net /IN9 kind named
+net unconnected-(R10-~-Pad1) class = Default @ sch bom-13_variant_flags.kicad_sch note "effective net class"
+net unconnected-(R10-~-Pad1) kind unconnected
+net unconnected-(R10-~-Pad2) class = Default @ sch bom-13_variant_flags.kicad_sch note "effective net class"
+net unconnected-(R10-~-Pad2) kind unconnected
 part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch bom-13_variant_flags.kicad_sch
 part R1 field MPN = EX-0603-10K @ sch bom-13_variant_flags.kicad_sch
 part R1 field Value = 10k @ sch bom-13_variant_flags.kicad_sch
@@ -153,6 +157,19 @@ part R9 variant Full
 part R9 variant Full flag dnp = yes @ sch bom-13_variant_flags.kicad_sch
 part R9 variant Lite
 part R9 variant Lite flag dnp = yes @ sch bom-13_variant_flags.kicad_sch
+part R10 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch bom-13_variant_flags.kicad_sch
+part R10 field MPN = EX-0603-10K @ sch bom-13_variant_flags.kicad_sch
+part R10 field Value = 10k @ sch bom-13_variant_flags.kicad_sch
+part R10 flag dnp = no @ sch bom-13_variant_flags.kicad_sch
+part R10 flag exclude_from_sim = no @ sch bom-13_variant_flags.kicad_sch
+part R10 flag in_bom = yes @ sch bom-13_variant_flags.kicad_sch
+part R10 flag on_board = yes @ sch bom-13_variant_flags.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid 0b130000-0000-4000-8000-000000000065 line 125 at 139.7,101.6 rot 0
+part R10 value = text 10k @ sch bom-13_variant_flags.kicad_sch note "from the Value field"
+part R10 variant Lite
+part R10 variant Lite field MPN = DNI @ sch bom-13_variant_flags.kicad_sch
+part R10 variant Lite flag dnp = yes @ sch bom-13_variant_flags.kicad_sch
 pin R1 1 name ~ unit 1 net /IN1
 pin R1 1 type = passive @ sch bom-13_variant_flags.kicad_sch
 pin R1 2 name ~ unit 1 net /IN2
@@ -189,6 +206,10 @@ pin R9 1 name ~ unit 1 net /IN9
 pin R9 1 type = passive @ sch bom-13_variant_flags.kicad_sch
 pin R9 2 name ~ unit 1 net /IN1
 pin R9 2 type = passive @ sch bom-13_variant_flags.kicad_sch
+pin R10 1 name ~ unit 1 net unconnected-(R10-~-Pad1)
+pin R10 1 type = passive @ sch bom-13_variant_flags.kicad_sch
+pin R10 2 name ~ unit 1 net unconnected-(R10-~-Pad2)
+pin R10 2 type = passive @ sch bom-13_variant_flags.kicad_sch
 sheet / name "" file bom-13_variant_flags.kicad_sch uuid /
 source file bom-13_variant_flags.kicad_sch
 source tool kicad

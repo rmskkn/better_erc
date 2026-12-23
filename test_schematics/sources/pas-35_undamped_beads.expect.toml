@@ -14,6 +14,10 @@ subjects = ["part C61"]
 
 [[finding]]
 check = "BOM-14"
+subjects = ["part C72"]
+
+[[finding]]
+check = "BOM-14"
 subjects = ["part FB1"]
 
 [[finding]]
@@ -35,6 +39,10 @@ subjects = ["part FB5"]
 [[finding]]
 check = "BOM-14"
 subjects = ["part FB6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part FB7"]
 
 [[finding]]
 check = "BOM-14"
@@ -66,6 +74,10 @@ subjects = ["part J7"]
 
 [[finding]]
 check = "BOM-14"
+subjects = ["part J8"]
+
+[[finding]]
+check = "BOM-14"
 subjects = ["part L1"]
 
 [[finding]]
@@ -83,6 +95,10 @@ subjects = ["part R4"]
 [[finding]]
 check = "BOM-14"
 subjects = ["part R5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R7"]
 
 [[finding]]
 check = "BOM-14"
@@ -122,6 +138,10 @@ subjects = ["net +3V3_F"]
 
 [[finding]]
 check = "DBG-4"
+subjects = ["net +3V3_G"]
+
+[[finding]]
+check = "DBG-4"
 subjects = ["net +5V"]
 
 [[finding]]
@@ -131,11 +151,6 @@ subjects = ["net +5V"]
 [[finding]]
 check = "DEC-11"
 subjects = ["net +3V3_B", "part C21", "part C22"]
-
-[[finding]]
-check = "DEC-4"
-subjects = ["net +3V3", "net +3V3_A", "part FB1"]
-confidence = "estimate"
 
 [[finding]]
 check = "DEC-4"
@@ -172,16 +187,23 @@ subjects = ["net +3V3"]
 
 [[finding]]
 check = "NAME-5"
-subjects = ["part C1", "part C11", "part C21", "part C22", "part C31", "part C32", "part C41", "part C42", "part C51", "part C61"]
+subjects = ["part C1", "part C11", "part C21", "part C22", "part C31", "part C32", "part C41", "part C42", "part C51", "part C61", "part C71"]
 
 [[finding]]
 check = "NAME-5"
-subjects = ["part R11", "part R5"]
+subjects = ["part R11", "part R5", "part R7"]
 
 [[finding]]
 check = "PAS-35"
 subjects = ["net +3V3_A", "part FB1"]
 confidence = "estimate"
+also = ["DEC-4"]
+
+[[finding]]
+check = "PAS-35"
+subjects = ["net +3V3_G", "part FB7"]
+confidence = "estimate"
+also = ["DEC-4"]
 
 [[finding]]
 check = "PIN-1"
@@ -226,6 +248,10 @@ subjects = ["net +3V3_E"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net +3V3_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_G"]
 
 [[finding]]
 check = "TEST-4"

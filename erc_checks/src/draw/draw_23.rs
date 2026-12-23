@@ -36,7 +36,8 @@ fn says_dnp(name: &str, text: &str) -> bool {
         return true;
     }
     if name == "Value" {
-        text.split(|c: char| c.is_whitespace() || "_,;/()[]".contains(c))
+        // `${DNP}` is KiCad's text variable: it shows the attribute itself
+        text.split(|c: char| !c.is_alphanumeric() && !"${}".contains(c))
             .any(|w| one_of(&WORDS, w))
     } else {
         one_of(&WORDS, name.trim()) && one_of(&YES, text)
@@ -113,6 +114,10 @@ mod tests {
             ("Value", "DNP"),
             ("Value", "10k dnp"),
             ("Value", "100n (DNF)"),
+            ("Value", "10k-DNP"),
+            ("Value", "DNP:10k"),
+            ("Value", "10k*DNM"),
+            ("Value", "DNP?"),
             ("Value", "NF"),
             ("Config", "DNF"),
             ("DNP", "yes"),
@@ -127,6 +132,7 @@ mod tests {
             ("Value", "10k"),
             ("Value", "100 NF"),
             ("Value", "OPT3001DNPR"),
+            ("Value", "10k ${DNP}"),
             ("Note", "DNP on revision B"),
             ("DNP", "no"),
             ("NF", "1"),

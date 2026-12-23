@@ -109,12 +109,12 @@ fn judge(cx: &Ctx, network: &Network) -> Option<Finding> {
     let divider = network.divider.as_ref()?;
     let top = divider.top.end;
     let (across, source) = volts(cx, top)?;
-    if across < cx.param(&META, "volts_min") {
+    if across.abs() < cx.param(&META, "volts_min") {
         return None;
     }
     let upper: Vec<PartId> = divider.top.resistors().map(|r| r.part).collect();
     let pressed: Vec<Pressed> = divider
-        .drops(across)
+        .drops(across.abs())
         .into_iter()
         .filter(|load| upper.contains(&load.part))
         .filter_map(|load| {
@@ -190,13 +190,16 @@ mod tests {
 
     #[test]
     fn a_reading_that_moves_with_the_voltage() {
-        // 400 V on /HV_BUS: R1 to R4 with 100 V each. Right: R6, the same as one thin film resistor of 4 MΩ, and R8
+        // 400 V on /HV_BUS: R1 to R4 with 100 V each; -400 V on /HV_NEG: R10 to R13 the same. Right: R6, the same as one thin film resistor of 4 MΩ, and R8
         // in thick film from 24 V
         let name = "pas-23_high_voltage_divider";
         let found = fingerprints_with(&super::Pas23, name, &with_project(name));
         assert_eq!(
             found,
-            ["PAS-23:part R1|part R2|part R3|part R4"],
+            [
+                "PAS-23:part R10|part R11|part R12|part R13",
+                "PAS-23:part R1|part R2|part R3|part R4"
+            ],
             "{found:?}"
         );
     }

@@ -20,6 +20,8 @@
 
 **How to check.** The typical forward voltages of the chain, added up, against the highest voltage of the rail or of the output's supply. Without part data the lowest usual voltage of the colour is used (`red_forward` 1.8 V, `green_forward` 2.0 V, `blue_forward` 2.8 V, also for white), and the finding is an estimate. A chain fed by a boost converter's switching node, a charge pump or an LED driver's output, one that branches, and an LED of unknown colour are not reported. An IC that sinks the current of LEDs on a higher rail is judged against that rail.
 
+These three voltages are chosen values, not datasheet figures.
+
 **Fix.** Power the LED from a higher rail and switch it with a transistor, choose a lower-Vf colour, or use a driver with a boost.
 
 **References.** Wikipedia, LED circuit "Power source considerations"; the LED datasheet (VF at the operating current).

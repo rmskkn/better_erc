@@ -14,7 +14,7 @@
 
 **Looks at.** Which rails can be off while others are on (`NET-8`), the pins and pull-ups on each signal line, and what the part data says of a pin without supply.
 
-**What it catches.** A line between two power domains that feeds the one that is off, where no side certainly drives: the general form of `BKF-1`, for pins that go both ways and for pull-ups to a rail that stays on.
+**What it catches.** A line between two power domains that feeds the one that is off, where no side certainly drives: the general form of `BKF-1`, for pins that go both ways and for pull-ups to a rail that stays on. An output of the part that is off has the clamp diode too, so a pull-up on it counts.
 
 **Why it matters.** The protection diodes of the off side do not care about pin direction. Whatever holds the net high (an output, a pull-up, a bus) feeds the off rail through them, limited only by the series resistance. On the off side the rail creeps up to a level where some parts run and others do not.
 
@@ -58,6 +58,16 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             off_current_max = 100 µA (derived BKF-2 default)
                             fix: both parts on supplies that go off together, a bus switch with Ioff on the lines, or firmware that holds them low while the rail is off
                             input in1:8ab850cb04b68f6c
+  error      BKF-2 #d4r     resistors to +3V3 feed +3V3_A, which is off when U2.3 (PA0) switches off U3.3 (EN): they hold U10.4 (Y) high, which have clamp diodes to +3V3_A, up to 553.191 µA a line (estimate)
+                            net +3V3, net +3V3_A
+                            related: part U2, part U3, part U10, pin U2.3, pin U3.3, pin U10.4
+                            +3V3_A off = U2.3 (PA0) switches off U3.3 (EN) (derived power state `+3V3_A off`)
+                            U10.4 clamp diode = to +3V3_A (assumed a CMOS pin has a clamp diode to its supply)
+                            U10.4 supply = +3V3_A (derived the part's only supply)
+                            +3V3 voltage = 3.3 V (sch bkf-2_lines_across_domains.kicad_sch)
+                            off_current_max = 100 µA (derived BKF-2 default)
+                            fix: pull-ups to the rail that is switched, or resistors large enough to keep the current below the leakage of that rail
+                            input in1:1fd9e923cda28d9e
   error      BKF-2 #x5c     resistors to +3V3 feed +3V3_C, which is off when U2.4 (PA1) switches off U4.3 (EN): they hold U6.3 (A) high, which have clamp diodes to +3V3_C, up to 553.191 µA a line (estimate)
                             net +3V3, net +3V3_C
                             related: part U2, part U4, part U6, pin U2.4, pin U4.3, pin U6.3

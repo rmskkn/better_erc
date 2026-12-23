@@ -5,6 +5,10 @@ check = "BAT-1"
 subjects = ["part BT1"]
 
 [[finding]]
+check = "BAT-1"
+subjects = ["part BT10"]
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board leak-5_battery_leds"]
 
@@ -13,12 +17,20 @@ check = "BOM-8"
 subjects = ["net +BATT", "net GND", "part D9"]
 
 [[finding]]
+check = "DBG-4"
+subjects = ["net +2V5"]
+
+[[finding]]
 check = "DEC-1"
 subjects = ["net +3V3"]
 
 [[finding]]
 check = "DEC-1"
 subjects = ["net +BATT"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /VPROT"]
 
 [[finding]]
 check = "IO-11"
@@ -30,7 +42,27 @@ subjects = ["net +BATT", "part D1"]
 
 [[finding]]
 check = "LEAK-5"
+subjects = ["net /VPROT", "part D10"]
+
+[[finding]]
+check = "LEAK-5"
 subjects = ["net /VSYS", "part D2"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part BT1", "part BT10"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part Q1", "part Q10"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R10", "part R20"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U10", "part U3"]
 
 [[finding]]
 check = "PIN-1"
@@ -39,6 +71,14 @@ subjects = ["net +BATT", "pin BT1.1"]
 [[finding]]
 check = "PIN-4"
 subjects = ["net +BATT", "pin BT1.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U10", "pin U10.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +2V5"]
 
 [[finding]]
 check = "TEST-4"
@@ -51,6 +91,10 @@ subjects = ["net +BATT"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net /VBAT_SW"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VPROT"]
 
 [[finding]]
 check = "TEST-4"

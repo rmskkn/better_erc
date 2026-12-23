@@ -51,7 +51,7 @@ impl Check for Boot3 {
     }
 
     /// The boot pins whose resistors select another memory than the flash: BOOT0 of an STM32 high, QSPI_SS of an
-    /// RP2350 low. A pin that a push-pull output, a switch or a jumper header sets too is chosen on the board and
+    /// RP2350 low. A pin that a push-pull output, a latching switch or a jumper header sets too is chosen on the board and
     /// left alone.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let high = with_role(cx, ResetRole::Boot0).filter_map(|pin| {
@@ -143,12 +143,17 @@ mod tests {
     fn boot_pins_at_the_wrong_level() {
         // The I2C pull-up R1 on PB8-BOOT0 of U1, BOOT0 of U2 on the rail, a strong pull-up R3 against the pull-down
         // R4 on U3, QSPI_SS of U4 pulled down. Right or not judged: U5 pulled down, U6 with a jumper header, U7 of a
-        // family that ignores the pin as delivered, U8 pulled up like a flash's chip select
+        // family that ignores the pin as delivered, U8 pulled up like a flash's chip select. U10 behind 10 kΩ and U11
+        // with two pull-ups stand at 0.91 and 0.71 of the rail; the button of U12 only pulls low while it is pressed.
+        // Right: U13 with a button to the rail, U14 with a DIP switch to ground
         let found = crate::testing::fingerprints(&super::Boot3, "boot-3_wrong_boot_level");
         assert_eq!(
             found,
             [
                 "BOOT-3:net /+3V3|pin U2.94",
+                "BOOT-3:net /KEY|pin U12.94",
+                "BOOT-3:net /LONG|pin U10.94",
+                "BOOT-3:net /PAIR|pin U11.94",
                 "BOOT-3:net /QSPI_SS1|pin U4.60",
                 "BOOT-3:net /SCL|pin U1.61",
                 "BOOT-3:net /STRAP|pin U3.61",

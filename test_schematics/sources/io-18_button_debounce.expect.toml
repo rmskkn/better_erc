@@ -1,0 +1,54 @@
+# What better_erc finds on io-18_button_debounce.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board io-18_button_debounce"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST", "pin U1.8"]
+also = ["CLK-6"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "IO-18"
+subjects = ["net /BTN_A", "part SW1"]
+
+[[finding]]
+check = "IO-18"
+subjects = ["net /BTN_D", "part SW4"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R13", "part R5"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "SHORT-3"
+subjects = ["net /BTN_B", "net GND", "part C2", "part SW2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /NRST"]
