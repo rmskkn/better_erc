@@ -1,6 +1,7 @@
 [docs]
 AN2867 = "STMicroelectronics Oscillator design guide for STM8AF/AL/S, STM32 MCUs and MPUs, AN2867 Rev. 24, February 2026"
 DS5792 = "STMicroelectronics STM32F103xC, STM32F103xD, STM32F103xE, DS5792 Rev 13, July 2018"
+AN4879 = "STMicroelectronics Introduction to USB hardware and PCB guidelines using STM32 MCUs, AN4879 Rev. 6, April 2023"
 RM0008 = "STMicroelectronics STM32F101xx, F102xx, F103xx, F105xx and F107xx reference manual, RM0008 Rev 17, August 2017"
 ES0340 = "STMicroelectronics STM32F101xC/D/E STM32F103xC/D/E device errata, ES0340 Rev 17, June 2022"
 
@@ -13,6 +14,7 @@ dac_load_cap = { max = 50e-12, doc = "DS5792 table 63 p. 111, buffer on" }
 dac_load_ohms = { min = 5e3, doc = "DS5792 table 63 p. 111, buffer on" }
 dac_out_ohms = { max = 15e3, doc = "DS5792 table 63 p. 111, buffer off" }
 low_speed_gm_crit = { max = 1.0e-6, doc = "AN2867 table 5 p. 25" }
+usb_series_resistor = { typ = 0.0, doc = "AN4879 section 4 p. 19, matching impedance embedded" }
 
 # Five-volt tolerant (FT)
 [[part.pin]]

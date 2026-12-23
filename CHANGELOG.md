@@ -11,6 +11,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Fixed
+
+- `HS-5`: The STM32F103 needs no series resistors on USB, as ST AN4879 says.
+
 ## [0.16.0] - 2026-12-23
 
 ### Added
