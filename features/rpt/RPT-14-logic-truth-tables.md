@@ -5,6 +5,8 @@ status: wip
 summary: "Logic ICs: truth tables across several ICs."
 code:
   - erc_calc/src/logic.rs
+  - erc_calc/src/logic/parts.rs
+  - erc_calc/src/logic/wiring.rs
   - erc_calc/tests/it/logic.rs
 ---
 
