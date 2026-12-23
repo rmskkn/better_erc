@@ -7,6 +7,8 @@ code:
   - erc_analysis/src/power_states.rs
   - erc_analysis/src/power_states
   - erc_checks/src/project_file/power_states.rs
+  - better_erc_app/src/panels/power_state.rs
+  - better_erc_app/src/panels/power_state/edit.rs
 ---
 
 A state read from the schematic is a switch that is off, a source that is absent, or one source alone. A regulator that lost its bias supply is off in it. A part whose supplies are all off drives no enable: the pulls on the line decide, and without a pull the rail is unknown.
