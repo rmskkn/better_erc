@@ -97,10 +97,14 @@ impl PowerStates {
         let mut waiting: BTreeMap<NetId, Vec<&Feed>> = BTreeMap::new();
         for feed in &self.feeds {
             waiting.entry(feed.from).or_default().push(feed);
-            if let Control::Rails {
+            let control = match &feed.control.value {
+                Control::Driven { idle, .. } => idle.as_deref(),
+                control => Some(control),
+            };
+            if let Some(Control::Rails {
                 rails,
                 inverted: false,
-            } = &feed.control.value
+            }) = control
             {
                 for rail in rails.iter().filter(|r| **r != feed.from) {
                     waiting.entry(*rail).or_default().push(feed);

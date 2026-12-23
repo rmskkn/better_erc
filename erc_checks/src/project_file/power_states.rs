@@ -145,3 +145,66 @@ fn read_one(r: &mut Reader, path: &str, v: &Value) -> Result<PowerStateDef, Proj
     }
     Ok(state)
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::project_file::ProjectFile;
+    use erc_model::{Facts, Net, NetKind};
+
+    fn config(text: &str) -> Config {
+        ProjectFile::parse("t.berc.toml", text).unwrap().config
+    }
+
+    #[test]
+    fn a_net_no_board_has_is_told() {
+        let config =
+            config("[power_states.sleep]\noff = [\"+1V8\"]\nvoltages = { \"+3V3\" = 1.8 }\n");
+        assert_eq!(
+            absent_nets(&config, &Design::default()),
+            [
+                "power_states.sleep: no board has a net +1V8",
+                "power_states.sleep: no board has a net +3V3",
+            ]
+        );
+    }
+
+    #[test]
+    fn a_state_of_the_file_comes_with_its_nets_and_its_key() {
+        let config = config(
+            "[power_states.sleep]\noff = [\"+1V8\", \"GONE\"]\nvoltages = { \"+3V3\" = { min = 3.0, max = 3.6 } }\n",
+        );
+        let net = |name: &str| Net {
+            name: name.to_owned(),
+            kind: NetKind::Power,
+            class: Facts::default(),
+            pins: Vec::new(),
+            labels: Vec::new(),
+        };
+        let board = Board {
+            nets: vec![net("+1V8"), net("+3V3 = sensor/+3V3")],
+            ..Default::default()
+        };
+        let states = given(&config, &board);
+        let [state] = states.as_slice() else {
+            panic!("{states:?}");
+        };
+        assert_eq!(state.off, BTreeSet::from([NetId::from_index(0)]));
+        let volts = state.volts[&NetId::from_index(1)];
+        assert!((volts.nominal - 3.3).abs() < 1e-9);
+        assert_eq!(
+            state.source,
+            Provenance::ProjectFile {
+                file: "t.berc.toml".to_owned(),
+                key: "power_states.sleep".to_owned(),
+            }
+        );
+    }
+
+    #[test]
+    fn the_name_of_everything_on_is_refused() {
+        let text = "[power_states.\"everything on\"]\noff = [\"+1V8\"]\n";
+        let e = ProjectFile::parse("t.berc.toml", text).unwrap_err();
+        assert!(e.to_string().contains("every supply present"), "{e}");
+    }
+}
