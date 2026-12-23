@@ -1,0 +1,24 @@
+[package]
+name = "erc_calc"
+description = "better_erc calculations: what the circuits of a board do, in figures with tolerances and sources"
+authors.workspace = true
+edition.workspace = true
+version.workspace = true
+rust-version.workspace = true
+license.workspace = true
+include.workspace = true
+
+[features]
+# A board built in Rust code or read from a test schematic, with every analysis a calculation reads
+test-support = ["dep:erc_kicad", "erc_model/fs"]
+
+[dependencies]
+erc_analysis = { path = "../erc_analysis" }
+erc_kicad = { path = "../erc_kicad", optional = true }
+erc_model = { path = "../erc_model" }
+erc_parts = { path = "../erc_parts" }
+serde = { version = "1.0", features = ["derive"] }
+
+[dev-dependencies]
+erc_calc = { path = ".", features = ["test-support"] }
+serde_json = "1"

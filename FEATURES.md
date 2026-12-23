@@ -830,7 +830,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 📋 [RPT-3 DC-DC report](features/rpt/RPT-3-dc-dc-report.md): DC-DC: input and output caps, inductor value, saturation current.
 - 📋 [RPT-4 MOSFET losses](features/rpt/RPT-4-mosfet-losses.md): DC-DC power MOSFET losses.
 - 📋 [RPT-5 Rail sensitivity](features/rpt/RPT-5-rail-sensitivity.md): Rail sensitivity, such as a battery on 3V3 going down to 3 V or lower.
-- 🚧 [RPT-6 Voltage dividers](features/rpt/RPT-6-voltage-dividers.md): Voltage dividers: ratios, coefficients, multi-resistor HV dividers with max voltage.
+- ✅ [RPT-6 Voltage dividers](features/rpt/RPT-6-voltage-dividers.md): Voltage dividers: ratio, coefficient, tap voltage, and the highest voltage a chain of resistors takes.
 - 📋 [RPT-7 Divider bandwidth](features/rpt/RPT-7-divider-bandwidth.md): Divider with a cap: bandwidth.
 - 📋 [RPT-8 Zener across a divider](features/rpt/RPT-8-zener-across-a-divider.md): Zener in parallel with a voltage divider: offset graph.
 - 📋 [RPT-9 Filter characteristics](features/rpt/RPT-9-filter-characteristics.md): Filter characteristics.
