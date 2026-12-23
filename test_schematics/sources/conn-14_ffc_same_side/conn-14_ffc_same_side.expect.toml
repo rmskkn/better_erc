@@ -14,6 +14,10 @@ subjects = ["part J1"]
 
 [[finding]]
 check = "DBG-18"
+subjects = ["net /SCL = camera/SDA", "net /SDA = camera/SCL"]
+
+[[finding]]
+check = "DBG-18"
 subjects = ["net camera/SCL_S", "net camera/SDA_S"]
 
 [[finding]]
@@ -39,6 +43,14 @@ subjects = ["net /CLK = camera/+3V3"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND = camera/GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL = camera/SDA"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA = camera/SCL"]
 
 [[finding]]
 check = "TEST-5"

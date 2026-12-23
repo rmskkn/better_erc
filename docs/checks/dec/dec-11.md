@@ -56,6 +56,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: several of one value, or a graded set (10 µF, 2.2 µF, 470 nF, 100 nF); for fast rails a PDN target and a simulation
 ```
 
-DEC-11 also fires on the test schematics of other checks: `bom-19_odd_one_out`, `bom-2_second_ratings`, `conn-13_mirrored_mezzanine`, `dec-2_too_little_on_a_rail`, `dec-7_regulator_caps`, `draw-15_distant_decoupling`, `i2c-1_pull_ups_on_linked_board`, `pas-11_class_3_capacitors`, `pas-17_stiff_capacitors`, `pas-35_undamped_beads`, `rate-1_capacitor_voltage`, `short-5_fixture_short`, `usb-5_device_bulk`.
+DEC-11 also fires on the test schematics of other checks: `bom-19_odd_one_out`, `bom-2_second_ratings`, `conn-13_mirrored_mezzanine`, `dec-2_too_little_on_a_rail`, `dec-7_regulator_caps`, `draw-15_distant_decoupling`, `i2c-1_pull_ups_on_linked_board`, `i2c-5_same_address_on_linked_board`, `pas-11_class_3_capacitors`, `pas-17_stiff_capacitors`, `pas-35_undamped_beads`, `rate-1_capacitor_voltage`, `short-5_fixture_short`, `usb-5_device_bulk`.
 
 <!-- berc:generated-end -->
