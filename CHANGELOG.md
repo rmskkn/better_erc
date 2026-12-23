@@ -11,6 +11,8 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+## [0.18.0] - 2026-12-23
+
 ### Added
 
 - `APP-1`: The app shows its views as tiles, opens again what was open, and takes files: `better_erc PATH...`.
