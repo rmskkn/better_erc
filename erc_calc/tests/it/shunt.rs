@@ -416,6 +416,41 @@ fn an_adc_without_an_amplifier() {
 }
 
 #[test]
+fn an_adc_behind_a_loaded_way_needs_its_full_scale() {
+    let bench = exact(Bench::new(), "R1", "0.1", ["/SENSE", "GND"])
+        .resistor("R2", "100", ["/SENSE", "/ADC"])
+        .resistor("R3", "100k", ["/ADC", "GND"])
+        .current("/SENSE", 1.0);
+    let bench = load(mcu(bench, "U1", "/ADC"), "+12V", "/SENSE").build();
+    let entry = bench.entry("shunt", &[("bits", "12")]);
+    assert_eq!(entry.title, "R1 with U1.7");
+    for name in ["Highest measured current", "Current per ADC step"] {
+        let reason = reason(&figure(&entry, name).value);
+        assert!(reason.contains("R3 changes the voltage"), "{reason}");
+    }
+    // 3.3 V over 0.1 Ω
+    let entry = bench.entry("shunt", &[("bits", "12"), ("full_scale", "3.3")]);
+    close(range(&entry), [0.0, 33.0]);
+    close(found(&entry, "Current per ADC step"), [33.0 / 4096.0; 3]);
+}
+
+#[test]
+fn an_adc_with_an_unknown_reference_voltage_is_named() {
+    let pins = [
+        Pin::power("4", "VDDA", "/VREF"),
+        Pin::power("5", "VSSA", "GND"),
+        Pin::io("7", "PA0", "/SENSE"),
+    ];
+    let bench = exact(Bench::new(), "R1", "0.1", ["/SENSE", "GND"])
+        .part("U1", "MCU_ST_STM32G0:STM32G071KBTx", "STM32G071KBT6", &pins)
+        .capacitor("C1", "100n", ["/VREF", "GND"]);
+    let entry = entry(load(bench, "+12V", "/SENSE"));
+    assert_eq!(entry.title, "R1 with U1.7");
+    let highest = reason(&figure(&entry, "Highest measured current").value);
+    assert!(highest.contains("/VREF"), "{highest}");
+}
+
+#[test]
 fn a_monitor_without_an_output_needs_its_full_scale() {
     let pins = [
         Pin::input("10", "IN+", "+12V"),
