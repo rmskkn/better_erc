@@ -42,11 +42,24 @@ subjects = ["net +3V3_H"]
 
 [[finding]]
 check = "DBG-4"
+subjects = ["net +3V3_I"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_IA"]
+
+[[finding]]
+check = "DBG-4"
 subjects = ["net +5V"]
 
 [[finding]]
 check = "DEC-1"
 subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-4"
+subjects = ["net +3V3_I", "net +3V3_IA", "part FB1"]
+confidence = "estimate"
 
 [[finding]]
 check = "PIN-1"
@@ -72,6 +85,11 @@ confidence = "estimate"
 [[finding]]
 check = "RAIL-8"
 subjects = ["net +3V3_C", "part U3"]
+confidence = "estimate"
+
+[[finding]]
+check = "RAIL-8"
+subjects = ["net +3V3_I", "part U9"]
 confidence = "estimate"
 
 [[finding]]
@@ -105,6 +123,14 @@ subjects = ["net +3V3_G"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net +3V3_H"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_I"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_IA"]
 
 [[finding]]
 check = "TEST-4"
