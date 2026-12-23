@@ -193,12 +193,14 @@ mod tests {
     #[test]
     fn output_enables() {
         // U2 open, U3 on a GPIO alone, U4 tied to +1V8 while a GPIO turns on +3V3_SW. Right: U5 (pulled off, on a
-        // GPIO), U6 (tied to the later rail), U7 (both rails always on), U8 (the part allows an open pin)
+        // GPIO), U6 (tied to the later rail), U7 (both rails always on), U8 (the part allows an open pin).
+        // The bank digit first: U11 with 2~{OE} open
         let found = crate::testing::fingerprints(&super::Lvl13, "lvl-13_output_enables");
         assert_eq!(
             found,
             [
                 "LVL-13:net +3V3_SW|pin U4.6",
+                "LVL-13:pin U11.14",
                 "LVL-13:pin U2.6",
                 "LVL-13:pin U3.6"
             ],
