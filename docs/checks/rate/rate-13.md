@@ -20,7 +20,7 @@
 
 **How to check.** Two limits are compared. The reverse voltage is the highest voltage at the cathode against an anode at 0 V, or at its own voltage if that is negative. It comes from the rail behind the cathode, from the input of the buck converter whose switching node the cathode is on, or from the other supplies that diodes join there. A diode in series with a power input also has to hold the input's voltage when the input is connected the wrong way round. This voltage times `derating.diode_vr` (1.25 unless the project file sets it) must not exceed the rating.
 
-The forward current is the `current` of a net in the project file. The check uses it only if all of that current goes through the diode: the net at the anode feeds nothing else, or every way into the net at the cathode is a diode from a supply of its own.
+The forward current is the `current` of a net in the project file. The check uses it only if all of that current goes through the diode: the net at the anode feeds nothing else, or every way into the net at the cathode is a diode from a supply of its own. A resistor beside the diode may take up to `side_current` (10 %) of it. That share and the factor 1.25 are chosen values.
 
 The check says nothing about LEDs, zeners and TVS diodes, a diode without ratings in the part database, or a voltage that is not known. It does not add ringing or the voltage of a transformer winding.
 

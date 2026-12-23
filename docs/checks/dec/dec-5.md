@@ -20,7 +20,7 @@
 
 **Example.** The USB3315 asks for 2.2 µF at VDD3.3, the output of its own regulator. With 1 µF there, a value that looks like any other supply bypass, the regulator works below half the capacitance it was specified with.
 
-**How to check.** For each capacitor the part data requires, the sum of the fitted capacitors on the pin's net, compared with the entry. Supply inputs are left to `DEC-1`, `DEC-2` and `DEC-8`, reference pins to `RAIL-20`, regulator outputs to `RAIL-8` and `RAIL-21`. A pin that a rail supplies from outside needs only the datasheet's minimum, and a rail with no capacitor at all is `DEC-1`'s.
+**How to check.** For each capacitor the part data requires, the sum of the fitted capacitors on the pin's net, compared with the entry. Half of a typical value is a chosen limit: a datasheet that gives no minimum rarely says how much less still works. Supply inputs are left to `DEC-1`, `DEC-2` and `DEC-8`, reference pins to `RAIL-20`, regulator outputs to `RAIL-8` and `RAIL-21`. A pin that a rail supplies from outside needs only the datasheet's minimum, and a rail with no capacitor at all is `DEC-1`'s.
 
 **Fix.** Fit what the datasheet specifies for the exact MPN; where vendor documents disagree, pick one, note it on the schematic and keep it the same in every variant.
 

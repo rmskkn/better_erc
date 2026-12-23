@@ -20,7 +20,7 @@
 
 **Fix.** A higher temperature or long-life series, a polymer or hybrid capacitor, ceramics, or less ripple and heat.
 
-**References.** Keys of the [PAS page](../pas/pas-1.md) reference list: NIC-AL; CDE-AL; VIS-OSCON; WE-SN008 (Würth Elektronik SN008, *Expected Lifetime of Aluminum Electrolytic and Aluminum Polymer Capacitor*, [we-online.com](https://www.we-online.com/components/media/o173043v410%20SN008a%20EN.pdf)); EAT-SC for supercapacitors.
+**References.** Keys of the [PAS page](../pas/index.md) reference list: NIC-AL; CDE-AL; VIS-OSCON; WE-SN008 (Würth Elektronik SN008, *Expected Lifetime of Aluminum Electrolytic and Aluminum Polymer Capacitor*, [we-online.com](https://www.we-online.com/components/media/o173043v410%20SN008a%20EN.pdf)); EAT-SC for supercapacitors.
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->
