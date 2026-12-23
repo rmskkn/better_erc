@@ -21,6 +21,8 @@ eframe = { version = "0.36", default-features = false, features = [
     "persistence", # Enable restoring app state when restarting the app.
     "wayland", # To support Linux (and CI)
 ] }
+# The table of rows in the views
+egui_extras = { version = "0.36", default-features = false }
 # The file dialogs, answered on a thread
 rfd = "0.15"
 pollster = "1"

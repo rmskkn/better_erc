@@ -85,5 +85,6 @@ pub fn net_volts(ui: &mut Ui, row: &NetRow) -> Option<Response> {
         NetPower::Ground => Some(0.0),
         NetPower::Signal => return None,
     };
-    Some(volts(ui, &row.net.name, value, NO_VOLTAGE))
+    let name = format!("{} voltage", row.net.name);
+    Some(volts(ui, &name, value, NO_VOLTAGE))
 }

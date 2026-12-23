@@ -9,13 +9,17 @@
 //! | A voltage, or a dash with what is missing | [`volts`], [`net_volts`] |
 //! | A text that may be missing | [`text_or_dash`] |
 //! | Which boards a view shows | [`scope_picker`] |
+//! | The rows a filter leaves, without filtering in every frame | [`Shown`] |
+//! | To scroll to what another view selected | [`Follow`] |
 
 mod content;
+mod list;
 mod name;
 mod scope;
 mod supply;
 
 pub use content::content;
+pub use list::{Follow, Shown};
 pub use name::{name, net_name};
 pub use scope::{scope_name, scope_picker};
 pub use supply::{net_volts, supply, volts};

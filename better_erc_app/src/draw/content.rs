@@ -3,6 +3,7 @@
 use crate::session::{Reply, Request};
 use better_erc::workspace::{LoadState, ProjectInfo, Scope};
 use egui::Ui;
+use std::sync::Arc;
 use ve_theme::loading::SkeletonRows;
 use ve_theme::props::notice;
 use ve_theme::{EmptyAction, EmptyState, Tone};
@@ -21,7 +22,7 @@ pub fn content<T>(
     (projects, scope): (&[ProjectInfo], &Scope),
     (what, reply): (&str, &Reply<T>),
     out: &mut Vec<Request>,
-    show: impl FnOnce(&mut Ui, &T, &mut Vec<Request>),
+    show: impl FnOnce(&mut Ui, &Arc<T>, &mut Vec<Request>),
 ) {
     let about: Vec<&ProjectInfo> = projects
         .iter()

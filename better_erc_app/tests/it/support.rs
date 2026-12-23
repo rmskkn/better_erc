@@ -3,6 +3,7 @@
 use better_erc::OpenOptions;
 use better_erc::workspace::WorkspaceOptions;
 use better_erc_app::session::{AnswerOptions, SessionOptions};
+use better_erc_app::views::NetsView;
 use better_erc_app::{AppOptions, BetterErcApp, shell_options};
 use egui_kittest::Harness;
 use std::path::{Path, PathBuf};
@@ -80,10 +81,20 @@ pub fn app(options: AppOptions) -> Harness<'static, BetterErcApp> {
 pub fn settle(h: &mut Harness<'static, BetterErcApp>) {
     let session = h.state().session().clone();
     assert!(session.workspace().wait_idle(PATIENCE), "a load hangs");
+    // An answer can lead to the next question: a table's selection to the inspector's
+    for _ in 0..3 {
+        h.run_steps(2);
+        assert!(session.wait_answers(PATIENCE), "a query hangs");
+    }
     h.run();
 }
 
 /// A layout without views
 pub fn no_views() -> Layout {
     Layout::Tabs(Vec::new())
+}
+
+/// The Nets view alone
+pub fn nets_view() -> Layout {
+    Layout::tabs_of(vec![Box::<NetsView>::default()])
 }

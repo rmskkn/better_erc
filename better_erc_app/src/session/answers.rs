@@ -37,6 +37,19 @@ pub struct Reply<T> {
     pub error: Option<String>,
 }
 
+impl<T> Reply<T> {
+    /// The reply with `last`, the answer drawn last, in place of one that is still missing; for a query whose own
+    /// value changes, so that the view does not blink. Keeps the answer in `last` for the next frame.
+    #[must_use]
+    pub fn or_last(mut self, last: &mut Option<Arc<T>>) -> Reply<T> {
+        match &self.value {
+            None if self.pending => self.value = last.clone(),
+            value => *last = value.clone(),
+        }
+        self
+    }
+}
+
 /// How queries are answered
 #[derive(Clone, Copy, Debug)]
 pub struct AnswerOptions {
@@ -418,5 +431,20 @@ mod tests {
         let answers = Answers::new(AnswerOptions::default());
         let reply = answers.ask(workspace.select(&Scope::Workspace), &Ask::Parts, None);
         assert!(reply.value.is_none() && !reply.pending);
+    }
+
+    #[test]
+    fn the_last_answer_stands_in_until_the_next() {
+        let reply = |value: Option<u8>, pending| Reply {
+            value: value.map(Arc::new),
+            pending,
+            error: None,
+        };
+        let mut last = None;
+        let shown = |r: Reply<u8>| r.value.map(|v| *v);
+        assert_eq!(shown(reply(Some(1), false).or_last(&mut last)), Some(1));
+        assert_eq!(shown(reply(None, true).or_last(&mut last)), Some(1));
+        assert_eq!(shown(reply(None, false).or_last(&mut last)), None);
+        assert_eq!(last, None);
     }
 }
