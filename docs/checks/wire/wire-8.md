@@ -20,7 +20,7 @@
 
 **How to check.** Pins on auto-named nets that reach no other pin, without a flag. Pins stacked at one point of the symbol count as one pin. Pins of type "unconnected" and "free" leave nothing to decide and are left out.
 
-Neighbouring checks own the rest: an open input is `IO-1`, which reports it as floating; a pin alone on a named net is `WIRE-1`; the pins of a unit never placed are `LIB-14`. `TEST-1` lists the open pins of ICs as places no test point can reach; on the pins this check reports, its finding folds into this one. A flag settles all of them but `LIB-14`.
+Neighbouring checks own the rest: an open input is `IO-1`, which reports it as floating (with `IO-1` disabled, it is listed here); a pin alone on a named net is `WIRE-1`; the pins of a unit never placed are `LIB-14`. `TEST-1` lists the open pins of ICs as places no test point can reach; on the pins this check reports, its finding folds into this one. A flag settles all of them but `LIB-14`.
 
 **Fix.** Connect the pin, or flag it after checking the datasheet for `WIRE-9`.
 
