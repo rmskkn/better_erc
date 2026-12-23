@@ -1,0 +1,433 @@
+board i2c-11_sensors_on_second_sheet
+label / global A_SCL at 246.38,55.88 shape bidirectional net A_SCL
+label / global A_SDA at 246.38,58.42 shape bidirectional net A_SDA
+label / global B_SCL at 246.38,60.96 shape bidirectional net B_SCL
+label / global B_SDA at 246.38,63.5 shape bidirectional net B_SDA
+label / global SENS_EN at 144.78,53.34 shape bidirectional net SENS_EN
+label / global SENS_EN at 246.38,53.34 shape bidirectional net SENS_EN
+label / power +3V3 at 93.98,55.88 net +3V3
+label / power +3V3 at 246.38,48.26 net +3V3
+label / power +3V3_SENS at 144.78,55.88 net +3V3_SENS
+label / power +5V_USB at 43.18,48.26 net +5V_USB
+label / power +5V_USB at 93.98,48.26 net +5V_USB
+label / power +5V_USB at 93.98,53.34 net +5V_USB
+label / power +5V_USB at 144.78,48.26 net +5V_USB
+label / power GND at 43.18,50.8 net GND
+label / power GND at 93.98,50.8 net GND
+label / power GND at 144.78,50.8 net GND
+label / power GND at 246.38,50.8 net GND
+label /Sensors/ global A_SCL at 43.18,160.02 shape bidirectional net A_SCL
+label /Sensors/ global A_SCL at 50.8,125.73 shape bidirectional net A_SCL
+label /Sensors/ global A_SCL at 246.38,124.46 shape bidirectional net A_SCL
+label /Sensors/ global A_SCL at 297.18,127 shape bidirectional net A_SCL
+label /Sensors/ global A_SDA at 43.18,162.56 shape bidirectional net A_SDA
+label /Sensors/ global A_SDA at 101.6,125.73 shape bidirectional net A_SDA
+label /Sensors/ global A_SDA at 246.38,127 shape bidirectional net A_SDA
+label /Sensors/ global A_SDA at 297.18,129.54 shape bidirectional net A_SDA
+label /Sensors/ global B_SCL at 152.4,125.73 shape bidirectional net B_SCL
+label /Sensors/ global B_SCL at 347.98,124.46 shape bidirectional net B_SCL
+label /Sensors/ global B_SDA at 203.2,125.73 shape bidirectional net B_SDA
+label /Sensors/ global B_SDA at 347.98,127 shape bidirectional net B_SDA
+label /Sensors/ power +3V3 at 43.18,154.94 net +3V3
+label /Sensors/ power +3V3 at 50.8,118.11 net +3V3
+label /Sensors/ power +3V3 at 101.6,118.11 net +3V3
+label /Sensors/ power +3V3_SENS at 152.4,118.11 net +3V3_SENS
+label /Sensors/ power +3V3_SENS at 203.2,118.11 net +3V3_SENS
+label /Sensors/ power +3V3_SENS at 246.38,119.38 net +3V3_SENS
+label /Sensors/ power +3V3_SENS at 297.18,119.38 net +3V3_SENS
+label /Sensors/ power +3V3_SENS at 297.18,121.92 net +3V3_SENS
+label /Sensors/ power +3V3_SENS at 347.98,119.38 net +3V3_SENS
+label /Sensors/ power GND at 43.18,157.48 net GND
+label /Sensors/ power GND at 43.18,165.1 net GND
+label /Sensors/ power GND at 43.18,167.64 net GND
+label /Sensors/ power GND at 43.18,170.18 net GND
+label /Sensors/ power GND at 246.38,121.92 net GND
+label /Sensors/ power GND at 246.38,129.54 net GND
+label /Sensors/ power GND at 246.38,132.08 net GND
+label /Sensors/ power GND at 297.18,124.46 net GND
+label /Sensors/ power GND at 297.18,132.08 net GND
+label /Sensors/ power GND at 347.98,121.92 net GND
+label /Sensors/ power GND at 347.98,129.54 net GND
+label /Sensors/ power GND at 347.98,132.08 net GND
+net +3V3 class = Default @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "effective net class"
+net +3V3 kind power
+net +3V3_SENS class = Default @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "effective net class"
+net +3V3_SENS kind power
+net +5V_USB class = Default @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "effective net class"
+net +5V_USB kind power
+net A_SCL class = Default @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "effective net class"
+net A_SCL kind named
+net A_SDA class = Default @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "effective net class"
+net A_SDA kind named
+net B_SCL class = Default @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "effective net class"
+net B_SCL kind named
+net B_SDA class = Default @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "effective net class"
+net B_SDA kind named
+net GND class = Default @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "effective net class"
+net GND kind power
+net SENS_EN class = Default @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "effective net class"
+net SENS_EN kind named
+net unconnected-(U2-PA5-Pad8) class = Default @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "effective net class"
+net unconnected-(U2-PA5-Pad8) kind unconnected
+net unconnected-(U2-PA6-Pad9) class = Default @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "effective net class"
+net unconnected-(U2-PA6-Pad9) kind unconnected
+net unconnected-(U2-PA7-Pad10) class = Default @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "effective net class"
+net unconnected-(U2-PA7-Pad10) kind unconnected
+net unconnected-(U2-PA8-Pad11) class = Default @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "effective net class"
+net unconnected-(U2-PA8-Pad11) kind unconnected
+net unconnected-(U2-PA9-Pad12) class = Default @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "effective net class"
+net unconnected-(U2-PA9-Pad12) kind unconnected
+net unconnected-(U2-PA10-Pad13) class = Default @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "effective net class"
+net unconnected-(U2-PA10-Pad13) kind unconnected
+net unconnected-(U2-PA11-Pad14) class = Default @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "effective net class"
+net unconnected-(U2-PA11-Pad14) kind unconnected
+part J1 field Footprint = Connector_USB:USB_C_Receptacle_PowerOnly_6P @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part J1 field MPN = EX-USBC-6P @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part J1 field Value = USB @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part J1 flag dnp = no @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part J1 flag exclude_from_sim = no @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part J1 flag in_bom = yes @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part J1 flag on_board = yes @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part J1 lib Connector:USB_C_Receptacle_PowerOnly_6P sheet / symbol Connector:USB_C_Receptacle_PowerOnly_6P
+part J1 unit 1 sheet / uuid b1c12000-0000-4000-8000-000000000001 line 150 at 50.8,50.8 rot 0
+part J1 value = text USB @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "from the Value field"
+part R1 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch sensors.kicad_sch
+part R1 field MPN = EX-0402-4K7 @ sch sensors.kicad_sch
+part R1 field Value = 4.7k @ sch sensors.kicad_sch
+part R1 flag dnp = no @ sch sensors.kicad_sch
+part R1 flag exclude_from_sim = no @ sch sensors.kicad_sch
+part R1 flag in_bom = yes @ sch sensors.kicad_sch
+part R1 flag on_board = yes @ sch sensors.kicad_sch
+part R1 lib Device:R sheet /Sensors/ symbol Device:R
+part R1 unit 1 sheet /Sensors/ uuid b1c12000-0000-4000-8000-000000000057 line 150 at 50.8,121.92 rot 0
+part R1 value = text 4.7k @ sch sensors.kicad_sch note "from the Value field"
+part R2 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch sensors.kicad_sch
+part R2 field MPN = EX-0402-4K7 @ sch sensors.kicad_sch
+part R2 field Value = 4.7k @ sch sensors.kicad_sch
+part R2 flag dnp = no @ sch sensors.kicad_sch
+part R2 flag exclude_from_sim = no @ sch sensors.kicad_sch
+part R2 flag in_bom = yes @ sch sensors.kicad_sch
+part R2 flag on_board = yes @ sch sensors.kicad_sch
+part R2 lib Device:R sheet /Sensors/ symbol Device:R
+part R2 unit 1 sheet /Sensors/ uuid b1c12000-0000-4000-8000-000000000063 line 167 at 101.6,121.92 rot 0
+part R2 value = text 4.7k @ sch sensors.kicad_sch note "from the Value field"
+part R3 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch sensors.kicad_sch
+part R3 field MPN = EX-0402-4K7 @ sch sensors.kicad_sch
+part R3 field Value = 4.7k @ sch sensors.kicad_sch
+part R3 flag dnp = no @ sch sensors.kicad_sch
+part R3 flag exclude_from_sim = no @ sch sensors.kicad_sch
+part R3 flag in_bom = yes @ sch sensors.kicad_sch
+part R3 flag on_board = yes @ sch sensors.kicad_sch
+part R3 lib Device:R sheet /Sensors/ symbol Device:R
+part R3 unit 1 sheet /Sensors/ uuid b1c12000-0000-4000-8000-000000000069 line 184 at 152.4,121.92 rot 0
+part R3 value = text 4.7k @ sch sensors.kicad_sch note "from the Value field"
+part R4 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch sensors.kicad_sch
+part R4 field Value = 4.7k @ sch sensors.kicad_sch
+part R4 flag dnp = no @ sch sensors.kicad_sch
+part R4 flag exclude_from_sim = no @ sch sensors.kicad_sch
+part R4 flag in_bom = yes @ sch sensors.kicad_sch
+part R4 flag on_board = yes @ sch sensors.kicad_sch
+part R4 lib Device:R sheet /Sensors/ symbol Device:R
+part R4 unit 1 sheet /Sensors/ uuid b1c12000-0000-4000-8000-000000000075 line 201 at 203.2,121.92 rot 0
+part R4 value = text 4.7k @ sch sensors.kicad_sch note "from the Value field"
+part U1 field Footprint = Package_TO_SOT_SMD:SOT-23-5 @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U1 field MPN = EX-LDO-33-1A @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U1 field Value = "LDO 3.3V" @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U1 flag dnp = no @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U1 flag exclude_from_sim = no @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U1 flag in_bom = yes @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U1 flag on_board = yes @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U1 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U1 unit 1 sheet / uuid b1c12000-0000-4000-8000-000000000008 line 173 at 101.6,50.8 rot 0
+part U1 value = text "LDO 3.3V" @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "from the Value field"
+part U2 field Footprint = Package_SO:TSSOP-14_4.4x5mm_P0.65mm @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U2 field MPN = EX-MCU-IO12 @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U2 field Value = MCU_IO12 @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U2 flag dnp = no @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U2 flag exclude_from_sim = no @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U2 flag in_bom = yes @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U2 flag on_board = yes @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U2 lib MCU_Fixture:MCU_IO12 sheet / symbol MCU_Fixture:MCU_IO12
+part U2 unit 1 sheet / uuid b1c12000-0000-4000-8000-000000000033 line 245 at 254,50.8 rot 0
+part U2 value = text MCU_IO12 @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "from the Value field"
+part U3 field Footprint = Package_TO_SOT_SMD:SOT-23-5 @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U3 field MPN = EX-LDO-33-1A @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U3 field Value = "LDO 3.3V" @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U3 flag dnp = no @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U3 flag exclude_from_sim = no @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U3 flag in_bom = yes @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U3 flag on_board = yes @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+part U3 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U3 unit 1 sheet / uuid b1c12000-0000-4000-8000-000000000021 line 212 at 152.4,50.8 rot 0
+part U3 value = text "LDO 3.3V" @ sch i2c-11_sensors_on_second_sheet.kicad_sch note "from the Value field"
+part U4 field Footprint = Package_SO:VSSOP-10_3x3mm_P0.5mm @ sch sensors.kicad_sch
+part U4 field MPN = INA226AIDGSR @ sch sensors.kicad_sch
+part U4 field Value = INA226 @ sch sensors.kicad_sch
+part U4 flag dnp = no @ sch sensors.kicad_sch
+part U4 flag exclude_from_sim = no @ sch sensors.kicad_sch
+part U4 flag in_bom = yes @ sch sensors.kicad_sch
+part U4 flag on_board = yes @ sch sensors.kicad_sch
+part U4 lib Sensor_Energy:INA226 sheet /Sensors/ symbol Sensor_Energy:INA226
+part U4 unit 1 sheet /Sensors/ uuid b1c12000-0000-4000-8000-000000000081 line 217 at 254,121.92 rot 0
+part U4 value = text INA226 @ sch sensors.kicad_sch note "from the Value field"
+part U5 field Footprint = Package_SO:TSSOP-16_4.4x5mm_P0.65mm @ sch sensors.kicad_sch
+part U5 field MPN = TCA6408APWR @ sch sensors.kicad_sch
+part U5 field Value = TCA6408A @ sch sensors.kicad_sch
+part U5 flag dnp = no @ sch sensors.kicad_sch
+part U5 flag exclude_from_sim = no @ sch sensors.kicad_sch
+part U5 flag in_bom = yes @ sch sensors.kicad_sch
+part U5 flag on_board = yes @ sch sensors.kicad_sch
+part U5 lib Interface_Expansion:TCA6408A sheet /Sensors/ symbol Interface_Expansion:TCA6408A
+part U5 unit 1 sheet /Sensors/ uuid b1c12000-0000-4000-8000-000000000098 line 260 at 304.8,121.92 rot 0
+part U5 value = text TCA6408A @ sch sensors.kicad_sch note "from the Value field"
+part U6 field Footprint = Package_SO:VSSOP-10_3x3mm_P0.5mm @ sch sensors.kicad_sch
+part U6 field MPN = INA226AIDGSR @ sch sensors.kicad_sch
+part U6 field Value = INA226 @ sch sensors.kicad_sch
+part U6 flag dnp = yes @ sch sensors.kicad_sch
+part U6 flag exclude_from_sim = no @ sch sensors.kicad_sch
+part U6 flag in_bom = yes @ sch sensors.kicad_sch
+part U6 flag on_board = yes @ sch sensors.kicad_sch
+part U6 lib Sensor_Energy:INA226 sheet /Sensors/ symbol Sensor_Energy:INA226
+part U6 unit 1 sheet /Sensors/ uuid b1c12000-0000-4000-8000-000000000115 line 303 at 355.6,121.92 rot 0
+part U6 value = text INA226 @ sch sensors.kicad_sch note "from the Value field"
+part U7 field Footprint = Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm @ sch sensors.kicad_sch
+part U7 field MPN = TCA9535PWR @ sch sensors.kicad_sch
+part U7 field Value = TCA9535 @ sch sensors.kicad_sch
+part U7 flag dnp = no @ sch sensors.kicad_sch
+part U7 flag exclude_from_sim = no @ sch sensors.kicad_sch
+part U7 flag in_bom = yes @ sch sensors.kicad_sch
+part U7 flag on_board = yes @ sch sensors.kicad_sch
+part U7 lib Interface_Expansion:TCA9535 sheet /Sensors/ symbol Interface_Expansion:TCA9535
+part U7 unit 1 sheet /Sensors/ uuid b1c12000-0000-4000-8000-000000000132 line 346 at 50.8,157.48 rot 0
+part U7 value = text TCA9535 @ sch sensors.kicad_sch note "from the Value field"
+pin J1 1 name VBUS unit 1 net +5V_USB
+pin J1 1 type = passive @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin J1 2 name GND unit 1 net GND
+pin J1 2 type = passive @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch sensors.kicad_sch
+pin R1 2 name "" unit 1 net A_SCL
+pin R1 2 type = passive @ sch sensors.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch sensors.kicad_sch
+pin R2 2 name "" unit 1 net A_SDA
+pin R2 2 type = passive @ sch sensors.kicad_sch
+pin R3 1 name "" unit 1 net +3V3_SENS
+pin R3 1 type = passive @ sch sensors.kicad_sch
+pin R3 2 name "" unit 1 net B_SCL
+pin R3 2 type = passive @ sch sensors.kicad_sch
+pin R4 1 name "" unit 1 net +3V3_SENS
+pin R4 1 type = passive @ sch sensors.kicad_sch
+pin R4 2 name "" unit 1 net B_SDA
+pin R4 2 type = passive @ sch sensors.kicad_sch
+pin U1 1 name IN unit 1 net +5V_USB
+pin U1 1 type = power_in @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U1 3 name EN unit 1 net +5V_USB
+pin U1 3 type = input @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U1 4 name OUT unit 1 net +3V3
+pin U1 4 type = power_out @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U2 2 name VSS unit 1 net GND
+pin U2 2 type = power_in @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U2 3 name PA0 unit 1 net SENS_EN
+pin U2 3 type = bidirectional @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U2 4 name PA1 unit 1 net A_SCL
+pin U2 4 type = bidirectional @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U2 5 name PA2 unit 1 net A_SDA
+pin U2 5 type = bidirectional @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U2 6 name PA3 unit 1 net B_SCL
+pin U2 6 type = bidirectional @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U2 7 name PA4 unit 1 net B_SDA
+pin U2 7 type = bidirectional @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U2 8 name PA5 unit 1 net unconnected-(U2-PA5-Pad8)
+pin U2 8 type = bidirectional @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U2 9 name PA6 unit 1 net unconnected-(U2-PA6-Pad9)
+pin U2 9 type = bidirectional @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U2 10 name PA7 unit 1 net unconnected-(U2-PA7-Pad10)
+pin U2 10 type = bidirectional @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U2 11 name PA8 unit 1 net unconnected-(U2-PA8-Pad11)
+pin U2 11 type = bidirectional @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U2 12 name PA9 unit 1 net unconnected-(U2-PA9-Pad12)
+pin U2 12 type = bidirectional @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U2 13 name PA10 unit 1 net unconnected-(U2-PA10-Pad13)
+pin U2 13 type = bidirectional @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U2 14 name PA11 unit 1 net unconnected-(U2-PA11-Pad14)
+pin U2 14 type = bidirectional @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U3 1 name IN unit 1 net +5V_USB
+pin U3 1 type = power_in @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U3 3 name EN unit 1 net SENS_EN
+pin U3 3 type = input @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U3 4 name OUT unit 1 net +3V3_SENS
+pin U3 4 type = power_out @ sch i2c-11_sensors_on_second_sheet.kicad_sch
+pin U4 1 name VS unit 1 net +3V3_SENS
+pin U4 1 type = power_in @ sch sensors.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch sensors.kicad_sch
+pin U4 3 name SCL unit 1 net A_SCL
+pin U4 3 type = input @ sch sensors.kicad_sch
+pin U4 4 name SDA unit 1 net A_SDA
+pin U4 4 type = bidirectional @ sch sensors.kicad_sch
+pin U4 5 name A0 unit 1 net GND
+pin U4 5 type = input @ sch sensors.kicad_sch
+pin U4 6 name A1 unit 1 net GND
+pin U4 6 type = input @ sch sensors.kicad_sch
+pin U5 1 name VCCI unit 1 net +3V3_SENS
+pin U5 1 type = power_in @ sch sensors.kicad_sch
+pin U5 2 name VCCP unit 1 net +3V3_SENS
+pin U5 2 type = power_in @ sch sensors.kicad_sch
+pin U5 3 name GND unit 1 net GND
+pin U5 3 type = power_in @ sch sensors.kicad_sch
+pin U5 4 name SCL unit 1 net A_SCL
+pin U5 4 type = input @ sch sensors.kicad_sch
+pin U5 5 name SDA unit 1 net A_SDA
+pin U5 5 type = bidirectional @ sch sensors.kicad_sch
+pin U5 6 name ADDR unit 1 net GND
+pin U5 6 type = input @ sch sensors.kicad_sch
+pin U6 1 name VS unit 1 net +3V3_SENS
+pin U6 1 type = power_in @ sch sensors.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch sensors.kicad_sch
+pin U6 3 name SCL unit 1 net B_SCL
+pin U6 3 type = input @ sch sensors.kicad_sch
+pin U6 4 name SDA unit 1 net B_SDA
+pin U6 4 type = bidirectional @ sch sensors.kicad_sch
+pin U6 5 name A0 unit 1 net GND
+pin U6 5 type = input @ sch sensors.kicad_sch
+pin U6 6 name A1 unit 1 net GND
+pin U6 6 type = input @ sch sensors.kicad_sch
+pin U7 1 name VCC unit 1 net +3V3
+pin U7 1 type = power_in @ sch sensors.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch sensors.kicad_sch
+pin U7 3 name SCL unit 1 net A_SCL
+pin U7 3 type = input @ sch sensors.kicad_sch
+pin U7 4 name SDA unit 1 net A_SDA
+pin U7 4 type = bidirectional @ sch sensors.kicad_sch
+pin U7 5 name A0 unit 1 net GND
+pin U7 5 type = input @ sch sensors.kicad_sch
+pin U7 6 name A1 unit 1 net GND
+pin U7 6 type = input @ sch sensors.kicad_sch
+pin U7 7 name A2 unit 1 net GND
+pin U7 7 type = input @ sch sensors.kicad_sch
+sheet / name "" file i2c-11_sensors_on_second_sheet.kicad_sch uuid /
+sheet /Sensors/ name Sensors file sensors.kicad_sch uuid /b1c12000-0000-4000-8000-000000000900 page 2
+source file i2c-11_sensors_on_second_sheet.kicad_sch
+source file sensors.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:USB_C_Receptacle_PowerOnly_6P description "USB Type-C receptacle, power only"
+symbol Connector:USB_C_Receptacle_PowerOnly_6P field Description "USB Type-C receptacle, power only"
+symbol Connector:USB_C_Receptacle_PowerOnly_6P field Reference U
+symbol Connector:USB_C_Receptacle_PowerOnly_6P field Value USB_C_Receptacle_PowerOnly_6P
+symbol Connector:USB_C_Receptacle_PowerOnly_6P hash 5ee7ab25b12f71e6
+symbol Connector:USB_C_Receptacle_PowerOnly_6P pin 1 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_C_Receptacle_PowerOnly_6P pin 2 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_C_Receptacle_PowerOnly_6P units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_Expansion:TCA6408A description "8-bit I2C IO expander, address and bus pins"
+symbol Interface_Expansion:TCA6408A field Description "8-bit I2C IO expander, address and bus pins"
+symbol Interface_Expansion:TCA6408A field Reference U
+symbol Interface_Expansion:TCA6408A field Value TCA6408A
+symbol Interface_Expansion:TCA6408A hash 7f98fa86e301a317
+symbol Interface_Expansion:TCA6408A pin 1 unit 1 body 1 name VCCI type power_in style line
+symbol Interface_Expansion:TCA6408A pin 2 unit 1 body 1 name VCCP type power_in style line
+symbol Interface_Expansion:TCA6408A pin 3 unit 1 body 1 name GND type power_in style line
+symbol Interface_Expansion:TCA6408A pin 4 unit 1 body 1 name SCL type input style line
+symbol Interface_Expansion:TCA6408A pin 5 unit 1 body 1 name SDA type bidirectional style line
+symbol Interface_Expansion:TCA6408A pin 6 unit 1 body 1 name ADDR type input style line
+symbol Interface_Expansion:TCA6408A units 1
+symbol Interface_Expansion:TCA9535 description "16-bit I2C IO expander, address and bus pins"
+symbol Interface_Expansion:TCA9535 field Description "16-bit I2C IO expander, address and bus pins"
+symbol Interface_Expansion:TCA9535 field Reference U
+symbol Interface_Expansion:TCA9535 field Value TCA9535
+symbol Interface_Expansion:TCA9535 hash 108a39f51e7963bb
+symbol Interface_Expansion:TCA9535 pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Interface_Expansion:TCA9535 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_Expansion:TCA9535 pin 3 unit 1 body 1 name SCL type input style line
+symbol Interface_Expansion:TCA9535 pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Interface_Expansion:TCA9535 pin 5 unit 1 body 1 name A0 type input style line
+symbol Interface_Expansion:TCA9535 pin 6 unit 1 body 1 name A1 type input style line
+symbol Interface_Expansion:TCA9535 pin 7 unit 1 body 1 name A2 type input style line
+symbol Interface_Expansion:TCA9535 units 1
+symbol MCU_Fixture:MCU_IO12 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO12 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO12 field Reference U
+symbol MCU_Fixture:MCU_IO12 field Value MCU_IO12
+symbol MCU_Fixture:MCU_IO12 hash bc6a1b7d61eb4c16
+symbol MCU_Fixture:MCU_IO12 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO12 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO12 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 8 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 9 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 10 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 11 unit 1 body 1 name PA8 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 12 unit 1 body 1 name PA9 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 13 unit 1 body 1 name PA10 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 14 unit 1 body 1 name PA11 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 units 1
+symbol Regulator_Linear:LDO_EN_Test description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Reference U
+symbol Regulator_Linear:LDO_EN_Test field Value LDO_EN_Test
+symbol Regulator_Linear:LDO_EN_Test hash 1397a0b6fd00f81b
+symbol Regulator_Linear:LDO_EN_Test pin 1 unit 1 body 1 name IN type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Linear:LDO_EN_Test pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Regulator_Linear:LDO_EN_Test units 1
+symbol Sensor_Energy:INA226 description "High-side or low-side power monitor, I2C, supply and bus pins"
+symbol Sensor_Energy:INA226 field Description "High-side or low-side power monitor, I2C, supply and bus pins"
+symbol Sensor_Energy:INA226 field Reference U
+symbol Sensor_Energy:INA226 field Value INA226
+symbol Sensor_Energy:INA226 hash d481e26b5b72283f
+symbol Sensor_Energy:INA226 pin 1 unit 1 body 1 name VS type power_in style line
+symbol Sensor_Energy:INA226 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Sensor_Energy:INA226 pin 3 unit 1 body 1 name SCL type input style line
+symbol Sensor_Energy:INA226 pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Sensor_Energy:INA226 pin 5 unit 1 body 1 name A0 type input style line
+symbol Sensor_Energy:INA226 pin 6 unit 1 body 1 name A1 type input style line
+symbol Sensor_Energy:INA226 units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+3V3_SENS description "Power symbol +3V3_SENS"
+symbol power:+3V3_SENS field Description "Power symbol +3V3_SENS"
+symbol power:+3V3_SENS field Reference "#PWR"
+symbol power:+3V3_SENS field Value +3V3_SENS
+symbol power:+3V3_SENS hash 6082fb1e14c136bb
+symbol power:+3V3_SENS pin 1 unit 1 body 1 name +3V3_SENS type power_in style line
+symbol power:+3V3_SENS units 1 power global
+symbol power:+5V_USB description "Power symbol +5V_USB"
+symbol power:+5V_USB field Description "Power symbol +5V_USB"
+symbol power:+5V_USB field Reference "#PWR"
+symbol power:+5V_USB field Value +5V_USB
+symbol power:+5V_USB hash 4f38f5507cd27851
+symbol power:+5V_USB pin 1 unit 1 body 1 name +5V_USB type power_in style line
+symbol power:+5V_USB units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

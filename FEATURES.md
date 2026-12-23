@@ -19,7 +19,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [IMP-4 Altium EDIF and WireList](features/imp/IMP-4-altium-edif-and-wirelist.md): Altium EDIF netlist and WireList combined, the WireList's pin type winning.
 - ✅ [IMP-5 PnP files](features/imp/IMP-5-pnp-files.md): PnP CSV from KiCad, Altium and Allegro as a layout of footprints.
 - ✅ [IMP-6 Passive values](features/imp/IMP-6-passive-values.md): Passive values: units, prefixes, tolerance and ratings, E-series E3 to E192.
-- ✅ [IMP-7 Import tab](features/imp/IMP-7-import-tab.md): Import tab in the app: open any design the importer registry reads and see its report.
+- ✅ [IMP-7 Open designs in the app](features/imp/IMP-7-import-tab.md): *File → Open* in the app: any design the importer registry reads, also one whose files are picked one by one.
 - 📋 [IMP-8 OrCAD BOM per variant](features/imp/IMP-8-orcad-bom-per-variant.md): OrCAD: one BOM per variant.
 - 📋 [IMP-9 Pinmux from Excel](features/imp/IMP-9-pinmux-from-excel.md): Pinmux import from Excel.
 - 📋 [IMP-10 Xilinx bank info](features/imp/IMP-10-xilinx-bank-info.md): Xilinx bank info from pin names or Xilinx ASCII pin files.
@@ -40,7 +40,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [NET-1 One board model](features/net/NET-1-one-board-model.md): One model for every importer: the board model (`NET-17`).
 - ✅ [NET-2 Graph queries](features/net/NET-2-graph-queries.md): Graph queries: nets of parts, parts on nets, chains of parts between two nets.
 - ✅ [NET-3 Shared analysis results](features/net/NET-3-shared-analysis-results.md): Analysis results per board in the engine's context, built lazily.
-- ✅ [NET-4 I2C bus finder](features/net/NET-4-i2c-bus-finder.md): I2C bus finder: segments, translators, isolators, pull-ups per segment.
+- ✅ [NET-4 I2C bus finder](features/net/NET-4-i2c-bus-finder.md): I2C bus finder: segments, translators, isolators, pull-ups per segment, buses over a link between boards.
 - 🚧 [NET-5 Power structure](features/net/NET-5-power-structure.md): Power structure: rails and grounds, converters with their enables and outputs, rail voltages with what set them, the parts each rail feeds.
 - 🚧 [NET-6 Switching node finder](features/net/NET-6-switching-node-finder.md): Switching node finder by part class.
 - 🚧 [NET-7 Pin model](features/net/NET-7-pin-model.md): Pin model: what each pin is for, how it drives, its supply, pulls, thresholds and limits, each with its source.
@@ -837,7 +837,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 📋 [RPT-10 Op-amp report](features/rpt/RPT-10-op-amp-report.md): Op-amp: gain, mode, rail-to-rail, leakage, offset, transfer function.
 - 📋 [RPT-11 Shunt ranges](features/rpt/RPT-11-shunt-ranges.md): Shunt voltages with optional amplifier: resulting values and current ranges.
 - 📋 [RPT-12 Resistance between nets](features/rpt/RPT-12-resistance-between-nets.md): Resistance between two nets through connectors, resistors, FETs, switches, zeners.
-- 📋 [RPT-13 Programmer report](features/rpt/RPT-13-programmer-report.md): Programmer report: GPIO constraints, direction, drive strength, alternate configs, I2C addresses.
+- 🚧 [RPT-13 Programmer report](features/rpt/RPT-13-programmer-report.md): Programmer report: a controller's pins, conflicts, free pins, I2C addresses, limits and alternate functions as Markdown.
 - 📋 [RPT-14 Logic truth tables](features/rpt/RPT-14-logic-truth-tables.md): Logic ICs: truth tables across several ICs.
 - 📋 [RPT-15 Test point coverage](features/rpt/RPT-15-test-point-coverage.md): Test points vs nets: power nets and buses without a test point.
 - 🚧 [RPT-16 Netlist change report](features/rpt/RPT-16-netlist-change-report.md): Netlist change report: `berc diff --nets A B` between two files.
@@ -856,20 +856,17 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 ## Views (`VIEW`)
 
-- 🚧 [VIEW-1 Nets tab](features/view/VIEW-1-nets-tab.md): Nets tab: power rails with voltage, grounds, switching nodes, all nets.
-- 🚧 [VIEW-2 I2C tab](features/view/VIEW-2-i2c-tab.md): I2C tab: the I2C findings and the buses as text.
-- 🚧 [VIEW-3 Style tab](features/view/VIEW-3-style-tab.md): Style tab: the BOM and LIB findings.
-- 🚧 [VIEW-4 Inputs tab](features/view/VIEW-4-inputs-tab.md): Inputs tab: input and power input pins per symbol.
+- 🚧 [VIEW-1 Nets view](features/view/VIEW-1-nets-tab.md): Nets view: every net with its voltage, supply, pins and class, filtered by text or to the power nets.
 - 📋 [VIEW-5 One-pin and unnamed nets](features/view/VIEW-5-one-pin-and-unnamed.md): One-pin nets and unnamed nets, click to see where they go.
-- 📋 [VIEW-6 Signal tracing](features/view/VIEW-6-signal-tracing.md): Signal tracing: pick a net, follow it through parts (needs `NET-10`).
-- 📋 [VIEW-7 Power diagram](features/view/VIEW-7-power-diagram.md): Power diagram.
+- 🚧 [VIEW-6 Signal tracing](features/view/VIEW-6-signal-tracing.md): Signal trace: the selected net or pin followed through series parts, switches, translators and connectors to its ends, across linked boards.
+- 🚧 [VIEW-7 Power diagram](features/view/VIEW-7-power-diagram.md): Power diagram: sources, converters, switches, rails and loads across linked boards, with backfeed paths and SVG export.
 - 📋 [VIEW-8 I2C device map](features/view/VIEW-8-i2c-device-map.md): I2C device map.
 - 📋 [VIEW-9 Block diagram](features/view/VIEW-9-block-diagram.md): Block diagram: collapse sections into black boxes, virtual harnesses.
-- 📋 [VIEW-10 Board-to-board diagram](features/view/VIEW-10-board-to-board-diagram.md): Board-to-board diagram and connector analyzer.
-- 📋 [VIEW-11 Flipped insertion visualiser](features/view/VIEW-11-flipped-insertion-visualiser.md): Reverse or flipped insertion visualiser: which net lands where.
+- 🚧 [VIEW-10 Board-to-board diagram](features/view/VIEW-10-board-to-board-diagram.md): Boards view: the linked boards with their connectors, each link with the pins that meet, their nets and what clashes.
+- 🚧 [VIEW-11 Flipped insertion visualiser](features/view/VIEW-11-flipped-insertion-visualiser.md): Reverse or flipped insertion visualiser: which net lands where, and what then clashes.
 - 📋 [VIEW-12 Interface list](features/view/VIEW-12-interface-list.md): List of interfaces.
 - 📋 [VIEW-13 Schematic viewer](features/view/VIEW-13-schematic-viewer.md): Schematic viewer from the netlist, or on top of the imported schematic.
-- 📋 [VIEW-14 Power state view](features/view/VIEW-14-power-state-view.md): Power state view: shade parts that are off.
+- 🚧 [VIEW-14 Power state view](features/view/VIEW-14-power-state-view.md): Power state view: a click on a switch shows a state, what goes down is grey with the reason on hover.
 - 📋 [VIEW-15 Parasitics](features/view/VIEW-15-parasitics.md): Parasitics and internal circuitry (transformers, transistors, passives, IC pins).
 - 📋 [VIEW-16 Alterations](features/view/VIEW-16-alterations.md): Alterations: parts recognised as MCUs, pins converted to tristate, changes from config files.
 - 📋 [VIEW-17 Pedantic review mode](features/view/VIEW-17-pedantic-review-mode.md): Pedantic review mode: each net with its interface, approve or reject, comments by audience.
@@ -895,16 +892,21 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [VIEW-37 Keys without a selection](features/view/VIEW-37-keys-without-a-selection.md): Footprint review: keys and the puck act on what the pointer is over, no selection needed.
 - ✅ [VIEW-38 Projection menu](features/view/VIEW-38-projection-menu.md): Footprint review: add and remove projections from a right-click menu.
 - ✅ [VIEW-39 Datasheet links by part number](features/view/VIEW-39-datasheet-links-by-part.md): Footprint review: `mx3:` datasheet links search by the part numbers they name.
+- 🚧 [VIEW-41 Findings view](features/view/VIEW-41-findings-view.md): Findings view: grouped, filtered findings; the open one shows its fix, items, figures with sources and the check's page.
+- 🚧 [VIEW-42 MCU pins view](features/view/VIEW-42-mcu-pins.md): MCU pins view: each controller's pins with function, levels before firmware, pulls and far ends, conflicts first.
+- ✅ [VIEW-43 Parts view](features/view/VIEW-43-parts-view.md): Parts view: every part with its findings, class, value, order code, footprint, sheet, supply and whether it is fitted, filtered and in any order.
 
 ## App (`APP`)
 
-- ✅ [APP-1 App window](features/app/APP-1-app-window.md): Egui app with tiles, tabs, menu bar and debug window, on the vhrd_egui stack.
-- 📋 [APP-2 Sidebar and status bar](features/app/APP-2-sidebar-and-status-bar.md): Sidebar with view switching; netlist load and watch status in a status bar.
-- 📋 [APP-3 App version](features/app/APP-3-app-version.md): `better_erc --version` with version, git SHA and commit time, as `berc` has.
-- ✅ [APP-4 The vhrd look](features/app/APP-4-the-vhrd-look.md): The vhrd look in the whole app (`ve_theme::setup`), dark and light.
-- ✅ [APP-5 Desktop theme colours](features/app/APP-5-desktop-theme-colours.md): Colours follow the desktop theme, chosen in the *Colours* menu.
+- ✅ [APP-1 App window](features/app/APP-1-app-window.md): Desktop app on the `ve_app` shell of vhrd_egui: bars, side panels, tiles of views, settings, about and debug windows.
+- ✅ [APP-2 Workspace panel and status bar](features/app/APP-2-sidebar-and-status-bar.md): The open projects with their boards, links and findings in the left panel. Load and check progress as jobs, failures as messages in the status bar.
+- ✅ [APP-3 App version](features/app/APP-3-app-version.md): `better_erc --version` with version, git SHA and commit time, as `berc` has.
+- ✅ [APP-4 The vhrd look](features/app/APP-4-the-vhrd-look.md): The vhrd look in the whole app, dark and light, through the `ve_app` shell.
+- ✅ [APP-5 Desktop theme colours](features/app/APP-5-desktop-theme-colours.md): Colours follow the desktop theme, chosen in the *Settings* window.
 - ✅ [APP-6 Desktop launcher](features/app/APP-6-desktop-launcher.md): Desktop launcher entry and icon, installed by `just install`.
-- ✅ [APP-7 Brand strip](features/app/APP-7-brand-strip.md): Brand strip at the start of the menu bar, with the app menu.
+- ✅ [APP-7 Brand strip](features/app/APP-7-brand-strip.md): Brand strip at the start of the top bar, with the app menu.
+- 🚧 [APP-8 Shared selection and hover](features/app/APP-8-shared-selection.md): One selection and one hover for all views: a name lights the same item everywhere, and a click selects it.
+- ✅ [APP-9 Power state picker](features/app/APP-9-power-state-picker.md): The power state of each project, picked in the top bar, applies to every view.
 
 ## Tools (`TOOL`)
 
@@ -947,3 +949,9 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 💡 [BIZ-2 Previous revisions](features/biz/BIZ-2-previous-revisions.md): Previous revisions: who reviewed what, likes and dislikes.
 - 💡 [BIZ-3 Paid reports](features/biz/BIZ-3-paid-reports.md): Advanced reports in a paid tier.
 - 💡 [BIZ-4 Paid part database](features/biz/BIZ-4-paid-part-database.md): Paid tier with more parts in the database.
+
+## Dropped and superseded
+
+- ❌ [VIEW-2 I2C tab](features/view/VIEW-2-i2c-tab.md): I2C tab: the I2C findings and the buses as text. `VIEW-8` replaces it.
+- ❌ [VIEW-3 Style tab](features/view/VIEW-3-style-tab.md): Style tab: the BOM and LIB findings. The findings view replaces it.
+- ❌ [VIEW-4 Inputs tab](features/view/VIEW-4-inputs-tab.md): Inputs tab: input and power input pins per symbol. The parts and inspector views replace it.
