@@ -65,6 +65,8 @@ pub enum Bias {
     Keeps,
     /// It follows the curve of its maker; with a curve for each of several order codes, the one that keeps the least
     Curves(Vec<BiasCurve>),
+    /// The same with the order code that keeps the most
+    MostOf(Vec<BiasCurve>),
     /// It is assumed to lose in proportion to the voltage, up to a loss given for its rated voltage
     Proportional { rated: f64 },
 }
@@ -80,6 +82,10 @@ impl Bias {
             Bias::Curves(curves) => {
                 let left = curves.iter().filter_map(|c| fraction_left(c, volts));
                 left.fold(1.0, f64::min)
+            }
+            Bias::MostOf(curves) => {
+                let left = curves.iter().filter_map(|c| fraction_left(c, volts));
+                left.reduce(f64::max).unwrap_or(1.0)
             }
             Bias::Proportional { rated } => 1.0 - loss / 100.0 * (volts.abs() / rated).min(1.0),
         }
@@ -335,10 +341,16 @@ impl Cap {
         }
     }
 
-    /// The same with the most that can be left of it: in full where no curve says otherwise
+    /// The same with the most that can be left of it: in full where an order code has no curve
     fn at_most(&self) -> Cap {
         let loss = match &self.loss {
-            Ok(loss) if matches!(loss.bias, Bias::Curves(_)) => loss.clone(),
+            Ok(loss) if loss.uncurved.is_empty() => match &loss.bias {
+                Bias::Curves(curves) => Loss {
+                    bias: Bias::MostOf(curves.clone()),
+                    ..loss.clone()
+                },
+                _ => Loss::keeps("in full"),
+            },
             _ => Loss::keeps("in full"),
         };
         Cap {
@@ -513,7 +525,7 @@ impl<'a> Found<'a> {
             ),
             Figure::new(
                 "At most at the rail voltage",
-                "The most that can be left at the rail voltage: only the losses that a bias curve states are taken off, and every other capacitor counts in full.",
+                "The most that can be left at the rail voltage: only the losses that a bias curve states are taken off, those of the order code that keeps the most, and every other capacitor counts in full.",
                 &self.at_volts(Unit::Farad, &most, |_, left| left),
             ),
             Figure::new(
