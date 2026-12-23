@@ -248,6 +248,12 @@ impl Maker<'_> {
         others.iter().find(|s| s.name == *name)
     }
 
+    /// Whether the state shown is one of the project file: that says which rails are off, not which switches are open
+    fn is_given(&self) -> bool {
+        let state = self.circuit.state(self.graph.state.as_deref());
+        state.is_some_and(|s| s.source.is_some())
+    }
+
     fn states(&self) -> Vec<StateRow> {
         let Some((all_on, others)) = self.circuit.states().split_first() else {
             return Vec::new();
@@ -346,10 +352,10 @@ impl Maker<'_> {
         let is_out = self.chosen().is_some_and(|s| s.absent.contains(&row.part));
         let wires = row.rails.iter().filter_map(|net| {
             let at = self.at(map, net, &row.part)?;
-            let position = if is_out {
-                Position::Open
-            } else {
-                Position::Closed
+            let position = match self.is_given() {
+                true => self.given_position(None, net, &row.part),
+                false if is_out => Position::Open,
+                false => Position::Closed,
             };
             let opens = |s: &PowerStateRow| s.absent.contains(&row.part);
             let click = self.click(map, at, position, opens);
@@ -576,12 +582,8 @@ impl Maker<'_> {
 
     /// Whether a feed passes power in the state shown; `None` when nothing switches it
     fn position(&self, feed: &FeedRow) -> Option<Position> {
-        let level = |net: &Named| {
-            let rail = self.graph.rails.iter().find(|r| r.net.item == net.item);
-            rail.map(|r| &r.supply)
-        };
-        let is_on = |net: &Named| matches!(level(net), Some(Supply::On));
-        let is_off = |net: &Named| matches!(level(net), Some(Supply::Off { .. }));
+        let is_on = |net: &Named| matches!(self.supply(net), Some(Supply::On));
+        let is_off = |net: &Named| matches!(self.supply(net), Some(Supply::Off { .. }));
         let position = |closed: bool, open: bool| match (closed, open) {
             (true, _) => Position::Closed,
             (_, true) => Position::Open,
@@ -597,6 +599,9 @@ impl Maker<'_> {
             FeedControl::RailsOff { rails } => {
                 position(rails.iter().any(is_off), rails.iter().all(is_on))
             }
+            FeedControl::High { .. } | FeedControl::Low { .. } if self.is_given() => {
+                self.given_position(Some(&feed.from), &feed.to, &feed.part)
+            }
             FeedControl::High { driver } | FeedControl::Low { driver } => {
                 let opened = self
                     .chosen()
@@ -611,6 +616,31 @@ impl Maker<'_> {
                 }
             }
         })
+    }
+
+    /// The supply of a rail in the state shown
+    fn supply(&self, net: &Named) -> Option<&Supply> {
+        let mut rails = self.graph.rails.iter();
+        let rail = rails.find(|r| r.net.item == net.item);
+        rail.map(|r| &r.supply)
+    }
+
+    /// The position of a switch of `part` in a state of the project file, as far as the rails tell it: `from` is the
+    /// rail in front, `None` for a source
+    fn given_position(&self, from: Option<&Named>, to: &Named, part: &Named) -> Position {
+        if from.is_some_and(|f| !matches!(self.supply(f), Some(Supply::On))) {
+            return Position::Unknown;
+        }
+        let sources = self.graph.sources.iter();
+        let mut sources = sources.filter(|s| s.rails.iter().any(|r| r.item == to.item));
+        let mut feeds = self.graph.feeds.iter().filter(|f| f.to.item == to.item);
+        let has_other =
+            sources.any(|s| s.part.item != part.item) || feeds.any(|f| f.part.item != part.item);
+        match self.supply(to) {
+            Some(Supply::Off { .. }) => Position::Open,
+            Some(Supply::On) if !has_other => Position::Closed,
+            _ => Position::Unknown,
+        }
     }
 
     /// Finds the pins at which each rail goes from board to board, from the board that feeds it on

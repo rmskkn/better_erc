@@ -290,3 +290,35 @@ fn a_connector_that_is_plugged_in_is_not_offered_again() {
     assert!(is_link_off(&mut h));
     h.get_by_label_contains("No connector of sensor is free");
 }
+
+#[test]
+fn a_board_that_the_project_file_names_another_way_is_not_linked_twice() {
+    let host = format!("{ONE_FREE}/{ONE_FREE}");
+    // A path of its own form, a key the form would not choose, and a part that names no connector
+    for (at, (key, path, internals)) in [
+        ("schematic", "../DIR/./fan.kicad_sch", "fan:P1"),
+        ("project", "../DIR", "fan:P1"),
+        ("project", "../DIR/", "fan"),
+    ]
+    .into_iter()
+    .enumerate()
+    {
+        let scratch = format!("boards-named-{at}");
+        let fan = copy(
+            &format!("{TWO_LINKS}/boards/fan"),
+            &format!("{scratch}-fan"),
+            "",
+        );
+        std::fs::write(fan.with_extension("kicad_pro"), "{}").unwrap();
+        // Of the directory's boards only the fan is a project
+        let path = path.replace("DIR", &format!("{scratch}-fan"));
+        let text = format!(
+            "[internals.fan]\n{key} = \"{path}\"\n\n[parts.J1]\ninternals = \"{internals}\"\n"
+        );
+        let host = copy(&host, &scratch, &text);
+        let mut h = page(vec![fan.with_extension("kicad_pro"), host]);
+        assert!(is_link_off(&mut h), "{key} {path}");
+        // J2 of the host is free
+        h.get_by_label_contains("No connector of fan is free");
+    }
+}
