@@ -14,7 +14,7 @@
 
 **Looks at.** The drivers whose datasheet gives the current of their charge pump (`gate_current` in the part database), and the MOSFETs whose gates their output reaches, directly or through gate resistors up to `gate_resistor_max`. For two MOSFETs or more it adds up the gate charges, and the current that resistors from the gates to the sources or to ground take at full gate voltage.
 
-**What it catches.** Several gates on the charge pump of an ideal-diode, hot-swap or high-side controller, if charging them takes longer than `turn_on_max` (1 ms) or the resistors at the gates take more than `load_share_max` (half) of the pump's current.
+**What it catches.** Several gates on the charge pump of an ideal-diode, hot-swap or high-side controller, if charging them takes longer than `turn_on_max` (1 ms) or the resistors at the gates take more than `load_share_max` (half) of the lowest current the datasheet gives for the pump. Both limits are chosen values, not datasheet figures. An ideal-diode controller turns on slowly by design, its load current in the body diode meanwhile: raise `turn_on_max` where that is acceptable.
 
 **What it leaves out.** A driver without data in the part database, and a charge pump that supplies its gates from a reservoir capacitor: there the capacitor counts, not the current. A single MOSFET is not judged. A MOSFET without a gate charge in the part database adds nothing to the time, so the real time is longer.
 
