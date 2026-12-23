@@ -12,7 +12,7 @@ use erc_analysis::conduction::{Edge, Element};
 use erc_analysis::passive_role::PassiveRole;
 use erc_analysis::value::format_si;
 use erc_model::passive::{PassiveParam, Technology};
-use erc_model::{NetId, PartId, Provenance, Unit};
+use erc_model::{NetId, PartId, Provenance, Subject, Unit};
 use std::collections::BTreeSet;
 use std::f64::consts::TAU;
 
@@ -243,6 +243,12 @@ fn finding(cx: &Ctx, filter: &Filter, resonance: &Resonance, frequency: &Frequen
         .related_parts(filter.caps.iter().copied())
         .related_parts([filter.converter])
         .related_nets([filter.source])
+        // DEC-4 names both rails
+        .covers([
+            Subject::Part(cx.board_id, filter.bead),
+            Subject::Net(cx.board_id, filter.source),
+            Subject::Net(cx.board_id, filter.load),
+        ])
         .message(format!(
             "{name} resonates with the ceramic {caps} on {load} between {} and {}, by its DC current, and nothing damps it: the ripple of {who} at {} gets larger on {load} than on {}",
             hertz(resonance.low),
@@ -307,5 +313,25 @@ mod tests {
             ["PAS-35:net +3V3_A|part FB1", "PAS-35:net +3V3_G|part FB7"],
             "{found:?}"
         );
+    }
+
+    /// One bead, one finding: DEC-4's caution about FB1 and FB7 goes into this check's
+    #[test]
+    fn folds_in_dec_4() {
+        let schematic = "pas-35_undamped_beads";
+        let opts = crate::RunOptions {
+            only: vec!["PAS-35".to_owned(), "DEC-4".to_owned()],
+            ..crate::testing::with_project(schematic)
+        };
+        let report = crate::run(&crate::testing::design(schematic), &opts).unwrap();
+        for bead in ["FB1", "FB7"] {
+            let on: Vec<_> = report
+                .findings
+                .iter()
+                .filter(|f| f.subjects.iter().any(|s| s.name == bead))
+                .map(|f| (f.check.as_str(), &f.also[..]))
+                .collect();
+            assert_eq!(on, [("PAS-35", &["DEC-4".to_owned()][..])], "{bead}");
+        }
     }
 }
