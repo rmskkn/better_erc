@@ -1,12 +1,16 @@
 //! What the view asks: every finding of the scope, waived or not. Which of them show, and in which groups, is the
 //! view's own matter ([`super::order`]), so a letter typed in the filter asks nothing again.
 
+use better_erc::checks::project::today;
+use better_erc::checks::project_file::edit::Edit;
+use better_erc::checks::project_file::waiver::{self, Accepted, FindingWaiver, WaiverStatus};
 use better_erc::model::Subject;
 use better_erc::workspace::query::Selected;
 use better_erc::workspace::query::{FindingFilter, FindingRow, GroupBy, Named, Waived};
 use better_erc::workspace::{ItemRef, ProjectName, Selection, Snapshot};
 use better_erc::{BaselineState, Confidence, Finding, SubjectRef};
 use std::collections::{BTreeMap, VecDeque};
+use std::sync::Arc;
 
 use crate::draw::source;
 use crate::session::Query;
@@ -58,6 +62,11 @@ pub struct Row {
     /// `power.kicad_sch:120, symbol R1`
     pub places: Vec<String>,
     pub waiver: Option<Waiver>,
+    /// A waiver of it by the user git names, without a reason: what the form starts from. `who` is empty when git
+    /// names nobody.
+    pub to_accept: waiver::Waiver,
+    /// Takes its waiver out of the project file; `None` without one
+    pub take_back: Option<Edit>,
 }
 
 /// An item a finding names
@@ -108,15 +117,29 @@ pub struct Key {
     power_state: Option<String>,
 }
 
+impl Key {
+    fn of(found: &FindingRow) -> Key {
+        Key {
+            project: found.project.clone(),
+            board: found.board.clone(),
+            fingerprint: found.fingerprint.clone(),
+            power_state: found.power_state.clone(),
+        }
+    }
+}
+
+/// A finding of a report, with what else its row needs
+struct Source<'s> {
+    selected: &'s Selected,
+    finding: &'s Finding,
+    /// Whom git names in the project's directory; empty for nobody
+    user: Arc<str>,
+}
+
 impl Row {
     /// What the view remembers the open finding by
     pub fn key(&self) -> Key {
-        Key {
-            project: self.found.project.clone(),
-            board: self.found.board.clone(),
-            fingerprint: self.found.fingerprint.clone(),
-            power_state: self.found.power_state.clone(),
-        }
+        Key::of(&self.found)
     }
 
     /// Words that set it apart from a plain finding, each with what it means
@@ -157,7 +180,7 @@ impl Query for FindingsQuery {
             waived: Waived::Show,
             ..FindingFilter::default()
         };
-        let mut sources: BTreeMap<Key, VecDeque<(&Selected, &Finding)>> = BTreeMap::new();
+        let mut sources: BTreeMap<Key, VecDeque<Source<'_>>> = BTreeMap::new();
         let mut checked = Vec::new();
         for selected in &on.projects {
             let project = &selected.snapshot.project;
@@ -169,6 +192,8 @@ impl Query for FindingsQuery {
                 ran: run.report.summary.ran,
                 not_run: run.report.summary.not_run,
             });
+            let user = waiver::git_user(&selected.snapshot.dir).unwrap_or_default();
+            let user: Arc<str> = user.into();
             for f in run.report.findings.iter().chain(&run.report.candidates) {
                 let key = Key {
                     project: project.clone(),
@@ -176,7 +201,11 @@ impl Query for FindingsQuery {
                     fingerprint: f.fingerprint.clone(),
                     power_state: f.state.clone(),
                 };
-                sources.entry(key).or_default().push_back((selected, f));
+                sources.entry(key).or_default().push_back(Source {
+                    selected,
+                    finding: f,
+                    user: user.clone(),
+                });
             }
         }
         let groups = on.findings(&every, GroupBy::Severity);
@@ -184,10 +213,8 @@ impl Query for FindingsQuery {
         Findings {
             rows: rows
                 .filter_map(|found| {
-                    let mut row = Row::bare(found);
-                    let (selected, f) = sources.get_mut(&row.key())?.pop_front()?;
-                    row.fill(&selected.snapshot, f);
-                    Some(row)
+                    let source = sources.get_mut(&Key::of(&found))?.pop_front()?;
+                    Some(Row::of(found, &source))
                 })
                 .collect(),
             not_checked: on
@@ -204,52 +231,71 @@ impl Query for FindingsQuery {
 }
 
 impl Row {
-    fn bare(found: FindingRow) -> Row {
-        Row {
-            found,
-            subjects: Vec::new(),
-            related: Vec::new(),
-            members: Vec::new(),
-            sheets: Vec::new(),
-            facts: Vec::new(),
-            also: Vec::new(),
-            variant: None,
-            places: Vec::new(),
-            waiver: None,
-        }
-    }
-
-    /// Adds what the row of the workspace query leaves out
-    fn fill(&mut self, snapshot: &Snapshot, f: &Finding) {
-        let items = |of: &[SubjectRef]| of.iter().filter_map(|s| Item::of(snapshot, s)).collect();
-        self.subjects = items(&f.subjects);
-        self.related = items(&f.related);
-        let members = self.subjects.iter().flat_map(|s| s.members.iter().cloned());
-        self.members = members.collect();
-        self.sheets = sheets(snapshot, &f.subjects);
+    /// The row of the workspace query with what it leaves out
+    fn of(found: FindingRow, source_of: &Source<'_>) -> Row {
+        let f = source_of.finding;
+        let snapshot = &*source_of.selected.snapshot;
+        let items = |of: &[SubjectRef]| -> Vec<Item> {
+            of.iter().filter_map(|s| Item::of(snapshot, s)).collect()
+        };
+        let subjects = items(&f.subjects);
+        let members = subjects.iter().flat_map(|s| s.members.iter().cloned());
         let figure = |fact: &better_erc::checks::FindingFact| Figure {
             name: fact.name.clone(),
             value: fact.value.clone(),
             source: source(&fact.source),
             is_estimate: fact.source.is_estimate(),
         };
-        self.facts = f.facts.iter().map(figure).collect();
-        self.also = f.also.clone();
-        self.variant = f.variant.clone();
+        let mut places = Vec::new();
         for place in &f.locations {
             let line = place.line.map(|l| format!(":{l}")).unwrap_or_default();
             let text = format!("{}{line}, {}", place.file, place.what);
-            if !self.places.contains(&text) {
-                self.places.push(text);
+            if !places.contains(&text) {
+                places.push(text);
             }
         }
-        self.waiver = f.waiver.as_ref().map(Waiver::of);
+        let accepted = Accepted {
+            who: source_of.user.to_string(),
+            reason: String::new(),
+            date: today(),
+            expires: None,
+        };
+        Row {
+            members: members.collect(),
+            subjects,
+            related: items(&f.related),
+            sheets: sheets(snapshot, &f.subjects),
+            facts: f.facts.iter().map(figure).collect(),
+            also: f.also.clone(),
+            variant: f.variant.clone(),
+            places,
+            waiver: f.waiver.as_ref().map(Waiver::of),
+            // A linked board's finding can have the fingerprint of one on the project's own
+            to_accept: waiver::Waiver::of(f, snapshot.design.boards.len(), &accepted),
+            take_back: take_back(snapshot, f),
+            found,
+        }
     }
 }
 
+/// Takes the waiver that `f` met out of the project file, by the board the file gives it
+fn take_back(snapshot: &Snapshot, f: &Finding) -> Option<Edit> {
+    let met = f.waiver.as_ref()?;
+    let is_it = |w: &&waiver::Waiver| {
+        w.fingerprint == f.fingerprint
+            && w.board.as_ref().is_none_or(|board| *board == f.board)
+            && (&w.who, w.date, &w.reason, w.expires)
+                == (&met.who, met.date, &met.reason, met.expires)
+    };
+    let written = snapshot.project_file.as_ref()?.waivers.iter().find(is_it)?;
+    Some(Edit::RemoveWaiver {
+        fingerprint: written.fingerprint.clone(),
+        board: written.board.clone(),
+    })
+}
+
 impl Waiver {
-    fn of(w: &better_erc::checks::project_file::waiver::FindingWaiver) -> Waiver {
-        use better_erc::checks::project_file::waiver::WaiverStatus;
+    fn of(w: &FindingWaiver) -> Waiver {
         Waiver {
             state: match w.status {
                 WaiverStatus::Applied => WaiverState::Applied,
@@ -257,16 +303,11 @@ impl Waiver {
                 WaiverStatus::Expired => WaiverState::Expired,
             },
             who: w.who.clone(),
-            date: day(&w.date.to_string()),
+            date: waiver::day(w.date),
             reason: w.reason.clone(),
-            expires: w.expires.as_ref().map(|e| day(&e.to_string())),
+            expires: w.expires.map(waiver::day),
         }
     }
-}
-
-/// The day of a time: waivers are dated by the day
-fn day(time: &str) -> String {
-    time.split('T').next().unwrap_or(time).to_owned()
 }
 
 impl Item {
