@@ -13,3 +13,4 @@ mod parts;
 mod power;
 mod projects;
 mod support;
+mod trace;

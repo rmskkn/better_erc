@@ -7,6 +7,7 @@ mod mcu;
 mod nets;
 mod parts;
 mod power;
+mod trace;
 
 pub use boards::{BoardsQuery, BoardsView};
 pub use findings::{FindingsQuery, FindingsView};
@@ -16,6 +17,7 @@ pub use nets::{NetsQuery, NetsView};
 pub(crate) use parts::sheet;
 pub use parts::{PartsQuery, PartsView};
 pub use power::PowerView;
+pub use trace::{TraceQuery, TraceView};
 
 use ve_app::prelude::Widget;
 
@@ -27,6 +29,7 @@ pub(crate) fn fresh() -> Vec<Box<dyn Widget>> {
         Box::<PartsView>::default(),
         Box::<PowerView>::default(),
         Box::<BoardsView>::default(),
+        Box::<TraceView>::default(),
         Box::<McuView>::default(),
         Box::<FootprintReviewView>::default(),
     ]
