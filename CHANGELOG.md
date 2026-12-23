@@ -28,6 +28,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - `APP-10`: The app writes net voltages, power states and links between open projects into the project file.
 - `CFG-3`: The app waives a finding with a reason and an optional last day, and removes waivers.
 - `NET-8`: Power states of the project file apply to checks, calculations and views.
+- `TOOL-29`, `VIEW-52`: Calculations without a known figure are one closed group; `berc calc --all` shows them.
 - `NET-28`: Interfaces besides I2C are recognised with their lines, roles, and CAN and RS-485 termination.
 - `RPT-6`: Calculation: voltage dividers with tolerances and the highest voltage they take.
 - `RPT-9`, `RPT-7`: Calculation: corners, resonance, gain and phase of filters and dividers with a capacitor.

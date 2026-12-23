@@ -31,6 +31,7 @@ These options choose what you see:
 | `--only NAME` | shows one calculation; repeat it for more |
 | `--part R12` | shows only the circuits with this part |
 | `--net VBUS_SENSE` | shows only the circuits with this net |
+| `--all` | shows the entries without a known figure too, instead of only their number and what they lack |
 | `--state NAME` | takes the voltages of a power state from the [project file](project-file.md) |
 | `--variant NAME` | counts the parts that this variant fits |
 | `--set KEY=VALUE` | gives an input to the one calculation in `--only` |
@@ -55,6 +56,19 @@ The first number is the nominal value: every part has exactly the value that is 
 Each entry ends with the values it rests on. A resistance usually comes from the schematic, and a tolerance comes from a field of the symbol, the order code, or the [part facts](parts.md). When no source states the tolerance of a resistor, better_erc assumes 5 % and says so. State the tolerance in the schematic to get narrower ends.
 
 A figure that better_erc cannot work out is `unknown`, and the reason stands beside it. The reason names the missing value and where you can state it. An unknown figure is never shown as zero.
+
+## Entries without a known figure
+
+Some circuits lack so much data that better_erc cannot work out any figure for them. These entries come last and are folded into one group for each calculation, so that they do not hide the entries that have results. The group shows how many entries it holds and which data most of them lack:
+
+```text
+  3 entries without a known figure (--all shows them)
+    Missing most often, in 3 of 3: No source gives the voltage of +BATT: the project file can state it as `voltage` of the net.
+```
+
+State the missing data where the line says, and the entries move up to the others. To see the entries themselves, use `--all` on the command line, or click the group on the Calculations page. The options `--part` and `--net` and the filter of the page also show them.
+
+The JSON output always has every entry. Its field `has_known` is `false` for an entry without a known figure, and the field `missing` of a calculation has the line about the missing data.
 
 ## Voltage dividers
 
