@@ -7,13 +7,16 @@
 //! what its pull-ups give. A translator, a transistor, a switch or a diode ends the network.
 
 use crate::Ctx;
+use crate::conn::protect::stays_off;
 use crate::finding::FindingBuilder;
+use crate::pin::pin_8_standoff::rating;
 use crate::text::{designators, pin_list};
 use erc_analysis::conduction::Element;
 use erc_analysis::graph::net_pins;
 use erc_analysis::interface::can_line;
 use erc_analysis::pins::{Drive, PinUse};
 use erc_analysis::value::format_si;
+use erc_model::class::DiodeKind;
 use erc_model::part_data::Level;
 use erc_model::{Fact, NetId, PartClass, PartId, PinId, Provenance, Unit};
 use std::collections::{BTreeMap, BTreeSet};
@@ -381,7 +384,7 @@ impl Network {
 }
 
 /// Gauss-Jordan elimination of rows with their right-hand sides at the end; `None` for a network nothing holds
-fn eliminate(mut rows: Vec<Vec<f64>>) -> Option<Vec<Vec<f64>>> {
+pub(crate) fn eliminate(mut rows: Vec<Vec<f64>>) -> Option<Vec<Vec<f64>>> {
     /// Siemens below which a net counts as held by nothing (a leak of 1 TΩ)
     const HELD_MIN: f64 = 1e-12;
     for column in 0..rows.len() {
@@ -630,23 +633,64 @@ fn relieved(cx: &Ctx, link: &Link, abs_max: &Fact<Level>, limit: f64, relief: Re
     if series && own_clamp && link.volts - limit <= relief.own_clamp * link.ohms {
         return true;
     }
-    link.ohms >= relief.clamp_ohms && clamped(cx, link.receiver, limit)
+    let driven = match &link.driver {
+        Driver::Pin { pin, rail } => cx.board().pin(*pin).net.map(|net| (net, rail.volts)),
+        Driver::PullUp { .. } => None,
+    };
+    clamped(cx, link.receiver, driven, limit, relief.clamp_ohms)
 }
 
-/// Whether a diode on the board holds the pin's net at a rail no higher than `limit`, or a Zener holds it to ground
-pub(crate) fn clamped(cx: &Ctx, pin: PinId, limit: f64) -> bool {
-    let Some(net) = cx.board().pin(pin).net else {
-        return false;
-    };
+/// Whether a diode on the board holds the line of an input at `limit` or below, with at least `ohms_min` between it
+/// and what drives the line: the net `driven`, or the rails alone. The clamp may sit before a further series resistor.
+pub(crate) fn clamped(
+    cx: &Ctx,
+    pin: PinId,
+    driven: Option<(NetId, f64)>,
+    limit: f64,
+    ohms_min: f64,
+) -> bool {
+    let network = cx.board().pin(pin).net.and_then(|n| Network::around(cx, n));
+    network.is_some_and(|network| {
+        network.nets.iter().any(|net| {
+            has_clamp(cx, *net, limit)
+                && network
+                    .level(cx, driven, *net)
+                    .is_some_and(|(_, ohms)| ohms >= ohms_min)
+        })
+    })
+}
+
+/// Whether a diode holds the net at a rail no higher than `limit`, or a Zener diode not known to be above it does
+fn has_clamp(cx: &Ctx, net: NetId, limit: f64) -> bool {
     cx.conduction()
         .edges_at(net)
         .any(|edge| match edge.element {
             Element::Diode => {
                 edge.a == net && cx.power_tree().volts(edge.b).is_some_and(|v| v <= limit)
             }
-            Element::Zener => edge.b == net && cx.power().is_ground(edge.a),
+            Element::Zener => {
+                edge.b == net
+                    && cx.power().is_ground(edge.a)
+                    && breaks_down_by(cx, edge.part, limit)
+            }
             _ => false,
         })
+}
+
+/// Whether a Zener diode or TVS to ground conducts at `limit`. One without a known voltage is taken to do so if it is
+/// a Zener diode; a TVS is not, as it stands off more than a logic input takes.
+fn breaks_down_by(cx: &Ctx, part: PartId, limit: f64) -> bool {
+    let known = stays_off(cx, part).map(|stated| stated.volts).or_else(|| {
+        let rating = rating(cx, part)?;
+        Some(rating.breakdown_min.unwrap_or(rating.volts))
+    });
+    let tvs = matches!(
+        cx.classes().get(part),
+        PartClass::Diode {
+            kind: Some(DiodeKind::Tvs { .. })
+        }
+    );
+    known.map_or(!tvs, |volts| volts <= limit)
 }
 
 /// The links of one fault, the worst first: one driving part (or its pull-ups' rails) on one rail into one part
