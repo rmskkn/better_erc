@@ -2,6 +2,7 @@
 
 mod draw;
 mod launcher;
+mod mcu;
 mod nets;
 mod panels;
 mod projects;
