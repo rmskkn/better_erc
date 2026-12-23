@@ -233,13 +233,8 @@ fn items(cx: &Ctx, layout: &Layout, domains: &BTreeMap<NetId, NetId>, side: Side
 
 /// The straight pieces of the board's edges and cutouts, those that footprints bring included
 fn cuts(layout: &Layout) -> Vec<Segment> {
-    let own = layout
-        .footprints
-        .iter()
-        .flat_map(|f| &f.graphics)
-        .filter(|s| s.layer == "Edge.Cuts");
     let mut out = Vec::new();
-    for shape in layout.outline().chain(own) {
+    for shape in layout.outline() {
         let points: Vec<Pt> = match &shape.geom {
             Geom::Line(a, b) => vec![*a, *b],
             Geom::Arc { start, mid, end } => vec![*start, *mid, *end],

@@ -139,7 +139,7 @@ fn all_digits(text: &str) -> bool {
 }
 
 /// Whether a word, in capitals, is a revision: `REV`, `REVB`, `VERSION`, `V1` of `V1.2`, or a board number with
-/// its letter (`XY310C`)
+/// its letter (`XY310C`). A `V` after the digits is a voltage (`VIN24V`).
 fn revision_word(word: &str) -> bool {
     if matches!(word, "REVISION" | "VERSION" | "VER") {
         return true;
@@ -156,6 +156,7 @@ fn revision_word(word: &str) -> bool {
         && digits.len() >= 2
         && all_digits(digits)
         && number.len() == digits.len() + 1
+        && !number.ends_with('V')
 }
 
 /// The runs of letters and of digits in a text: `07Nov24` is `07`, `Nov`, `24`
@@ -180,15 +181,23 @@ fn month(run: &str) -> bool {
     MONTHS.iter().any(|m| *m == run || m[..3] == *run)
 }
 
-/// Whether a text without spaces is a date in digits: `2026-05-12`, `12.05.26`, `05/26`
+/// Whether a text without spaces is a date in digits: `2026-05-12`, `12.05.26`, `05/26`. A part has the digits of a
+/// day, a month or a year, so `10/100/1000` is none.
 fn digit_date(text: &str) -> bool {
     let parts: Vec<&str> = text.split(['.', '/', '-']).collect();
     match parts.as_slice() {
         [a, b, c] => {
-            [a, b, c].iter().all(|p| all_digits(p) && p.len() <= 4)
+            [a, b, c]
+                .iter()
+                .all(|p| all_digits(p) && matches!(p.len(), 1 | 2 | 4))
                 && a.len() + b.len() + c.len() >= 4
         }
-        [a, b] => text.contains('/') && [a, b].iter().all(|p| all_digits(p) && p.len() >= 2),
+        [a, b] => {
+            text.contains('/')
+                && [a, b]
+                    .iter()
+                    .all(|p| all_digits(p) && matches!(p.len(), 2 | 4))
+        }
         [year] => matches!(year.len(), 4 | 8) && all_digits(year) && year.starts_with("20"),
         _ => false,
     }
@@ -401,7 +410,17 @@ mod tests {
             assert_eq!(text_marks(text, None), marks(false, false, true), "{text}");
         }
         for text in [
-            "+3V3", "GND", "CR2032", "1 2 3", "A11", "IO0A", "Reverse", "+1.8 V",
+            "+3V3",
+            "GND",
+            "CR2032",
+            "1 2 3",
+            "A11",
+            "IO0A",
+            "Reverse",
+            "+1.8 V",
+            "VIN24V",
+            "10/100",
+            "10/100/1000",
         ] {
             assert_eq!(text_marks(text, None), Marks::default(), "{text}");
         }
