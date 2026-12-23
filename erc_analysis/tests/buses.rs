@@ -188,7 +188,8 @@ fn an_rs485_bus_ends_in_one_resistor_or_in_several() {
         ("RS3", "R3 can be switched on and off by JP3"),
         // Behind 10 Ω in each line
         ("RS4", "R43 R44 120.8"),
-        ("RS5", "R5 120.0"),
+        // Its resistor is drawn and not fitted
+        ("RS5", "missing"),
         ("RS6", "missing"),
         ("RS7", "R7 can be switched on and off by K7"),
         ("RS8", "missing"),

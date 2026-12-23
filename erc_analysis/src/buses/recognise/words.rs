@@ -11,6 +11,9 @@ pub(super) const DATA: &str = "data";
 /// Most data lines of a QSPI, SD or eMMC port
 const DATA_LINES_MAX: u8 = 8;
 
+/// Reads the words of a name as a signal of one kind
+type Read = fn(&[String]) -> Option<Word>;
+
 /// Words and the signal each stands for
 type Table = [(&'static str, &'static str)];
 
@@ -138,7 +141,7 @@ fn read_one(name: &str) -> Option<Word> {
     if is_high_speed_lane(name) {
         return lane(InterfaceKind::HighSpeed, &words);
     }
-    let special: [fn(&[String]) -> Option<Word>; 10] = [
+    let special: [Read; 10] = [
         management,
         debug,
         single_wire,
