@@ -52,6 +52,139 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a test point per rail and at least one ground pad (or a ground loop) per board area
 ```
 
+### `test-4_forty_rails`
+
+<div class="berc-sheet" markdown>
+![The test schematic test-4_forty_rails](../../assets/schematics/test-4_forty_rails.svg#only-light){ width="4712" }
+![The test schematic test-4_forty_rails](../../assets/schematics/test-4_forty_rails-dark.svg#only-dark){ width="4712" }
+</div>
+
+```text
+  suggestion TEST-4 #fgx    rail +12V has no test point
+                            net +12V
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #8gz    rail +1V8_CORE has no test point
+                            net +1V8_CORE
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #8ye    rail +1V8_IO has no test point
+                            net +1V8_IO
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #7dg    rail +1V8_MEM has no test point
+                            net +1V8_MEM
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #wqs    rail +1V8_PLL has no test point
+                            net +1V8_PLL
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #qsk    rail +1V8_RF has no test point
+                            net +1V8_RF
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #5nn    rail +1V8_SENS has no test point
+                            net +1V8_SENS
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #1y9    rail +20V has no test point
+                            net +20V
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #mat    rail +3V3 has no test point
+                            net +3V3
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #a02    rail +3V3_AUX has no test point
+                            net +3V3_AUX
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #vgf    rail +3V3_CORE has no test point
+                            net +3V3_CORE
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #we9    rail +3V3_IO has no test point
+                            net +3V3_IO
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #32b    rail +3V3_MEM has no test point
+                            net +3V3_MEM
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #2dp    rail +3V3_PLL has no test point
+                            net +3V3_PLL
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #ctx    rail +3V3_RF has no test point
+                            net +3V3_RF
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #s35    rail +3V3_SENS has no test point
+                            net +3V3_SENS
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #t59    rail +4V5_AUX has no test point
+                            net +4V5_AUX
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #d63    rail +4V5_CORE has no test point
+                            net +4V5_CORE
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #v3j    rail +4V5_IO has no test point
+                            net +4V5_IO
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #t1r    rail +4V5_MEM has no test point
+                            net +4V5_MEM
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #d5e    rail +4V5_PLL has no test point
+                            net +4V5_PLL
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #19z    rail +4V5_RF has no test point
+                            net +4V5_RF
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #khq    rail +4V5_SENS has no test point
+                            net +4V5_SENS
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #m79    rail +5V has no test point
+                            net +5V
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #edr    rail +5V_AUX has no test point
+                            net +5V_AUX
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #wtq    rail +5V_CORE has no test point
+                            net +5V_CORE
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #nma    rail +5V_IO has no test point
+                            net +5V_IO
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #p9k    rail +5V_MEM has no test point
+                            net +5V_MEM
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #0fw    rail +5V_PLL has no test point
+                            net +5V_PLL
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #841    rail +5V_RF has no test point
+                            net +5V_RF
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #2mb    rail +5V_SENS has no test point
+                            net +5V_SENS
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #p34    rail +7V has no test point
+                            net +7V
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #nxe    rail +8V_AUX has no test point
+                            net +8V_AUX
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #mjx    rail +8V_CORE has no test point
+                            net +8V_CORE
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #pg4    rail +8V_IO has no test point
+                            net +8V_IO
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #773    rail +8V_MEM has no test point
+                            net +8V_MEM
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #ab3    rail +8V_PLL has no test point
+                            net +8V_PLL
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #yk7    rail +8V_RF has no test point
+                            net +8V_RF
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #hd9    rail +8V_SENS has no test point
+                            net +8V_SENS
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #jc3    rail +9V has no test point
+                            net +9V
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+  suggestion TEST-4 #rqw    ground GND has no test point
+                            net GND
+                            fix: a test point per rail and at least one ground pad (or a ground loop) per board area
+```
+
 ### `test-4_rail_test_points`
 
 <div class="berc-sheet" markdown>

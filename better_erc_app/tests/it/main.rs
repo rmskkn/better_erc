@@ -10,5 +10,6 @@ mod mcu;
 mod nets;
 mod panels;
 mod parts;
+mod power;
 mod projects;
 mod support;
