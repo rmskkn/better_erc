@@ -18,11 +18,11 @@
 
 **Example.** A board with a 1.8 V MCU and VTref on the 3.3 V rail: the probe drives 3.3 V into 1.8 V pins. Another with VTref through 1 kΩ "for protection": the probe reads a voltage that sags under its own sense current.
 
-**How to check.** A header pin must be on a net of the target's supply pins, or joined to one by a ferrite, an inductor, a fuse, a jumper or 0 Ω. Reported: a pin that a resistor of up to 4.7 kΩ (`series_resistor_max`) alone feeds from a rail; a header whose only rails differ from every supply of the target, all voltages known; and no supply pin at all. The last two are reported only on a header that carries nothing but the debug port, reset, boot, trace, console and power, since a net the analysis cannot place may be a supply. With VTref in order, a pin of such a header straight on another rail is reported when a converter on the board makes that rail or another connector brings it in: a rail that only the header feeds is a supply from the probe by design. Which of several supplies the debug pins use is not checked.
+**How to check.** A header pin must be on a net of the target's supply pins, or joined to one by a ferrite, an inductor, a fuse, a jumper or 0 Ω. Reported: a pin that a resistor of up to 4.7 kΩ (`series_resistor_max`) alone feeds from a rail; a header whose only rails differ from every supply of the target, all voltages known; and no supply pin at all. The last two are reported only on a header that carries nothing but the debug port, reset, boot, trace, console and power, since a net the analysis cannot place may be a supply. With VTref in order, a pin of such a header straight on another rail is reported when a converter on the board makes that rail or another connector brings it in: a rail that only the header feeds is a supply from the probe by design. Which of several supplies the debug pins use is not checked. The two limits are chosen values: 4.7 kΩ is the usual pull-up, and 5 % is the usual tolerance of a supply.
 
 **Fix.** VTref straight to the target's IO rail; leave the probe's supply pin unconnected unless the board is meant to be powered from the probe, and then feed it in through a diode or switch.
 
-**References.** SEGGER 20-pin (VTref: "must not have a series resistor"; pin 19 5V-Supply, 300 mA); SEGGER 9-pin (VTref); catalogue `BKF-2`, `CONN-15`.
+**References.** [SEGGER J-Link interface description](https://www.segger.com/products/debug-probes/j-link/technology/interface-description/) (VTref: "must not have a series resistor"); [SEGGER 20-pin connector](https://kb.segger.com/20-pin_J-Link_Connector) (pin 19 5V-Target supply, 300 mA); catalogue `BKF-2`, `CONN-15`.
 
 <!-- berc:generated (written by `just book`) -->
 
