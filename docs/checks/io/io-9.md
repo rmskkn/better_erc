@@ -20,7 +20,7 @@
 
 **Example.** On a board with an STM32G0B1, PA9 selects a USB data switch for a connected device, with a pull-down for "connected". PA9 is USART1_TX of the G0B1 ROM bootloader, which drives it high while it runs, so every firmware update through the ROM disconnects that device's USB data.
 
-**How to check.** For each pin in the part data that the bootloader drives high, better_erc takes a net that resistors hold low and that no resistor pulls up, and lists the control inputs of other parts there or behind a series resistor that still leaves them a high level. Not covered: a pin that fights another output, an input without a pull (`IO-3`), the pins of a factory test or of a fault state, and controllers without this part data.
+**How to check.** For each pin in the part data that the bootloader drives high, better_erc takes a net that resistors hold low and that no resistor pulls up, and lists the control inputs of other parts there or behind a series resistor that still leaves them a high level. Only the resistance ahead of the pull-down divides the level: with the pull-down at the pin, a series resistor on to a gate takes nothing off it. `high_min` is the high threshold of a CMOS input, 0.7 of its supply (DS12110 Table 50). Not covered: a pin that fights another output, an input without a pull (`IO-3`), the pins of a factory test or of a fault state, and controllers without this part data.
 
 **Fix.** Move the control to a pin the ROM leaves alone, or make the bootloader's level the harmless one.
 
