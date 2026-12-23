@@ -194,7 +194,12 @@ fn nets_are_compared_by_their_pins() {
 fn git(dir: &Path, args: &[&str]) {
     let out = Command::new("git")
         .args(["-c", "user.name=test", "-c", "user.email=test@example.com"])
-        .args(["-c", "commit.gpgsign=false", "-c", "core.hooksPath=/dev/null"])
+        .args([
+            "-c",
+            "commit.gpgsign=false",
+            "-c",
+            "core.hooksPath=/dev/null",
+        ])
         .args(args)
         .current_dir(dir)
         .env_remove("GIT_DIR")
@@ -285,7 +290,10 @@ fn a_broken_file_in_a_revision_is_named() {
     let main = repository("broken");
     let text = std::fs::read(&main).unwrap();
     std::fs::write(&main, "(kicad_sch (version").unwrap();
-    git(main.parent().unwrap(), &["commit", "--quiet", "-a", "-m", "broken"]);
+    git(
+        main.parent().unwrap(),
+        &["commit", "--quiet", "-a", "-m", "broken"],
+    );
     std::fs::write(&main, text).unwrap();
     let refused = against(&main, &Revision::Git("HEAD".to_owned()));
     let Err(RevisionError::Import { revision, error }) = refused else {
@@ -302,7 +310,11 @@ fn a_sheet_that_no_commit_has_is_unknown_not_added() {
     let sheet = format!("{name}_sensors.kicad_sch");
     let main = root.join(format!("{name}.kicad_sch"));
     std::fs::write(&main, schematic(&format!("{name}/{name}"))).unwrap();
-    std::fs::write(root.join(&sheet), schematic(&format!("{name}/{name}_sensors"))).unwrap();
+    std::fs::write(
+        root.join(&sheet),
+        schematic(&format!("{name}/{name}_sensors")),
+    )
+    .unwrap();
     git(&root, &["init", "--quiet"]);
     git(&root, &["add", main.to_str().unwrap()]);
     git(&root, &["commit", "--quiet", "-m", "without the sheet"]);

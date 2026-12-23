@@ -106,8 +106,12 @@ pub(super) fn form(ui: &mut Ui, id: Id, row: &Row, out: &mut Vec<Request>) {
     });
     let is_cancelled = shown.body == Some(true);
     ui.data_mut(|d| match is_cancelled {
-        true => d.remove::<Form>(id),
-        false => d.insert_temp(id, form),
+        true => {
+            d.remove::<Form>(id);
+        }
+        false => {
+            d.insert_temp(id, form);
+        }
     });
 }
 
