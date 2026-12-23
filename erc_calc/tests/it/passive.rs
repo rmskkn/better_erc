@@ -1,7 +1,7 @@
 //! Passive calculators (RPT-26)
 
 use erc_calc::test_support::{Bench, Built, Pin, close, figure, numbers, reason};
-use erc_calc::{Answer, Entry, Item};
+use erc_calc::{Answer, Entry, Item, Unit, Value};
 
 /// Made up: an electrolytic, a polymer capacitor, a resistor and a thermistor
 const PARTS: &str = r#"
@@ -236,11 +236,12 @@ fn the_drift_of_a_resistor() {
     // 60 K at 25 ppm/K are 0.15 %, and 0.5 % by age
     close(found(&entry, "Drift by temperature"), [0.15; 3]);
     close(found(&entry, "Drift"), [0.65; 3]);
-    let [low, _, high] = found(&entry, "Resistance over life");
-    close(
-        [low, low, high],
-        [9900.0 * 0.9935, 9900.0 * 0.9935, 10100.0 * 1.0065],
-    );
+    // A range without a nominal value: 9.9 kΩ less 0.65 % to 10.1 kΩ and 0.65 %
+    let Value::Range { low, high, unit } = figure(&entry, "Resistance over life").value else {
+        panic!("{entry:#?} has no range");
+    };
+    assert_eq!(unit, Unit::Ohm);
+    close([low, low, high], [9835.65, 9835.65, 10165.65]);
 }
 
 #[test]
