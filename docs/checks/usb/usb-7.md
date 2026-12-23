@@ -18,7 +18,7 @@
 
 **Example.** A receptacle has a fixed 5.1 kΩ Rd on both CC lines, so the board powers up from a C-to-C host with an unprogrammed MCU. The CC lines also reach the UCPD of an STM32, which switches its own Rd on together with its receivers, so enabling PD makes 5.1 kΩ ∥ 5.1 kΩ. Against a 56 kΩ default Rp that is ~0.22 V on CC, at the 0.2 V Ra threshold.
 
-**How to check.** On each CC net count the resistors to ground and to a rail, plus the IC pins whose function includes CC termination (UCPD CCx, TCPC CC). More than one Rd or more than one Rp that can be present together is a finding. A port protector's dead-battery Rd beside a fixed Rd is not checked: look at it by hand.
+**How to check.** On each CC net count the resistors to ground and to a rail, plus the IC pins whose function includes CC termination (UCPD CCx, TCPC CC). More than one Rd or more than one Rp that can be present together is a finding. A port protector's dead-battery Rd beside a fixed Rd is not checked: look at it by hand. `rp_max` (100 kΩ) is a chosen value, not a figure of a standard: the largest Rp of the standard is 56 kΩ.
 
 **Fix.** One termination per pin: either the fixed resistor (and no PD) or the controller's own Rd, with the dead-battery Rd of the controller or the port protector covering the unpowered case (STM32: DBCCx tied to CCx).
 

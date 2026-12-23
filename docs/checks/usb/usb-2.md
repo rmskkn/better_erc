@@ -18,7 +18,7 @@
 
 **Example.** A board routes CC and SBU of a PD-capable receptacle straight to MCU pins (UCPD on CC, SWD on SBU), with no port protector fitted. A CC or SBU short to a 20 V PD VBUS then lands on pins rated far below it.
 
-**How to check.** Follow each CC and SBU net from the connector to the first IC pin. A port protector must be on the path, or the IC pin itself must be rated for the highest VBUS the port can see. State that voltage in the project file under `[nets]` when a Power Delivery port never asks for 20 V.
+**How to check.** Follow each CC and SBU net from the connector to the first IC pin. A port protector must be on the path, or the IC pin itself must be rated for the highest VBUS the port can see. State that voltage in the project file under `[nets]` when a Power Delivery port never asks for 20 V. `clamp_series_min` (100 Ω) and `series_min` (10 kΩ) are chosen values, not figures of a standard. The 20 V taken for a Power Delivery port leaves out the extended power range: state the voltage of such a port in the project file.
 
 **Fix.** A Type-C port protector on CC and SBU (TPD6S300A for both, TCPP01-M12 for sinks); for a 5 V-only port a series resistor plus a clamp may do, but say so.
 
