@@ -97,7 +97,10 @@ pub(super) fn termination(
     if !is_whole {
         return Termination::Unknown("Too many parts lie between the lines to follow".to_owned());
     }
-    let own = members.iter().map(|m| m.part).filter(|p| ends_itself(reader, *p));
+    let own = members
+        .iter()
+        .map(|m| m.part)
+        .filter(|p| ends_itself(reader, *p));
     let own: BTreeSet<PartId> = own.collect();
     if !own.is_empty() {
         let parts = designators(reader, &own);
@@ -109,7 +112,10 @@ pub(super) fn termination(
 /// Why a termination behind switches is not known
 fn switchable(reader: &Reader<'_>, switched: &[Bridge]) -> String {
     let all = |of: fn(&Bridge) -> &BTreeSet<PartId>| -> BTreeSet<PartId> {
-        switched.iter().flat_map(|b| of(b).iter().copied()).collect()
+        switched
+            .iter()
+            .flat_map(|b| of(b).iter().copied())
+            .collect()
     };
     let resistors = designators(reader, &all(|b| &b.resistors));
     let switches = designators(reader, &all(|b| &b.switches));
@@ -128,7 +134,11 @@ fn designators(reader: &Reader<'_>, parts: &BTreeSet<PartId>) -> String {
 fn ends_itself(reader: &Reader<'_>, part: PartId) -> bool {
     let board = reader.inputs.view.board;
     let is_ic = reader.inputs.classes.get(part).is_ic();
-    let mut names = board.part(part).pins.iter().map(|p| board.pin(*p).name.as_str());
+    let mut names = board
+        .part(part)
+        .pins
+        .iter()
+        .map(|p| board.pin(*p).name.as_str());
     is_ic && names.any(|name| matches!(name, "TE" | "TERM" | "TERMEN" | "TERM_EN"))
 }
 

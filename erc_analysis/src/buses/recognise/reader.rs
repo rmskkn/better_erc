@@ -228,7 +228,10 @@ impl<'a> Reader<'a> {
         }
         let name = p.alt.as_deref().unwrap_or(&p.name);
         let own = words::read(name);
-        let by_use = self.uses(part).iter().find_map(|u| Some((*u, read_as(*u, name)?)));
+        let by_use = self
+            .uses(part)
+            .iter()
+            .find_map(|u| Some((*u, read_as(*u, name)?)));
         let reading = |word: Word, told: Told, overrides_net: bool| Reading {
             pin,
             part,

@@ -50,7 +50,9 @@ pub(super) fn interface(
     let mut parts: BTreeSet<PartId> = BTreeSet::new();
     for f in &group {
         let pins = reader.pins(f.net);
-        let pins: Vec<PinId> = pins.filter(|p| reader.is_member(board.pin(*p).part)).collect();
+        let pins: Vec<PinId> = pins
+            .filter(|p| reader.is_member(board.pin(*p).part))
+            .collect();
         parts.extend(pins.iter().map(|p| board.pin(*p).part));
         lines.push(Line {
             signal: f.word.signal.clone(),
@@ -140,8 +142,8 @@ fn lack(kind: InterfaceKind, lines: &[Line]) -> Option<&'static str> {
 /// The clock first, then the data, then the rest
 fn signal_order(signal: &str) -> usize {
     const FIRST: [&str; 19] = [
-        "SCK", "CLK", "BCLK", "LRCLK", "SWCLK", "TCK", "MDC", "CMD", "MOSI", "MISO", "SWDIO", "TMS",
-        "TX", "RX", "CAN_H", "CAN_L", "A", "B", "CS",
+        "SCK", "CLK", "BCLK", "LRCLK", "SWCLK", "TCK", "MDC", "CMD", "MOSI", "MISO", "SWDIO",
+        "TMS", "TX", "RX", "CAN_H", "CAN_L", "A", "B", "CS",
     ];
     let signal = signal.split('/').next().unwrap_or(signal);
     let place = FIRST.iter().position(|s| *s == signal);
@@ -215,9 +217,9 @@ fn role(
     };
     match class {
         _ if is_controller => MemberRole::Controller,
-        PartClass::Ic
-        | PartClass::Memory { .. }
-        | PartClass::Transceiver { .. } => MemberRole::Device,
+        PartClass::Ic | PartClass::Memory { .. } | PartClass::Transceiver { .. } => {
+            MemberRole::Device
+        }
         _ if lines.iter().any(|l| told_by(reader, l, part)) => MemberRole::Device,
         _ => MemberRole::Unknown,
     }
@@ -289,7 +291,10 @@ fn peripheral(reader: &Reader<'_>, kind: InterfaceKind, lines: &[Line]) -> Optio
             if !has_peripheral_name(kind, &line.signal) {
                 continue;
             }
-            let able = pin.signals.iter().filter(|s| is_signal(kind, &line.signal, s));
+            let able = pin
+                .signals
+                .iter()
+                .filter(|s| is_signal(kind, &line.signal, s));
             let able: BTreeSet<&str> = able.map(|s| s.peripheral.as_str()).collect();
             common = Some(match common {
                 Some(known) => known.intersection(&able).copied().collect(),

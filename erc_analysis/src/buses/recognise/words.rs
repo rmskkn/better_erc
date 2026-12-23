@@ -139,7 +139,16 @@ fn read_one(name: &str) -> Option<Word> {
         return lane(InterfaceKind::HighSpeed, &words);
     }
     let special: [fn(&[String]) -> Option<Word>; 10] = [
-        management, debug, single_wire, rs485, can, mii, qspi, i2s, card, dram,
+        management,
+        debug,
+        single_wire,
+        rs485,
+        can,
+        mii,
+        qspi,
+        i2s,
+        card,
+        dram,
     ];
     special
         .iter()
@@ -236,9 +245,10 @@ fn single_wire(words: &[String]) -> Option<Word> {
 
 /// Whether a word names RS-485 or RS-422
 fn is_rs485(word: &str) -> bool {
-    ["RS485", "RS422", "485", "422"]
-        .iter()
-        .any(|name| word.strip_prefix(name).is_some_and(|rest| stem(rest).0.is_empty()))
+    ["RS485", "RS422", "485", "422"].iter().any(|name| {
+        word.strip_prefix(name)
+            .is_some_and(|rest| stem(rest).0.is_empty())
+    })
 }
 
 fn rs485(words: &[String]) -> Option<Word> {
@@ -403,8 +413,9 @@ fn i2s(words: &[String]) -> Option<Word> {
     const OWN: &Table = &[("BCLK", "BCLK"), ("LRCK", "LRCLK"), ("LRCLK", "LRCLK")];
     let kind = InterfaceKind::I2s;
     match prefix(words, &["I2S", "SAI", "TDM"]) {
-        Some(at) => take(kind, words, AUDIO, Some(at))
-            .or_else(|| take(kind, words, AUDIO_CLOCK, Some(at))),
+        Some(at) => {
+            take(kind, words, AUDIO, Some(at)).or_else(|| take(kind, words, AUDIO_CLOCK, Some(at)))
+        }
         None => take(kind, words, OWN, None),
     }
 }

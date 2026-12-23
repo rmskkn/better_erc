@@ -116,7 +116,10 @@ pub(super) fn uses(view: View<'_>, classes: &PartClasses, part: PartId) -> Vec<U
     let bck = names.iter().any(|n| is_bit_clock(n));
     let audio = Use::Audio { sck: !bck };
     let known = [
-        (Use::CanTransceiver, is_can || kind == Some(TransceiverKind::Can)),
+        (
+            Use::CanTransceiver,
+            is_can || kind == Some(TransceiverKind::Can),
+        ),
         (Use::Rs485Transceiver, is_rs485),
         (Use::Rs232Transceiver, kind == Some(TransceiverKind::Rs232)),
         (Use::LinTransceiver, kind == Some(TransceiverKind::Lin)),
@@ -194,7 +197,9 @@ fn function(use_: Use, name: &str) -> Option<Word> {
         }
         Use::Audio { sck } => {
             let clock = |w: &String| look_up(w, AUDIO_CLOCK).filter(|_| sck);
-            let signal = words.iter().find_map(|w| look_up(w, AUDIO).or_else(|| clock(w)))?;
+            let signal = words
+                .iter()
+                .find_map(|w| look_up(w, AUDIO).or_else(|| clock(w)))?;
             Some(Word::of(InterfaceKind::I2s, signal))
         }
         Use::SpiDevice => words.iter().find_map(|w| spi(w)),

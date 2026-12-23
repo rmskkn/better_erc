@@ -128,7 +128,12 @@ fn a_can_bus_has_both_sides_of_its_transceiver() {
     let all = of_kind(&found, InterfaceKind::Can);
     assert_eq!(all.len(), 4);
     assert_eq!(all[0].name.as_deref(), Some("CAN1"));
-    let expected = ["TX /CAN1_TX", "RX /CAN1_RX", "CAN_H /CAN1_H", "CAN_L /CAN1_L"];
+    let expected = [
+        "TX /CAN1_TX",
+        "RX /CAN1_RX",
+        "CAN_H /CAN1_H",
+        "CAN_L /CAN1_L",
+    ];
     assert_eq!(lines(&board, all[0]), expected);
     let expected = ["J1 Connector", "U1 Transceiver"];
     assert_eq!(members(&board, all[0]), expected);
@@ -209,7 +214,10 @@ fn a_termination_needs_both_lines() {
 #[test]
 fn lvds_receivers_are_no_rs485() {
     let found = found(&board("ser-4_lvds_termination"));
-    assert_eq!(of_kind(&found, InterfaceKind::Rs485), Vec::<&Interface>::new());
+    assert_eq!(
+        of_kind(&found, InterfaceKind::Rs485),
+        Vec::<&Interface>::new()
+    );
 }
 
 #[test]
@@ -236,7 +244,10 @@ fn a_chain_and_a_buffer_are_of_the_spi_they_are_on() {
     let members = members(&board, spi);
     assert_eq!(members.len(), 10);
     for member in ["U1 Controller", "U2 Device", "U10 Device", "U9 Unknown"] {
-        assert!(members.iter().any(|m| m == member), "{member} in {members:?}");
+        assert!(
+            members.iter().any(|m| m == member),
+            "{member} in {members:?}"
+        );
     }
     assert_eq!(spi.termination, Termination::NotNeeded);
 }
@@ -245,7 +256,10 @@ fn a_chain_and_a_buffer_are_of_the_spi_they_are_on() {
 fn flash_control_pins_are_data_lines_only_where_a_controller_has_them() {
     let board = board("mem-4_flash_control_pins");
     let found = found(&board);
-    assert_eq!(of_kind(&found, InterfaceKind::Spi), Vec::<&Interface>::new());
+    assert_eq!(
+        of_kind(&found, InterfaceKind::Spi),
+        Vec::<&Interface>::new()
+    );
     let qspi = only(&found, InterfaceKind::Qspi);
     assert_eq!(qspi.name.as_deref(), Some("SPI"));
     let lines = lines(&board, qspi);
@@ -258,7 +272,12 @@ fn flash_control_pins_are_data_lines_only_where_a_controller_has_them() {
     ] {
         assert!(lines.iter().any(|l| l == line), "{line} in {lines:?}");
     }
-    assert!(!lines.iter().any(|l| l.contains("HOLD_6") || l.contains("WP_3")), "{lines:?}");
+    assert!(
+        !lines
+            .iter()
+            .any(|l| l.contains("HOLD_6") || l.contains("WP_3")),
+        "{lines:?}"
+    );
 }
 
 #[test]
@@ -272,7 +291,10 @@ fn a_uart_is_named_from_the_controllers_side() {
     };
     let (lines, members) = link("LINK1").unwrap();
     // The bridge's pins are RXD, TXD, CTS and RTS in this order; the controller's are ports
-    assert_eq!(lines, ["TX /LINK1_A", "RX /LINK1_B", "CTS /LINK1_R", "RTS /LINK1_C"]);
+    assert_eq!(
+        lines,
+        ["TX /LINK1_A", "RX /LINK1_B", "CTS /LINK1_R", "RTS /LINK1_C"]
+    );
     assert_eq!(members, ["U1 Controller", "U2 Device"]);
 }
 
@@ -295,7 +317,9 @@ fn a_card_line_goes_on_behind_a_series_resistor() {
     let all = of_kind(&found, InterfaceKind::Sd);
     let ends: Vec<Vec<String>> = all.iter().map(|i| members(&board, i)).collect();
     assert_eq!(ends.len(), 2);
-    let card = all.iter().find(|i| members(&board, i).contains(&"J1 Connector".to_owned()));
+    let card = all
+        .iter()
+        .find(|i| members(&board, i).contains(&"J1 Connector".to_owned()));
     let card = lines(&board, card.unwrap());
     assert!(card.contains(&"D0 /SD_D0".to_owned()), "{card:?}");
     assert!(card.contains(&"D0 /SD_D0_MCU".to_owned()), "{card:?}");
@@ -329,7 +353,11 @@ fn a_lone_line_is_a_note() {
     let devices = devices.map(|m| board.part(m.part).designator.as_str());
     assert!(devices.clone().any(|d| d == "U2") && devices.clone().any(|d| d == "U3"));
     assert!(matches!(ddr.termination, Termination::Unknown(_)));
-    assert!(found.notes.iter().any(|n| n.contains("/SDR_CKE")), "{:?}", found.notes);
+    assert!(
+        found.notes.iter().any(|n| n.contains("/SDR_CKE")),
+        "{:?}",
+        found.notes
+    );
 }
 
 #[test]
@@ -345,7 +373,9 @@ fn a_debug_port_known_by_its_ports_needs_the_vendor_data() {
     let found = found_with(&board, &mcu);
     let all = of_kind(&found, InterfaceKind::Debug);
     assert_eq!(all.len(), 4);
-    let mut ports = all.iter().filter(|i| lines(&board, i).iter().any(|l| l.contains("PROBE")));
+    let mut ports = all
+        .iter()
+        .filter(|i| lines(&board, i).iter().any(|l| l.contains("PROBE")));
     let port = ports.next().unwrap();
     assert_eq!(lines(&board, port), ["SWCLK /PROBE_B", "SWDIO /PROBE_A"]);
     assert_eq!(members(&board, port), ["J4 Connector", "U4 Device"]);
@@ -362,5 +392,10 @@ fn a_debug_pin_used_as_an_output_is_no_debug_port() {
         .iter()
         .flat_map(|i| lines(&board, i))
         .collect();
-    assert!(!nets.iter().any(|n| n.contains("LED_DRV") || n.contains("BTN")), "{nets:?}");
+    assert!(
+        !nets
+            .iter()
+            .any(|n| n.contains("LED_DRV") || n.contains("BTN")),
+        "{nets:?}"
+    );
 }
