@@ -21,6 +21,8 @@ pub enum GroupCount {
     Known(usize),
     /// How many of something the row's item holds, such as a controller's conflicts: with 0 the row still takes a click
     Inside(usize),
+    /// Something else to say of the row's item, such as a rail's `3.3 V` or `off`; the row takes a click
+    Text(String),
     /// Why it is not known
     Unknown(String),
 }
@@ -59,6 +61,7 @@ impl<F: GroupFilter> Filtered<'_, F> {
         let label = group.filter.label();
         let count = match &group.count {
             GroupCount::Known(count) | GroupCount::Inside(count) => count.to_string(),
+            GroupCount::Text(text) => text.clone(),
             GroupCount::Unknown(_) => "—".to_owned(),
         };
         let response = paint(ui, group.icon, (&label, &count), (is_on, is_current));
