@@ -1,6 +1,6 @@
 //! Which nets are on in a state, and the states worth a look.
 
-use super::{Cause, Control, Feed, Level, PowerState, PowerStates};
+use super::{Bias, Cause, Control, EVERYTHING_ON, Feed, Level, PowerState, PowerStates};
 use crate::power::Power;
 use erc_model::{Board, NetId, PartId, PinId};
 use std::collections::{BTreeMap, BTreeSet};
@@ -8,7 +8,47 @@ use std::collections::{BTreeMap, BTreeSet};
 /// How often the rails are worked out again when a feed is on while a rail is off
 const ROUNDS_MAX: usize = 8;
 
-type Levels = BTreeMap<NetId, Level>;
+pub(super) type Levels = BTreeMap<NetId, Level>;
+
+/// Whether a control that no pin drives lets power pass
+fn passes(control: &Control, levels: &Levels, before: &Levels) -> Level {
+    match control {
+        Control::Always => Level::On,
+        Control::Never => Level::Off,
+        Control::Rails { rails, inverted } => {
+            let from = if *inverted { before } else { levels };
+            let level = |net: &NetId| from.get(net).copied().unwrap_or(Level::Off);
+            let all = rails.iter().map(level).min().unwrap_or(Level::Unknown);
+            match (all, inverted) {
+                (level, false) => level,
+                (Level::On, true) => Level::Off,
+                (Level::Unknown, true) => Level::Unknown,
+                (Level::Off, true) => Level::On,
+            }
+        }
+        Control::Driven { .. } | Control::Unknown => Level::Unknown,
+    }
+}
+
+/// A level with the unknown taken as on
+fn known(level: Level) -> Level {
+    match level {
+        Level::Unknown => Level::On,
+        level => level,
+    }
+}
+
+impl Bias {
+    /// What the bias rails let the part do
+    pub(super) fn level(&self, levels: &Levels) -> Level {
+        let level = |net: &NetId| levels.get(net).copied().unwrap_or(Level::Off);
+        match self.rails.iter().map(level).min() {
+            None | Some(Level::On) => Level::On,
+            Some(Level::Off) if self.is_required => Level::Off,
+            Some(Level::Off | Level::Unknown) => Level::Unknown,
+        }
+    }
+}
 
 impl PowerStates {
     /// The level of every net power may reach, with `causes` in effect. `guess` takes everything unknown as on, but
@@ -66,6 +106,9 @@ impl PowerStates {
                     waiting.entry(*rail).or_default().push(feed);
                 }
             }
+            for rail in feed.bias.iter().flat_map(|b| &b.rails) {
+                waiting.entry(*rail).or_default().push(feed);
+            }
         }
         let live = levels.iter().filter(|(_, level)| **level > Level::Off);
         let mut open: Vec<NetId> = live.map(|(net, _)| *net).collect();
@@ -86,7 +129,7 @@ impl PowerStates {
         levels
     }
 
-    /// Whether a feed passes what is in front of it
+    /// Whether a feed passes what is in front of it: its control lets it, and it has its bias supply
     pub(super) fn condition(
         &self,
         feed: &Feed,
@@ -95,32 +138,44 @@ impl PowerStates {
         causes: &BTreeSet<Cause>,
         guess: bool,
     ) -> Level {
-        let of = |levels: &Levels, net: &NetId| levels.get(net).copied().unwrap_or(Level::Off);
-        match &feed.control.value {
-            Control::Always => Level::On,
-            Control::Never => Level::Off,
-            Control::Rails { rails, inverted } => {
-                let from = if *inverted { before } else { levels };
-                let all = rails.iter().map(|r| of(from, r)).min();
-                match (all.unwrap_or(Level::Unknown), inverted) {
-                    (level, false) => level,
-                    (Level::On, true) => Level::Off,
-                    (Level::Unknown, true) => Level::Unknown,
-                    (Level::Off, true) => Level::On,
-                }
-            }
-            Control::Driven { driver, high, .. } => {
+        let control = &feed.control.value;
+        let control = match control {
+            Control::Driven {
+                driver,
+                high,
+                others,
+                idle,
+            } => {
                 let changed = causes.contains(&Cause::SwitchedOff(*driver));
-                if (self.usual.get(driver) == Some(high)) == changed {
-                    Level::Off
-                } else {
-                    Level::On
+                let is_on = (self.usual.get(driver) == Some(high)) != changed;
+                // What a state switches off stays off, also when the driver goes down with it
+                let is_dead = is_on && self.is_dead(*driver, before);
+                match idle.as_deref() {
+                    _ if !is_on => Level::Off,
+                    _ if !is_dead => Level::On,
+                    Some(idle) if others.iter().all(|pin| self.is_dead(*pin, before)) => {
+                        let level = passes(idle, levels, before);
+                        if guess { known(level) } else { level }
+                    }
+                    _ if guess => Level::On,
+                    _ => Level::Unknown,
                 }
             }
             Control::Unknown if causes.contains(&Cause::Unclear(feed.part)) => Level::Off,
             Control::Unknown if guess => Level::On,
-            Control::Unknown => Level::Unknown,
-        }
+            _ => passes(control, levels, before),
+        };
+        let bias = feed.bias.as_ref().map_or(Level::On, |b| b.level(levels));
+        control.min(if guess { known(bias) } else { bias })
+    }
+
+    /// Whether the part of a driving pin has none of its supplies. Nothing in `before` is known in the first round, and
+    /// the part has them.
+    fn is_dead(&self, driver: PinId, before: &Levels) -> bool {
+        self.supplies.get(&driver).is_some_and(|nets| {
+            nets.iter()
+                .all(|net| before.get(net) == Some(&Level::Off))
+        })
     }
 
     /// Fills in the states from the sources and feeds
@@ -132,7 +187,9 @@ impl PowerStates {
             PowerState {
                 name,
                 causes,
+                source: None,
                 levels,
+                volts: BTreeMap::new(),
             }
         };
         // Whether some rail, or some net at all, differs from the state with everything on
@@ -141,7 +198,7 @@ impl PowerStates {
                 .iter()
                 .any(|(net, l)| (!rails || power.is_rail(*net)) && b.level(*net) != Some(*l))
         };
-        let all_on = state("everything on".to_owned(), BTreeSet::new(), false);
+        let all_on = state(EVERYTHING_ON.to_owned(), BTreeSet::new(), false);
         let mut found = Vec::new();
         for driver in this.usual.keys().copied() {
             let name = format!("{} off", this.switched_rails(board, power, driver));
@@ -167,7 +224,7 @@ impl PowerStates {
             found.into_iter().partition(|s| differs(&all_on, s, true));
         states.insert(0, all_on);
 
-        let supposed = state("everything on".to_owned(), BTreeSet::new(), true);
+        let supposed = state(EVERYTHING_ON.to_owned(), BTreeSet::new(), true);
         let unclear: BTreeSet<PartId> = this
             .feeds
             .iter()

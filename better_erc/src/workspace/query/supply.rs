@@ -122,10 +122,7 @@ impl On<'_> {
         let mut open = vec![net];
         while let Some(net) = open.pop() {
             for feed in self.feeds().iter().filter(|f| f.to == net) {
-                let mut before = vec![feed.from];
-                if let Control::Rails { rails, .. } = &feed.control.value {
-                    before.extend(rails);
-                }
+                let before = self.circuit.analyses.power_states.rests_on(feed);
                 open.extend(before.into_iter().filter(|n| behind.insert(*n)));
             }
         }
@@ -149,6 +146,10 @@ impl On<'_> {
 
     /// Why a net is off in a state: what sets the state apart, else what holds it off with everything on
     fn why_off(&self, state: &PowerState, net: NetId) -> Why {
+        if state.source.is_some() {
+            let why = format!("the project file has it off in the state `{}`", state.name);
+            return (why, Vec::new());
+        }
         let resting = self.circuit.states().first();
         if !resting.is_some_and(|s| s.is_off(net)) {
             let behind = self.behind(net);
@@ -222,6 +223,13 @@ impl On<'_> {
         while let Some(net) = open.pop_front() {
             for feed in self.feeds().iter().filter(|f| f.to == net) {
                 let part = self.designator(feed.part);
+                let bias = feed.bias.as_ref().filter(|b| b.is_required);
+                let lost = bias.and_then(|b| b.rails.iter().find(|r| is_off(**r)));
+                if let Some(rail) = lost.filter(|_| !is_off(feed.from)) {
+                    let rail = self.net(*rail);
+                    let why = format!("{part} has no bias supply: {} is off", rail.name);
+                    return Some((why, vec![rail]));
+                }
                 match &feed.control.value {
                     Control::Never => {
                         let item = feed
@@ -269,6 +277,13 @@ impl On<'_> {
 
     /// Why it is not known whether a net is on: the first feed to it that may be on and is not known to be
     fn why_unknown(&self, state: &PowerState, net: NetId) -> Why {
+        if state.source.is_some() {
+            let why = format!(
+                "the state `{}` of the project file does not say, and nothing in it decides",
+                state.name
+            );
+            return (why, Vec::new());
+        }
         let unknown = |net: NetId| state.level(net) == Some(Level::Unknown);
         let feeds = self.feeds().iter().filter(|f| f.to == net);
         for feed in feeds.filter(|f| state.level(f.from).is_some_and(|l| l != Level::Off)) {
@@ -277,6 +292,12 @@ impl On<'_> {
                 let from = self.net(feed.from);
                 let why = format!("{part} feeds it from {}, itself unknown", from.name);
                 return (why, vec![from]);
+            }
+            let mut bias = feed.bias.iter().flat_map(|b| &b.rails);
+            if let Some(rail) = bias.find(|r| !state.is_on(**r)) {
+                let rail = self.net(*rail);
+                let why = format!("{part} also needs {}, which is not known to be on", rail.name);
+                return (why, vec![rail]);
             }
             match &feed.control.value {
                 Control::Unknown => {
@@ -290,7 +311,13 @@ impl On<'_> {
                         return (why, vec![rail]);
                     }
                 }
-                Control::Always | Control::Never | Control::Driven { .. } => {}
+                // A driver switches one way or the other, unless its part is off
+                Control::Driven { driver, .. } => {
+                    let driver = self.pin(*driver);
+                    let why = format!("{} switches {part} and has no supply", driver.name);
+                    return (why, vec![driver]);
+                }
+                Control::Always | Control::Never => {}
             }
         }
         ("no source is known to feed it".to_owned(), Vec::new())
