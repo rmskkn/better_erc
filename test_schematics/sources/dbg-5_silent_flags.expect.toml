@@ -187,6 +187,7 @@ subjects = ["net /CS", "part U9"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /CS", "pin U9.6"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
@@ -344,18 +345,22 @@ subjects = ["net GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /MISO"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /MOSI"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCLK"]
+cause = "DBG-18"
 
 [[finding]]
 check = "WIRE-1"

@@ -27,10 +27,27 @@ subjects = ["net +5V"]
 [[finding]]
 check = "DEC-10"
 subjects = ["net +3V3"]
+cause = "RAIL-5"
 
 [[finding]]
 check = "DEC-7"
 subjects = ["net +3V3", "part U10"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U11"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U12"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U13"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U14"]
 
 [[finding]]
 check = "DEC-7"
@@ -91,30 +108,65 @@ subjects = ["net /CAN4_H", "net /CAN4_L", "part K4", "part R6"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /CAN1_TX", "pin U1.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /CAN2_TX", "pin U2.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /CAN3_TX", "pin U3.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /CAN4_TX", "pin U4.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /CAN5_TX", "pin U5.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /CAN6_TX", "pin U6.1"]
+cause = "WIRE-1"
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /TERM14", "pin U14.7"]
+cause = "WIRE-1"
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /TX11", "pin U11.4"]
+cause = "WIRE-1"
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /TX12", "pin U12.4"]
+cause = "WIRE-1"
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /TX13", "pin U13.4"]
+cause = "WIRE-1"
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /TX14", "pin U14.4"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-11"
 subjects = ["net /TERM1", "part Q1"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /TERM1", "part Q11"]
 
 [[finding]]
 check = "IO-11"
@@ -154,6 +206,22 @@ subjects = ["part C2", "part C90"]
 
 [[finding]]
 check = "NAME-5"
+subjects = ["part J11", "part J6"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part K12", "part K4"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part Q11", "part Q3"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R11", "part R8"]
+
+[[finding]]
+check = "NAME-5"
 subjects = ["part U10", "part U6"]
 
 [[finding]]
@@ -167,6 +235,22 @@ subjects = ["net +5V"]
 also = ["RAIL-1"]
 
 [[finding]]
+check = "SER-13"
+subjects = ["part J6", "part R8", "part U6"]
+
+[[finding]]
+check = "SER-25"
+subjects = ["part K4"]
+
+[[finding]]
+check = "SER-3"
+subjects = ["part K12"]
+
+[[finding]]
+check = "SER-3"
+subjects = ["part K13"]
+
+[[finding]]
 check = "SER-3"
 subjects = ["part K3"]
 
@@ -176,11 +260,31 @@ subjects = ["part Q1"]
 
 [[finding]]
 check = "SER-3"
+subjects = ["part Q11"]
+
+[[finding]]
+check = "SER-3"
 subjects = ["part Q2", "part Q3"]
 
 [[finding]]
 check = "TEST-1"
 subjects = ["part U1", "pin U1.1", "pin U1.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U11", "pin U11.1", "pin U11.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U12", "pin U12.1", "pin U12.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U13", "pin U13.1", "pin U13.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U14", "pin U14.1", "pin U14.4", "pin U14.7"]
 
 [[finding]]
 check = "TEST-1"
@@ -261,3 +365,39 @@ subjects = ["net /CAN6_RX", "pin U6.4"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /CAN6_TX", "pin U6.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RX11", "pin U11.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RX12", "pin U12.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RX13", "pin U13.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RX14", "pin U14.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TERM14", "pin U14.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TX11", "pin U11.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TX12", "pin U12.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TX13", "pin U13.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TX14", "pin U14.4"]

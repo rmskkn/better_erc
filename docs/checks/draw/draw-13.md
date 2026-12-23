@@ -14,7 +14,7 @@
 
 On the parent sheet the sheet symbols are the block diagram; inputs left, outputs right make it read as signal flow.
 
-Found from the shape and the edge of each sheet pin: an `input` pin on the right edge or an `output` pin on the left edge is a finding, one per sheet symbol, naming every such pin.
+Found from the shape and the edge of each sheet pin: an `input` pin on the right edge or an `output` pin on the left edge is a finding. There is one finding per sheet, and it lists every such symbol and pin.
 
 **Scope.** Bidirectional, tri-state and passive pins have no flow and may sit on either side. Pins on the top or bottom edge, where power belongs, are not checked.
 
@@ -34,11 +34,8 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
-  suggestion DRAW-13 #q7j   sheet Backwards at x 127 y 50.8 has input IN on its right and output OUT on its left
-                            sheet /, item sheet Backwards
-                            fix: move input pins to the left edge and output pins to the right
-  suggestion DRAW-13 #0pa   sheet Output left at x 203.2 y 50.8 has output OUT on its left
-                            sheet /, item sheet Output left
+  suggestion DRAW-13 #nsk   sheet Backwards at x 127 y 50.8 has input IN on its right and output OUT on its left; sheet Output left at x 203.2 y 50.8 has output OUT on its left
+                            sheet /
                             fix: move input pins to the left edge and output pins to the right
 ```
 

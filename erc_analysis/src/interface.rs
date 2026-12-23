@@ -3,7 +3,8 @@
 //! until pin roles come from part data (NET-7). A name is split into alternates at `/` (`PA12/USB_DP`) and words at
 //! `_`, spaces and dots; `+` and `-` stay in a word (`D+`, `TX1-`).
 
-use crate::names::{Half, Signal, base, diff_half, interface_signals};
+use crate::names::{Half, Signal, base, diff_half, functions, interface_signals};
+use erc_model::{Board, PartId, PinId};
 
 fn alternates(name: &str) -> impl Iterator<Item = Vec<String>> + '_ {
     let plain = name.replace("~{", "").replace(['}', '#'], "");
@@ -42,6 +43,18 @@ pub fn can_line(name: &str) -> Option<Half> {
         Signal::CanL => Some(Half::Neg),
         _ => None,
     })
+}
+
+/// The pins of a CAN or RS-485 transceiver that switch a termination inside it (`TE`, `TERM`, `TERM_EN`, `TERM_RX`,
+/// `TERM_TX`), in pin order
+pub fn termination_pins(board: &Board, transceiver: PartId) -> Vec<PinId> {
+    let switches = |name: &str| {
+        let functions = functions(name);
+        let mut names = functions.iter().map(|f| f.name.as_str());
+        names.any(|n| matches!(n, "TE" | "TERM" | "TERMEN" | "TERMRX" | "TERMTX"))
+    };
+    let pins = board.part(transceiver).pins.iter().copied();
+    pins.filter(|p| switches(&board.pin(*p).name)).collect()
 }
 
 /// What an SD card socket or eMMC pin is for

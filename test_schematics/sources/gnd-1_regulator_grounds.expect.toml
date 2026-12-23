@@ -1,0 +1,156 @@
+# What better_erc finds on gnd-1_regulator_grounds.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C1", "part C11", "part C12", "part C2", "part C6", "part C7"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board gnd-1_regulator_grounds"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R1", "part R10", "part R2", "part R5", "part R6", "part R9"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL", "net /SDA"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3_B", "part U4"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW1", "part U1"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW2", "part U2"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW3", "part U3"]
+
+[[finding]]
+check = "GND-1"
+subjects = ["net AGND_2", "net AGND_3", "net GND"]
+
+[[finding]]
+check = "GND-3"
+subjects = ["net AGND_2", "net GND", "part NT2", "part U2"]
+
+[[finding]]
+check = "GND-3"
+subjects = ["net AGND_3", "net GND", "part NT3", "part R13", "part U3"]
+
+[[finding]]
+check = "I2C-1"
+subjects = ["net /SCL", "net /SDA"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /SCL", "pin U4.3"]
+cause = "WIRE-1"
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C11", "part C4", "part C6", "part C9"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R11", "part R13", "part R3", "part R5", "part R7", "part R9"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +12V", "part J1", "part U1", "part U2", "part U3"]
+
+[[finding]]
+check = "SHORT-3"
+subjects = ["net AGND_3", "net GND", "part NT3", "part R13"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.3", "pin U4.4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net AGND_1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net AGND_2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net AGND_3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL"]
+cause = "DBG-18"
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA"]
+cause = "DBG-18"
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SCL", "pin U4.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SDA", "pin U4.4"]

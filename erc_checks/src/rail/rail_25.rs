@@ -1,6 +1,6 @@
 //! `RAIL-25` Input range below the regulator's minimum Vin or UVLO
 
-use super::rail_input::{USB_VBUS_MIN, low_end};
+use super::rail_input::{USB_PARAMS, low_end};
 use crate::meta::*;
 use crate::{Ctx, Finding};
 use erc_analysis::power_tree::ConverterKind;
@@ -24,7 +24,7 @@ static META: CheckMeta = CheckMeta {
         Need::PartDb,
     ],
     overlaps: &["RATE-12"],
-    params: &[USB_VBUS_MIN],
+    params: USB_PARAMS,
 };
 
 impl Check for Rail25 {
@@ -90,5 +90,12 @@ mod tests {
             ["RAIL-25:net VBAT|part U1", "RAIL-25:net VIN_SYS|part U2"],
             "{found:?}"
         );
+    }
+
+    /// U3 on a Micro-B port. Right: U1 and U2 on a Type-C port, behind a fuse and behind a load switch
+    #[test]
+    fn usb_minimum_by_the_connector() {
+        let found = crate::testing::fingerprints(&super::Rail25, "rail-25_usb_ports");
+        assert_eq!(found, ["RAIL-25:net /VBUS_B|part U3"], "{found:?}");
     }
 }

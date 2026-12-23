@@ -92,10 +92,12 @@ subjects = ["net /SW2", "part U2"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /FB1", "pin U1.5"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /FB2", "pin U2.5"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "NAME-13"

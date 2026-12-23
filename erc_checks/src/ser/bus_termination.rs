@@ -2,10 +2,13 @@
 
 use super::bus_transceiver::{terminates_itself, wired};
 use super::line_resistance::{Between, Current, between};
+use crate::meta::{CheckMeta, Severity};
+use crate::text::designators;
 use crate::{Ctx, Finding};
 use erc_analysis::conduction::Element;
 use erc_analysis::graph::net_pins;
-use erc_model::{NetId, PartClass, PartId, Provenance};
+use erc_analysis::value::format_si;
+use erc_model::{NetId, PartClass, PartId, Provenance, Unit};
 use std::collections::{BTreeMap, BTreeSet};
 
 /// The most parts on a way from one line to the other: a relay contact, two halves and the contact back, and two more
@@ -15,6 +18,9 @@ const STEPS_MAX: usize = 20_000;
 
 /// The most resistors in parallel that make up a termination behind a switch
 const PARALLEL_MAX: f64 = 4.0;
+
+/// How a termination goes on a node that can sit anywhere on a CAN or RS-485 bus
+pub(super) const SWITCHED: &str = "120 Ω behind a switch, a mechanical relay or a solder jumper";
 
 /// A bus as this board carries it
 pub(super) struct Bus {
@@ -101,6 +107,18 @@ impl Bus {
     /// The place the project states for a connector of the bus (`connectors.REF.bus_end`); an end wins over a middle.
     /// A bus with connectors and no statement is noted, for `check` is quiet on it.
     pub fn place(&self, cx: &Ctx, check: &str) -> Option<Place> {
+        let place = self.stated_place(cx);
+        if let (None, Some(first)) = (place, self.connectors.first()) {
+            cx.note(format!(
+                "{check}: the project file does not say whether this board ends the bus on {0}: set `connectors.{0}.bus_end`",
+                cx.board().part(*first).designator
+            ));
+        }
+        place
+    }
+
+    /// The place as [`Bus::place`] has it, with no note
+    pub fn stated_place(&self, cx: &Ctx) -> Option<Place> {
         let b = cx.board();
         let stated: Vec<Place> = self
             .connectors
@@ -113,14 +131,7 @@ impl Bus {
                 })
             })
             .collect();
-        let place = stated.iter().find(|p| p.end).or(stated.first()).copied();
-        if let (None, Some(first)) = (place, self.connectors.first()) {
-            cx.note(format!(
-                "{check}: the project file does not say whether this board ends the bus on {0}: set `connectors.{0}.bus_end`",
-                b.part(*first).designator
-            ));
-        }
-        place
+        stated.iter().find(|p| p.end).or(stated.first()).copied()
     }
 
     pub fn termination(&self, cx: &Ctx, ohms: Ohms) -> Termination {
@@ -181,7 +192,7 @@ pub(super) fn stated(cx: &Ctx, place: Place) -> (String, bool, Provenance) {
 /// The finding of a bus end without a termination
 pub(super) fn missing(
     cx: &Ctx,
-    meta: &'static crate::meta::CheckMeta,
+    meta: &'static CheckMeta,
     bus: &Bus,
     place: Place,
     bus_name: &str,
@@ -193,7 +204,7 @@ pub(super) fn missing(
     let tail = if unfitted.is_empty() {
         String::new()
     } else {
-        let names = crate::text::designators(cx, unfitted.iter().copied());
+        let names = designators(cx, unfitted.iter().copied());
         format!("; {names} between the lines is not fitted")
     };
     let (name, value, source) = stated(cx, place);
@@ -204,16 +215,142 @@ pub(super) fn missing(
         .related_parts(unfitted)
         .message(format!(
             "{bus_name} bus of {} on {connector}: this board ends the bus, but no termination joins its lines{tail}",
-            crate::text::designators(cx, bus.transceivers.iter().copied()),
+            designators(cx, bus.transceivers.iter().copied()),
         ))
         .fact(name, value, source)
         .fix(fix)
         .build()
 }
 
+pub(super) fn resistors<'a>(
+    cx: &Ctx,
+    parts: impl IntoIterator<Item = &'a PartId>,
+) -> BTreeSet<PartId> {
+    parts
+        .into_iter()
+        .copied()
+        .filter(|p| cx.classes().get(*p).is_resistor())
+        .collect()
+}
+
+/// The warning on a fixed termination of a node in the middle of the bus. `effect` is what a third termination does.
+pub(super) fn extra(
+    cx: &Ctx,
+    meta: &'static CheckMeta,
+    bus: &Bus,
+    place: Place,
+    bus_name: &str,
+    fixed: &Between,
+    effect: &str,
+) -> Finding {
+    let resistors = resistors(cx, &fixed.parts);
+    let names = designators(cx, resistors.iter().copied());
+    let terminate = if resistors.len() == 1 {
+        "terminates"
+    } else {
+        "terminate"
+    };
+    let (name, value, source) = stated(cx, place);
+    cx.finding(meta)
+        .severity(Severity::Warning)
+        .parts(bus.transceivers.iter().copied())
+        .part(place.connector)
+        .parts(resistors)
+        .related_nets(bus.lines.iter().flatten().copied())
+        .message(format!(
+            "{bus_name} bus of {} on {}: this board sits in the middle of the bus, but {names} always {terminate} it with {}: a third termination {effect}",
+            designators(cx, bus.transceivers.iter().copied()),
+            cx.board().part(place.connector).designator,
+            format_si(fixed.ohms, Unit::Ohm),
+        ))
+        .fact(name, value, source)
+        .fix("leave the termination to the two ends of the bus, or put it behind a switch, a mechanical relay or a solder jumper")
+        .build()
+}
+
+/// The suggestion on a fixed termination of a bus that leaves the board, where the project states no place
+pub(super) fn unstated(
+    cx: &Ctx,
+    meta: &'static CheckMeta,
+    bus: &Bus,
+    bus_name: &str,
+    fixed: &Between,
+) -> Option<Finding> {
+    let connector = *bus.connectors.first()?;
+    let resistors = resistors(cx, &fixed.parts);
+    let reference = &cx.board().part(connector).designator;
+    let terminate = if resistors.len() == 1 {
+        "terminates"
+    } else {
+        "terminate"
+    };
+    Some(
+        cx.finding(meta)
+            .severity(Severity::Suggestion)
+            .parts(bus.transceivers.iter().copied())
+            .part(connector)
+            .parts(resistors.iter().copied())
+            .related_nets(bus.lines.iter().flatten().copied())
+            .message(format!(
+                "{bus_name} bus of {} leaves the board on {reference}, and {} always {terminate} it with {}: that is right only at an end of the bus",
+                designators(cx, bus.transceivers.iter().copied()),
+                designators(cx, resistors.iter().copied()),
+                format_si(fixed.ohms, Unit::Ohm),
+            ))
+            .fix(format!(
+                "{SWITCHED}; on a board that always ends the bus, set `connectors.{reference}.bus_end = true`"
+            ))
+            .build(),
+    )
+}
+
+/// The suggestion on one fixed resistance that stands for both terminations, about 60 Ω, where the bus leaves the
+/// board. Two resistors of 120 Ω side by side are no such one.
+pub(super) fn doubled(
+    cx: &Ctx,
+    meta: &'static CheckMeta,
+    bus: &Bus,
+    place: Option<Place>,
+    bus_name: &str,
+    ohms: Ohms,
+) -> Option<Finding> {
+    let connector = place
+        .map(|p| p.connector)
+        .or(bus.connectors.first().copied())?;
+    let way = ways(cx, &bus.lines, ohms)
+        .into_iter()
+        .find(|way| way.fixed && way.ohms < ohms.min)?;
+    let resistors = resistors(cx, &way.parts);
+    let finding = cx
+        .finding(meta)
+        .severity(Severity::Suggestion)
+        .parts(bus.transceivers.iter().copied())
+        .part(connector)
+        .parts(resistors.iter().copied())
+        .related_nets(bus.lines.iter().flatten().copied())
+        .message(format!(
+            "{bus_name} bus of {} leaves the board on {}, but {} puts both of its terminations here ({}): the far end of the cable reflects, and a termination there would be a third",
+            designators(cx, bus.transceivers.iter().copied()),
+            cx.board().part(connector).designator,
+            designators(cx, resistors.iter().copied()),
+            format_si(way.ohms, Unit::Ohm),
+        ))
+        .fix(SWITCHED);
+    let finding = match place {
+        Some(place) => {
+            let (name, value, source) = stated(cx, place);
+            finding.fact(name, value, source)
+        }
+        None => finding,
+    };
+    Some(finding.build())
+}
+
 /// A way from the high line to the low line through a resistance
 pub(super) struct Way {
     pub parts: Vec<PartId>,
+    /// The nets between the parts, those on the lines included: part `i` joins net `i` and net `i + 1`
+    pub nets: Vec<NetId>,
     pub ohms: f64,
     /// Nothing on it opens, and every value reads
     pub fixed: bool,
@@ -231,7 +368,6 @@ struct Step {
 }
 
 struct Walk {
-    nets: Vec<NetId>,
     way: Way,
     /// The one unpaired part it passed, and how often
     unpaired: Option<(PartId, usize)>,
@@ -244,9 +380,9 @@ pub(super) fn ways(cx: &Ctx, lines: &[BTreeSet<NetId>; 2], ohms: Ohms) -> Vec<Wa
     let mut open: Vec<Walk> = high
         .iter()
         .map(|net| Walk {
-            nets: vec![*net],
             way: Way {
                 parts: Vec::new(),
+                nets: vec![*net],
                 ohms: 0.0,
                 fixed: true,
             },
@@ -257,12 +393,12 @@ pub(super) fn ways(cx: &Ctx, lines: &[BTreeSet<NetId>; 2], ohms: Ohms) -> Vec<Wa
     let mut out = Vec::new();
     for _ in 0..STEPS_MAX {
         let Some(walk) = open.pop() else { break };
-        let Some(&net) = walk.nets.last() else {
+        let Some(&net) = walk.way.nets.last() else {
             continue;
         };
         for step in steps(cx, net, lines, &paired) {
             if high.contains(&step.to)
-                || walk.nets.contains(&step.to)
+                || walk.way.nets.contains(&step.to)
                 || cx.power().is_power_net(step.to)
             {
                 continue;
@@ -276,8 +412,11 @@ pub(super) fn ways(cx: &Ctx, lines: &[BTreeSet<NetId>; 2], ohms: Ohms) -> Vec<Wa
             };
             let mut parts = walk.way.parts.clone();
             parts.push(step.part);
+            let mut nets = walk.way.nets.clone();
+            nets.push(step.to);
             let way = Way {
                 parts,
+                nets,
                 ohms: walk.way.ohms + step.ohms.unwrap_or(0.0),
                 fixed: walk.way.fixed && step.fixed && step.ohms.is_some(),
             };
@@ -289,13 +428,7 @@ pub(super) fn ways(cx: &Ctx, lines: &[BTreeSet<NetId>; 2], ohms: Ohms) -> Vec<Wa
                     out.push(way);
                 }
             } else if way.parts.len() < PARTS_MAX {
-                let mut nets = walk.nets.clone();
-                nets.push(step.to);
-                open.push(Walk {
-                    nets,
-                    way,
-                    unpaired,
-                });
+                open.push(Walk { way, unpaired });
             }
         }
     }

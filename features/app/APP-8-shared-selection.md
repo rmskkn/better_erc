@@ -20,4 +20,6 @@ The right panel shows what is selected, and where each value comes from:
 - a board: what it was read from, and how much is on it
 - several items: a list to pick one from
 
+What a finding leads to is under it and not counted. Findings that only name the item are apart, under "Also named in".
+
 Missing: a part's ratings, and what a pin can do.

@@ -1,9 +1,10 @@
 //! The Power view on test schematics.
 
-use crate::support::{app, options, schematic, settle};
+use crate::support::{app, copy, options, schematic, settle};
 use better_erc_app::BetterErcApp;
 use better_erc_app::session::Request;
 use better_erc_app::views::PowerView;
+use egui::{Key, Modifiers};
 use egui_kittest::Harness;
 use egui_kittest::kittest::{NodeT, Queryable};
 use ve_app::Layout;
@@ -178,4 +179,132 @@ fn no_project_is_no_empty_diagram() {
 fn a_board_without_supplies_says_so() {
     let h = power("bom-10_values");
     h.get_by_label("No supplies");
+}
+
+/// The Power page with its panel
+fn page(design: &str) -> Harness<'static, BetterErcApp> {
+    let mut options = options(vec![schematic(design)], power_view);
+    options.shell = options.shell.slot_panels(true, false);
+    let mut h = app(options);
+    h.key_press_modifiers(Modifiers::COMMAND, Key::Num4);
+    settle(&mut h);
+    h
+}
+
+/// The rail the page is filtered by
+fn filtered(h: &Harness<'static, BetterErcApp>) -> Option<String> {
+    let session = h.state().session();
+    let filter = session.filters(&session.focus().scope).power;
+    filter.map(|f| f.0.name)
+}
+
+#[test]
+fn the_panel_lists_the_rails_with_voltage_and_state() {
+    let mut h = page("bkf-1_switched_domain");
+    // A USB socket, a regulator that always runs and two that the controller switches
+    h.get_by_label("bkf-1_switched_domain: 4 of 4 on");
+    for row in [
+        "+3V3: 3.300 V, on",
+        "+3V3_A: 3.300 V, on",
+        "+3V3_C: 3.300 V, on",
+        "+5V_USB: 5.000 V, on",
+    ] {
+        h.get_by_label(row);
+    }
+    h.snapshot("power_panel");
+}
+
+#[test]
+fn a_rail_off_in_the_chosen_state_is_off_in_the_panel() {
+    let mut h = page("bkf-1_switched_domain");
+    show_state(&mut h, "+3V3_A off");
+    h.get_by_label("bkf-1_switched_domain: 3 of 4 on");
+    h.get_by_label("+3V3_A: 3.300 V, off");
+    h.get_by_label("+3V3_C: 3.300 V, on");
+}
+
+#[test]
+fn a_voltage_or_state_that_is_not_known_is_a_dash() {
+    let mut h = page("bkf-11_vbus_on_rail");
+    // Nothing brings the 12 V of U3, U6 and U8 in, so what these make is not known either
+    h.get_by_label("bkf-11_vbus_on_rail: 13 of 19 on");
+    h.get_by_label("/12V_3: 12.000 V, on or off not known");
+    h.get_by_label("/VBUS_1: voltage not known, on");
+    h.get_by_label("/VBUS_8: voltage not known, on or off not known");
+    h.snapshot("power_panel_unknown");
+}
+
+#[test]
+fn a_rail_of_the_panel_is_selected_and_let_go() {
+    let mut h = page("bkf-1_switched_domain");
+    click(&mut h, &["+3V3_C: 3.300 V, on"]);
+    assert_eq!(filtered(&h).as_deref(), Some("+3V3_C"));
+    assert_eq!(selected(&h).len(), 1);
+    assert!(selected(&h)[0].ends_with("+3V3_C"), "{:?}", selected(&h));
+    // The others stay
+    h.get_by_label("+3V3_A: 3.300 V, on");
+    h.snapshot("power_panel_rail");
+    click(&mut h, &["+3V3_C: 3.300 V, on"]);
+    assert_eq!(filtered(&h), None);
+    assert!(selected(&h).is_empty(), "{:?}", selected(&h));
+}
+
+#[test]
+fn a_rail_that_is_let_go_leaves_a_later_selection() {
+    let mut h = page("bkf-1_switched_domain");
+    click(&mut h, &["+3V3_C: 3.300 V, on"]);
+    click(&mut h, &["U1 linear regulator"]);
+    let part = selected(&h);
+    assert!(part[0].ends_with("/U1"), "{part:?}");
+    click(&mut h, &["+3V3_C: 3.300 V, on"]);
+    assert_eq!(filtered(&h), None);
+    assert_eq!(selected(&h), part);
+}
+
+#[test]
+fn a_rail_of_linked_boards_is_one_row() {
+    let mut h = page(LINKED);
+    h.get_by_label("i2c-1_pull_ups_on_linked_board: 2 of 2 on");
+    h.get_by_label("+5V: 5.000 V, on");
+    click(&mut h, &["+3V3: 3.300 V, on"]);
+    assert_eq!(filtered(&h).as_deref(), Some("+3V3 = sensor/+3V3"));
+    assert_eq!(selected(&h).len(), 2, "{:?}", selected(&h));
+}
+
+#[test]
+fn a_filter_whose_rail_is_gone_can_be_let_go() {
+    let mut h = page("bkf-1_switched_domain");
+    click(&mut h, &["+3V3_C: 3.300 V, on"]);
+    let session = h.state().session().clone();
+    let scope = session.focus().scope;
+    let mut filter = session.filters(&scope).power.expect("the filter");
+    let gone = filter.0.item.to_string().replace("+3V3_C", "+1V8");
+    filter.0.item = gone.parse().expect("an item");
+    filter.0.name = "+1V8".to_owned();
+    session.apply(vec![Request::Filter(scope, filter.into())]);
+    settle(&mut h);
+    click(&mut h, &["+1V8: no such rail now"]);
+    assert_eq!(filtered(&h), None);
+    assert!(h.query_by_label("+1V8: no such rail now").is_none());
+}
+
+#[test]
+fn the_panel_of_a_board_without_supplies_says_so() {
+    let h = page("bom-10_values");
+    h.get_by_label("No rails");
+}
+
+#[test]
+fn a_state_of_the_project_file_leaves_switches_unknown() {
+    let shelf = "[power_states.shelf]\noff = [\"+3V3_A\"]\n";
+    let path = copy("bkf-1_switched_domain", "power-given", shelf);
+    let mut h = app(options(vec![path], power_view));
+    let switches = |h: &Harness<'static, BetterErcApp>| -> Vec<Option<String>> {
+        let nodes = h.get_all_by_label_contains("Switch in ");
+        nodes.map(|n| n.accesskit_node().value()).collect()
+    };
+    assert_eq!(switches(&h), vec![Some("closed".to_owned()); 3]);
+    // The file does not say whether the plug is in, nor what the rails in front of the regulators carry
+    show_state(&mut h, "shelf");
+    assert_eq!(switches(&h), vec![Some("not known".to_owned()); 3]);
 }

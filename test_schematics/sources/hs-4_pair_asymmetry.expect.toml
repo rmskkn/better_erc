@@ -47,6 +47,7 @@ subjects = ["net /USB_DM", "net /USB_DP", "part D1"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /CAN_TX", "pin U4.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
@@ -73,6 +74,10 @@ also = ["RAIL-1"]
 check = "RAIL-5"
 subjects = ["net +5V"]
 also = ["RAIL-1"]
+
+[[finding]]
+check = "SER-13"
+subjects = ["part J4", "part R2", "part U4"]
 
 [[finding]]
 check = "TEST-1"

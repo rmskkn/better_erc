@@ -101,6 +101,7 @@ impl Sources<'_> {
                 driver,
                 high,
                 others,
+                idle: self.idle(&line, high, pin),
             };
             let rule = format!("{} drives {label}", self.label(driver));
             return if line.drivers.is_empty() {
@@ -122,7 +123,22 @@ impl Sources<'_> {
             }
             _ => return self.unknown(format!("several transistors set {label}")),
         }
-        if let Some(what) = line.unclear {
+        self.held(&line, high, pin)
+    }
+
+    /// What sets a driven line while its driver has no supply; `None` when nothing is known to
+    fn idle(self, line: &Line, high: bool, pin: PinId) -> Option<Box<Control>> {
+        if !line.transistors.is_empty() {
+            return None;
+        }
+        let control = self.held(line, high, pin).value;
+        (control != Control::Unknown).then(|| Box::new(control))
+    }
+
+    /// When the pulls of a line hold it `high`, or low
+    fn held(self, line: &Line, high: bool, pin: PinId) -> Fact<Control> {
+        let label = self.label(pin);
+        if let Some(what) = &line.unclear {
             return self.unknown(format!("{what} may set {label}"));
         }
         let derived = |control, rule: String| Fact::new(control, Provenance::Derived { rule });
@@ -134,7 +150,7 @@ impl Sources<'_> {
                 .collect();
             let rule = format!("{label} follows {}", names.join(", "));
             let control = Control::Rails {
-                rails: line.rails,
+                rails: line.rails.clone(),
                 inverted: !high,
             };
             return derived(control, rule);

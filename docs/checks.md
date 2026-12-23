@@ -48,15 +48,15 @@ The catalogue lists the checks better_erc plans, not only the ones it has, so th
 
 <!-- berc:status (written by `just book` from the check registry, the test schematics and features/) -->
 
-Of the 649 checks in the catalogue, better_erc runs 629. By status: 409 done, 220 in progress and 20 planned.
+Of the 650 checks in the catalogue, better_erc runs 630. By status: 410 done, 220 in progress and 20 planned.
 
 | Tier | Goal | <span class="berc-dot berc-done">●</span> done | <span class="berc-dot berc-in-progress">◐</span> in progress | <span class="berc-dot berc-planned">○</span> planned | Total | Done |
 |---|---|---|---|---|---|---|
 | `easy` | v0.5 | 144 | 11 | 1 | 156 | 92 % |
-| `mid` | v0.6 | 251 | 139 | 3 | 393 | 63 % |
+| `mid` | v0.6 | 252 | 139 | 3 | 394 | 63 % |
 | `hard` | v0.7 | 13 | 57 | 7 | 77 | 16 % |
 | `judgement` | v0.7 | 1 | 13 | 9 | 23 | 4 % |
-| all | | 409 | 220 | 20 | 649 | 63 % |
+| all | | 410 | 220 | 20 | 650 | 63 % |
 
 | Category | <span class="berc-dot berc-done">●</span> done | <span class="berc-dot berc-in-progress">◐</span> in progress | <span class="berc-dot berc-planned">○</span> planned | Total | Done |
 |---|---|---|---|---|---|
@@ -78,7 +78,7 @@ Of the 649 checks in the catalogue, better_erc runs 629. By status: 409 done, 22
 | [BOOT - Boot modes and strapping pins](checks/boot/index.md) | 1 | 10 | 0 | 11 | 9 % |
 | [CLK - Clocks and reset](checks/clk/index.md) | 17 | 2 | 0 | 19 | 89 % |
 | [I2C - I2C](checks/i2c/index.md) | 17 | 5 | 0 | 22 | 77 % |
-| [SER - UART, SPI, CAN, RS-485, LVDS and whole-bus checks](checks/ser/index.md) | 18 | 6 | 0 | 24 | 75 % |
+| [SER - UART, SPI, CAN, RS-485, LVDS and whole-bus checks](checks/ser/index.md) | 19 | 6 | 0 | 25 | 76 % |
 | [ETH - Ethernet](checks/eth/index.md) | 5 | 9 | 0 | 14 | 35 % |
 | [MEM - Memory (DDR, eMMC, SD, flash)](checks/mem/index.md) | 5 | 7 | 0 | 12 | 41 % |
 | [HS - High speed](checks/hs/index.md) | 5 | 11 | 0 | 16 | 31 % |
@@ -182,9 +182,9 @@ Of the 649 checks in the catalogue, better_erc runs 629. By status: 409 done, 22
 - <a id="seq-9" class="berc-in-progress"></a>💡 `SEQ-9` Output capacitors not discharged at power-off for a part that needs a full power-on reset: a quick off-on leaves it half powered · impl: judgement (NET-8) · [📖](checks/seq/seq-9.md) <!-- 21 Oct 2026 -->
 
 ### 🌐 GND - Grounds and isolation
-- <a id="gnd-1" class="berc-done"></a>⚠️ `GND-1` Split grounds without an isolated circuit: warn, point to books and pages · impl: mid (NET-5, NET-7) · [📖](checks/gnd/gnd-1.md) <!-- CHK-60 -->
+- <a id="gnd-1" class="berc-done"></a>⚠️ `GND-1` Split grounds without an isolated circuit, except the local ground of a single regulator: warn, point to books and pages · impl: mid (NET-5, NET-7) · [📖](checks/gnd/gnd-1.md) <!-- CHK-60 -->
 - <a id="gnd-2" class="berc-in-progress"></a>💡 `GND-2` Suggest a Y cap between isolated grounds · impl: mid (NET-5, NET-7) · [📖](checks/gnd/gnd-2.md) <!-- CHK-92 -->
-- <a id="gnd-3" class="berc-done"></a>⚠️ `GND-3` Analog and digital grounds joined at more than one point, or not joined at all · impl: easy (NET-5) · [📖](checks/gnd/gnd-3.md) <!-- 21 Oct 2026 -->
+- <a id="gnd-3" class="berc-done"></a>⚠️ `GND-3` Analog and digital grounds joined at more than one point, or not joined at all, except the local ground of a single regulator · impl: easy (NET-5) · [📖](checks/gnd/gnd-3.md) <!-- 21 Oct 2026 -->
 - <a id="gnd-4" class="berc-done"></a>🛑 `GND-4` Net crossing an isolation barrier: a label or power symbol of one side used on the other (`GND` on the isolated side) · impl: mid (NET-7, NET-5) · [📖](checks/gnd/gnd-4.md) <!-- 21 Oct 2026 -->
 - <a id="gnd-5" class="berc-done"></a>🛑 `GND-5` Non-isolated part or structure spanning the barrier: a pull-up, capacitor, resistor or protection diode between the two sides, a debug header ground, a shield or a mounting hole bonded on both · impl: mid (NET-7, NET-5) · [📖](checks/gnd/gnd-5.md) <!-- 21 Oct 2026 -->
 - <a id="gnd-6" class="berc-in-progress"></a>💡 `GND-6` Isolation rating of the isolators, transformers and Y capacitors vs the voltage the barrier must hold · impl: mid (CFG-2, NET-7) · [📖](checks/gnd/gnd-6.md) <!-- 21 Oct 2026 -->
@@ -414,17 +414,17 @@ Of the 649 checks in the catalogue, better_erc runs 629. By status: 409 done, 22
 ### 🔁 SER - UART, SPI, CAN, RS-485, LVDS and whole-bus checks
 - <a id="ser-1" class="berc-done"></a>🛑 `SER-1` USART TX connected to TX (not crossed) ≈ MUX-1 · impl: mid (NET-7, NET-12) · [📖](checks/ser/ser-1.md) <!-- CHK-115; split 21 Oct 2026: SER-7, SER-8 -->
 - <a id="ser-2" class="berc-done"></a>🛑 `SER-2` SPI CS line grounded: some ICs need it to work · impl: mid (NET-7) · [📖](checks/ser/ser-2.md) <!-- CHK-27 -->
-- <a id="ser-3" class="berc-done"></a>⚠️ `SER-3` CAN terminator based on MOSFETs or SSRs · impl: mid (NET-7, NET-10) · [📖](checks/ser/ser-3.md) <!-- CHK-122 -->
+- <a id="ser-3" class="berc-done"></a>⚠️ `SER-3` CAN or RS-485 terminator based on MOSFETs or SSRs · impl: mid (NET-7, NET-10) · [📖](checks/ser/ser-3.md) <!-- CHK-122 -->
 - <a id="ser-4" class="berc-in-progress"></a>🛑 `SER-4` LVDS without terminators · impl: mid (NET-7, IMP-10) · [📖](checks/ser/ser-4.md) <!-- CHK-138 -->
 - <a id="ser-5" class="berc-done"></a>🛑 `SER-5` Not the whole bus is present, maybe nets shorted out ≈ SER-6 · impl: mid (NET-7, NET-12) · [📖](checks/ser/ser-5.md) <!-- CHK-166 -->
 - <a id="ser-6" class="berc-done"></a>🛑 `SER-6` Not the whole bus is connected to a device · impl: mid (NET-7, NET-12) · [📖](checks/ser/ser-6.md) <!-- CHK-164 -->
 - <a id="ser-7" class="berc-done"></a>🛑 `SER-7` CAN TX and RX crossed between MCU and transceiver (they are not crossed, unlike UART) · impl: mid (NET-7, NET-12) · [📖](checks/ser/ser-7.md) <!-- from SER-1 -->
 - <a id="ser-8" class="berc-done"></a>🛑 `SER-8` UART flow control mis-paired: CTS to CTS, or RTS of one side not to CTS of the other · impl: mid (NET-7, NET-12) · [📖](checks/ser/ser-8.md) <!-- from SER-1 -->
-- <a id="ser-9" class="berc-done"></a>🛑 `SER-9` RS-485 bus without termination at both ends (120 Ω) where this board is an end node · impl: mid (NET-7, CFG-2) · [📖](checks/ser/ser-9.md) <!-- 21 Oct 2026 -->
+- <a id="ser-9" class="berc-done"></a>🛑 `SER-9` RS-485 bus without termination at both ends (120 Ω) where this board is an end node, or a 120 Ω on a node in the middle; on a bus that leaves the board a single 60 Ω, or a fixed 120 Ω with no stated place · impl: mid (NET-7, CFG-2) · [📖](checks/ser/ser-9.md) <!-- 21 Oct 2026 -->
 - <a id="ser-10" class="berc-done"></a>⚠️ `SER-10` RS-485 without fail-safe biasing (A pulled up, B pulled down) on a transceiver without built-in fail-safe: idle bus reads noise · impl: mid (NET-7) · [📖](checks/ser/ser-10.md) <!-- 21 Oct 2026 -->
 - <a id="ser-11" class="berc-done"></a>🛑 `SER-11` RS-485 DE / ~RE without a pull to the receive state: the transceiver may drive the bus while the MCU is in reset · impl: mid (NET-7, NET-9) · [📖](checks/ser/ser-11.md) <!-- 21 Oct 2026 -->
 - <a id="ser-12" class="berc-in-progress"></a>🛑 `SER-12` RS-485 A/B or CAN H/L swapped against the connector's documented pinout · impl: mid (NET-7, CFG-2) · [📖](checks/ser/ser-12.md) <!-- 21 Oct 2026 -->
-- <a id="ser-13" class="berc-done"></a>⚠️ `SER-13` CAN termination wrong for the node's place: none at a bus end, or a 120 Ω on a node in the middle · impl: mid (NET-7, CFG-2) · [📖](checks/ser/ser-13.md) <!-- 21 Oct 2026 -->
+- <a id="ser-13" class="berc-done"></a>⚠️ `SER-13` CAN termination wrong for the node's place: none at a bus end, or a 120 Ω on a node in the middle; on a bus that leaves the board a single 60 Ω, or a fixed 120 Ω with no stated place · impl: mid (NET-7, CFG-2) · [📖](checks/ser/ser-13.md) <!-- 21 Oct 2026 -->
 - <a id="ser-14" class="berc-done"></a>⚠️ `SER-14` CAN split termination (2 × 60 Ω) without the centre capacitor to ground · impl: easy (netlist) · [📖](checks/ser/ser-14.md) <!-- 21 Oct 2026 -->
 - <a id="ser-15" class="berc-done"></a>🛑 `SER-15` CAN transceiver STB, S or EN pin floating: it stays in standby or silent mode · impl: mid (NET-7, NET-9) · [📖](checks/ser/ser-15.md) <!-- 21 Oct 2026 -->
 - <a id="ser-16" class="berc-done"></a>⚠️ `SER-16` CAN FD data rate above the transceiver's class (a classic 1 Mbit/s transceiver on a 5 Mbit/s FD bus) · impl: mid (CFG-2) · [📖](checks/ser/ser-16.md) <!-- 21 Oct 2026 -->
@@ -436,6 +436,7 @@ Of the 649 checks in the catalogue, better_erc runs 629. By status: 409 done, 22
 - <a id="ser-22" class="berc-in-progress"></a>💡 `SER-22` 1-Wire with parasitically powered devices and only a weak pull-up: suggest a strong pull-up switch · impl: mid (NET-7, NET-10) · [📖](checks/ser/ser-22.md) <!-- 21 Oct 2026 -->
 - <a id="ser-23" class="berc-in-progress"></a>⚠️ `SER-23` RS-485 or CAN node with no ground reference to the bus (no ground wire, no isolation), or its ground tied straight to the remote ground (loop): the standards want a resistor-separated ground or an isolated node ≈ CONN-4 · impl: hard (NET-5) · [📖](checks/ser/ser-23.md) <!-- 21 Oct 2026 -->
 - <a id="ser-24" class="berc-done"></a>⚠️ `SER-24` RS-485 unit-load budget exceeded: nodes plus the bias network over 32 UL (256 with 1/8-UL transceivers) · impl: mid (NET-7, CFG-2) · [📖](checks/ser/ser-24.md) <!-- 21 Oct 2026 -->
+- <a id="ser-25" class="berc-done"></a>ℹ️ `SER-25` CAN or RS-485 termination on the open contact of a relay that does not latch: it is absent until the board has power · impl: mid (NET-7, NET-10) · [📖](checks/ser/ser-25.md) <!-- 23 Dec 2026 -->
 
 ### 🌐 ETH - Ethernet
 - <a id="eth-1" class="berc-in-progress"></a>🛑 `ETH-1` Magnetics centre taps terminated for the wrong PHY type (current-mode PHYs want the taps tied to the supply, voltage-mode PHYs want separate taps to ground through capacitors; DP83848C §7.2, KSZ9031 §12), or only two of the four taps terminated on a gigabit design copied from 10/100 · impl: mid (NET-7, NET-5) · [📖](checks/eth/eth-1.md) <!-- 21 Oct 2026 -->
@@ -672,7 +673,7 @@ Of the 649 checks in the catalogue, better_erc runs 629. By status: 409 done, 22
 - <a id="dbg-16" class="berc-done"></a>💡 `DBG-16` No firmware-driven LED (heartbeat), only power LEDs ≈ DBG-3 · impl: easy (netlist (`NET-10` for LEDs driven through a transistor)) · [📖](checks/dbg/dbg-16.md) <!-- 21 Oct 2026 -->
 - <a id="dbg-17" class="berc-done"></a>💡 `DBG-17` SWD header without NRST (and SWO): the probe cannot reset a stuck target or trace · impl: easy (netlist) · [📖](checks/dbg/dbg-17.md) <!-- 21 Oct 2026 -->
 - <a id="dbg-18" class="berc-done"></a>💡 `DBG-18` I2C or SPI buses not reachable at a header or test points for a bus analyser · impl: easy (`NET-4`) · [📖](checks/dbg/dbg-18.md) <!-- 21 Oct 2026 -->
-- <a id="dbg-19" class="berc-done"></a>⚠️ `DBG-19` Debug header VTref not wired straight to the target rail (a series resistor, or not connected): the probe senses level and power through it; and a header VCC pin able to source current into the rail back-powers the board to a half-alive state · impl: mid (`NET-5`, `NET-7`) · [📖](checks/dbg/dbg-19.md) <!-- 21 Oct 2026 -->
+- <a id="dbg-19" class="berc-done"></a>⚠️ `DBG-19` Debug header VTref not wired straight to the target rail (a series resistor above 100 Ω, or not connected): the probe senses level and power through it; and a header VCC pin able to source current into the rail back-powers the board to a half-alive state · impl: mid (`NET-5`, `NET-7`) · [📖](checks/dbg/dbg-19.md) <!-- 21 Oct 2026 -->
 - <a id="dbg-20" class="berc-in-progress"></a>💡 `DBG-20` No hardware way to reset or power-cycle bus peripherals after an MCU-only reset: a stuck I2C slave stays stuck · impl: hard (`NET-8`, `NET-10`) · [📖](checks/dbg/dbg-20.md) <!-- 21 Oct 2026 -->
 - <a id="dbg-21" class="berc-in-progress"></a>⚠️ `DBG-21` JTAG pulls: TCK without a pull-down, TMS and TDI without pull-ups, nTRST floating where the header has no nTRST pin (the debug logic resets) · impl: mid (`NET-7`) · [📖](checks/dbg/dbg-21.md) <!-- 21 Oct 2026 -->
 - <a id="dbg-22" class="berc-done"></a>💡 `DBG-22` SWDIO without a pull-up or SWCLK without a pull-down (10k-100k): noise on an unplugged header enters the debug port ≈ DBG-2 · impl: mid (`NET-7`) · [📖](checks/dbg/dbg-22.md) <!-- 21 Oct 2026 -->

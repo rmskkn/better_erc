@@ -9,7 +9,7 @@ code:
 related: [VIEW-8]
 ---
 
-The names of nets and pins tell the interface; no analysis recognises one from the circuit.
+The names of nets and pins tell the interface; NET-28 will recognise them from the circuit.
 
 Missing: interfaces on pins that are named by port only (`PA13`, NET-12); kinds without a name table; interfaces that
 cross a buffer as one.

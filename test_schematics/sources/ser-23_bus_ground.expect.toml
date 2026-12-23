@@ -87,22 +87,27 @@ subjects = ["net +5V_ISO3"]
 [[finding]]
 check = "DEC-10"
 subjects = ["net +3V3"]
+cause = "RAIL-5"
 
 [[finding]]
 check = "DEC-10"
 subjects = ["net +5V"]
+cause = "RAIL-5"
 
 [[finding]]
 check = "DEC-10"
 subjects = ["net +5V_ISO1"]
+cause = "RAIL-5"
 
 [[finding]]
 check = "DEC-10"
 subjects = ["net +5V_ISO2"]
+cause = "RAIL-5"
 
 [[finding]]
 check = "DEC-10"
 subjects = ["net +5V_ISO3"]
+cause = "RAIL-5"
 
 [[finding]]
 check = "DEC-7"
@@ -188,6 +193,26 @@ subjects = ["net /RS4_DE", "part U4"]
 confidence = "estimate"
 
 [[finding]]
+check = "SER-13"
+subjects = ["part J1", "part R2", "part U1"]
+
+[[finding]]
+check = "SER-13"
+subjects = ["part J2", "part R3", "part U2"]
+
+[[finding]]
+check = "SER-13"
+subjects = ["part J5", "part R4", "part U5"]
+
+[[finding]]
+check = "SER-13"
+subjects = ["part J6", "part R5", "part U6"]
+
+[[finding]]
+check = "SER-13"
+subjects = ["part J7", "part R6", "part U7"]
+
+[[finding]]
 check = "SER-23"
 subjects = ["part J1"]
 also = ["CONN-4"]
@@ -200,6 +225,14 @@ also = ["CONN-4"]
 [[finding]]
 check = "SER-23"
 subjects = ["part J5"]
+
+[[finding]]
+check = "SER-9"
+subjects = ["part J3", "part R7", "part U3"]
+
+[[finding]]
+check = "SER-9"
+subjects = ["part J4", "part R8", "part U4"]
 
 [[finding]]
 check = "TEST-4"

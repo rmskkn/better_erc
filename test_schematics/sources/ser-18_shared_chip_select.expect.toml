@@ -35,6 +35,7 @@ subjects = ["net /CS_BUFFERED", "part U9"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /CS_BUFFERED", "pin U9.1"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
@@ -65,19 +66,24 @@ subjects = ["net GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_AB"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_BUFFERED"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_CHAIN"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_PAIR"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SPI_SCK"]
+cause = "DBG-18"

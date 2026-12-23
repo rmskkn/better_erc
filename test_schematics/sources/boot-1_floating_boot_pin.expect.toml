@@ -103,22 +103,27 @@ subjects = ["net /+3V3"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /ENABLE", "pin U9.2"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /REQUEST", "pin U9.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U1-BOOT0-Pad94)", "pin U1.94"]
+cause = "BOOT-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U1-NRST-Pad14)", "pin U1.14"]
+cause = "CLK-5"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U5-NRST-Pad14)", "pin U5.14"]
+cause = "CLK-5"
 
 [[finding]]
 check = "IO-8"

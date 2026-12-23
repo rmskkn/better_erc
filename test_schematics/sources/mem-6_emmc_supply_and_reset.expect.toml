@@ -79,14 +79,17 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /RST10", "pin U10.14"]
+cause = "CLK-5"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /RST12", "pin U12.14"]
+cause = "CLK-5"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /RST8", "pin U8.14"]
+cause = "CLK-5"
 
 [[finding]]
 check = "IO-6"
@@ -284,30 +287,37 @@ subjects = ["part U4", "pin U4.14"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /RST10", "pin U10.14"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /RST12", "pin U12.14"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /RST14", "pin U14.14"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /RST18", "pin U18.14"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /RST2", "pin U2.14"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /RST6", "pin U6.14"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /RST8", "pin U8.14"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-5"

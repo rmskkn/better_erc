@@ -4,15 +4,17 @@
 mod diagram;
 mod interfaces;
 mod list;
+pub(crate) mod panel;
 mod query;
 mod table;
 mod words;
 
+pub use panel::BusesFilter;
 pub use query::BusesQuery;
 
 use query::{BusTree, Buses};
 
-use crate::draw;
+use crate::draw::{self, Filtered};
 use crate::session::{Focus, Request, Session, ViewScope};
 use better_erc::workspace::ItemRef;
 use diagram::TreeDiagram;
@@ -57,12 +59,24 @@ enum Page {
     Others,
 }
 
+impl Page {
+    /// The one that shows what `filter` is about
+    fn of(filter: &BusesFilter) -> Page {
+        match filter {
+            BusesFilter::Bus(_) => Page::I2c,
+            BusesFilter::Interface(_) => Page::Others,
+        }
+    }
+}
+
 /// The diagram of one tree, and which one that is
 struct Map {
     view: DiagramView,
     /// The tree, by the SCL net of its first bus: another answer has other places
     tree: Option<ItemRef>,
     selection: Arc<BTreeSet<ItemRef>>,
+    /// The page's filter in the last frame
+    filter: Option<BusesFilter>,
     drawn: Option<(Arc<Buses>, usize, TreeDiagram)>,
 }
 
@@ -72,14 +86,19 @@ impl Default for Map {
             view: DiagramView::new("i2c map").title("The I2C bus and what is on it"),
             tree: None,
             selection: Arc::default(),
+            filter: None,
             drawn: None,
         }
     }
 }
 
 impl Map {
-    /// The tree that shows: one that the selection touches, else the one that showed last, else the first
-    fn tree(&mut self, focus: &Focus, buses: &Buses) -> Option<usize> {
+    /// The tree that shows: that of the bus or of the selection picked last, else the first
+    fn tree(
+        &mut self,
+        (focus, filter): (&Focus, Option<&BusesFilter>),
+        buses: &Buses,
+    ) -> Option<usize> {
         let id = |tree: &BusTree| tree.buses.first().map(|b| b.row.scl.item.clone());
         if self.selection != focus.selection {
             self.selection = focus.selection.clone();
@@ -87,12 +106,27 @@ impl Map {
                 self.tree = id(tree);
             }
         }
+        if self.filter.as_ref() != filter {
+            self.filter = filter.cloned();
+            let has = |f: &BusesFilter, t: &BusTree| t.buses.iter().any(|b| f.shows_bus(b));
+            if let Some(f @ BusesFilter::Bus(_)) = filter
+                && let Some(tree) = buses.trees.iter().find(|t| has(f, t))
+            {
+                self.tree = id(tree);
+            }
+        }
         let last = buses.trees.iter().position(|t| id(t) == self.tree);
         last.or((!buses.trees.is_empty()).then_some(0))
     }
 
-    fn show(&mut self, ui: &mut Ui, focus: &Focus, buses: &Arc<Buses>, out: &mut Vec<Request>) {
-        let Some(tree) = self.tree(focus, buses) else {
+    fn show(
+        &mut self,
+        ui: &mut Ui,
+        (focus, filter): (&Focus, Option<&BusesFilter>),
+        buses: &Arc<Buses>,
+        out: &mut Vec<Request>,
+    ) {
+        let Some(tree) = self.tree((focus, filter), buses) else {
             return;
         };
         let is_drawn =
@@ -126,7 +160,9 @@ impl BusesView {
     fn toolbar(
         &mut self,
         ui: &mut Ui,
+        on_page: Filtered<'_, BusesFilter>,
         buses: Option<&Buses>,
+        out: &mut Vec<Request>,
         scope: impl FnOnce(&mut Ui, &mut ViewScope),
     ) {
         ui.horizontal_wrapped(|ui| {
@@ -156,16 +192,27 @@ impl BusesView {
                 .show(ui)
                 .picked;
             if let Some(page) = picked {
+                // The filter is about one of the two: the other shows without it
+                if page != self.page {
+                    on_page.clear(out);
+                }
                 self.page = page;
             }
             ui.allocate_ui(egui::vec2(FILTER_WIDTH, height), |ui| {
                 filter_field(ui, &mut self.filter, "Filter by bus, part or address");
             });
+            on_page.chip(ui, out);
             scope(ui, &mut self.scope);
         });
     }
 
-    fn page(&mut self, ui: &mut Ui, focus: &Focus, buses: &Arc<Buses>, out: &mut Vec<Request>) {
+    fn page(
+        &mut self,
+        ui: &mut Ui,
+        (focus, page): (&Focus, Filtered<'_, BusesFilter>),
+        buses: &Arc<Buses>,
+        out: &mut Vec<Request>,
+    ) {
         let is_empty = match self.page {
             Page::I2c => buses.trees.is_empty(),
             Page::Others => buses.interfaces.is_empty(),
@@ -195,18 +242,24 @@ impl BusesView {
                     .resizable(true)
                     .default_size(room * DIAGRAM_SHARE)
                     .size_range(LEAST_HEIGHT..=(room - LEAST_HEIGHT).max(LEAST_HEIGHT))
-                    .show(ui, |ui| self.map.show(ui, focus, buses, out));
-                self.table.show(ui, focus, buses, &self.filter, out)
+                    .show(ui, |ui| {
+                        self.map.show(ui, (focus, page.current), buses, out)
+                    });
+                self.table
+                    .show(ui, focus, buses, (&self.filter, page.current), out)
             }
-            Page::Others => self.list.show(ui, focus, buses, &self.filter, out),
+            Page::Others => self
+                .list
+                .show(ui, focus, buses, (&self.filter, page.current), out),
         };
         if !has_lines {
-            let clear = EmptyAction::new(CLEAR, "Clear the filter", "Show every line again");
-            let shown = EmptyState::new("Nothing matches the filter")
+            let clear = EmptyAction::new(CLEAR, "Clear the filters", "Show every line again");
+            let shown = EmptyState::new("Nothing matches the filters")
                 .action(clear)
                 .show(ui);
             if shown.clicked.is_some() {
                 self.filter.clear();
+                page.clear(out);
             }
         }
     }
@@ -227,9 +280,19 @@ impl Widget for BusesView {
         let scope = self.scope.of(&focus);
         let buses = session.ask(&scope, &BusesQuery);
 
+        let filter = session.filters(&scope).buses;
+        let page = Filtered {
+            scope: &scope,
+            current: filter.as_ref(),
+        };
+
+        if let Some(filter) = page.current {
+            self.page = Page::of(filter);
+        }
+
         let mut out = Vec::new();
         ui.push_id(id, |ui| {
-            self.toolbar(ui, buses.value.as_deref(), |ui, own| {
+            self.toolbar(ui, page, buses.value.as_deref(), &mut out, |ui, own| {
                 draw::scope_picker(ui, own, &session);
             });
             draw::content(
@@ -237,9 +300,11 @@ impl Widget for BusesView {
                 (&projects, &scope),
                 (WHAT, &buses),
                 &mut out,
-                |ui, buses, out| self.page(ui, &focus, buses, out),
+                |ui, buses, out| self.page(ui, (&focus, page), buses, out),
             );
         });
+        self.table.own(&out);
+        self.list.own(&out);
         session.apply(out);
     }
 

@@ -108,6 +108,36 @@ pub fn part_references() -> Vec<CompletionCandidate> {
         .collect()
 }
 
+/// The calculations (`berc calc --only`)
+pub fn calculations() -> Vec<CompletionCandidate> {
+    better_erc::calc::calculations()
+        .iter()
+        .map(|c| CompletionCandidate::new(c.name).help(Some(c.summary.into())))
+        .collect()
+}
+
+/// The typed inputs of every calculation, each up to the value (`berc calc --set`)
+pub fn calculation_inputs() -> Vec<CompletionCandidate> {
+    let calcs = better_erc::calc::calculations().iter();
+    calcs
+        .flat_map(|c| c.inputs.iter().map(move |i| (c, i)))
+        .map(|(c, i)| {
+            CompletionCandidate::new(format!("{}=", i.key))
+                .help(Some(format!("{}: {}", c.name, i.help).into()))
+        })
+        .collect()
+}
+
+/// The power states of the design named on the command line ([`design`])
+pub fn power_states() -> Vec<CompletionCandidate> {
+    let states = design().and_then(|p| better_erc::calc::power_states(&p).ok());
+    states
+        .into_iter()
+        .flatten()
+        .map(|name| CompletionCandidate::new(name).help(Some("power state".into())))
+        .collect()
+}
+
 /// The footprint references of the board named earlier on the command line, each with its library footprint: a
 /// `.kicad_pcb` (`berc fp hash BOARD REF`), or a project's directory, `.kicad_pro` or `.kicad_sch` with its board
 /// beside it (`berc fp accept PROJECT REF`)

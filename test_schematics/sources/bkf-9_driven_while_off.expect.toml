@@ -84,10 +84,6 @@ subjects = ["net +5V_USB"]
 
 [[finding]]
 check = "DBG-19"
-subjects = ["part J7", "part U14", "pin J7.1"]
-
-[[finding]]
-check = "DBG-19"
 subjects = ["part J8", "part U15"]
 
 [[finding]]
@@ -211,10 +207,12 @@ subjects = ["net /RST_8", "part U15"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /RST_7", "pin U14.3"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /RST_8", "pin U15.3"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-13"

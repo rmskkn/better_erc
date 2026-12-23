@@ -5,6 +5,7 @@
 
 mod app;
 pub mod draw;
+mod item_findings;
 mod open_dialog;
 pub mod pages;
 mod panels;

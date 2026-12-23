@@ -1,6 +1,6 @@
 //! `RAIL-12` Conversion ratio vs switching frequency
 
-use super::rail_input::{USB_VBUS_MIN, low_end};
+use super::rail_input::{USB_PARAMS, low_end};
 use super::rail_switching::{Frequency, Ratio, datasheet};
 use crate::meta::*;
 use crate::{Ctx, Finding};
@@ -26,7 +26,7 @@ static META: CheckMeta = CheckMeta {
         Need::PartDb,
     ],
     overlaps: &[],
-    params: &[USB_VBUS_MIN],
+    params: USB_PARAMS,
 };
 
 /// Two values closer than this, relative, are the same
@@ -166,6 +166,17 @@ mod tests {
                 "RAIL-12:net +3V3_A|net VIN_A|part U1",
                 "RAIL-12:net +5V_C|net VIN_C|part U3",
             ],
+            "{found:?}"
+        );
+    }
+
+    /// U2 on a Micro-B port. Right: U1 on a Type-C port, enough for 4.2 V at 90 % duty cycle
+    #[test]
+    fn usb_minimum_by_the_connector() {
+        let found = crate::testing::fingerprints(&super::Rail12, "rail-12_usb_ports");
+        assert_eq!(
+            found,
+            ["RAIL-12:net +4V2_B|net /VBUS_B|part U2"],
             "{found:?}"
         );
     }

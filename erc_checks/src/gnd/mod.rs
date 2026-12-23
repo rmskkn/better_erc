@@ -9,6 +9,7 @@ mod gnd_6;
 mod gnd_7;
 mod iso_spans;
 pub(crate) mod isolation;
+mod regulator_ground;
 
 pub(crate) use crate::text::designators;
 

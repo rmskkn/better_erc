@@ -10,7 +10,7 @@ fn fixtures() -> PathBuf {
     Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures/lookup")
 }
 
-fn design() -> String {
+pub fn design() -> String {
     fixtures()
         .join("lookup.kicad_sch")
         .to_string_lossy()
@@ -30,7 +30,13 @@ fn berc(args: &[&str]) -> Output {
 
 /// `out` against the golden `name`, or written to it with BLESS set
 fn golden(name: &str, out: &str) {
-    let path = fixtures().join(name);
+    golden_in("lookup", name, out);
+}
+
+/// `out` against the golden `name` of the fixture directory `dir`, or written to it with BLESS set
+pub fn golden_in(dir: &str, name: &str, out: &str) {
+    let fixtures = Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures");
+    let path = fixtures.join(dir).join(name);
     if std::env::var_os("BLESS").is_some() {
         std::fs::write(&path, out).expect("the golden is written");
         return;
@@ -40,7 +46,7 @@ fn golden(name: &str, out: &str) {
 }
 
 /// stdout of a run that succeeds, without colour on the pipe
-fn shown(args: &[&str]) -> String {
+pub fn shown(args: &[&str]) -> String {
     let out = berc(args);
     let stderr = String::from_utf8_lossy(&out.stderr);
     assert!(out.status.success(), "{args:?}: {stderr}");
@@ -53,7 +59,7 @@ fn shown(args: &[&str]) -> String {
 }
 
 /// stderr of a run that fails with exit code 2
-fn refused(args: &[&str]) -> String {
+pub fn refused(args: &[&str]) -> String {
     let out = berc(args);
     assert_eq!(out.status.code(), Some(2), "{args:?}");
     assert!(out.stdout.is_empty());

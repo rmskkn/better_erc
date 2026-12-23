@@ -4,6 +4,7 @@ label / local +1V8 at 256.54,172.72 net /+1V8
 label / local +3V3 at 40.64,40.64 net /+3V3
 label / local +3V3 at 40.64,121.92 net /+3V3
 label / local +3V3 at 40.64,162.56 net /+3V3
+label / local +3V3 at 40.64,205.74 net /+3V3
 label / local +3V3 at 101.6,86.36 net /+3V3
 label / local +3V3 at 101.6,167.64 net /+3V3
 label / local +3V3 at 195.58,40.64 net /+3V3
@@ -14,16 +15,19 @@ label / local +3V3 at 256.54,193.04 net /+3V3
 label / local +3V3 at 320.04,46.99 net /+3V3
 label / local +3V3 at 320.04,87.63 net /+3V3
 label / local +3V3 at 340.36,46.99 net /+3V3
+label / local +3V3 at 340.36,87.63 net /+3V3
 label / local +5V at 101.6,180.34 net /+5V
 label / local +5V at 256.54,170.18 net /+5V
 label / local GND at 40.64,43.18 net /GND
 label / local GND at 40.64,83.82 net /GND
 label / local GND at 40.64,124.46 net /GND
 label / local GND at 40.64,165.1 net /GND
+label / local GND at 40.64,208.28 net /GND
 label / local GND at 101.6,53.34 net /GND
 label / local GND at 101.6,93.98 net /GND
 label / local GND at 101.6,134.62 net /GND
 label / local GND at 101.6,175.26 net /GND
+label / local GND at 101.6,218.44 net /GND
 label / local GND at 195.58,43.18 net /GND
 label / local GND at 195.58,83.82 net /GND
 label / local GND at 195.58,124.46 net /GND
@@ -47,6 +51,8 @@ label / local NRST6 at 256.54,96.52 net /NRST6
 label / local NRST6 at 340.36,54.61 net /NRST6
 label / local NRST7 at 195.58,127 net /NRST7
 label / local NRST7 at 256.54,137.16 net /NRST7
+label / local NRST8 at 40.64,210.82 net /NRST8
+label / local NRST8 at 101.6,220.98 net /NRST8
 label / local SPI_MOSI at 195.58,142.24 net /SPI_MOSI
 label / local SPI_MOSI at 256.54,139.7 net /SPI_MOSI
 label / local SPI_SCK at 195.58,137.16 net /SPI_SCK
@@ -65,6 +71,8 @@ label / local SWCLK6 at 195.58,91.44 net /SWCLK6
 label / local SWCLK6 at 256.54,91.44 net /SWCLK6
 label / local SWCLK7 at 195.58,132.08 net /SWCLK7
 label / local SWCLK7 at 256.54,132.08 net /SWCLK7
+label / local SWCLK8 at 40.64,215.9 net /SWCLK8
+label / local SWCLK8 at 101.6,215.9 net /SWCLK8
 label / local SWDIO1 at 40.64,48.26 net /SWDIO1
 label / local SWDIO1 at 101.6,48.26 net /SWDIO1
 label / local SWDIO2 at 40.64,88.9 net /SWDIO2
@@ -79,10 +87,14 @@ label / local SWDIO6 at 195.58,88.9 net /SWDIO6
 label / local SWDIO6 at 256.54,88.9 net /SWDIO6
 label / local SWDIO7 at 195.58,129.54 net /SWDIO7
 label / local SWDIO7 at 256.54,129.54 net /SWDIO7
+label / local SWDIO8 at 40.64,213.36 net /SWDIO8
+label / local SWDIO8 at 101.6,213.36 net /SWDIO8
 label / local VTREF_1 at 101.6,45.72 net /VTREF_1
 label / local VTREF_1 at 320.04,54.61 net /VTREF_1
 label / local VTREF_5 at 256.54,45.72 net /VTREF_5
 label / local VTREF_5 at 320.04,95.25 net /VTREF_5
+label / local VTREF_8 at 101.6,210.82 net /VTREF_8
+label / local VTREF_8 at 340.36,95.25 net /VTREF_8
 nc / at 40.64,53.34 pin U1 37
 nc / at 40.64,55.88 pin U1 42
 nc / at 40.64,58.42 pin U1 43
@@ -99,10 +111,15 @@ nc / at 40.64,175.26 pin U4 37
 nc / at 40.64,177.8 pin U4 42
 nc / at 40.64,180.34 pin U4 43
 nc / at 40.64,182.88 pin U4 44
+nc / at 40.64,218.44 pin U8 37
+nc / at 40.64,220.98 pin U8 42
+nc / at 40.64,223.52 pin U8 43
+nc / at 40.64,226.06 pin U8 44
 nc / at 101.6,58.42 pin J1 6
 nc / at 101.6,99.06 pin J2 6
 nc / at 101.6,127 pin J3 1
 nc / at 101.6,139.7 pin J3 6
+nc / at 101.6,223.52 pin J8 6
 nc / at 195.58,53.34 pin U5 37
 nc / at 195.58,55.88 pin U5 42
 nc / at 195.58,58.42 pin U5 43
@@ -138,6 +155,8 @@ net /NRST6 class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective
 net /NRST6 kind named
 net /NRST7 class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
 net /NRST7 kind named
+net /NRST8 class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
+net /NRST8 kind named
 net /SPI_MOSI class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
 net /SPI_MOSI kind named
 net /SPI_SCK class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
@@ -156,6 +175,8 @@ net /SWCLK6 class = Default @ sch dbg-19_target_voltage.kicad_sch note "effectiv
 net /SWCLK6 kind named
 net /SWCLK7 class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
 net /SWCLK7 kind named
+net /SWCLK8 class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
+net /SWCLK8 kind named
 net /SWDIO1 class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
 net /SWDIO1 kind named
 net /SWDIO2 class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
@@ -170,10 +191,14 @@ net /SWDIO6 class = Default @ sch dbg-19_target_voltage.kicad_sch note "effectiv
 net /SWDIO6 kind named
 net /SWDIO7 class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
 net /SWDIO7 kind named
+net /SWDIO8 class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
+net /SWDIO8 kind named
 net /VTREF_1 class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
 net /VTREF_1 kind named
 net /VTREF_5 class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
 net /VTREF_5 kind named
+net /VTREF_8 class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
+net /VTREF_8 kind named
 net unconnected-(J1-Pin_6-Pad6) class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
 net unconnected-(J1-Pin_6-Pad6) kind unconnected
 net unconnected-(J2-Pin_6-Pad6) class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
@@ -186,6 +211,8 @@ net unconnected-(J5-Pin_6-Pad6) class = Default @ sch dbg-19_target_voltage.kica
 net unconnected-(J5-Pin_6-Pad6) kind unconnected
 net unconnected-(J6-Pin_6-Pad6) class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
 net unconnected-(J6-Pin_6-Pad6) kind unconnected
+net unconnected-(J8-Pin_6-Pad6) class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
+net unconnected-(J8-Pin_6-Pad6) kind unconnected
 net unconnected-(J11-Pin_3-Pad3) class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
 net unconnected-(J11-Pin_3-Pad3) kind unconnected
 net unconnected-(U1-PA15-Pad37) class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
@@ -240,6 +267,14 @@ net unconnected-(U7-PA15-Pad37) class = Default @ sch dbg-19_target_voltage.kica
 net unconnected-(U7-PA15-Pad37) kind unconnected
 net unconnected-(U7-PB4-Pad43) class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
 net unconnected-(U7-PB4-Pad43) kind unconnected
+net unconnected-(U8-PA15-Pad37) class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
+net unconnected-(U8-PA15-Pad37) kind unconnected
+net unconnected-(U8-PB3-Pad42) class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
+net unconnected-(U8-PB3-Pad42) kind unconnected
+net unconnected-(U8-PB4-Pad43) class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
+net unconnected-(U8-PB4-Pad43) kind unconnected
+net unconnected-(U8-PB5-Pad44) class = Default @ sch dbg-19_target_voltage.kicad_sch note "effective net class"
+net unconnected-(U8-PB5-Pad44) kind unconnected
 part FB1 field Description = "Ferrite bead" @ sch dbg-19_target_voltage.kicad_sch
 part FB1 field Value = 600R@100MHz @ sch dbg-19_target_voltage.kicad_sch
 part FB1 flag dnp = no @ sch dbg-19_target_voltage.kicad_sch
@@ -312,6 +347,15 @@ part J7 flag on_board = yes @ sch dbg-19_target_voltage.kicad_sch
 part J7 lib Fixture:SWD sheet / symbol Fixture:SWD
 part J7 unit 1 sheet / uuid 5b1900db-0000-4000-8000-000000000000 line 402 at 276.86,132.08 rot 0
 part J7 value = text EXP @ sch dbg-19_target_voltage.kicad_sch note "from the Value field"
+part J8 field Description = "Debug connector" @ sch dbg-19_target_voltage.kicad_sch
+part J8 field Value = SWD @ sch dbg-19_target_voltage.kicad_sch
+part J8 flag dnp = no @ sch dbg-19_target_voltage.kicad_sch
+part J8 flag exclude_from_sim = no @ sch dbg-19_target_voltage.kicad_sch
+part J8 flag in_bom = yes @ sch dbg-19_target_voltage.kicad_sch
+part J8 flag on_board = yes @ sch dbg-19_target_voltage.kicad_sch
+part J8 lib Fixture:SWD sheet / symbol Fixture:SWD
+part J8 unit 1 sheet / uuid 5b191000-0000-4000-8000-000000000014 line 494 at 121.92,215.9 rot 0
+part J8 value = text SWD @ sch dbg-19_target_voltage.kicad_sch note "from the Value field"
 part J10 field Description = "Power connector" @ sch dbg-19_target_voltage.kicad_sch
 part J10 field Value = DC @ sch dbg-19_target_voltage.kicad_sch
 part J10 flag dnp = no @ sch dbg-19_target_voltage.kicad_sch
@@ -331,14 +375,14 @@ part J11 lib Fixture:PWR sheet / symbol Fixture:PWR
 part J11 unit 1 sheet / uuid 5b1900ec-0000-4000-8000-000000000000 line 427 at 276.86,195.58 rot 0
 part J11 value = text DC @ sch dbg-19_target_voltage.kicad_sch note "from the Value field"
 part R1 field Description = Resistor @ sch dbg-19_target_voltage.kicad_sch
-part R1 field Value = 100 @ sch dbg-19_target_voltage.kicad_sch
+part R1 field Value = 1k @ sch dbg-19_target_voltage.kicad_sch
 part R1 flag dnp = no @ sch dbg-19_target_voltage.kicad_sch
 part R1 flag exclude_from_sim = no @ sch dbg-19_target_voltage.kicad_sch
 part R1 flag in_bom = yes @ sch dbg-19_target_voltage.kicad_sch
 part R1 flag on_board = yes @ sch dbg-19_target_voltage.kicad_sch
 part R1 lib Fixture:R sheet / symbol Fixture:R
 part R1 unit 1 sheet / uuid 5b1900f2-0000-4000-8000-000000000000 line 438 at 320.04,50.8 rot 0
-part R1 value = text 100 @ sch dbg-19_target_voltage.kicad_sch note "from the Value field"
+part R1 value = text 1k @ sch dbg-19_target_voltage.kicad_sch note "from the Value field"
 part R2 field Description = Resistor @ sch dbg-19_target_voltage.kicad_sch
 part R2 field Value = 10k @ sch dbg-19_target_voltage.kicad_sch
 part R2 flag dnp = no @ sch dbg-19_target_voltage.kicad_sch
@@ -348,6 +392,15 @@ part R2 flag on_board = yes @ sch dbg-19_target_voltage.kicad_sch
 part R2 lib Fixture:R sheet / symbol Fixture:R
 part R2 unit 1 sheet / uuid 5b1900f7-0000-4000-8000-000000000000 line 448 at 340.36,50.8 rot 0
 part R2 value = text 10k @ sch dbg-19_target_voltage.kicad_sch note "from the Value field"
+part R3 field Description = Resistor @ sch dbg-19_target_voltage.kicad_sch
+part R3 field Value = 100 @ sch dbg-19_target_voltage.kicad_sch
+part R3 flag dnp = no @ sch dbg-19_target_voltage.kicad_sch
+part R3 flag exclude_from_sim = no @ sch dbg-19_target_voltage.kicad_sch
+part R3 flag in_bom = yes @ sch dbg-19_target_voltage.kicad_sch
+part R3 flag on_board = yes @ sch dbg-19_target_voltage.kicad_sch
+part R3 lib Fixture:R sheet / symbol Fixture:R
+part R3 unit 1 sheet / uuid 5b191000-0000-4000-8000-000000000021 line 514 at 340.36,91.44 rot 0
+part R3 value = text 100 @ sch dbg-19_target_voltage.kicad_sch note "from the Value field"
 part U1 field Description = Microcontroller @ sch dbg-19_target_voltage.kicad_sch
 part U1 field Value = STM32G0B1CETx @ sch dbg-19_target_voltage.kicad_sch
 part U1 flag dnp = no @ sch dbg-19_target_voltage.kicad_sch
@@ -411,6 +464,15 @@ part U7 flag on_board = yes @ sch dbg-19_target_voltage.kicad_sch
 part U7 lib Fixture:G0B1 sheet / symbol Fixture:G0B1
 part U7 unit 1 sheet / uuid 5b1900cb-0000-4000-8000-000000000000 line 385 at 215.9,132.08 rot 0
 part U7 value = text STM32G0B1CETx @ sch dbg-19_target_voltage.kicad_sch note "from the Value field"
+part U8 field Description = Microcontroller @ sch dbg-19_target_voltage.kicad_sch
+part U8 field Value = STM32G0B1CETx @ sch dbg-19_target_voltage.kicad_sch
+part U8 flag dnp = no @ sch dbg-19_target_voltage.kicad_sch
+part U8 flag exclude_from_sim = no @ sch dbg-19_target_voltage.kicad_sch
+part U8 flag in_bom = yes @ sch dbg-19_target_voltage.kicad_sch
+part U8 flag on_board = yes @ sch dbg-19_target_voltage.kicad_sch
+part U8 lib Fixture:G0B1 sheet / symbol Fixture:G0B1
+part U8 unit 1 sheet / uuid 5b191000-0000-4000-8000-000000000001 line 468 at 60.96,215.9 rot 0
+part U8 value = text STM32G0B1CETx @ sch dbg-19_target_voltage.kicad_sch note "from the Value field"
 pin FB1 1 name "" unit 1 net /+3V3
 pin FB1 1 type = passive @ sch dbg-19_target_voltage.kicad_sch
 pin FB1 2 name "" unit 1 net /VTREF_5
@@ -499,6 +561,18 @@ pin J7 5 name Pin_5 unit 1 net /NRST7
 pin J7 5 type = passive @ sch dbg-19_target_voltage.kicad_sch
 pin J7 6 name Pin_6 unit 1 net /SPI_MOSI
 pin J7 6 type = passive @ sch dbg-19_target_voltage.kicad_sch
+pin J8 1 name Pin_1 unit 1 net /VTREF_8
+pin J8 1 type = passive @ sch dbg-19_target_voltage.kicad_sch
+pin J8 2 name Pin_2 unit 1 net /SWDIO8
+pin J8 2 type = passive @ sch dbg-19_target_voltage.kicad_sch
+pin J8 3 name Pin_3 unit 1 net /SWCLK8
+pin J8 3 type = passive @ sch dbg-19_target_voltage.kicad_sch
+pin J8 4 name Pin_4 unit 1 net /GND
+pin J8 4 type = passive @ sch dbg-19_target_voltage.kicad_sch
+pin J8 5 name Pin_5 unit 1 net /NRST8
+pin J8 5 type = passive @ sch dbg-19_target_voltage.kicad_sch
+pin J8 6 name Pin_6 unit 1 nc net unconnected-(J8-Pin_6-Pad6)
+pin J8 6 type = passive @ sch dbg-19_target_voltage.kicad_sch
 pin J10 1 name Pin_1 unit 1 net /+5V
 pin J10 1 type = passive @ sch dbg-19_target_voltage.kicad_sch
 pin J10 2 name Pin_2 unit 1 net /+1V8
@@ -519,6 +593,10 @@ pin R2 1 name "" unit 1 net /+3V3
 pin R2 1 type = passive @ sch dbg-19_target_voltage.kicad_sch
 pin R2 2 name "" unit 1 net /NRST6
 pin R2 2 type = passive @ sch dbg-19_target_voltage.kicad_sch
+pin R3 1 name "" unit 1 net /+3V3
+pin R3 1 type = passive @ sch dbg-19_target_voltage.kicad_sch
+pin R3 2 name "" unit 1 net /VTREF_8
+pin R3 2 type = passive @ sch dbg-19_target_voltage.kicad_sch
 pin U1 6 name VDD unit 1 net /+3V3
 pin U1 6 type = power_in @ sch dbg-19_target_voltage.kicad_sch
 pin U1 7 name VSS unit 1 net /GND
@@ -645,6 +723,24 @@ pin U7 43 name PB4 unit 1 nc net unconnected-(U7-PB4-Pad43)
 pin U7 43 type = bidirectional @ sch dbg-19_target_voltage.kicad_sch
 pin U7 44 name PB5 unit 1 net /SPI_MOSI
 pin U7 44 type = bidirectional @ sch dbg-19_target_voltage.kicad_sch
+pin U8 6 name VDD unit 1 net /+3V3
+pin U8 6 type = power_in @ sch dbg-19_target_voltage.kicad_sch
+pin U8 7 name VSS unit 1 net /GND
+pin U8 7 type = power_in @ sch dbg-19_target_voltage.kicad_sch
+pin U8 10 name PF2-NRST unit 1 net /NRST8
+pin U8 10 type = bidirectional @ sch dbg-19_target_voltage.kicad_sch
+pin U8 35 name PA13 unit 1 net /SWDIO8
+pin U8 35 type = bidirectional @ sch dbg-19_target_voltage.kicad_sch
+pin U8 36 name PA14 unit 1 net /SWCLK8
+pin U8 36 type = bidirectional @ sch dbg-19_target_voltage.kicad_sch
+pin U8 37 name PA15 unit 1 nc net unconnected-(U8-PA15-Pad37)
+pin U8 37 type = bidirectional @ sch dbg-19_target_voltage.kicad_sch
+pin U8 42 name PB3 unit 1 nc net unconnected-(U8-PB3-Pad42)
+pin U8 42 type = bidirectional @ sch dbg-19_target_voltage.kicad_sch
+pin U8 43 name PB4 unit 1 nc net unconnected-(U8-PB4-Pad43)
+pin U8 43 type = bidirectional @ sch dbg-19_target_voltage.kicad_sch
+pin U8 44 name PB5 unit 1 nc net unconnected-(U8-PB5-Pad44)
+pin U8 44 type = bidirectional @ sch dbg-19_target_voltage.kicad_sch
 sheet / name "" file dbg-19_target_voltage.kicad_sch uuid /
 source file dbg-19_target_voltage.kicad_sch
 source tool kicad

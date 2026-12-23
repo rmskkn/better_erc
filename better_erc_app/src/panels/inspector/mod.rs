@@ -8,6 +8,7 @@ mod query;
 mod source;
 
 use crate::draw;
+use crate::item_findings;
 use crate::session::{Focus, Reply, Request, Session};
 use better_erc::workspace::Scope;
 use egui::Ui;
@@ -63,7 +64,7 @@ fn show_details(ui: &mut Ui, focus: &Focus, details: &Reply<Details>, out: &mut 
 
 fn one(ui: &mut Ui, focus: &Focus, detail: &Detail, out: &mut Vec<Request>) {
     match &detail.what {
-        What::Net(net, stated) => net::show(ui, focus, net, stated, out),
+        What::Net(net, more) => net::show(ui, focus, net, more, out),
         What::Part(part, more) => part::show(ui, focus, part, more, out),
         What::Pin(pin, part, volts) => {
             part::show_pin(ui, focus, pin, part, volts.as_ref(), out);
@@ -77,7 +78,7 @@ fn one(ui: &mut Ui, focus: &Focus, detail: &Detail, out: &mut Vec<Request>) {
         }
     }
     parts::gap(ui);
-    parts::findings(ui, focus, &detail.findings, out);
+    item_findings::show(ui, focus, &detail.findings, out);
     if let What::Part(_, more) = &detail.what {
         part::fields(ui, more);
     }

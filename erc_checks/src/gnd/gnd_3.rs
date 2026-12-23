@@ -1,6 +1,8 @@
 //! `GND-3` Analog and digital grounds joined at more than one point, or not at all
 
 use super::designators;
+use super::isolation::Isolation;
+use super::regulator_ground::is_regulator_ground;
 use crate::meta::*;
 use crate::{Ctx, Finding};
 use erc_analysis::power::{GroundKind, Joint};
@@ -15,7 +17,14 @@ static META: CheckMeta = CheckMeta {
     severity: Severity::Warning,
     tier: Tier::Easy,
     scope: Scope::Board,
-    needs: &[Need::Graph, Need::PartClasses, Need::Values, Need::Rails],
+    needs: &[
+        Need::Graph,
+        Need::PartClasses,
+        Need::Values,
+        Need::Rails,
+        Need::PinRoles,
+        Need::Conduction,
+    ],
     overlaps: &[],
     params: &[],
 };
@@ -26,7 +35,8 @@ impl Check for Gnd3 {
     }
 
     /// Each analog ground on a board that also has a digital, signal or power ground: the fitted parts joining
-    /// it to them (a net tie, jumper, 0 Ω, ferrite or inductor, or an IC with pins on both) must be exactly one
+    /// it to them (a net tie, jumper, 0 Ω, ferrite or inductor, or an IC with pins on both) must be exactly one. The local ground of one
+    /// regulator may have its one joint besides the regulator's own pins.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let b = cx.board();
         let power = cx.power();
@@ -42,6 +52,7 @@ impl Check for Gnd3 {
             .filter(|(_, g)| other(g.kind))
             .map(|(n, _)| *n)
             .collect();
+        let isolation = Isolation::of(cx);
         let mut out = Vec::new();
         for (agnd, g) in &power.grounds {
             if g.kind != GroundKind::Analog || others.is_empty() {
@@ -60,7 +71,9 @@ impl Check for Gnd3 {
                     joined.extend(to);
                 }
             }
-            if joints.len() == 1 {
+            if joints.len() == 1
+                || (!joints.is_empty() && is_regulator_ground(cx, *agnd, &isolation))
+            {
                 continue;
             }
             let name = &b.net(*agnd).name;
@@ -83,7 +96,7 @@ impl Check for Gnd3 {
                     ))
             };
             out.push(
-                f.fix("one joint, at the mixed-signal part or the supply entry; or one plane and no split (GND-1)")
+                f.fix("one plane and no split (GND-1); a local ground of a single regulator keeps one joint, to its power ground")
                     .build(),
             );
         }
@@ -105,6 +118,19 @@ mod tests {
                 "GND-3:net GND|net GNDA"
             ],
             "{found:?}"
+        );
+    }
+
+    #[test]
+    fn local_ground_of_one_regulator() {
+        // Quiet: AGND_1 of U1, joined by NT1 and by U1's own pins. Reported: AGND_2 with a sensor on it, AGND_3 joined
+        // at two points
+        assert_eq!(
+            crate::testing::fingerprints(&super::Gnd3, "gnd-1_regulator_grounds"),
+            [
+                "GND-3:net AGND_2|net GND|part NT2|part U2",
+                "GND-3:net AGND_3|net GND|part NT3|part R13|part U3",
+            ]
         );
     }
 }

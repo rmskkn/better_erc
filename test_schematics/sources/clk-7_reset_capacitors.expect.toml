@@ -31,6 +31,7 @@ subjects = ["net /PHY_RST", "part U2"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /PHY_RST", "pin U2.3"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "RAIL-5"

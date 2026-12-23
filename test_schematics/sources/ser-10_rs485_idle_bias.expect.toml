@@ -19,6 +19,7 @@ subjects = ["net +5V"]
 [[finding]]
 check = "DEC-10"
 subjects = ["net +3V3"]
+cause = "RAIL-5"
 
 [[finding]]
 check = "DEC-7"
@@ -51,30 +52,37 @@ subjects = ["net +5V", "part U9"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /TX1", "pin U1.4"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /TX2", "pin U2.4"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /TX3", "pin U3.4"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /TX4", "pin U4.4"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /TX5", "pin U5.4"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /TX6", "pin U6.4"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /TX7", "pin U7.4"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-16"
@@ -103,14 +111,17 @@ subjects = ["net +5V", "part R30", "part R31", "part R32"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +5V", "part R40", "part R41", "part R42"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +5V", "part R81", "part R83", "part R84"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +5V", "part R82", "part R83", "part R84"]
+cause = "IO-16"
 
 [[finding]]
 check = "NAME-5"
@@ -149,6 +160,42 @@ subjects = ["part U6"]
 [[finding]]
 check = "SER-10"
 subjects = ["part U8"]
+
+[[finding]]
+check = "SER-9"
+subjects = ["part J1", "part R10", "part U1"]
+
+[[finding]]
+check = "SER-9"
+subjects = ["part J2", "part R20", "part U2"]
+
+[[finding]]
+check = "SER-9"
+subjects = ["part J3", "part R30", "part U3"]
+
+[[finding]]
+check = "SER-9"
+subjects = ["part J4", "part R40", "part U4"]
+
+[[finding]]
+check = "SER-9"
+subjects = ["part J5", "part R50", "part U5"]
+
+[[finding]]
+check = "SER-9"
+subjects = ["part J6", "part R60", "part U6"]
+
+[[finding]]
+check = "SER-9"
+subjects = ["part J7", "part R70", "part U7"]
+
+[[finding]]
+check = "SER-9"
+subjects = ["part J8", "part R81", "part R82", "part U8"]
+
+[[finding]]
+check = "SER-9"
+subjects = ["part J9", "part R91", "part U9"]
 
 [[finding]]
 check = "TEST-1"

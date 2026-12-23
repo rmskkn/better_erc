@@ -9,6 +9,7 @@
 //! - [`feed`]: power feeds: the source pins of each net (regulator and load-switch outputs, connectors,
 //!   batteries) and the two-terminal parts that carry power between nets.
 //! - [`graph`]: connectivity queries (parts on nets, nets of parts, chains of parts between two nets).
+//! - [`buses`]: the interfaces besides I2C: kind, lines, members, termination.
 //! - [`i2c`]: the I2C bus recogniser: buses, pull-ups, ties, translators, segments.
 //! - [`interface`]: interface pins and nets by name: USB data, MDIO, CAN lines, SD and eMMC pins, DDR ZQ, reset
 //!   and CKE, MIPI and multi-gigabit lanes.
@@ -37,6 +38,7 @@
 
 pub mod access;
 pub mod analog;
+pub mod buses;
 pub mod calc;
 pub mod class;
 pub mod conduction;
@@ -66,6 +68,7 @@ pub mod scene;
 pub mod supply;
 pub mod value;
 
+pub use buses::Interfaces;
 pub use class::{ClassCoverage, ClassSource, PartClass, PartClasses};
 pub use feed::Feeds;
 pub use i2c::I2cBuses;

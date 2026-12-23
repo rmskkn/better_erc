@@ -1,12 +1,14 @@
 //! What the inspector shows: the details of one item, or a line for each of several.
 
 use super::source::Source;
+use crate::item_findings::ItemFindings;
 use crate::session::Query;
 use better_erc::analysis::power_tree::{Span, VoltageBy};
+use better_erc::checks::project_file::nets::NetVoltage;
 use better_erc::model::{NetId, Subject};
 use better_erc::parts::mpn::mpn_entries;
-use better_erc::workspace::query::{FindingRow, Named, NetDetail, PartDetail, PartPin, Selected};
-use better_erc::workspace::{Circuit, FindingFilter, GroupBy, Item, ItemRef, Selection};
+use better_erc::workspace::query::{Named, NetDetail, PartDetail, PartPin, Selected};
+use better_erc::workspace::{Circuit, Item, ItemRef, Selection, Snapshot};
 use std::collections::BTreeMap;
 
 /// The details of the selected items
@@ -35,12 +37,12 @@ pub(super) struct Brief {
 pub(super) struct Detail {
     pub what: What,
     /// The findings about it; why they are not known when the checks could not run
-    pub findings: Result<Vec<FindingRow>, String>,
+    pub findings: Result<ItemFindings, String>,
 }
 
 #[derive(Debug)]
 pub(super) enum What {
-    Net(NetDetail, Vec<Statement>),
+    Net(NetDetail, NetMore),
     Part(Box<PartDetail>, PartMore),
     Pin(Box<PartPin>, Named, Option<Statement>),
     Board(BoardFacts),
@@ -61,6 +63,24 @@ pub(super) struct Statement {
     pub source: Source,
     /// The one berc goes by
     pub is_used: bool,
+}
+
+/// What the nets query does not tell of a net
+#[derive(Debug)]
+pub(super) struct NetMore {
+    /// Every voltage stated for it, the one berc goes by first
+    pub stated: Vec<Statement>,
+    /// What the project file says; why it cannot say anything about this net
+    pub in_file: Result<InFile, String>,
+}
+
+/// A net in the project file
+#[derive(Debug)]
+pub(super) struct InFile {
+    /// The name the file has it under
+    pub net: String,
+    /// `None`: the file states none
+    pub voltage: Option<NetVoltage>,
 }
 
 /// What the parts query does not tell of a part
@@ -116,7 +136,7 @@ impl Query for DetailQuery {
         match briefs.as_slice() {
             [one] => Details::One(Box::new(Detail {
                 what: what(on, &one.named.item),
-                findings: findings(on, &one.named.item),
+                findings: ItemFindings::of(on, &one.named.item, &one.members),
             })),
             _ => Details::Several(briefs),
         }
@@ -193,7 +213,11 @@ fn what(on: &Selection, item: &ItemRef) -> What {
     let details = match subject {
         Subject::Net(board, net) => on.net(item).map(|detail| {
             let known = place.and_then(|p| Some(p.statements(p.circuit.net(board, net)?)));
-            What::Net(detail, known.unwrap_or_default())
+            let more = NetMore {
+                stated: known.unwrap_or_default(),
+                in_file: in_file(&selected.snapshot, &detail),
+            };
+            What::Net(detail, more)
         }),
         Subject::Part(..) => on.part(item).map(|detail| {
             let more = place.and_then(|p| p.part_more(subject));
@@ -213,17 +237,25 @@ fn what(on: &Selection, item: &ItemRef) -> What {
     details.unwrap_or_else(gone)
 }
 
-fn findings(on: &Selection, item: &ItemRef) -> Result<Vec<FindingRow>, String> {
-    let not_checked = on.not_checked();
-    if let Some((_, error)) = not_checked.iter().find(|(p, _)| *p == item.project) {
-        return Err(error.to_string());
-    }
-    let filter = FindingFilter {
-        item: Some(item.clone()),
-        ..FindingFilter::default()
+/// The project file knows a net that runs over linked boards by its name on the first of them
+fn in_file(snapshot: &Snapshot, net: &NetDetail) -> Result<InFile, String> {
+    let first = net.row.members.first().unwrap_or(&net.row.net.item);
+    let Item::Net(name) = &first.item else {
+        return Err("The net has no name".to_owned());
     };
-    let groups = on.findings(&filter, GroupBy::Severity);
-    Ok(groups.into_iter().flat_map(|g| g.findings).collect())
+    let is_own = snapshot.board_of(first).is_some_and(|b| snapshot.is_own(b));
+    if !is_own {
+        let board = &first.board.name;
+        return Err(format!(
+            "The net is on {board}, a linked board: its own project file states the voltage"
+        ));
+    }
+    let file = snapshot.project_file.as_ref();
+    let facts = file.and_then(|f| f.config.nets.get(&name.name));
+    Ok(InFile {
+        net: name.name.clone(),
+        voltage: facts.and_then(|f| f.voltage),
+    })
 }
 
 fn board_facts(selected: &Selected, subject: Subject) -> BoardFacts {

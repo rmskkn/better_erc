@@ -2,30 +2,30 @@
 
 use super::list::items_wrapped;
 use super::page::{self, Pages};
-use super::query::{Row, WaiverState};
+use super::query::{Findings, Key, Row, WaiverState};
 use super::sign::{self, sign};
-use super::{copy, query};
+use super::{copy, query, waive};
 use crate::session::{Focus, Request};
-use egui::{Label, RichText, ScrollArea, Ui};
+use egui::{CursorIcon, Id, Label, RichText, ScrollArea, Sense, Ui};
 use ve_theme::props::{Facts, SubPane, notice};
 use ve_theme::{ActionButton, Tone, UiExt};
 
-const WAIVE_OFF: &str = "The app does not change the project file yet: that comes with editing. Until then \
-                         `berc waive` writes a waiver.";
-
-/// Draws the finding in a pane of its own
+/// Draws the finding in a pane of its own and gives back the one to open instead, a click on its cause or on what it
+/// leads to
 pub(super) fn show(
     ui: &mut Ui,
     focus: &Focus,
-    row: &Row,
+    (findings, row): (&Findings, &Row),
     pages: &mut Pages,
     out: &mut Vec<Request>,
-) {
+) -> Option<Key> {
+    let mut linked = None;
     // Another finding starts at its top
     let area = ScrollArea::vertical().id_salt(row.key()).auto_shrink(false);
     area.show(ui, |ui| {
         let t = ui.tokens();
         ui.spacing_mut().item_spacing.y = t.space.s;
+        let form = waive::id(ui, row);
         egui::Frame::new().inner_margin(t.space.m).show(ui, |ui| {
             head(ui, row);
             ve_basics::copyable(ui, |ui| {
@@ -34,7 +34,8 @@ pub(super) fn show(
                     .color(t.colors.text);
                 ui.add(Label::new(message).wrap());
             });
-            actions(ui, row, focus, out);
+            actions(ui, row, focus, form, out);
+            waive::form(ui, form, row, out);
             waiver(ui, row);
             if let Some(fix) = &row.found.fix {
                 ui.section_header("Fix", "What the check proposes");
@@ -43,6 +44,11 @@ pub(super) fn show(
                     ui.add(Label::new(fix).wrap())
                 });
             }
+            let places = row.cause.as_slice();
+            let help = "The finding that names its cause: correcting that one settles this one too";
+            linked = others(ui, findings, ("Follows from", help), places);
+            let help = "Its consequences: correcting this one settles them too";
+            linked = others(ui, findings, ("Leads to", help), &row.leads_to).or(linked.take());
             if !row.subjects.is_empty() {
                 ui.section_header(
                     "About",
@@ -62,6 +68,35 @@ pub(super) fn show(
             check_page(ui, row, pages);
         });
     });
+    linked
+}
+
+/// Findings that belong to the open one, by their places, under a header when there are any; the one clicked
+fn others(
+    ui: &mut Ui,
+    findings: &Findings,
+    (name, help): (&str, &str),
+    places: &[usize],
+) -> Option<Key> {
+    if places.is_empty() {
+        return None;
+    }
+    ui.section_header(name, help);
+    let mut clicked = None;
+    for other in places.iter().map(|at| &findings.rows[*at]) {
+        let found = &other.found;
+        ui.horizontal_top(|ui| {
+            sign(ui, found.severity);
+            let severity = found.severity.name();
+            let text = format!("{severity} {}: {}", found.check, found.message);
+            let label = Label::new(text).wrap().sense(Sense::click());
+            let label = ui.add(label).on_hover_cursor(CursorIcon::PointingHand);
+            if label.on_hover_text("Click: open it").clicked() {
+                clicked = Some(other.key());
+            }
+        });
+    }
+    clicked
 }
 
 fn head(ui: &mut Ui, row: &Row) {
@@ -83,8 +118,9 @@ fn head(ui: &mut Ui, row: &Row) {
     });
 }
 
-fn actions(ui: &mut Ui, row: &Row, focus: &Focus, out: &mut Vec<Request>) {
-    ui.horizontal(|ui| {
+fn actions(ui: &mut Ui, row: &Row, focus: &Focus, form: Id, out: &mut Vec<Request>) {
+    // A waiver out of date brings two buttons
+    ui.horizontal_wrapped(|ui| {
         let is_selected = row.members.iter().all(|m| focus.selection.contains(m));
         let why_not = match (row.members.is_empty(), is_selected) {
             (true, _) => Some("It is about no single item"),
@@ -99,8 +135,7 @@ fn actions(ui: &mut Ui, row: &Row, focus: &Focus, out: &mut Vec<Request>) {
         if ui.add(ActionButton::new("Copy as text", help)).clicked() {
             ui.ctx().copy_text(copy::text(row));
         }
-        let waive = ActionButton::new("Waive…", "Accepts the finding in the project file");
-        ui.add(waive.disabled_because(Some(WAIVE_OFF)));
+        waive::buttons(ui, form, row, out);
     });
 }
 

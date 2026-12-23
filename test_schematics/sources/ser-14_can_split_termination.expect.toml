@@ -31,10 +31,12 @@ subjects = ["net +5V"]
 [[finding]]
 check = "DEC-10"
 subjects = ["net +3V3"]
+cause = "RAIL-5"
 
 [[finding]]
 check = "DEC-10"
 subjects = ["net +5V"]
+cause = "RAIL-5"
 
 [[finding]]
 check = "DEC-7"
@@ -63,18 +65,22 @@ subjects = ["net +5V", "part U4"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /CAN1_TX", "pin U1.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /CAN2_TX", "pin U2.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /CAN3_TX", "pin U3.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /CAN4_TX", "pin U4.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "LVL-7"
@@ -105,6 +111,22 @@ also = ["RAIL-1"]
 check = "RAIL-5"
 subjects = ["net +5V"]
 also = ["RAIL-1"]
+
+[[finding]]
+check = "SER-13"
+subjects = ["part J1", "part R1", "part R2", "part U1"]
+
+[[finding]]
+check = "SER-13"
+subjects = ["part J2", "part R3", "part R4", "part U2"]
+
+[[finding]]
+check = "SER-13"
+subjects = ["part J3", "part R5", "part R6", "part U3"]
+
+[[finding]]
+check = "SER-13"
+subjects = ["part J4", "part R7", "part U4"]
 
 [[finding]]
 check = "SER-14"

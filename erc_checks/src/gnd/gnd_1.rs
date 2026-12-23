@@ -2,6 +2,7 @@
 
 use super::designators;
 use super::isolation::Isolation;
+use super::regulator_ground::is_regulator_ground;
 use crate::meta::*;
 use crate::text::and_list;
 use crate::{Ctx, Finding};
@@ -23,6 +24,7 @@ static META: CheckMeta = CheckMeta {
         Need::PartClasses,
         Need::Values,
         Need::Rails,
+        Need::PinRoles,
         Need::Conduction,
     ],
     overlaps: &[],
@@ -42,7 +44,7 @@ impl Check for Gnd1 {
 
     /// The named grounds of one domain, where there are several: a net tie, 0 Ω, ferrite or the like joins them, or
     /// an IC with ground pins on both, and no barrier part keeps them apart. Chassis and earth are no split ground,
-    /// and grounds that nothing joins are GND-3's.
+    /// and grounds that nothing joins are GND-3's. The local ground of one regulator is no split either.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let b = cx.board();
         let isolation = Isolation::of(cx);
@@ -57,6 +59,7 @@ impl Check for Gnd1 {
             let grounds: Vec<NetId> = domain
                 .into_iter()
                 .filter(|n| is_ground_of_its_own(cx, *n, &joining))
+                .filter(|n| !is_regulator_ground(cx, *n, &isolation))
                 .collect();
             if grounds.len() < 2 {
                 continue;
@@ -111,6 +114,16 @@ mod tests {
         assert_eq!(
             crate::testing::fingerprints(&super::Gnd1, "gnd-1_split_grounds"),
             ["GND-1:net AGND|net GND"]
+        );
+    }
+
+    #[test]
+    fn local_ground_of_one_regulator_is_no_split() {
+        // Quiet: AGND_1 of U1 with its divider, soft start and compensation, joined by NT1. Reported: AGND_2 with the
+        // sensor U4 on it beside U2, AGND_3 of U3 joined at two points
+        assert_eq!(
+            crate::testing::fingerprints(&super::Gnd1, "gnd-1_regulator_grounds"),
+            ["GND-1:net AGND_2|net AGND_3|net GND"]
         );
     }
 

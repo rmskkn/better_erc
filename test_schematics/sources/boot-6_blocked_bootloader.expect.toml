@@ -7,6 +7,7 @@ subjects = ["board boot-6_blocked_bootloader"]
 [[finding]]
 check = "BOOT-6"
 subjects = ["part U1"]
+cause = "IO-13"
 
 [[finding]]
 check = "BOOT-6"
@@ -75,14 +76,17 @@ subjects = ["net /HUB4_RST", "part U9"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /HUB1_RST", "pin U6.26"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /HUB3_RST", "pin U8.26"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /HUB4_RST", "pin U9.26"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"

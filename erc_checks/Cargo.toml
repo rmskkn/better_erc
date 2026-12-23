@@ -29,6 +29,7 @@ serde = { version = "1.0", features = ["derive"] }
 serde_json = "1"
 sha2 = { version = "0.10", default-features = false }
 toml = { version = "1", default-features = false, features = ["std", "parse", "display", "serde"] }
+toml_edit = { version = "0.25", default-features = false, features = ["parse", "display"] }
 
 [dev-dependencies]
 erc_kicad = { path = "../erc_kicad" }

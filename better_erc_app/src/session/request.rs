@@ -1,12 +1,15 @@
 //! What a drawing function asks for: it changes nothing itself, its view hands the requests to [`Session::apply`].
 
-use super::{Session, lock};
+use super::{FilteredPage, PageFilter, Session, lock};
+use better_erc::checks::project_file::edit::Edit;
+use better_erc::diff::revision::Revision;
+use better_erc::review::ReviewEdit;
 use better_erc::workspace::{ItemRef, ProjectName, Scope};
 use ve_dash::Message;
 use ve_theme::Tone;
 
 /// Something the person asked for in a view
-#[derive(Clone, Debug, PartialEq, Eq)]
+#[derive(Clone, Debug, PartialEq)]
 pub enum Request {
     /// Select these items and nothing else; a net with all its members, no items to clear the selection
     Select(Vec<ItemRef>),
@@ -21,12 +24,34 @@ pub enum Request {
         project: ProjectName,
         state: Option<String>,
     },
+    /// Filter a page for the project this scope is about
+    Filter(Scope, PageFilter),
+    /// Show everything on a page again
+    ClearFilter(Scope, FilteredPage),
+    /// Compare a project with an older revision of it, or with none; it is kept with the project's tab
+    CompareWith(ProjectName, Option<Revision>),
+    /// Show the panel of a page beside the rail, or the list of the pages with their names
+    ShowPagePanel(bool),
+    /// Change the project file of a project, all the edits or none. What is on screen changes when the file is written
+    /// and read again; a refusal is a message with its reason.
+    Edit(ProjectName, Vec<Edit>),
+    /// Give verdicts on nets and parts of a project, or take them back, as one change of its review file
+    Review(ProjectName, Vec<ReviewEdit>),
+    /// Tell the person why what they typed was not taken
+    Refuse(String),
     /// Show the dialog that opens design files
     OpenFiles,
     /// Read a project again
     Reload(ProjectName),
     /// Close a project
     Close(ProjectName),
+}
+
+impl Request {
+    /// Whether it changes the selection
+    pub(crate) fn selects(&self) -> bool {
+        matches!(self, Request::Select(_) | Request::Toggle(_))
+    }
 }
 
 impl Session {
@@ -41,6 +66,13 @@ impl Session {
                 Request::PowerState { project, state } => {
                     self.set_power_state(&project, state.as_deref());
                 }
+                Request::Filter(scope, filter) => self.set_filter(&scope, filter),
+                Request::ClearFilter(scope, page) => self.clear_filter(&scope, page),
+                Request::CompareWith(project, older) => self.compare_with(&project, older),
+                Request::ShowPagePanel(show) => self.show_page_panel(show),
+                Request::Edit(project, edits) => self.edit(&project, edits),
+                Request::Review(project, edits) => self.review(&project, edits),
+                Request::Refuse(why) => self.say(Message::new(Tone::Warn, why)),
                 Request::OpenFiles => *lock(&self.0.open_files) = true,
                 Request::Reload(project) => {
                     self.workspace().reload(&project);

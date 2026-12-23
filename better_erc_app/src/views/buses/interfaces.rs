@@ -6,6 +6,7 @@
 //! one port (the four lines of a flash), or when a series resistor joins them.
 
 use super::query::Here;
+use better_erc::analysis::buses::InterfaceKind;
 use better_erc::analysis::graph::net_pins;
 use better_erc::analysis::interface::{SdPin, is_high_speed_lane, is_mdio, is_mipi_lane, sd_pins};
 use better_erc::analysis::names::{Interface, Signal, base, name_signals};
@@ -49,36 +50,6 @@ pub enum Source {
     PinName,
     /// A series resistor to another line
     Series,
-}
-
-/// The interfaces that the analyses tell by name
-#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Hash)]
-pub enum InterfaceKind {
-    Spi,
-    Uart,
-    Can,
-    Usb,
-    Debug,
-    Sd,
-    Mdio,
-    Mipi,
-    HighSpeed,
-}
-
-impl InterfaceKind {
-    pub fn name(self) -> &'static str {
-        match self {
-            InterfaceKind::Spi => "SPI",
-            InterfaceKind::Uart => "UART",
-            InterfaceKind::Can => "CAN",
-            InterfaceKind::Usb => "USB",
-            InterfaceKind::Debug => "SWD/JTAG",
-            InterfaceKind::Sd => "SD/eMMC",
-            InterfaceKind::Mdio => "MDIO",
-            InterfaceKind::Mipi => "MIPI",
-            InterfaceKind::HighSpeed => "High-speed pairs",
-        }
-    }
 }
 
 /// A signal as a name tells it

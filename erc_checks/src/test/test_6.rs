@@ -52,7 +52,8 @@ impl Check for Test6 {
     /// The nets of reset inputs, clock outputs, power-good outputs and enable inputs of fitted ICs with no test point
     /// or connector pin on them or one series part away. An enable counts when another IC or a transistor works it:
     /// one that a resistor sets for good says nothing. Crystal pins are left out, since a probe there stops the
-    /// oscillator, and so are pins that connect to nothing (`TEST-1`).
+    /// oscillator, and so are pins that connect to nothing (`TEST-1`). A button on a reset is no test point: a test
+    /// that runs by itself cannot press it.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let b = cx.board();
         let mut nets: BTreeMap<NetId, BTreeMap<Role, Vec<PinId>>> = BTreeMap::new();
@@ -95,7 +96,7 @@ impl Check for Test6 {
                         role.name(),
                         pin_list(cx, &pins)
                     ))
-                    .fix("a test point on the net; on a fast clock a small one beside the trace, without a stub")
+                    .fix("a test point on the net; on a fast clock or an RF line an opening in the solder mask over the trace is enough")
                     .build(),
             );
         }
@@ -149,7 +150,7 @@ inventory::submit!(Registered(&Test6));
 mod tests {
     #[test]
     fn bring_up_nets_without_test_points() {
-        // U2's reset and U3's clock to U1, U4's enable from U1 and its power-good. Right or not judged: the same nets
+        // U2's reset, with a button on it, and U3's clock to U1, U4's enable from U1 and its power-good. Right or not judged: the same nets
         // of U5 to U7 with a test point (one behind R7), U8's enable set by resistors, U1's crystal
         let found = crate::testing::fingerprints(&super::Test6, "test-6_bring_up_nets");
         assert_eq!(

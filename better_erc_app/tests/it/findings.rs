@@ -1,15 +1,16 @@
 //! The Findings view on the test schematics.
 
-use crate::support::{app, no_views, options, schematic, settle};
+use crate::support::{app, copy, no_views, options, painted, schematic, settle};
+use better_erc::Severity;
 use better_erc::workspace::Scope;
 use better_erc_app::BetterErcApp;
 use better_erc_app::session::Request;
-use better_erc_app::views::FindingsView;
-use egui::OutputCommand;
+use better_erc_app::views::{FindingsFilter, FindingsView};
 use egui::accesskit::Role;
+use egui::{Key, Modifiers, OutputCommand};
 use egui_kittest::Harness;
 use egui_kittest::kittest::{NodeT, Queryable};
-use std::path::{Path, PathBuf};
+use std::path::PathBuf;
 use ve_app::Layout;
 
 const DESIGN: &str = "i2c-11_device_off_on_live_bus";
@@ -25,6 +26,15 @@ date = 2026-11-29
 reason = "The sensor's pins tolerate 3.6 V without a supply"
 "#;
 
+/// Accepts the missing test points of one of the design's two buses
+const CAUSE_WAIVER: &str = r#"
+[[waiver]]
+fingerprint = "DBG-18:net /A_SCL|net /A_SDA"
+who = "Jane Doe"
+date = 2026-11-29
+reason = "The bus is on the connector"
+"#;
+
 type App = Harness<'static, BetterErcApp>;
 
 fn view() -> Layout {
@@ -32,19 +42,11 @@ fn view() -> Layout {
 }
 
 fn findings(name: &str) -> App {
-    app(options(vec![schematic(name)], view))
+    findings_of(schematic(name))
 }
 
-/// A copy of a test schematic with a project file of its own
-fn copy(name: &str, scratch: &str, project_file: &str) -> PathBuf {
-    let dir = Path::new(env!("CARGO_TARGET_TMPDIR"))
-        .join("findings")
-        .join(scratch);
-    std::fs::create_dir_all(&dir).unwrap();
-    let to = dir.join(name).with_extension("kicad_sch");
-    std::fs::copy(schematic(name), &to).unwrap();
-    std::fs::write(to.with_extension("berc.toml"), project_file).unwrap();
-    to
+fn findings_of(path: PathBuf) -> App {
+    app(options(vec![path], view))
 }
 
 /// Types into the filter field
@@ -187,7 +189,7 @@ fn a_hidden_severity_leaves_the_others() {
     h.get_by_label("Errors 3").click();
     settle(&mut h);
     assert!(h.query_by_label_contains(I2C_11).is_none());
-    h.get_by_label("152 of 155");
+    h.get_by_label("148 of 151");
 }
 
 #[test]
@@ -198,7 +200,7 @@ fn a_filter_that_hides_all_can_be_cleared() {
     h.snapshot("findings_filtered_out");
     h.get_by_label("Clear the filters").click();
     settle(&mut h);
-    h.get_by_label("155 of 155");
+    h.get_by_label("151 of 151");
 }
 
 #[test]
@@ -235,19 +237,226 @@ fn a_finding_copies_as_text() {
 }
 
 #[test]
-fn waive_is_off_and_says_why() {
-    let mut h = findings(DESIGN);
-    let waive = h.get_by_label("Waive…");
-    assert!(waive.accesskit_node().is_disabled());
-    waive.hover();
-    h.run();
-    h.get_by_label_contains("The app does not change the project file yet");
-}
-
-#[test]
 fn nothing_open_is_no_empty_list() {
     let h = app(options(Vec::new(), view));
     h.get_by_label("No project is open");
     let h = app(options(Vec::new(), no_views));
     assert!(h.query_by_label("No project is open").is_none());
+}
+
+#[test]
+fn a_block_names_each_finding_and_what_it_leads_to() {
+    let mut h = findings(DESIGN);
+    filter(&mut h, "DBG-18");
+    h.get_by_label("2 of 151");
+    h.get_by_label("2 findings");
+    assert_eq!(h.query_all_by_label("leads to").count(), 4);
+    h.snapshot("findings_block");
+}
+
+#[test]
+fn a_click_in_a_block_opens_that_finding() {
+    let mut h = findings(DESIGN);
+    filter(&mut h, "DBG-18");
+    let ids: Vec<String> = {
+        let ids = h.query_all_by_label_contains("#");
+        let ids = ids.filter_map(|n| n.accesskit_node().value());
+        ids.filter(|id| id.starts_with('#')).collect()
+    };
+    assert_eq!(ids.len(), 2, "{ids:?}");
+    h.get_by_label(&ids[1]).click();
+    settle(&mut h);
+    let of_second = selected(&h);
+    assert!(!of_second.is_empty());
+    h.get_by_label(&ids[0]).click();
+    settle(&mut h);
+    assert_ne!(selected(&h), of_second);
+    // A consequence opens too, and leads back to its cause
+    h.get_all_by_label("leads to").next().unwrap().click();
+    settle(&mut h);
+    h.get_by_label("About TEST-5");
+    h.get_by_label_contains("DBG-18: ").click();
+    settle(&mut h);
+    h.get_by_label("About DBG-18");
+}
+
+#[test]
+fn a_waived_cause_brings_its_consequences_back() {
+    let waived = copy(DESIGN, "waived_cause", CAUSE_WAIVER);
+    let mut h = with_panel(vec![waived], view);
+    h.get_by_label("1 waived finding is not counted");
+    // The two lines of the bus count on their own again
+    click_group(&mut h, "TEST-5");
+    h.get_by_label("2 of 153");
+    assert!(h.query_by_label("leads to").is_none());
+}
+
+#[test]
+fn a_cause_raised_by_its_consequence_says_so() {
+    // A 3.3 V regulator on a rail named for 3.6 V, fed from 3.5 V: RAIL-3 and, for that reason, RAIL-9
+    let path = copy("rail-9_no_headroom", "raised", "");
+    let text = std::fs::read_to_string(&path).unwrap();
+    std::fs::write(&path, text.replace("+3V3_B", "+3V6_B")).unwrap();
+    let mut h = findings_of(path);
+    filter(&mut h, "RAIL-3");
+    h.get_all_by_label("warning by itself").next().unwrap();
+    h.get_by_label("leads to");
+    h.get_by_label("Errors 1");
+    h.snapshot("findings_raised");
+}
+
+/// The Findings page with its panel, in a window with room for every group
+fn with_panel(paths: Vec<PathBuf>, layout: fn() -> Layout) -> App {
+    let mut options = options(paths, layout);
+    options.shell = options.shell.slot_panels(true, false);
+    let mut h = app(options);
+    h.set_size(egui::vec2(1300.0, 1800.0));
+    h.key_press_modifiers(Modifiers::COMMAND, Key::Num1);
+    settle(&mut h);
+    h
+}
+
+fn has_group(h: &App, name: &str) -> bool {
+    h.query_by_role_and_label(Role::Button, name).is_some()
+}
+
+fn click_group(h: &mut App, name: &str) {
+    h.get_by_role_and_label(Role::Button, name).click();
+    settle(h);
+}
+
+/// What the page is filtered by
+fn page_filter(h: &App) -> Option<FindingsFilter> {
+    let session = h.state().session();
+    session.filters(&session.focus().scope).findings
+}
+
+#[test]
+fn a_severity_of_the_panel_leaves_its_findings() {
+    let mut h = with_panel(vec![schematic(DESIGN)], view);
+    h.set_size(egui::vec2(1300.0, 800.0));
+    settle(&mut h);
+    h.get_by_label("151 of 151");
+    click_group(&mut h, "Errors");
+    h.get_by_label("3 of 151");
+    h.snapshot("findings_panel");
+    click_group(&mut h, "Errors");
+    h.get_by_label("151 of 151");
+    // No finding is an info: the group takes no click
+    click_group(&mut h, "Infos");
+    assert_eq!(page_filter(&h), None);
+}
+
+#[test]
+fn a_check_of_the_panel_leaves_its_findings() {
+    let mut h = with_panel(vec![schematic(DESIGN)], view);
+    click_group(&mut h, "DEC-1");
+    h.get_by_label("3 of 151");
+    let check = FindingsFilter::Check("DEC-1".to_owned());
+    assert_eq!(page_filter(&h), Some(check));
+    // Another group takes its place
+    click_group(&mut h, "I2C-5");
+    h.get_by_label("1 of 151");
+}
+
+#[test]
+fn a_sheet_of_the_panel_leaves_its_findings() {
+    let two_sheets = "i2c-11_sensors_on_second_sheet/i2c-11_sensors_on_second_sheet";
+    let mut h = with_panel(vec![schematic(two_sheets)], view);
+    assert!(has_group(&h, "Sheet /"));
+    click_group(&mut h, "Sheet /Sensors/");
+    let Some(FindingsFilter::Sheet(sheet)) = page_filter(&h) else {
+        panic!("the page is filtered by the sheet");
+    };
+    assert_eq!(sheet.name, "/Sensors/");
+    // About a connector on the first sheet
+    assert!(has_group(&h, "PIN-4"));
+    let about = |h: &App, text: &str| h.query_all_by_label_contains(text).count() > 0;
+    assert!(about(&h, "I2C-11 ") && !about(&h, "PIN-4 "));
+}
+
+#[test]
+fn the_panel_leaves_out_waived_findings() {
+    let waived = copy(DESIGN, "panel_waived", WAIVER);
+    let h = with_panel(vec![waived], view);
+    assert!(has_group(&h, "I2C-5") && !has_group(&h, "I2C-11"));
+    h.get_by_label("1 waived finding is not counted");
+}
+
+#[test]
+fn the_panel_says_that_a_project_was_not_checked() {
+    let project_file = "[drawing]\nnotes = \"no_such.toml\"\n";
+    let broken = copy(ESTIMATES, "panel_not_checked", project_file);
+    let mut h = with_panel(vec![broken], view);
+    h.get_by_label_contains("so its findings are not known");
+    // A count that is not known is no 0: the group takes a click
+    click_group(&mut h, "Infos");
+    let infos = FindingsFilter::Severity(Severity::Info);
+    assert_eq!(page_filter(&h), Some(infos));
+    // Every severity and what is waived
+    let texts = painted(&h);
+    assert_eq!(texts.iter().filter(|t| t.text() == "—").count(), 5);
+}
+
+/// What the hover text of the toolbar's `button` says
+fn hover_text(h: &mut App, button: &str) -> String {
+    h.get_by_label_contains(button).hover();
+    // A tooltip waits for the pointer to rest
+    h.run_steps(60);
+    let texts = painted(h).into_iter().map(|t| t.text().to_owned());
+    let of_button = texts.filter(|t| t.contains("show or hide them"));
+    of_button.collect::<Vec<_>>().join("\n")
+}
+
+#[test]
+fn counts_that_nobody_knows_are_dashes() {
+    let project_file = "[drawing]\nnotes = \"no_such.toml\"\n";
+    let broken = copy(ESTIMATES, "toolbar_not_checked", project_file);
+    let mut h = app(options(vec![broken], view));
+    for label in [
+        "Errors —",
+        "Warnings —",
+        "Suggestions —",
+        "Infos —",
+        "Waived —",
+    ] {
+        h.get_by_label(label);
+    }
+    assert!(h.query_by_label("0 of 0").is_none());
+    let said = hover_text(&mut h, "Errors —");
+    assert!(said.contains("drawing.notes"), "{said}");
+}
+
+#[test]
+fn counts_say_which_project_they_leave_out() {
+    let project_file = "[drawing]\nnotes = \"no_such.toml\"\n";
+    let broken = copy(ESTIMATES, "toolbar_one_not_checked", project_file);
+    let mut h = app(options(vec![schematic(DESIGN), broken], view));
+    h.state()
+        .session()
+        .apply([Request::Scope(Scope::Workspace)]);
+    settle(&mut h);
+    assert!(h.query_all_by_label_contains("Errors —").next().is_none());
+    let said = hover_text(&mut h, "Errors ");
+    assert!(said.contains(ESTIMATES), "{said}");
+}
+
+#[test]
+fn a_filter_with_nothing_left_stays_in_the_panel() {
+    let mut h = with_panel(vec![schematic(DESIGN)], view);
+    let session = h.state().session().clone();
+    // The design has no USB data lines
+    let gone = FindingsFilter::Check("USB-7".to_owned());
+    session.apply([Request::Filter(session.focus().scope, gone.into())]);
+    settle(&mut h);
+    click_group(&mut h, "USB-7");
+    assert_eq!(page_filter(&h), None);
+    assert!(!has_group(&h, "USB-7"));
+}
+
+#[test]
+fn the_panel_without_a_project_says_so() {
+    let h = with_panel(Vec::new(), no_views);
+    h.get_by_label("No project is open");
+    assert!(!has_group(&h, "Errors"));
 }

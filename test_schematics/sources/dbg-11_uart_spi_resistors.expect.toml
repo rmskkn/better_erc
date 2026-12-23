@@ -76,15 +76,19 @@ subjects = ["net /GPS_TX"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /MISO"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /MOSI"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /MOSI_F"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCK"]
+cause = "DBG-18"

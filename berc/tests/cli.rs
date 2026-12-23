@@ -2,6 +2,8 @@
 
 use std::process::Command;
 
+#[path = "cli/calc.rs"]
+mod calc;
 #[path = "cli/compare.rs"]
 mod compare;
 #[path = "cli/lookup.rs"]
@@ -73,6 +75,7 @@ fn help_lists_each_command_with_its_about() {
         ("probe-access", "Where a probe reaches each net of a board"),
         ("net", "Where a net goes: its names, its pins"),
         ("part", "A part's value, MPNs, footprint and rails"),
+        ("calc", "What the circuits do in figures"),
         ("diff", "Compare two designs"),
         ("checks", "The check catalogue"),
         ("fp", "Footprint review: the review hash of a footprint"),

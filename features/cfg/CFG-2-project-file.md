@@ -7,4 +7,4 @@ code:
   - erc_checks/src/project_file
 ---
 
-Missing: power states, `[parts.map]`, `[pins.map]`, directive labels, `berc init`.
+Missing: `[parts.map]`, `[pins.map]`, directive labels, `berc init`.

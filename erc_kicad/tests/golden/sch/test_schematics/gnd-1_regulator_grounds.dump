@@ -1,0 +1,720 @@
+board gnd-1_regulator_grounds
+label / local COMP1 at 63.5,53.34 net /COMP1
+label / local COMP1 at 226.06,46.99 net /COMP1
+label / local COMP1_RC at 226.06,54.61 net /COMP1_RC
+label / local COMP1_RC at 246.38,46.99 net /COMP1_RC
+label / local COMP2 at 63.5,121.92 net /COMP2
+label / local COMP2 at 226.06,115.57 net /COMP2
+label / local COMP2_RC at 226.06,123.19 net /COMP2_RC
+label / local COMP2_RC at 246.38,115.57 net /COMP2_RC
+label / local COMP3 at 63.5,190.5 net /COMP3
+label / local COMP3 at 226.06,184.15 net /COMP3
+label / local COMP3_RC at 226.06,191.77 net /COMP3_RC
+label / local COMP3_RC at 246.38,184.15 net /COMP3_RC
+label / local FB1 at 63.5,48.26 net /FB1
+label / local FB1 at 165.1,54.61 net /FB1
+label / local FB1 at 185.42,46.99 net /FB1
+label / local FB2 at 63.5,116.84 net /FB2
+label / local FB2 at 165.1,123.19 net /FB2
+label / local FB2 at 185.42,115.57 net /FB2
+label / local FB3 at 63.5,185.42 net /FB3
+label / local FB3 at 165.1,191.77 net /FB3
+label / local FB3 at 185.42,184.15 net /FB3
+label / local SCL at 294.64,121.92 net /SCL
+label / local SDA at 294.64,124.46 net /SDA
+label / local SS1 at 63.5,50.8 net /SS1
+label / local SS1 at 205.74,46.99 net /SS1
+label / local SS2 at 63.5,119.38 net /SS2
+label / local SS2 at 205.74,115.57 net /SS2
+label / local SS3 at 63.5,187.96 net /SS3
+label / local SS3 at 205.74,184.15 net /SS3
+label / local SW1 at 63.5,45.72 net /SW1
+label / local SW1 at 124.46,46.99 net /SW1
+label / local SW2 at 63.5,114.3 net /SW2
+label / local SW2 at 124.46,115.57 net /SW2
+label / local SW3 at 63.5,182.88 net /SW3
+label / local SW3 at 124.46,184.15 net /SW3
+label / power +3V3 at 124.46,54.61 net +3V3
+label / power +3V3 at 144.78,46.99 net +3V3
+label / power +3V3 at 165.1,46.99 net +3V3
+label / power +3V3_B at 124.46,123.19 net +3V3_B
+label / power +3V3_B at 144.78,115.57 net +3V3_B
+label / power +3V3_B at 165.1,115.57 net +3V3_B
+label / power +3V3_B at 294.64,116.84 net +3V3_B
+label / power +3V3_C at 124.46,191.77 net +3V3_C
+label / power +3V3_C at 144.78,184.15 net +3V3_C
+label / power +3V3_C at 165.1,184.15 net +3V3_C
+label / power +12V at 38.1,46.99 net +12V
+label / power +12V at 63.5,43.18 net +12V
+label / power +12V at 63.5,111.76 net +12V
+label / power +12V at 63.5,180.34 net +12V
+label / power +12V at 104.14,46.99 net +12V
+label / power +12V at 104.14,115.57 net +12V
+label / power +12V at 104.14,184.15 net +12V
+label / power AGND_1 at 63.5,58.42 net AGND_1
+label / power AGND_1 at 185.42,54.61 net AGND_1
+label / power AGND_1 at 205.74,54.61 net AGND_1
+label / power AGND_1 at 246.38,54.61 net AGND_1
+label / power AGND_1 at 266.7,46.99 net AGND_1
+label / power AGND_2 at 63.5,127 net AGND_2
+label / power AGND_2 at 185.42,123.19 net AGND_2
+label / power AGND_2 at 205.74,123.19 net AGND_2
+label / power AGND_2 at 246.38,123.19 net AGND_2
+label / power AGND_2 at 266.7,115.57 net AGND_2
+label / power AGND_2 at 294.64,119.38 net AGND_2
+label / power AGND_3 at 63.5,195.58 net AGND_3
+label / power AGND_3 at 185.42,191.77 net AGND_3
+label / power AGND_3 at 205.74,191.77 net AGND_3
+label / power AGND_3 at 246.38,191.77 net AGND_3
+label / power AGND_3 at 266.7,184.15 net AGND_3
+label / power AGND_3 at 287.02,184.15 net AGND_3
+label / power GND at 38.1,54.61 net GND
+label / power GND at 63.5,60.96 net GND
+label / power GND at 63.5,129.54 net GND
+label / power GND at 63.5,198.12 net GND
+label / power GND at 104.14,54.61 net GND
+label / power GND at 104.14,123.19 net GND
+label / power GND at 104.14,191.77 net GND
+label / power GND at 144.78,54.61 net GND
+label / power GND at 144.78,123.19 net GND
+label / power GND at 144.78,191.77 net GND
+label / power GND at 266.7,54.61 net GND
+label / power GND at 266.7,123.19 net GND
+label / power GND at 266.7,191.77 net GND
+label / power GND at 287.02,191.77 net GND
+net +3V3 class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net +3V3 kind power
+net +3V3_B class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net +3V3_B kind power
+net +3V3_C class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net +3V3_C kind power
+net +12V class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net +12V kind power
+net /COMP1 class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /COMP1 kind named
+net /COMP1_RC class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /COMP1_RC kind named
+net /COMP2 class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /COMP2 kind named
+net /COMP2_RC class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /COMP2_RC kind named
+net /COMP3 class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /COMP3 kind named
+net /COMP3_RC class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /COMP3_RC kind named
+net /FB1 class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /FB1 kind named
+net /FB2 class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /FB2 kind named
+net /FB3 class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /FB3 kind named
+net /SCL class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /SCL kind named
+net /SDA class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /SDA kind named
+net /SS1 class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /SS1 kind named
+net /SS2 class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /SS2 kind named
+net /SS3 class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /SS3 kind named
+net /SW1 class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /SW1 kind named
+net /SW2 class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /SW2 kind named
+net /SW3 class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net /SW3 kind named
+net AGND_1 class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net AGND_1 kind power
+net AGND_2 class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net AGND_2 kind power
+net AGND_3 class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net AGND_3 kind power
+net GND class = Default @ sch gnd-1_regulator_grounds.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Description = "Unpolarized capacitor" @ sch gnd-1_regulator_grounds.kicad_sch
+part C1 field Value = 10u @ sch gnd-1_regulator_grounds.kicad_sch
+part C1 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C1 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C1 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C1 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 9d011000-0000-4000-8000-00000000001c line 248 at 104.14,50.8 rot 0
+part C1 value = text 10u @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part C2 field Description = "Unpolarized capacitor" @ sch gnd-1_regulator_grounds.kicad_sch
+part C2 field Value = 22u @ sch gnd-1_regulator_grounds.kicad_sch
+part C2 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C2 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C2 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C2 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 9d011000-0000-4000-8000-000000000029 line 296 at 144.78,50.8 rot 0
+part C2 value = text 22u @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part C3 field Description = "Unpolarized capacitor" @ sch gnd-1_regulator_grounds.kicad_sch
+part C3 field Value = 10n @ sch gnd-1_regulator_grounds.kicad_sch
+part C3 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C3 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C3 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C3 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 9d011000-0000-4000-8000-00000000003c line 364 at 205.74,50.8 rot 0
+part C3 value = text 10n @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part C4 field Description = "Unpolarized capacitor" @ sch gnd-1_regulator_grounds.kicad_sch
+part C4 field Value = 2.2n @ sch gnd-1_regulator_grounds.kicad_sch
+part C4 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C4 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C4 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C4 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 9d011000-0000-4000-8000-000000000047 line 396 at 246.38,50.8 rot 0
+part C4 value = text 2.2n @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part C6 field Description = "Unpolarized capacitor" @ sch gnd-1_regulator_grounds.kicad_sch
+part C6 field Value = 10u @ sch gnd-1_regulator_grounds.kicad_sch
+part C6 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C6 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C6 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C6 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid 9d011000-0000-4000-8000-000000000067 line 491 at 104.14,119.38 rot 0
+part C6 value = text 10u @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part C7 field Description = "Unpolarized capacitor" @ sch gnd-1_regulator_grounds.kicad_sch
+part C7 field Value = 22u @ sch gnd-1_regulator_grounds.kicad_sch
+part C7 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C7 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C7 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C7 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C7 lib Device:C sheet / symbol Device:C
+part C7 unit 1 sheet / uuid 9d011000-0000-4000-8000-000000000074 line 539 at 144.78,119.38 rot 0
+part C7 value = text 22u @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part C8 field Description = "Unpolarized capacitor" @ sch gnd-1_regulator_grounds.kicad_sch
+part C8 field Value = 10n @ sch gnd-1_regulator_grounds.kicad_sch
+part C8 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C8 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C8 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C8 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C8 lib Device:C sheet / symbol Device:C
+part C8 unit 1 sheet / uuid 9d011000-0000-4000-8000-000000000087 line 607 at 205.74,119.38 rot 0
+part C8 value = text 10n @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part C9 field Description = "Unpolarized capacitor" @ sch gnd-1_regulator_grounds.kicad_sch
+part C9 field Value = 2.2n @ sch gnd-1_regulator_grounds.kicad_sch
+part C9 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C9 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C9 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C9 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C9 lib Device:C sheet / symbol Device:C
+part C9 unit 1 sheet / uuid 9d011000-0000-4000-8000-000000000092 line 639 at 246.38,119.38 rot 0
+part C9 value = text 2.2n @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part C11 field Description = "Unpolarized capacitor" @ sch gnd-1_regulator_grounds.kicad_sch
+part C11 field Value = 10u @ sch gnd-1_regulator_grounds.kicad_sch
+part C11 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C11 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C11 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C11 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C11 lib Device:C sheet / symbol Device:C
+part C11 unit 1 sheet / uuid 9d011000-0000-4000-8000-0000000000bd line 766 at 104.14,187.96 rot 0
+part C11 value = text 10u @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part C12 field Description = "Unpolarized capacitor" @ sch gnd-1_regulator_grounds.kicad_sch
+part C12 field Value = 22u @ sch gnd-1_regulator_grounds.kicad_sch
+part C12 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C12 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C12 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C12 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C12 lib Device:C sheet / symbol Device:C
+part C12 unit 1 sheet / uuid 9d011000-0000-4000-8000-0000000000ca line 814 at 144.78,187.96 rot 0
+part C12 value = text 22u @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part C13 field Description = "Unpolarized capacitor" @ sch gnd-1_regulator_grounds.kicad_sch
+part C13 field Value = 10n @ sch gnd-1_regulator_grounds.kicad_sch
+part C13 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C13 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C13 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C13 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C13 lib Device:C sheet / symbol Device:C
+part C13 unit 1 sheet / uuid 9d011000-0000-4000-8000-0000000000dd line 882 at 205.74,187.96 rot 0
+part C13 value = text 10n @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part C14 field Description = "Unpolarized capacitor" @ sch gnd-1_regulator_grounds.kicad_sch
+part C14 field Value = 2.2n @ sch gnd-1_regulator_grounds.kicad_sch
+part C14 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C14 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part C14 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C14 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part C14 lib Device:C sheet / symbol Device:C
+part C14 unit 1 sheet / uuid 9d011000-0000-4000-8000-0000000000e8 line 914 at 246.38,187.96 rot 0
+part C14 value = text 2.2n @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part J1 field Description = "Generic connector, single row" @ sch gnd-1_regulator_grounds.kicad_sch
+part J1 field Value = PWR @ sch gnd-1_regulator_grounds.kicad_sch
+part J1 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part J1 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part J1 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part J1 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 9d011000-0000-4000-8000-000000000002 line 173 at 38.1,50.8 rot 0
+part J1 value = text PWR @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part L1 field Description = Inductor @ sch gnd-1_regulator_grounds.kicad_sch
+part L1 field Value = 4.7u @ sch gnd-1_regulator_grounds.kicad_sch
+part L1 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part L1 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part L1 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part L1 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part L1 lib Device:L sheet / symbol Device:L
+part L1 unit 1 sheet / uuid 9d011000-0000-4000-8000-000000000023 line 276 at 124.46,50.8 rot 0
+part L1 value = text 4.7u @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part L2 field Description = Inductor @ sch gnd-1_regulator_grounds.kicad_sch
+part L2 field Value = 4.7u @ sch gnd-1_regulator_grounds.kicad_sch
+part L2 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part L2 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part L2 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part L2 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part L2 lib Device:L sheet / symbol Device:L
+part L2 unit 1 sheet / uuid 9d011000-0000-4000-8000-00000000006e line 519 at 124.46,119.38 rot 0
+part L2 value = text 4.7u @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part L3 field Description = Inductor @ sch gnd-1_regulator_grounds.kicad_sch
+part L3 field Value = 4.7u @ sch gnd-1_regulator_grounds.kicad_sch
+part L3 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part L3 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part L3 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part L3 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part L3 lib Device:L sheet / symbol Device:L
+part L3 unit 1 sheet / uuid 9d011000-0000-4000-8000-0000000000c4 line 794 at 124.46,187.96 rot 0
+part L3 value = text 4.7u @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part NT1 field Description = "Net tie, 2 pins" @ sch gnd-1_regulator_grounds.kicad_sch
+part NT1 field Value = NetTie_2 @ sch gnd-1_regulator_grounds.kicad_sch
+part NT1 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part NT1 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part NT1 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part NT1 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part NT1 lib NetTie:NetTie_2 sheet / symbol NetTie:NetTie_2
+part NT1 unit 1 sheet / uuid 9d011000-0000-4000-8000-00000000004d line 416 at 266.7,50.8 rot 0
+part NT1 value = text NetTie_2 @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part NT2 field Description = "Net tie, 2 pins" @ sch gnd-1_regulator_grounds.kicad_sch
+part NT2 field Value = NetTie_2 @ sch gnd-1_regulator_grounds.kicad_sch
+part NT2 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part NT2 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part NT2 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part NT2 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part NT2 lib NetTie:NetTie_2 sheet / symbol NetTie:NetTie_2
+part NT2 unit 1 sheet / uuid 9d011000-0000-4000-8000-000000000098 line 659 at 266.7,119.38 rot 0
+part NT2 value = text NetTie_2 @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part NT3 field Description = "Net tie, 2 pins" @ sch gnd-1_regulator_grounds.kicad_sch
+part NT3 field Value = NetTie_2 @ sch gnd-1_regulator_grounds.kicad_sch
+part NT3 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part NT3 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part NT3 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part NT3 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part NT3 lib NetTie:NetTie_2 sheet / symbol NetTie:NetTie_2
+part NT3 unit 1 sheet / uuid 9d011000-0000-4000-8000-0000000000ee line 934 at 266.7,187.96 rot 0
+part NT3 value = text NetTie_2 @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part R1 field Description = Resistor @ sch gnd-1_regulator_grounds.kicad_sch
+part R1 field Value = 31.6k @ sch gnd-1_regulator_grounds.kicad_sch
+part R1 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R1 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R1 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R1 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 9d011000-0000-4000-8000-000000000030 line 324 at 165.1,50.8 rot 0
+part R1 value = text 31.6k @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch gnd-1_regulator_grounds.kicad_sch
+part R2 field Value = 10k @ sch gnd-1_regulator_grounds.kicad_sch
+part R2 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R2 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R2 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R2 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 9d011000-0000-4000-8000-000000000036 line 344 at 185.42,50.8 rot 0
+part R2 value = text 10k @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part R3 field Description = Resistor @ sch gnd-1_regulator_grounds.kicad_sch
+part R3 field Value = 10k @ sch gnd-1_regulator_grounds.kicad_sch
+part R3 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R3 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R3 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R3 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 9d011000-0000-4000-8000-000000000042 line 384 at 226.06,50.8 rot 0
+part R3 value = text 10k @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part R5 field Description = Resistor @ sch gnd-1_regulator_grounds.kicad_sch
+part R5 field Value = 31.6k @ sch gnd-1_regulator_grounds.kicad_sch
+part R5 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R5 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R5 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R5 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 9d011000-0000-4000-8000-00000000007b line 567 at 165.1,119.38 rot 0
+part R5 value = text 31.6k @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part R6 field Description = Resistor @ sch gnd-1_regulator_grounds.kicad_sch
+part R6 field Value = 10k @ sch gnd-1_regulator_grounds.kicad_sch
+part R6 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R6 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R6 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R6 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 9d011000-0000-4000-8000-000000000081 line 587 at 185.42,119.38 rot 0
+part R6 value = text 10k @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part R7 field Description = Resistor @ sch gnd-1_regulator_grounds.kicad_sch
+part R7 field Value = 10k @ sch gnd-1_regulator_grounds.kicad_sch
+part R7 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R7 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R7 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R7 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 9d011000-0000-4000-8000-00000000008d line 627 at 226.06,119.38 rot 0
+part R7 value = text 10k @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part R9 field Description = Resistor @ sch gnd-1_regulator_grounds.kicad_sch
+part R9 field Value = 31.6k @ sch gnd-1_regulator_grounds.kicad_sch
+part R9 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R9 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R9 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R9 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 9d011000-0000-4000-8000-0000000000d1 line 842 at 165.1,187.96 rot 0
+part R9 value = text 31.6k @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part R10 field Description = Resistor @ sch gnd-1_regulator_grounds.kicad_sch
+part R10 field Value = 10k @ sch gnd-1_regulator_grounds.kicad_sch
+part R10 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R10 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R10 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R10 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid 9d011000-0000-4000-8000-0000000000d7 line 862 at 185.42,187.96 rot 0
+part R10 value = text 10k @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part R11 field Description = Resistor @ sch gnd-1_regulator_grounds.kicad_sch
+part R11 field Value = 10k @ sch gnd-1_regulator_grounds.kicad_sch
+part R11 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R11 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R11 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R11 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 9d011000-0000-4000-8000-0000000000e3 line 902 at 226.06,187.96 rot 0
+part R11 value = text 10k @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part R13 field Description = Resistor @ sch gnd-1_regulator_grounds.kicad_sch
+part R13 field Value = 0R @ sch gnd-1_regulator_grounds.kicad_sch
+part R13 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R13 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part R13 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R13 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid 9d011000-0000-4000-8000-0000000000f5 line 962 at 287.02,187.96 rot 0
+part R13 value = qty 0 ohm @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part U1 field Description = "Step-down converter with a signal ground pin, test symbol" @ sch gnd-1_regulator_grounds.kicad_sch
+part U1 field Value = Buck_AGND_Test @ sch gnd-1_regulator_grounds.kicad_sch
+part U1 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part U1 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part U1 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part U1 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part U1 lib Regulator_Switching:Buck_AGND_Test sheet / symbol Regulator_Switching:Buck_AGND_Test
+part U1 unit 1 sheet / uuid 9d011000-0000-4000-8000-00000000000a line 202 at 73.66,50.8 rot 0
+part U1 value = text Buck_AGND_Test @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part U2 field Description = "Step-down converter with a signal ground pin, test symbol" @ sch gnd-1_regulator_grounds.kicad_sch
+part U2 field Value = Buck_AGND_Test @ sch gnd-1_regulator_grounds.kicad_sch
+part U2 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part U2 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part U2 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part U2 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part U2 lib Regulator_Switching:Buck_AGND_Test sheet / symbol Regulator_Switching:Buck_AGND_Test
+part U2 unit 1 sheet / uuid 9d011000-0000-4000-8000-000000000055 line 445 at 73.66,119.38 rot 0
+part U2 value = text Buck_AGND_Test @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part U3 field Description = "Step-down converter with a signal ground pin, test symbol" @ sch gnd-1_regulator_grounds.kicad_sch
+part U3 field Value = Buck_AGND_Test @ sch gnd-1_regulator_grounds.kicad_sch
+part U3 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part U3 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part U3 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part U3 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part U3 lib Regulator_Switching:Buck_AGND_Test sheet / symbol Regulator_Switching:Buck_AGND_Test
+part U3 unit 1 sheet / uuid 9d011000-0000-4000-8000-0000000000ab line 720 at 73.66,187.96 rot 0
+part U3 value = text Buck_AGND_Test @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+part U4 field Description = "Humidity sensor, I2C, test symbol" @ sch gnd-1_regulator_grounds.kicad_sch
+part U4 field Value = I2C_Sensor_Test @ sch gnd-1_regulator_grounds.kicad_sch
+part U4 flag dnp = no @ sch gnd-1_regulator_grounds.kicad_sch
+part U4 flag exclude_from_sim = no @ sch gnd-1_regulator_grounds.kicad_sch
+part U4 flag in_bom = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part U4 flag on_board = yes @ sch gnd-1_regulator_grounds.kicad_sch
+part U4 lib Sensor:I2C_Sensor_Test sheet / symbol Sensor:I2C_Sensor_Test
+part U4 unit 1 sheet / uuid 9d011000-0000-4000-8000-00000000009f line 687 at 302.26,119.38 rot 0
+part U4 value = text I2C_Sensor_Test @ sch gnd-1_regulator_grounds.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +12V
+pin C1 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C2 1 name "" unit 1 net +3V3
+pin C2 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C3 1 name "" unit 1 net /SS1
+pin C3 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C3 2 name "" unit 1 net AGND_1
+pin C3 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C4 1 name "" unit 1 net /COMP1_RC
+pin C4 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C4 2 name "" unit 1 net AGND_1
+pin C4 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C6 1 name "" unit 1 net +12V
+pin C6 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C6 2 name "" unit 1 net GND
+pin C6 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C7 1 name "" unit 1 net +3V3_B
+pin C7 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C7 2 name "" unit 1 net GND
+pin C7 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C8 1 name "" unit 1 net /SS2
+pin C8 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C8 2 name "" unit 1 net AGND_2
+pin C8 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C9 1 name "" unit 1 net /COMP2_RC
+pin C9 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C9 2 name "" unit 1 net AGND_2
+pin C9 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C11 1 name "" unit 1 net +12V
+pin C11 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C11 2 name "" unit 1 net GND
+pin C11 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C12 1 name "" unit 1 net +3V3_C
+pin C12 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C12 2 name "" unit 1 net GND
+pin C12 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C13 1 name "" unit 1 net /SS3
+pin C13 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C13 2 name "" unit 1 net AGND_3
+pin C13 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C14 1 name "" unit 1 net /COMP3_RC
+pin C14 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin C14 2 name "" unit 1 net AGND_3
+pin C14 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +12V
+pin J1 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin L1 1 name "" unit 1 net /SW1
+pin L1 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin L1 2 name "" unit 1 net +3V3
+pin L1 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin L2 1 name "" unit 1 net /SW2
+pin L2 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin L2 2 name "" unit 1 net +3V3_B
+pin L2 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin L3 1 name "" unit 1 net /SW3
+pin L3 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin L3 2 name "" unit 1 net +3V3_C
+pin L3 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin NT1 1 name 1 unit 1 net AGND_1
+pin NT1 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin NT1 2 name 2 unit 1 net GND
+pin NT1 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin NT2 1 name 1 unit 1 net AGND_2
+pin NT2 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin NT2 2 name 2 unit 1 net GND
+pin NT2 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin NT3 1 name 1 unit 1 net AGND_3
+pin NT3 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin NT3 2 name 2 unit 1 net GND
+pin NT3 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R1 2 name "" unit 1 net /FB1
+pin R1 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R2 1 name "" unit 1 net /FB1
+pin R2 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R2 2 name "" unit 1 net AGND_1
+pin R2 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R3 1 name "" unit 1 net /COMP1
+pin R3 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R3 2 name "" unit 1 net /COMP1_RC
+pin R3 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R5 1 name "" unit 1 net +3V3_B
+pin R5 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R5 2 name "" unit 1 net /FB2
+pin R5 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R6 1 name "" unit 1 net /FB2
+pin R6 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R6 2 name "" unit 1 net AGND_2
+pin R6 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R7 1 name "" unit 1 net /COMP2
+pin R7 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R7 2 name "" unit 1 net /COMP2_RC
+pin R7 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R9 1 name "" unit 1 net +3V3_C
+pin R9 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R9 2 name "" unit 1 net /FB3
+pin R9 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R10 1 name "" unit 1 net /FB3
+pin R10 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R10 2 name "" unit 1 net AGND_3
+pin R10 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R11 1 name "" unit 1 net /COMP3
+pin R11 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R11 2 name "" unit 1 net /COMP3_RC
+pin R11 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R13 1 name "" unit 1 net AGND_3
+pin R13 1 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin R13 2 name "" unit 1 net GND
+pin R13 2 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin U1 1 name VIN unit 1 net +12V
+pin U1 1 type = power_in @ sch gnd-1_regulator_grounds.kicad_sch
+pin U1 2 name SW unit 1 net /SW1
+pin U1 2 type = output @ sch gnd-1_regulator_grounds.kicad_sch
+pin U1 3 name FB unit 1 net /FB1
+pin U1 3 type = input @ sch gnd-1_regulator_grounds.kicad_sch
+pin U1 4 name SS unit 1 net /SS1
+pin U1 4 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin U1 5 name COMP unit 1 net /COMP1
+pin U1 5 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin U1 6 name AGND unit 1 net AGND_1
+pin U1 6 type = power_in @ sch gnd-1_regulator_grounds.kicad_sch
+pin U1 7 name PGND unit 1 net GND
+pin U1 7 type = power_in @ sch gnd-1_regulator_grounds.kicad_sch
+pin U2 1 name VIN unit 1 net +12V
+pin U2 1 type = power_in @ sch gnd-1_regulator_grounds.kicad_sch
+pin U2 2 name SW unit 1 net /SW2
+pin U2 2 type = output @ sch gnd-1_regulator_grounds.kicad_sch
+pin U2 3 name FB unit 1 net /FB2
+pin U2 3 type = input @ sch gnd-1_regulator_grounds.kicad_sch
+pin U2 4 name SS unit 1 net /SS2
+pin U2 4 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin U2 5 name COMP unit 1 net /COMP2
+pin U2 5 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin U2 6 name AGND unit 1 net AGND_2
+pin U2 6 type = power_in @ sch gnd-1_regulator_grounds.kicad_sch
+pin U2 7 name PGND unit 1 net GND
+pin U2 7 type = power_in @ sch gnd-1_regulator_grounds.kicad_sch
+pin U3 1 name VIN unit 1 net +12V
+pin U3 1 type = power_in @ sch gnd-1_regulator_grounds.kicad_sch
+pin U3 2 name SW unit 1 net /SW3
+pin U3 2 type = output @ sch gnd-1_regulator_grounds.kicad_sch
+pin U3 3 name FB unit 1 net /FB3
+pin U3 3 type = input @ sch gnd-1_regulator_grounds.kicad_sch
+pin U3 4 name SS unit 1 net /SS3
+pin U3 4 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin U3 5 name COMP unit 1 net /COMP3
+pin U3 5 type = passive @ sch gnd-1_regulator_grounds.kicad_sch
+pin U3 6 name AGND unit 1 net AGND_3
+pin U3 6 type = power_in @ sch gnd-1_regulator_grounds.kicad_sch
+pin U3 7 name PGND unit 1 net GND
+pin U3 7 type = power_in @ sch gnd-1_regulator_grounds.kicad_sch
+pin U4 1 name VDD unit 1 net +3V3_B
+pin U4 1 type = power_in @ sch gnd-1_regulator_grounds.kicad_sch
+pin U4 2 name GND unit 1 net AGND_2
+pin U4 2 type = power_in @ sch gnd-1_regulator_grounds.kicad_sch
+pin U4 3 name SCL unit 1 net /SCL
+pin U4 3 type = input @ sch gnd-1_regulator_grounds.kicad_sch
+pin U4 4 name SDA unit 1 net /SDA
+pin U4 4 type = bidirectional @ sch gnd-1_regulator_grounds.kicad_sch
+sheet / name "" file gnd-1_regulator_grounds.kicad_sch uuid /
+source file gnd-1_regulator_grounds.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol NetTie:NetTie_2 description "Net tie, 2 pins"
+symbol NetTie:NetTie_2 field Description "Net tie, 2 pins"
+symbol NetTie:NetTie_2 field Reference NT
+symbol NetTie:NetTie_2 field Value NetTie_2
+symbol NetTie:NetTie_2 hash 5d2acb98a8732d37
+symbol NetTie:NetTie_2 pin 1 unit 1 body 1 name 1 type passive style line
+symbol NetTie:NetTie_2 pin 2 unit 1 body 1 name 2 type passive style line
+symbol NetTie:NetTie_2 units 1
+symbol Regulator_Switching:Buck_AGND_Test description "Step-down converter with a signal ground pin, test symbol"
+symbol Regulator_Switching:Buck_AGND_Test field Description "Step-down converter with a signal ground pin, test symbol"
+symbol Regulator_Switching:Buck_AGND_Test field Reference U
+symbol Regulator_Switching:Buck_AGND_Test field Value Buck_AGND_Test
+symbol Regulator_Switching:Buck_AGND_Test hash 0501f69afeb846f0
+symbol Regulator_Switching:Buck_AGND_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Buck_AGND_Test pin 2 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Buck_AGND_Test pin 3 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:Buck_AGND_Test pin 4 unit 1 body 1 name SS type passive style line
+symbol Regulator_Switching:Buck_AGND_Test pin 5 unit 1 body 1 name COMP type passive style line
+symbol Regulator_Switching:Buck_AGND_Test pin 6 unit 1 body 1 name AGND type power_in style line
+symbol Regulator_Switching:Buck_AGND_Test pin 7 unit 1 body 1 name PGND type power_in style line
+symbol Regulator_Switching:Buck_AGND_Test units 1
+symbol Sensor:I2C_Sensor_Test description "Humidity sensor, I2C, test symbol"
+symbol Sensor:I2C_Sensor_Test field Description "Humidity sensor, I2C, test symbol"
+symbol Sensor:I2C_Sensor_Test field Reference U
+symbol Sensor:I2C_Sensor_Test field Value I2C_Sensor_Test
+symbol Sensor:I2C_Sensor_Test hash 72ea6e3ddb608455
+symbol Sensor:I2C_Sensor_Test pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Sensor:I2C_Sensor_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Sensor:I2C_Sensor_Test pin 3 unit 1 body 1 name SCL type input style line
+symbol Sensor:I2C_Sensor_Test pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Sensor:I2C_Sensor_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+3V3_B description "Power symbol +3V3_B"
+symbol power:+3V3_B field Description "Power symbol +3V3_B"
+symbol power:+3V3_B field Reference "#PWR"
+symbol power:+3V3_B field Value +3V3_B
+symbol power:+3V3_B hash 9c6019b51f184efc
+symbol power:+3V3_B pin 1 unit 1 body 1 name +3V3_B type power_in style line
+symbol power:+3V3_B units 1 power global
+symbol power:+3V3_C description "Power symbol +3V3_C"
+symbol power:+3V3_C field Description "Power symbol +3V3_C"
+symbol power:+3V3_C field Reference "#PWR"
+symbol power:+3V3_C field Value +3V3_C
+symbol power:+3V3_C hash 4b154a8e4eba071d
+symbol power:+3V3_C pin 1 unit 1 body 1 name +3V3_C type power_in style line
+symbol power:+3V3_C units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:AGND_1 description "Power symbol AGND_1"
+symbol power:AGND_1 field Description "Power symbol AGND_1"
+symbol power:AGND_1 field Reference "#PWR"
+symbol power:AGND_1 field Value AGND_1
+symbol power:AGND_1 hash 37e5e759b958f8be
+symbol power:AGND_1 pin 1 unit 1 body 1 name AGND_1 type power_in style line
+symbol power:AGND_1 units 1 power global
+symbol power:AGND_2 description "Power symbol AGND_2"
+symbol power:AGND_2 field Description "Power symbol AGND_2"
+symbol power:AGND_2 field Reference "#PWR"
+symbol power:AGND_2 field Value AGND_2
+symbol power:AGND_2 hash b470ab2137943345
+symbol power:AGND_2 pin 1 unit 1 body 1 name AGND_2 type power_in style line
+symbol power:AGND_2 units 1 power global
+symbol power:AGND_3 description "Power symbol AGND_3"
+symbol power:AGND_3 field Description "Power symbol AGND_3"
+symbol power:AGND_3 field Reference "#PWR"
+symbol power:AGND_3 field Value AGND_3
+symbol power:AGND_3 hash fc4a698870d57bbc
+symbol power:AGND_3 pin 1 unit 1 body 1 name AGND_3 type power_in style line
+symbol power:AGND_3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

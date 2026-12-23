@@ -5,16 +5,13 @@ use super::query::{
     Contact, Direction, Effect, End, EndSupply, Rail, Side, Step, Through, Trace, TraceQuery,
     Traced, Way, Wire,
 };
-use better_erc::Config;
-use better_erc::analysis::conduction::{Conduction, Edge, Element};
+use better_erc::analysis::conduction::{Edge, Element};
 use better_erc::analysis::divider::Divider;
-use better_erc::analysis::feed::Feeds;
 use better_erc::analysis::graph::net_pins;
-use better_erc::analysis::pins::{Drive, Pins};
+use better_erc::analysis::pins::Drive;
 use better_erc::analysis::pull::pulls;
 use better_erc::analysis::supply::part_rails;
-use better_erc::analysis::value::{Values, format_si};
-use better_erc::checks::Ctx;
+use better_erc::analysis::value::format_si;
 use better_erc::lookup::NetPower;
 use better_erc::model::{
     BoardId, EcadPinType, NetId, PartClass, PartId, PinId, Subject, Unit, View,
@@ -65,8 +62,8 @@ pub(super) fn trace(query: &TraceQuery, on: &Selection) -> Traced {
         return Traced::Power(circuit.on().net(net).name.clone());
     }
 
-    let graph = Graph::of(circuit);
-    let mut walk = Walk::new(on, selected, circuit, &graph, query.parts_max);
+    let mates = mates(circuit);
+    let mut walk = Walk::new(on, selected, circuit, &mates, query.parts_max);
     let Some((first, _)) = walk.wire(net, board, 0, None) else {
         return Traced::Gone;
     };
@@ -82,43 +79,20 @@ pub(super) fn trace(query: &TraceQuery, on: &Selection) -> Traced {
     Traced::Trace(Box::new(walk.trace))
 }
 
-/// The analyses of a circuit that its snapshot does not keep
-struct Graph {
-    values: Values,
-    pins: Pins,
-    feeds: Feeds,
-    conduction: Conduction,
-    /// The pins each pin of a mated connector meets on the other board
-    mates: BTreeMap<PinId, Vec<PinId>>,
-}
+/// The pins each pin of a mated connector meets on the other board
+type Mates = BTreeMap<PinId, Vec<PinId>>;
 
-impl Graph {
-    fn of(circuit: &Circuit) -> Graph {
-        let config = Config::default();
-        let cx = Ctx::new(&circuit.design, circuit.board, circuit.variant, &config);
-        let (view, a) = (circuit.view(), &circuit.analyses);
-        let values = Values::of(view, &a.classes);
-        let data = &cx.part_data().entries;
-        let pins = Pins::of(view, &a.classes, &a.power, data, cx.mcu_pins());
-        let feeds = Feeds::of(view, &a.classes, &values, &a.power);
-        let conduction = Conduction::of(view, &a.classes, &values, &a.power, &pins);
-        let mut mates: BTreeMap<PinId, Vec<PinId>> = BTreeMap::new();
-        if circuit.map.is_some() {
-            for link in &circuit.design.links {
-                for (a, b) in link.pairs(&circuit.design) {
-                    mates.entry(a).or_default().push(b);
-                    mates.entry(b).or_default().push(a);
-                }
+fn mates(circuit: &Circuit) -> Mates {
+    let mut mates = Mates::new();
+    if circuit.map.is_some() {
+        for link in &circuit.design.links {
+            for (a, b) in link.pairs(&circuit.design) {
+                mates.entry(a).or_default().push(b);
+                mates.entry(b).or_default().push(a);
             }
         }
-        Graph {
-            values,
-            pins,
-            feeds,
-            conduction,
-            mates,
-        }
     }
+    mates
 }
 
 /// A net on one board of the circuit
@@ -136,7 +110,7 @@ struct Walk<'a> {
     selected: &'a Selected,
     circuit: &'a Circuit,
     view: View<'a>,
-    graph: &'a Graph,
+    mates: &'a Mates,
     parts_max: usize,
     trace: Trace,
     /// The place of each wire, in the order of [`Trace::wires`]
@@ -156,7 +130,7 @@ impl<'a> Walk<'a> {
         on: &'a Selection,
         selected: &'a Selected,
         circuit: &'a Circuit,
-        graph: &'a Graph,
+        mates: &'a Mates,
         parts_max: usize,
     ) -> Walk<'a> {
         Walk {
@@ -164,7 +138,7 @@ impl<'a> Walk<'a> {
             selected,
             circuit,
             view: circuit.view(),
-            graph,
+            mates,
             parts_max,
             trace: Trace::default(),
             places: Vec::new(),
@@ -252,7 +226,7 @@ impl<'a> Walk<'a> {
     /// The channels at a wire. A MOSFET's body diode beside its channel is no way of its own.
     fn edges(&self, at: usize) -> Vec<&'a Edge> {
         let (net, board) = self.places[at];
-        let edges: Vec<&Edge> = self.graph.conduction.edges_at(net).collect();
+        let edges: Vec<&Edge> = self.circuit.analyses.conduction.edges_at(net).collect();
         let has_channel = |e: &Edge| {
             edges.iter().any(|o| {
                 o.part == e.part
@@ -278,7 +252,7 @@ impl<'a> Walk<'a> {
         let b = self.circuit.on();
         let mut mated: BTreeMap<(PartId, PartId), (Vec<PinId>, Vec<PinId>)> = BTreeMap::new();
         for near in net_pins(b, net).filter(|p| self.board_of(*p) == board) {
-            for far in self.graph.mates.get(&near).into_iter().flatten() {
+            for far in self.mates.get(&near).into_iter().flatten() {
                 if b.pin(*far).net == Some(net) && !self.passed.contains(&(near, *far)) {
                     let pair = (b.pin(near).part, b.pin(*far).part);
                     let pins = mated.entry(pair).or_default();
@@ -317,8 +291,8 @@ impl<'a> Walk<'a> {
         if !matches!(edge.element, Element::Resistor(_)) {
             return false;
         }
-        let (a, g) = (&self.circuit.analyses, self.graph);
-        let found = pulls(self.view, &a.classes, &g.values, &a.power, &g.feeds, net);
+        let a = &self.circuit.analyses;
+        let found = pulls(self.view, &a.classes, &a.values, &a.power, &a.feeds, net);
         let mut switched = found.switched.iter();
         switched.any(|p| p.part == edge.part && p.via.is_none())
     }
@@ -424,11 +398,16 @@ impl<'a> Walk<'a> {
         if let Some(rail) = self.supply_of(edge.pin_at(net)) {
             return volts(rail);
         }
-        let pulled = self.graph.conduction.edges_at(net).filter_map(|e| {
-            let far = e.far(net);
-            let pulls = matches!(e.element, Element::Resistor(_)) && a.power.is_rail(far);
-            pulls.then(|| volts(far)).flatten()
-        });
+        let pulled = self
+            .circuit
+            .analyses
+            .conduction
+            .edges_at(net)
+            .filter_map(|e| {
+                let far = e.far(net);
+                let pulls = matches!(e.element, Element::Resistor(_)) && a.power.is_rail(far);
+                pulls.then(|| volts(far)).flatten()
+            });
         if let Some(v) = one_level(pulled) {
             return Some(v);
         }
@@ -448,7 +427,7 @@ impl<'a> Walk<'a> {
 
     /// The net of the supply a pin's levels refer to
     fn supply_of(&self, pin: PinId) -> Option<NetId> {
-        Some(self.graph.pins.get(pin)?.supply.as_ref()?.value)
+        Some(self.circuit.analyses.pins.get(pin)?.supply.as_ref()?.value)
     }
 
     /// Puts the side parts and the ends at every wire, `start` left out
@@ -521,7 +500,13 @@ impl<'a> Walk<'a> {
     /// bottom when the top is a way to another signal
     fn divider(&self, net: NetId) -> Option<(Divider, Vec<(PartId, f64)>)> {
         let a = &self.circuit.analyses;
-        let divider = Divider::at(self.view, &a.classes, &self.graph.values, &a.power, net)?;
+        let divider = Divider::at(
+            self.view,
+            &a.classes,
+            &self.circuit.analyses.values,
+            &a.power,
+            net,
+        )?;
         if divider.ratio() > DIVIDER_SHARE_MAX {
             return None;
         }
@@ -558,7 +543,7 @@ impl<'a> Walk<'a> {
         let passed: BTreeSet<PinId> = self.edges(at).iter().map(|e| e.pin_at(net)).collect();
         let is_end = |pin: &PinId| {
             let part = b.pin(*pin).part;
-            let mut mates = self.graph.mates.get(pin).into_iter().flatten();
+            let mut mates = self.mates.get(pin).into_iter().flatten();
             self.board_of(*pin) == board
                 && Some(*pin) != start
                 && self.view.fitted(part)
@@ -592,7 +577,7 @@ impl<'a> Walk<'a> {
             unreachable!("a pin comes from a pin");
         };
         let named = pin_named(self.selected, board, own);
-        let direction = match self.graph.pins.drive(pin) {
+        let direction = match self.circuit.analyses.pins.drive(pin) {
             Some(drive) => Some(match drive {
                 Drive::Input => Direction::Input,
                 Drive::PushPull => Direction::Output,

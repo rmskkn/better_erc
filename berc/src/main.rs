@@ -10,6 +10,7 @@ use std::io::Write;
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 
+mod calc;
 mod compare;
 mod complete;
 mod guidance;
@@ -37,10 +38,11 @@ const DIFF_AFTER_HELP: &str = "Exit codes: 0 the same, 1 different, 2 usage or i
 /// Exit codes of `berc check`, under its --help
 const CHECK_AFTER_HELP: &str = "Exit codes: 0 nothing at or above --fail-on, 1 findings at or above --fail-on \
 (with --baseline: new ones only), 2 usage or import error, 3 a --require'd need is not available.\n\nEach \
-finding ends with its id (`#k3f`): the same while the finding is, unique in the run.\n\nText and Markdown \
-merge repeats: of each check and severity, the first 3 findings in full, the rest as one `N more of the same` line \
-with their subjects. --no-merge shows each one; the exit code and the counts always include every finding.\n\n\
-Examples:\n  berc check\n  berc check hw/board --no-merge\n  berc check hw/board --only '#k3f'\n  \
+finding carries its id (`#k3f`): the same while the finding is, unique in the run.\n\nText and Markdown \
+show findings of one check that say the same as one block: the message once, then every finding with its id and what \
+differs. --no-merge shows each one in full.\n\nA finding that follows from another is under it, as `leads to`, and is \
+not counted by itself; the finding above has the highest severity of both. The exit code judges every finding by its \
+own severity.\n\nExamples:\n  berc check\n  berc check hw/board --no-merge\n  berc check hw/board --only '#k3f'\n  \
 berc check hw/board --format sarif --no-related";
 
 /// Exit codes of `berc waive`, under its --help
@@ -203,6 +205,13 @@ enum Command {
     /// --findings.
     #[command(after_help = lookup::PART_AFTER_HELP)]
     Part(lookup::PartArgs),
+    /// What the circuits do in figures: divider voltages and the like, with tolerances and where each number is from
+    ///
+    /// Each calculation finds its circuits itself. A figure shows its value with the lowest and highest it takes over
+    /// the tolerances, or says why it is unknown. Linked boards are one circuit. --list names the calculations with
+    /// their inputs. No check runs.
+    #[command(after_help = calc::AFTER_HELP)]
+    Calc(calc::CalcArgs),
     /// Compare two designs: their placements (--pnp) or their nets (--nets)
     ///
     /// --pnp: A and B are PnP files (KiCad, Altium, Allegro CSV), board files (.kicad_pcb) or KiCad projects with
@@ -656,8 +665,8 @@ struct CheckArgs {
     /// Leave the related parts, pins and nets out of text, Markdown and SARIF; JSON always has them
     #[arg(long, overrides_with = "related")]
     no_related: bool,
-    /// Show the first 3 findings of each check and severity in full and the rest as one line with their count and
-    /// subjects (the default); text and Markdown only
+    /// Show findings of one check that say the same as one block, with every finding named in it (the default); text
+    /// and Markdown only
     #[arg(long, overrides_with = "no_merge")]
     merge: bool,
     /// Show every finding in full in text and Markdown; JSON and SARIF always have every finding
@@ -850,6 +859,7 @@ fn main() -> ExitCode {
         Command::ProbeAccess(args) => probe_access(&args),
         Command::Net(args) => lookup::net(&args),
         Command::Part(args) => lookup::part(&args),
+        Command::Calc(args) => calc::calc(args),
         Command::Checks {
             command:
                 ChecksCommand::List {
@@ -1091,6 +1101,8 @@ fn fields_sync(args: &FieldsSyncArgs) -> ExitCode {
 }
 
 fn waive(args: &WaiveArgs) -> ExitCode {
+    use better_erc::checks::project_file::waiver::{self, Accepted};
+
     let expires = match args
         .expires
         .as_deref()
@@ -1103,7 +1115,11 @@ fn waive(args: &WaiveArgs) -> ExitCode {
         }
         None => None,
     };
-    let who = match args.who.clone().or_else(git_user) {
+    let who = match args
+        .who
+        .clone()
+        .or_else(|| waiver::git_user(Path::new(".")))
+    {
         Some(w) => w,
         None => {
             error("no --who and no `git config user.name`: say who accepts the finding");
@@ -1159,32 +1175,28 @@ fn waive(args: &WaiveArgs) -> ExitCode {
             return ExitCode::FAILURE;
         }
     }
-    for f in picked {
-        match project.waive(f, &who, &args.reason, expires, today) {
-            Ok((w, path)) => {
+    let accepted = Accepted {
+        who,
+        reason: args.reason.clone(),
+        date: today,
+        expires,
+    };
+    match project.waive(&picked, &accepted) {
+        Ok((waivers, path)) => {
+            for w in waivers {
                 let pinned = w
                     .input_hash
                     .as_deref()
                     .map_or(String::new(), |h| format!(", input {h}"));
                 println!("waived {}{pinned} in {}", w.fingerprint, path.display());
             }
-            Err(e) => {
-                error(&format!("can't write the project file: {e}"));
-                return ExitCode::from(CheckError::EXIT_CODE);
-            }
+            ExitCode::SUCCESS
+        }
+        Err(e) => {
+            error(&format!("the project file is unchanged: {e}"));
+            ExitCode::from(CheckError::EXIT_CODE)
         }
     }
-    ExitCode::SUCCESS
-}
-
-/// `git config user.name`, when git is there and it is set
-fn git_user() -> Option<String> {
-    let out = std::process::Command::new("git")
-        .args(["config", "user.name"])
-        .output()
-        .ok()?;
-    let name = String::from_utf8(out.stdout).ok()?.trim().to_owned();
-    (out.status.success() && !name.is_empty()).then_some(name)
 }
 
 /// The settings of `--set` and the colour themes of `--theme`
