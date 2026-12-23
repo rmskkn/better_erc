@@ -128,7 +128,7 @@ fn older(h: &App) -> Option<Revision> {
 #[test]
 fn the_changes_show_by_kind_with_their_counts() {
     let mut h = compared("compare-kinds");
-    assert_eq!(wrong_icons(&h), BTreeSet::new());
+    assert_eq!(wrong_icons(&mut h), BTreeSet::new());
     assert_eq!(shown(&h).len(), 5);
     for head in ["Fold Nets: 2", "Fold Parts: 1", "Fold BOM lines: 2"] {
         h.get_by_label(head);

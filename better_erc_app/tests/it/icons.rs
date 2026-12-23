@@ -39,8 +39,12 @@ fn icons_come_from_the_icon_font() {
     ];
     let mut wrong = Vec::new();
     for (name, view) in views {
-        let h = app(options(vec![schematic(DESIGN)], view));
-        wrong.extend(wrong_icons(&h).into_iter().map(|w| format!("{name}: {w}")));
+        let mut h = app(options(vec![schematic(DESIGN)], view));
+        wrong.extend(
+            wrong_icons(&mut h)
+                .into_iter()
+                .map(|w| format!("{name}: {w}")),
+        );
     }
     assert!(wrong.is_empty(), "{wrong:#?}");
 }

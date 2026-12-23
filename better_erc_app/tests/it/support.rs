@@ -182,8 +182,9 @@ fn picture(ctx: &Context, glyph: char, family: FontFamily) -> ([u16; 2], [u16; 2
     (uv.min, uv.max)
 }
 
-/// The icons on the screen that a text font draws with another picture
-pub fn wrong_icons(h: &Harness<'static, BetterErcApp>) -> BTreeSet<String> {
+/// The icons on the screen that a text font draws with another picture. Draws one frame: the glyphs looked up here
+/// can grow the font texture, and a picture taken before its upload shows garbled text.
+pub fn wrong_icons(h: &mut Harness<'static, BetterErcApp>) -> BTreeSet<String> {
     let mut wrong = BTreeSet::new();
     for text in painted(h) {
         for section in &text.job.sections {
@@ -200,5 +201,6 @@ pub fn wrong_icons(h: &Harness<'static, BetterErcApp>) -> BTreeSet<String> {
             }
         }
     }
+    h.step();
     wrong
 }

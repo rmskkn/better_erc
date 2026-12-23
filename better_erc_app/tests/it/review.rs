@@ -213,7 +213,7 @@ fn an_item_shows_with_its_verdict_interface_and_findings() {
     h.get_by_label("Pulled up to +3V3 by");
     h.get_by_label("Pins (5)");
     assert_eq!(comment(&h), "Keep it away from the converter");
-    assert_eq!(wrong_icons(&h), BTreeSet::new());
+    assert_eq!(wrong_icons(&mut h), BTreeSet::new());
     h.snapshot("review");
 }
 
