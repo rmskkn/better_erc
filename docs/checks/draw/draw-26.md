@@ -18,7 +18,7 @@
 
 **Why it matters.** A value without its calculation gets "fixed" in the next revision.
 
-**How to check.** The sheet's notes are its free texts below the heading size, its text boxes and its table cells; cost lines do not count. The sheet is quiet as soon as one note names one of the calculated parts, gives a number with a unit (`3.3 V`, `10k`, `1 %`) or a result (`Gain = 50`), or points at a note kept elsewhere (`N4`). Whether such a note really explains the value is for the reader to judge. A role that rests on the shape of the circuit alone is left out.
+**How to check.** The sheet's notes are its free texts below the heading size, its text boxes and its table cells; cost lines do not count. The sheet is quiet as soon as one note names one of the calculated parts, gives a number with a unit (`3.3 V`, `10k`, `20 dB`, `1 %`), a result (`Gain = 50`, `Gain: 50`) or a ratio (`1:6`), or points at a note kept elsewhere (`N4`). Whether such a note really explains the value is for the reader to judge. A role that rests on the shape of the circuit alone is left out.
 
 **Fix.** Add a note beside the parts with the formula and its result, or the reason for the value.
 
