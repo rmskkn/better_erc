@@ -266,7 +266,7 @@ A rail's voltage keeps every source: the name's reading and the project file's, 
 
 ### How power states are found
 
-`cx.power_states()` answers whether one rail can be off while another is on: `off_while(off, on)` gives the shortest reason, with the parts and pins it rests on, such as `U2.3 (PA0) switches off U3.3 (EN)` or `J1 is absent`. The reason comes from the schematic alone, without project settings.
+`cx.power_states()` answers whether one rail can be off while another is on: `off_while(off, on)` gives the shortest reason, with the parts and pins it rests on, such as `U2.3 (PA0) switches off U3.3 (EN)` or `J1 is absent`. A reason from the schematic goes first. Where it has none, a state of the project file answers, with the file as the source.
 
 Power enters at the sources: connectors and batteries. A connector is no source when a converter on the board makes its rail, or when a USB port, barrel jack or battery feeds that rail. Converters, load switches, transistors, diodes and series parts take the power on, each under a condition:
 

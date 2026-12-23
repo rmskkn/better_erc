@@ -14,6 +14,34 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 ### Added
 
 - `VIEW-43`: An icon shows the type of each part, in the Parts view and the inspector.
+- `VIEW-44`: Pages have a panel of groups with counts; a click filters the page.
+- `VIEW-45`: The Findings panel lists the findings by severity, check and sheet.
+- `VIEW-5`: The Nets panel groups nets by rails, one pin, unnamed and net class.
+- `VIEW-46`: The Power panel lists the rails with voltage and state; a click selects one.
+- `VIEW-47`: The Boards panel lists the boards with their links; a click shows one board's links.
+- `VIEW-48`: The Buses panel lists the I2C buses by name and the other interfaces by kind.
+- `VIEW-49`: The MCU pins panel lists the controllers with their conflicts.
+- `VIEW-50`: The Compare page lists the nets, parts and BOM lines changed since a commit, file or folder.
+- `VIEW-17`: The Review page: approve, reject or comment nets and parts one by one.
+- `VIEW-52`: Calculations page with figures, tables, curves and inputs.
+- `TOOL-29`: `berc calc` shows the figures of a design's circuits as text, JSON or Markdown.
+- `APP-10`: The app writes net voltages, power states and links between open projects into the project file.
+- `CFG-3`: The app waives a finding with a reason and an optional last day, and removes waivers.
+- `NET-8`: Power states of the project file apply to checks, calculations and views.
+- `NET-28`: Interfaces besides I2C are recognised with their lines, roles, and CAN and RS-485 termination.
+- `RPT-6`: Calculation: voltage dividers with tolerances and the highest voltage they take.
+- `RPT-9`, `RPT-7`: Calculation: corners, resonance, gain and phase of filters and dividers with a capacitor.
+- `RPT-10`: Calculation: mode, gain, bandwidth, offset and ranges of op-amp stages.
+- `RPT-11`: Calculation: voltage, power and measured range of current shunts.
+- `RPT-8`: Calculation: how far a zener or TVS across a divider shifts its voltage.
+- `RPT-19`: Calculation: the voltage of revision resistors, with a proposal for each revision.
+- `RPT-3`, `RPT-4`: Calculation: inductor and capacitor currents, ripple and losses of DC-DC converters.
+- `RPT-1`: Calculation: capacitance of each rail, derated at its voltage.
+- `RPT-5`: Calculation: what stops first as a supply falls.
+- `RPT-2`: Calculation: the known current of each supply, with the parts whose current is not known.
+- `RPT-12`: Calculation: the resistance between two nets with every parallel way.
+- `RPT-26`: Calculation: life, leakage, drift, self-heating and pulses of passive parts.
+- `RPT-14`: Calculation: truth tables and formulas of logic gates across several ICs.
 
 ## [0.19.0] - 2026-12-23
 
