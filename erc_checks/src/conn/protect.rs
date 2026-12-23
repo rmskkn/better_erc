@@ -308,7 +308,11 @@ pub(crate) fn bus_of(cx: &Ctx, pin: PinId) -> Option<Bus> {
         } => matches!(letters.as_str(), "A" | "B" | "Y" | "Z").then_some(Bus::Rs485),
         PartClass::Transceiver {
             kind: Some(TransceiverKind::Rs232),
-        } => matches!(letters.as_str(), "TOUT" | "RIN" | "DOUT").then_some(Bus::Rs232),
+        } => matches!(
+            letters.as_str(),
+            "TOUT" | "TXOUT" | "TROUT" | "DOUT" | "RIN" | "RXIN"
+        )
+        .then_some(Bus::Rs232),
         _ => None,
     }
 }
