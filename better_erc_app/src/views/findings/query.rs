@@ -6,9 +6,9 @@ use better_erc::checks::project_file::edit::Edit;
 use better_erc::checks::project_file::waiver::{self, Accepted, FindingWaiver, WaiverStatus};
 use better_erc::model::Subject;
 use better_erc::workspace::query::Selected;
-use better_erc::workspace::query::{FindingFilter, FindingRow, GroupBy, Named, Waived};
+use better_erc::workspace::query::{FindingFilter, FindingRow, GroupBy, Named, Waived, arrange};
 use better_erc::workspace::{ItemRef, ProjectName, Selection, Snapshot};
-use better_erc::{BaselineState, Confidence, Finding, SubjectRef};
+use better_erc::{BaselineState, Confidence, Finding, Severity, SubjectRef};
 use std::collections::{BTreeMap, VecDeque};
 use std::sync::Arc;
 
@@ -26,6 +26,25 @@ pub struct Findings {
     pub rows: Vec<Row>,
     pub not_checked: Vec<NotChecked>,
     pub checked: Vec<Checked>,
+}
+
+impl Findings {
+    /// How many there are, without the consequences that stand under their cause
+    pub fn count(&self) -> usize {
+        self.rows.iter().filter(|r| r.cause.is_none()).count()
+    }
+
+    /// Joins each consequence to its cause, where the scope has both
+    fn join(&mut self) {
+        let found: Vec<&FindingRow> = self.rows.iter().map(|r| &r.found).collect();
+        let blocks = arrange(&found);
+        for member in blocks.into_iter().flat_map(|b| b.members) {
+            for at in &member.consequences {
+                self.rows[*at].cause = Some(member.row);
+            }
+            self.rows[member.row].leads_to = member.consequences;
+        }
+    }
 }
 
 /// A project whose checks could not run
@@ -48,6 +67,10 @@ pub struct Checked {
 #[derive(Clone, Debug)]
 pub struct Row {
     pub found: FindingRow,
+    /// The place in [`Findings::rows`] of the finding that names its cause
+    pub cause: Option<usize>,
+    /// The places of its consequences
+    pub leads_to: Vec<usize>,
     /// What it is about, a net with its members on every board
     pub subjects: Vec<Item>,
     pub related: Vec<Item>,
@@ -165,7 +188,16 @@ impl Row {
         });
         let baseline = (self.found.baseline == Some(BaselineState::New))
             .then_some(("new", "Not in the baseline report"));
-        [confidence, waiver, baseline]
+        let raised = self.found.own_severity.map(|own| {
+            let word = match own {
+                Severity::Error => "error by itself",
+                Severity::Warning => "warning by itself",
+                Severity::Suggestion => "suggestion by itself",
+                Severity::Info => "info by itself",
+            };
+            (word, "What it leads to is more severe, and raised it")
+        });
+        [confidence, raised, waiver, baseline]
             .into_iter()
             .flatten()
             .collect()
@@ -210,7 +242,7 @@ impl Query for FindingsQuery {
         }
         let groups = on.findings(&every, GroupBy::Severity);
         let rows = groups.into_iter().flat_map(|g| g.findings);
-        Findings {
+        let mut findings = Findings {
             rows: rows
                 .filter_map(|found| {
                     let source = sources.get_mut(&Key::of(&found))?.pop_front()?;
@@ -226,7 +258,9 @@ impl Query for FindingsQuery {
                 })
                 .collect(),
             checked,
-        }
+        };
+        findings.join();
+        findings
     }
 }
 
@@ -273,6 +307,8 @@ impl Row {
             // A linked board's finding can have the fingerprint of one on the project's own
             to_accept: waiver::Waiver::of(f, snapshot.design.boards.len(), &accepted),
             take_back: take_back(snapshot, f),
+            cause: None,
+            leads_to: Vec::new(),
             found,
         }
     }

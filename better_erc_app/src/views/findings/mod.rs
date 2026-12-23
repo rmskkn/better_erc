@@ -1,8 +1,9 @@
 //! What the checks found: grouped, filtered, and the open finding with what it rests on.
 //!
-//! `query.rs` has what is asked, `order.rs` which findings show in which groups, `list.rs` and `detail.rs` the
-//! drawing.
+//! `query.rs` has what is asked, `order.rs` which findings show in which groups, `list.rs`, `block.rs` and `detail.rs`
+//! the drawing.
 
+mod block;
 mod copy;
 mod detail;
 mod list;
@@ -144,6 +145,7 @@ impl FindingsView {
             r.found.board != opened.found.board || r.found.project != opened.found.project
         });
         let mut click = None;
+        let mut linked = None;
         let split = match ui.available_width() < SIDE_BY_SIDE_WIDTH {
             true => Split::vertical("findings"),
             false => Split::horizontal("findings"),
@@ -166,10 +168,10 @@ impl FindingsView {
                     };
                     click = list::show(ui, all, follow, out);
                 },
-                |ui| detail::show(ui, focus, opened, pages, &mut asked),
+                |ui| linked = detail::show(ui, focus, (findings, opened), pages, &mut asked),
             );
         out.append(&mut asked);
-        match click {
+        match linked.map(Click::Open).or(click) {
             Some(Click::Fold(group)) => order.toggle(group),
             Some(Click::Open(key)) => {
                 let row = findings.rows.iter().find(|r| r.key() == key);
@@ -198,7 +200,7 @@ fn none_left(ui: &mut Ui, findings: &Findings) -> bool {
         return false;
     }
     if !findings.rows.is_empty() {
-        let hidden = match findings.rows.len() {
+        let hidden = match findings.count() {
             1 => "1 finding is hidden.".to_owned(),
             count => format!("{count} findings are hidden."),
         };
