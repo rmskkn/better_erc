@@ -82,7 +82,7 @@ Name a power net `+<voltage>_<source or group>`, with `V` as the decimal point. 
 
 Good names: `+3V3_LDO`, `+3V3_BUCK`, `+1V8_REF`, `+5V_USB`, `-5V_CP`, `+VIO_ADJ`. Names to avoid: `VCC`, `V3V3`, `3.3V_A`, `VDD_LDO`. A negative rail carries its `-` sign, and an adjustable rail, having no fixed voltage, is named `+<name>_ADJ`.
 
-The name is all a reader sees at a power symbol. Two 3.3 V rails named `+3V3_x` show they are different nets with the same voltage, and the suffix says which regulator to look at. A name without the voltage sends the reader to the power tree for every pin. A plain `+3V3` is fine on a board with one 3.3 V rail. Grounds are `GND`, `AGND`, `PGND` and `GND_<group>`.
+The name is all a reader sees at a power symbol. Two 3.3 V rails named `+3V3_x` show they are different nets with the same voltage, and the suffix says which regulator to look at. A name without the voltage sends the reader to the power tree for every pin. A plain `+3V3` is fine on a board with one 3.3 V rail. The ground is one net, `GND`. A side behind an isolation barrier has its own, `GND_<group>`, and the local ground of a single regulator is `AGND`. ([GND-1](checks/gnd/gnd-1.md))
 
 The `+` and the `V` as decimal point are also what better_erc and KiCad's simulator read as a voltage. ([NAME-13](checks/name/name-13.md), [NAME-3](checks/name/name-3.md), [NAME-11](checks/name/name-11.md))
 

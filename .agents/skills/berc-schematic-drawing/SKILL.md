@@ -28,7 +28,7 @@ Flow and orientation:
 - Ground symbols point down below their pin, positive supplies up, negative supplies down.
 
 Power nets:
-- Name rails `+<voltage>_<source or group>` with `V` as decimal point: `+3V3_LDO`, `+5V_USB`, `-5V_CP`, `+VIO_ADJ`. Avoid `VCC`, `V3V3`, `3.3V_A`. Plain `+3V3` fine with one 3.3 V rail. Grounds: `GND`, `AGND`, `PGND`, `GND_<group>`.
+- Name rails `+<voltage>_<source or group>` with `V` as decimal point: `+3V3_LDO`, `+5V_USB`, `-5V_CP`, `+VIO_ADJ`. Avoid `VCC`, `V3V3`, `3.3V_A`. Plain `+3V3` fine with one 3.3 V rail. One ground, `GND`; `GND_<group>` only behind an isolation barrier, `AGND` only as local ground of a single regulator (`GND-1`).
 - One power or ground symbol per pin group of part, joined with short stubs. Decoupling capacitor always keeps own symbol.
 - In section, all ground symbols on one row, all supply symbols on another; input labels in left column, outputs in right column.
 - Decoupling capacitors vertical (rail up, ground down), beside pin they serve, in pin order.

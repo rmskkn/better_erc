@@ -5,10 +5,11 @@ use super::isolation::Isolation;
 use crate::meta::*;
 use crate::text::and_list;
 use crate::{Ctx, Finding};
-use erc_analysis::graph::net_parts;
+use erc_analysis::graph::{net_parts, part_nets};
 use erc_analysis::power::PowerSignal;
-use erc_model::{NetId, PartId};
-use std::collections::BTreeSet;
+use erc_analysis::power_tree::ConverterKind;
+use erc_model::{NetId, PartClass, PartId};
+use std::collections::{BTreeMap, BTreeSet};
 
 pub struct Gnd1;
 
@@ -23,6 +24,7 @@ static META: CheckMeta = CheckMeta {
         Need::PartClasses,
         Need::Values,
         Need::Rails,
+        Need::PinRoles,
         Need::Conduction,
     ],
     overlaps: &[],
@@ -42,7 +44,7 @@ impl Check for Gnd1 {
 
     /// The named grounds of one domain, where there are several: a net tie, 0 Ω, ferrite or the like joins them, or
     /// an IC with ground pins on both, and no barrier part keeps them apart. Chassis and earth are no split ground,
-    /// and grounds that nothing joins are GND-3's.
+    /// and grounds that nothing joins are GND-3's. The local ground of one regulator is no split either.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let b = cx.board();
         let isolation = Isolation::of(cx);
@@ -57,6 +59,7 @@ impl Check for Gnd1 {
             let grounds: Vec<NetId> = domain
                 .into_iter()
                 .filter(|n| is_ground_of_its_own(cx, *n, &joining))
+                .filter(|n| !is_regulator_ground(cx, *n, &isolation))
                 .collect();
             if grounds.len() < 2 {
                 continue;
@@ -101,6 +104,67 @@ fn is_ground_of_its_own(cx: &Ctx, net: NetId, joining: &BTreeSet<PartId>) -> boo
     named && parts as f64 >= cx.param(&META, "min_parts")
 }
 
+/// Whether a ground is the local one of a single regulator, as its datasheet asks for: the regulator and its own parts
+/// alone are on it, and one joint takes it to the ground of the regulator's other pins
+fn is_regulator_ground(cx: &Ctx, ground: NetId, isolation: &Isolation) -> bool {
+    let b = cx.board();
+    let on: BTreeSet<PartId> = net_parts(b, &[ground])
+        .into_iter()
+        .filter(|p| cx.fitted(*p))
+        .collect();
+    let mut regulators = cx
+        .power_tree()
+        .converters
+        .iter()
+        .filter(|c| !matches!(c.kind, ConverterKind::LoadSwitch | ConverterKind::Charger))
+        .map(|c| c.part)
+        .filter(|p| on.contains(p));
+    let Some(regulator) = regulators.next() else {
+        return false;
+    };
+    if regulators.any(|p| p != regulator) {
+        return false;
+    }
+    let pins = part_nets(b, regulator);
+    let ties: BTreeMap<PartId, &BTreeSet<NetId>> = isolation
+        .joints
+        .iter()
+        .filter(|(part, grounds)| *part != regulator && grounds.contains(&ground))
+        .map(|(part, grounds)| (*part, grounds))
+        .collect();
+    let one_joint = ties.len() <= 1
+        && ties.values().all(|grounds| {
+            let mut far = grounds.iter().filter(|g| **g != ground);
+            far.all(|g| pins.contains(g))
+        });
+    one_joint
+        && on
+            .iter()
+            .filter(|p| **p != regulator && !ties.contains_key(p))
+            .all(|p| serves(cx, *p, &pins, &mut BTreeSet::from([ground])))
+}
+
+/// Whether a part is a passive one of the regulator with these nets: its other end is on a pin of the regulator, or on
+/// a net that leads to more such parts and nowhere else (the middle of a compensation network)
+fn serves(cx: &Ctx, part: PartId, pins: &BTreeSet<NetId>, seen: &mut BTreeSet<NetId>) -> bool {
+    let class = cx.classes().get(part);
+    let passive = class.is_resistor()
+        || class.is_thermistor()
+        || class.is_capacitor()
+        || class == PartClass::TestPoint;
+    passive
+        && part_nets(cx.board(), part).into_iter().all(|net| {
+            if pins.contains(&net) || !seen.insert(net) {
+                return true;
+            }
+            !cx.power().is_power_net(net)
+                && net_parts(cx.board(), &[net])
+                    .into_iter()
+                    .filter(|p| cx.fitted(*p))
+                    .all(|p| serves(cx, p, pins, seen))
+        })
+}
+
 inventory::submit!(Registered(&Gnd1));
 
 #[cfg(test)]
@@ -111,6 +175,16 @@ mod tests {
         assert_eq!(
             crate::testing::fingerprints(&super::Gnd1, "gnd-1_split_grounds"),
             ["GND-1:net AGND|net GND"]
+        );
+    }
+
+    #[test]
+    fn local_ground_of_one_regulator_is_no_split() {
+        // Quiet: AGND_1 of U1 with its divider, soft start and compensation, joined by NT1. Reported: AGND_2 with the
+        // sensor U4 on it beside U2, AGND_3 of U3 joined at two points
+        assert_eq!(
+            crate::testing::fingerprints(&super::Gnd1, "gnd-1_regulator_grounds"),
+            ["GND-1:net AGND_2|net AGND_3|net GND"]
         );
     }
 

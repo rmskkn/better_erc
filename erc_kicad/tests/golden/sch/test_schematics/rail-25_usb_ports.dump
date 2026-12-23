@@ -1,0 +1,514 @@
+board rail-25_usb_ports
+label / local CC1 at 38.1,43.18 net /CC1
+label / local CC1 at 76.2,67.31 net /CC1
+label / local CC2 at 38.1,63.5 net /CC2
+label / local CC2 at 96.52,67.31 net /CC2
+label / local FB1 at 160.02,50.8 net /FB1
+label / local FB1 at 223.52,49.53 net /FB1
+label / local FB1 at 248.92,41.91 net /FB1
+label / local FB2 at 160.02,99.06 net /FB2
+label / local FB2 at 223.52,97.79 net /FB2
+label / local FB2 at 248.92,90.17 net /FB2
+label / local FB3 at 160.02,170.18 net /FB3
+label / local FB3 at 223.52,168.91 net /FB3
+label / local FB3 at 248.92,161.29 net /FB3
+label / local SW1 at 160.02,48.26 net /SW1
+label / local SW1 at 198.12,41.91 net /SW1
+label / local SW2 at 160.02,96.52 net /SW2
+label / local SW2 at 198.12,90.17 net /SW2
+label / local SW3 at 160.02,167.64 net /SW3
+label / local SW3 at 198.12,161.29 net /SW3
+label / local VBUS_B at 38.1,157.48 net /VBUS_B
+label / local VBUS_B at 160.02,162.56 net /VBUS_B
+label / local VBUS_C at 38.1,40.64 net /VBUS_C
+label / local VBUS_C at 38.1,53.34 net /VBUS_C
+label / local VBUS_C at 38.1,60.96 net /VBUS_C
+label / local VBUS_C at 38.1,73.66 net /VBUS_C
+label / local VBUS_C at 76.2,39.37 net /VBUS_C
+label / local VBUS_C at 111.76,88.9 net /VBUS_C
+label / local VBUS_C at 111.76,93.98 net /VBUS_C
+label / local VBUS_F at 76.2,46.99 net /VBUS_F
+label / local VBUS_F at 160.02,43.18 net /VBUS_F
+label / local VBUS_SW at 132.08,88.9 net /VBUS_SW
+label / local VBUS_SW at 160.02,91.44 net /VBUS_SW
+label / power +3V3_A at 198.12,49.53 net +3V3_A
+label / power +3V3_A at 223.52,41.91 net +3V3_A
+label / power +3V3_B at 198.12,97.79 net +3V3_B
+label / power +3V3_B at 223.52,90.17 net +3V3_B
+label / power +3V3_C at 198.12,168.91 net +3V3_C
+label / power +3V3_C at 223.52,161.29 net +3V3_C
+label / power GND at 38.1,38.1 net GND
+label / power GND at 38.1,55.88 net GND
+label / power GND at 38.1,58.42 net GND
+label / power GND at 38.1,76.2 net GND
+label / power GND at 38.1,78.74 net GND
+label / power GND at 38.1,167.64 net GND
+label / power GND at 38.1,170.18 net GND
+label / power GND at 76.2,74.93 net GND
+label / power GND at 96.52,74.93 net GND
+label / power GND at 111.76,91.44 net GND
+label / power GND at 160.02,45.72 net GND
+label / power GND at 160.02,93.98 net GND
+label / power GND at 160.02,165.1 net GND
+label / power GND at 248.92,49.53 net GND
+label / power GND at 248.92,97.79 net GND
+label / power GND at 248.92,168.91 net GND
+nc / at 38.1,45.72 pin J1 A6
+nc / at 38.1,48.26 pin J1 A7
+nc / at 38.1,50.8 pin J1 A8
+nc / at 38.1,66.04 pin J1 B6
+nc / at 38.1,68.58 pin J1 B7
+nc / at 38.1,71.12 pin J1 B8
+nc / at 38.1,160.02 pin J2 2
+nc / at 38.1,162.56 pin J2 3
+nc / at 38.1,165.1 pin J2 4
+net +3V3_A class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net +3V3_A kind power
+net +3V3_B class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net +3V3_B kind power
+net +3V3_C class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net +3V3_C kind power
+net /CC1 class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net /CC1 kind named
+net /CC2 class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net /CC2 kind named
+net /FB1 class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net /FB1 kind named
+net /FB2 class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net /FB2 kind named
+net /FB3 class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net /FB3 kind named
+net /SW1 class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net /SW1 kind named
+net /SW2 class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net /SW2 kind named
+net /SW3 class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net /SW3 kind named
+net /VBUS_B class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net /VBUS_B kind named
+net /VBUS_C class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net /VBUS_C kind named
+net /VBUS_F class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net /VBUS_F kind named
+net /VBUS_SW class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net /VBUS_SW kind named
+net GND class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(J1-D+-PadA6) class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net unconnected-(J1-D+-PadA6) kind unconnected
+net unconnected-(J1-D+-PadB6) class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net unconnected-(J1-D+-PadB6) kind unconnected
+net unconnected-(J1-D--PadA7) class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net unconnected-(J1-D--PadA7) kind unconnected
+net unconnected-(J1-D--PadB7) class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net unconnected-(J1-D--PadB7) kind unconnected
+net unconnected-(J1-SBU1-PadA8) class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net unconnected-(J1-SBU1-PadA8) kind unconnected
+net unconnected-(J1-SBU2-PadB8) class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net unconnected-(J1-SBU2-PadB8) kind unconnected
+net unconnected-(J2-D+-Pad3) class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net unconnected-(J2-D+-Pad3) kind unconnected
+net unconnected-(J2-D--Pad2) class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net unconnected-(J2-D--Pad2) kind unconnected
+net unconnected-(J2-ID-Pad4) class = Default @ sch rail-25_usb_ports.kicad_sch note "effective net class"
+net unconnected-(J2-ID-Pad4) kind unconnected
+part F1 field Description = Fuse @ sch rail-25_usb_ports.kicad_sch
+part F1 field Value = 1.5A @ sch rail-25_usb_ports.kicad_sch
+part F1 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part F1 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part F1 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part F1 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part F1 lib Device:Fuse sheet / symbol Device:Fuse
+part F1 unit 1 sheet / uuid 2a251000-0000-4000-8000-000000000038 line 272 at 76.2,43.18 rot 0
+part F1 value = qty 1.5 A @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part J1 field Description = "USB 2.0-only 16P Type-C Receptacle connector" @ sch rail-25_usb_ports.kicad_sch
+part J1 field Value = USB_C_Receptacle_USB2.0_16P @ sch rail-25_usb_ports.kicad_sch
+part J1 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part J1 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part J1 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part J1 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part J1 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
+part J1 unit 1 sheet / uuid 2a251000-0000-4000-8000-000000000004 line 150 at 45.72,45.72 rot 0
+part J1 value = text USB_C_Receptacle_USB2.0_16P @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part J2 field Description = "USB Micro Type B connector" @ sch rail-25_usb_ports.kicad_sch
+part J2 field Value = USB_B_Micro @ sch rail-25_usb_ports.kicad_sch
+part J2 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part J2 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part J2 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part J2 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part J2 lib Connector:USB_B_Micro sheet / symbol Connector:USB_B_Micro
+part J2 unit 1 sheet / uuid 2a251000-0000-4000-8000-00000000007f line 476 at 45.72,165.1 rot 0
+part J2 value = text USB_B_Micro @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part L1 field Description = Inductor @ sch rail-25_usb_ports.kicad_sch
+part L1 field Value = 4.7u @ sch rail-25_usb_ports.kicad_sch
+part L1 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part L1 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part L1 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part L1 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part L1 lib Device:L sheet / symbol Device:L
+part L1 unit 1 sheet / uuid 2a251000-0000-4000-8000-000000000051 line 332 at 198.12,45.72 rot 0
+part L1 value = text 4.7u @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part L2 field Description = Inductor @ sch rail-25_usb_ports.kicad_sch
+part L2 field Value = 4.7u @ sch rail-25_usb_ports.kicad_sch
+part L2 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part L2 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part L2 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part L2 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part L2 lib Device:L sheet / symbol Device:L
+part L2 unit 1 sheet / uuid 2a251000-0000-4000-8000-00000000006d line 416 at 198.12,93.98 rot 0
+part L2 value = text 4.7u @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part L3 field Description = Inductor @ sch rail-25_usb_ports.kicad_sch
+part L3 field Value = 4.7u @ sch rail-25_usb_ports.kicad_sch
+part L3 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part L3 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part L3 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part L3 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part L3 lib Device:L sheet / symbol Device:L
+part L3 unit 1 sheet / uuid 2a251000-0000-4000-8000-000000000098 line 536 at 198.12,165.1 rot 0
+part L3 value = text 4.7u @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part R1 field Description = Resistor @ sch rail-25_usb_ports.kicad_sch
+part R1 field Value = 5k1 @ sch rail-25_usb_ports.kicad_sch
+part R1 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part R1 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part R1 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part R1 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 2a251000-0000-4000-8000-00000000002c line 232 at 76.2,71.12 rot 0
+part R1 value = text 5k1 @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch rail-25_usb_ports.kicad_sch
+part R2 field Value = 5k1 @ sch rail-25_usb_ports.kicad_sch
+part R2 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part R2 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part R2 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part R2 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 2a251000-0000-4000-8000-000000000032 line 252 at 96.52,71.12 rot 0
+part R2 value = text 5k1 @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part R3 field Description = Resistor @ sch rail-25_usb_ports.kicad_sch
+part R3 field Value = 69.8k @ sch rail-25_usb_ports.kicad_sch
+part R3 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part R3 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part R3 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part R3 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 2a251000-0000-4000-8000-000000000057 line 352 at 223.52,45.72 rot 0
+part R3 value = text 69.8k @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part R4 field Description = Resistor @ sch rail-25_usb_ports.kicad_sch
+part R4 field Value = 22.1k @ sch rail-25_usb_ports.kicad_sch
+part R4 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part R4 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part R4 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part R4 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 2a251000-0000-4000-8000-00000000005d line 372 at 248.92,45.72 rot 0
+part R4 value = text 22.1k @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part R5 field Description = Resistor @ sch rail-25_usb_ports.kicad_sch
+part R5 field Value = 69.8k @ sch rail-25_usb_ports.kicad_sch
+part R5 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part R5 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part R5 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part R5 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 2a251000-0000-4000-8000-000000000073 line 436 at 223.52,93.98 rot 0
+part R5 value = text 69.8k @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part R6 field Description = Resistor @ sch rail-25_usb_ports.kicad_sch
+part R6 field Value = 22.1k @ sch rail-25_usb_ports.kicad_sch
+part R6 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part R6 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part R6 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part R6 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 2a251000-0000-4000-8000-000000000079 line 456 at 248.92,93.98 rot 0
+part R6 value = text 22.1k @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part R7 field Description = Resistor @ sch rail-25_usb_ports.kicad_sch
+part R7 field Value = 69.8k @ sch rail-25_usb_ports.kicad_sch
+part R7 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part R7 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part R7 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part R7 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 2a251000-0000-4000-8000-00000000009e line 556 at 223.52,165.1 rot 0
+part R7 value = text 69.8k @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part R8 field Description = Resistor @ sch rail-25_usb_ports.kicad_sch
+part R8 field Value = 22.1k @ sch rail-25_usb_ports.kicad_sch
+part R8 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part R8 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part R8 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part R8 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 2a251000-0000-4000-8000-0000000000a4 line 576 at 248.92,165.1 rot 0
+part R8 value = text 22.1k @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part U1 field Description = "Step-down converter, test symbol" @ sch rail-25_usb_ports.kicad_sch
+part U1 field Value = AP64060WU-7 @ sch rail-25_usb_ports.kicad_sch
+part U1 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part U1 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part U1 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part U1 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U1 unit 1 sheet / uuid 2a251000-0000-4000-8000-000000000047 line 308 at 167.64,45.72 rot 0
+part U1 value = text AP64060WU-7 @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part U2 field Description = "Step-down converter, test symbol" @ sch rail-25_usb_ports.kicad_sch
+part U2 field Value = AP64060WU-7 @ sch rail-25_usb_ports.kicad_sch
+part U2 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part U2 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part U2 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part U2 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part U2 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U2 unit 1 sheet / uuid 2a251000-0000-4000-8000-000000000063 line 392 at 167.64,93.98 rot 0
+part U2 value = text AP64060WU-7 @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part U3 field Description = "Step-down converter, test symbol" @ sch rail-25_usb_ports.kicad_sch
+part U3 field Value = AP64060WU-7 @ sch rail-25_usb_ports.kicad_sch
+part U3 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part U3 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part U3 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part U3 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part U3 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U3 unit 1 sheet / uuid 2a251000-0000-4000-8000-00000000008e line 512 at 167.64,165.1 rot 0
+part U3 value = text AP64060WU-7 @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+part U4 field Description = "Load switch, test symbol" @ sch rail-25_usb_ports.kicad_sch
+part U4 field Value = LoadSwitch @ sch rail-25_usb_ports.kicad_sch
+part U4 flag dnp = no @ sch rail-25_usb_ports.kicad_sch
+part U4 flag exclude_from_sim = no @ sch rail-25_usb_ports.kicad_sch
+part U4 flag in_bom = yes @ sch rail-25_usb_ports.kicad_sch
+part U4 flag on_board = yes @ sch rail-25_usb_ports.kicad_sch
+part U4 lib Power_Fixture:LoadSwitch_Out sheet / symbol Power_Fixture:LoadSwitch_Out
+part U4 unit 1 sheet / uuid 2a251000-0000-4000-8000-00000000003d line 284 at 121.92,93.98 rot 0
+part U4 value = text LoadSwitch @ sch rail-25_usb_ports.kicad_sch note "from the Value field"
+pin F1 1 name "" unit 1 net /VBUS_C
+pin F1 1 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin F1 2 name "" unit 1 net /VBUS_F
+pin F1 2 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin J1 A1 name GND unit 1 net GND
+pin J1 A1 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin J1 A4 name VBUS unit 1 net /VBUS_C
+pin J1 A4 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin J1 A5 name CC1 unit 1 net /CC1
+pin J1 A5 type = bidirectional @ sch rail-25_usb_ports.kicad_sch
+pin J1 A6 name D+ unit 1 nc net unconnected-(J1-D+-PadA6)
+pin J1 A6 type = bidirectional @ sch rail-25_usb_ports.kicad_sch
+pin J1 A7 name D- unit 1 nc net unconnected-(J1-D--PadA7)
+pin J1 A7 type = bidirectional @ sch rail-25_usb_ports.kicad_sch
+pin J1 A8 name SBU1 unit 1 nc net unconnected-(J1-SBU1-PadA8)
+pin J1 A8 type = bidirectional @ sch rail-25_usb_ports.kicad_sch
+pin J1 A9 name VBUS unit 1 net /VBUS_C
+pin J1 A9 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin J1 A12 name GND unit 1 net GND
+pin J1 A12 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin J1 B1 name GND unit 1 net GND
+pin J1 B1 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin J1 B4 name VBUS unit 1 net /VBUS_C
+pin J1 B4 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin J1 B5 name CC2 unit 1 net /CC2
+pin J1 B5 type = bidirectional @ sch rail-25_usb_ports.kicad_sch
+pin J1 B6 name D+ unit 1 nc net unconnected-(J1-D+-PadB6)
+pin J1 B6 type = bidirectional @ sch rail-25_usb_ports.kicad_sch
+pin J1 B7 name D- unit 1 nc net unconnected-(J1-D--PadB7)
+pin J1 B7 type = bidirectional @ sch rail-25_usb_ports.kicad_sch
+pin J1 B8 name SBU2 unit 1 nc net unconnected-(J1-SBU2-PadB8)
+pin J1 B8 type = bidirectional @ sch rail-25_usb_ports.kicad_sch
+pin J1 B9 name VBUS unit 1 net /VBUS_C
+pin J1 B9 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin J1 B12 name GND unit 1 net GND
+pin J1 B12 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin J1 S1 name SHIELD unit 1 net GND
+pin J1 S1 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin J2 1 name VBUS unit 1 net /VBUS_B
+pin J2 1 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin J2 2 name D- unit 1 nc net unconnected-(J2-D--Pad2)
+pin J2 2 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin J2 3 name D+ unit 1 nc net unconnected-(J2-D+-Pad3)
+pin J2 3 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin J2 4 name ID unit 1 nc net unconnected-(J2-ID-Pad4)
+pin J2 4 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin J2 5 name GND unit 1 net GND
+pin J2 5 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin J2 6 name Shield unit 1 net GND
+pin J2 6 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin L1 1 name "" unit 1 net /SW1
+pin L1 1 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin L1 2 name "" unit 1 net +3V3_A
+pin L1 2 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin L2 1 name "" unit 1 net /SW2
+pin L2 1 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin L2 2 name "" unit 1 net +3V3_B
+pin L2 2 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin L3 1 name "" unit 1 net /SW3
+pin L3 1 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin L3 2 name "" unit 1 net +3V3_C
+pin L3 2 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin R1 1 name "" unit 1 net /CC1
+pin R1 1 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin R2 1 name "" unit 1 net /CC2
+pin R2 1 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin R3 1 name "" unit 1 net +3V3_A
+pin R3 1 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin R3 2 name "" unit 1 net /FB1
+pin R3 2 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin R4 1 name "" unit 1 net /FB1
+pin R4 1 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin R5 1 name "" unit 1 net +3V3_B
+pin R5 1 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin R5 2 name "" unit 1 net /FB2
+pin R5 2 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin R6 1 name "" unit 1 net /FB2
+pin R6 1 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin R6 2 name "" unit 1 net GND
+pin R6 2 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin R7 1 name "" unit 1 net +3V3_C
+pin R7 1 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin R7 2 name "" unit 1 net /FB3
+pin R7 2 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin R8 1 name "" unit 1 net /FB3
+pin R8 1 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin R8 2 name "" unit 1 net GND
+pin R8 2 type = passive @ sch rail-25_usb_ports.kicad_sch
+pin U1 1 name VIN unit 1 net /VBUS_F
+pin U1 1 type = power_in @ sch rail-25_usb_ports.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch rail-25_usb_ports.kicad_sch
+pin U1 3 name SW unit 1 net /SW1
+pin U1 3 type = output @ sch rail-25_usb_ports.kicad_sch
+pin U1 4 name FB unit 1 net /FB1
+pin U1 4 type = input @ sch rail-25_usb_ports.kicad_sch
+pin U2 1 name VIN unit 1 net /VBUS_SW
+pin U2 1 type = power_in @ sch rail-25_usb_ports.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch rail-25_usb_ports.kicad_sch
+pin U2 3 name SW unit 1 net /SW2
+pin U2 3 type = output @ sch rail-25_usb_ports.kicad_sch
+pin U2 4 name FB unit 1 net /FB2
+pin U2 4 type = input @ sch rail-25_usb_ports.kicad_sch
+pin U3 1 name VIN unit 1 net /VBUS_B
+pin U3 1 type = power_in @ sch rail-25_usb_ports.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch rail-25_usb_ports.kicad_sch
+pin U3 3 name SW unit 1 net /SW3
+pin U3 3 type = output @ sch rail-25_usb_ports.kicad_sch
+pin U3 4 name FB unit 1 net /FB3
+pin U3 4 type = input @ sch rail-25_usb_ports.kicad_sch
+pin U4 1 name VIN unit 1 net /VBUS_C
+pin U4 1 type = power_in @ sch rail-25_usb_ports.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch rail-25_usb_ports.kicad_sch
+pin U4 3 name EN unit 1 net /VBUS_C
+pin U4 3 type = input @ sch rail-25_usb_ports.kicad_sch
+pin U4 4 name VOUT unit 1 net /VBUS_SW
+pin U4 4 type = power_out @ sch rail-25_usb_ports.kicad_sch
+sheet / name "" file rail-25_usb_ports.kicad_sch uuid /
+source file rail-25_usb_ports.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:USB_B_Micro description "USB Micro Type B connector"
+symbol Connector:USB_B_Micro field Description "USB Micro Type B connector"
+symbol Connector:USB_B_Micro field Reference J
+symbol Connector:USB_B_Micro field Value USB_B_Micro
+symbol Connector:USB_B_Micro hash fe0ded7e2eadfaf9
+symbol Connector:USB_B_Micro pin 1 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_B_Micro pin 2 unit 1 body 1 name D- type passive style line
+symbol Connector:USB_B_Micro pin 3 unit 1 body 1 name D+ type passive style line
+symbol Connector:USB_B_Micro pin 4 unit 1 body 1 name ID type passive style line
+symbol Connector:USB_B_Micro pin 5 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_B_Micro pin 6 unit 1 body 1 name Shield type passive style line
+symbol Connector:USB_B_Micro units 1
+symbol Connector:USB_C_Receptacle_USB2.0_16P description "USB 2.0-only 16P Type-C Receptacle connector"
+symbol Connector:USB_C_Receptacle_USB2.0_16P field Description "USB 2.0-only 16P Type-C Receptacle connector"
+symbol Connector:USB_C_Receptacle_USB2.0_16P field Reference J
+symbol Connector:USB_C_Receptacle_USB2.0_16P field Value USB_C_Receptacle_USB2.0_16P
+symbol Connector:USB_C_Receptacle_USB2.0_16P hash 5ee85ea8d244de10
+symbol Connector:USB_C_Receptacle_USB2.0_16P keywords "usb universal serial bus type-C USB2.0"
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin A1 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin A4 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin A5 unit 1 body 1 name CC1 type bidirectional style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin A6 unit 1 body 1 name D+ type bidirectional style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin A7 unit 1 body 1 name D- type bidirectional style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin A8 unit 1 body 1 name SBU1 type bidirectional style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin A9 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin A12 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin B1 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin B4 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin B5 unit 1 body 1 name CC2 type bidirectional style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin B6 unit 1 body 1 name D+ type bidirectional style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin B7 unit 1 body 1 name D- type bidirectional style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin B8 unit 1 body 1 name SBU2 type bidirectional style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin B9 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin B12 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P pin S1 unit 1 body 1 name SHIELD type passive style line
+symbol Connector:USB_C_Receptacle_USB2.0_16P units 1
+symbol Device:Fuse description Fuse
+symbol Device:Fuse field Description Fuse
+symbol Device:Fuse field Reference F
+symbol Device:Fuse field Value Fuse
+symbol Device:Fuse hash 4c2032b7121ecab6
+symbol Device:Fuse pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:Fuse pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:Fuse units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Power_Fixture:LoadSwitch_Out description "Load switch, test symbol"
+symbol Power_Fixture:LoadSwitch_Out field Description "Load switch, test symbol"
+symbol Power_Fixture:LoadSwitch_Out field Reference U
+symbol Power_Fixture:LoadSwitch_Out field Value LoadSwitch_Out
+symbol Power_Fixture:LoadSwitch_Out hash 716af5899bb625b8
+symbol Power_Fixture:LoadSwitch_Out pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Power_Fixture:LoadSwitch_Out pin 2 unit 1 body 1 name GND type power_in style line
+symbol Power_Fixture:LoadSwitch_Out pin 3 unit 1 body 1 name EN type input style line
+symbol Power_Fixture:LoadSwitch_Out pin 4 unit 1 body 1 name VOUT type power_out style line
+symbol Power_Fixture:LoadSwitch_Out units 1
+symbol Regulator_Switching:Buck_Test description "Step-down converter, test symbol"
+symbol Regulator_Switching:Buck_Test field Description "Step-down converter, test symbol"
+symbol Regulator_Switching:Buck_Test field Reference U
+symbol Regulator_Switching:Buck_Test field Value Buck_Test
+symbol Regulator_Switching:Buck_Test hash 81db0e3e9f35e782
+symbol Regulator_Switching:Buck_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Buck_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Buck_Test pin 3 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Buck_Test pin 4 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:Buck_Test units 1
+symbol power:+3V3_A description "Power symbol +3V3_A"
+symbol power:+3V3_A field Description "Power symbol +3V3_A"
+symbol power:+3V3_A field Reference "#PWR"
+symbol power:+3V3_A field Value +3V3_A
+symbol power:+3V3_A hash cac8e9b52d0bdb07
+symbol power:+3V3_A pin 1 unit 1 body 1 name +3V3_A type power_in style line
+symbol power:+3V3_A units 1 power global
+symbol power:+3V3_B description "Power symbol +3V3_B"
+symbol power:+3V3_B field Description "Power symbol +3V3_B"
+symbol power:+3V3_B field Reference "#PWR"
+symbol power:+3V3_B field Value +3V3_B
+symbol power:+3V3_B hash 9c6019b51f184efc
+symbol power:+3V3_B pin 1 unit 1 body 1 name +3V3_B type power_in style line
+symbol power:+3V3_B units 1 power global
+symbol power:+3V3_C description "Power symbol +3V3_C"
+symbol power:+3V3_C field Description "Power symbol +3V3_C"
+symbol power:+3V3_C field Reference "#PWR"
+symbol power:+3V3_C field Value +3V3_C
+symbol power:+3V3_C hash 4b154a8e4eba071d
+symbol power:+3V3_C pin 1 unit 1 body 1 name +3V3_C type power_in style line
+symbol power:+3V3_C units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

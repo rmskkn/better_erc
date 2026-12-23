@@ -76,6 +76,10 @@ subjects = ["net +5V"]
 also = ["RAIL-1"]
 
 [[finding]]
+check = "SER-13"
+subjects = ["part J4", "part R2", "part U4"]
+
+[[finding]]
 check = "TEST-1"
 subjects = ["part U2", "pin U2.3"]
 

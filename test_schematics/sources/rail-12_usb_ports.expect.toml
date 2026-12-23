@@ -1,0 +1,98 @@
+# What better_erc finds on rail-12_usb_ports.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board rail-12_usb_ports"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R3", "part R4", "part R5", "part R6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +4V2_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +4V2_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_C"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /VBUS_B"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /VBUS_C"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW1", "part U1"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW2", "part U2"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net /VBUS_B", "part J2"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net /VBUS_C", "part J1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /VBUS_B", "pin J2.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /VBUS_C", "pin J1.A4", "pin J1.A9", "pin J1.B4", "pin J1.B9"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net /VBUS_B", "pin J2.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net /VBUS_C", "pin J1.A4", "pin J1.A9", "pin J1.B4", "pin J1.B9"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net /VBUS_B", "part J2", "part U2"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net /VBUS_C", "part J1", "part U1"]
+
+[[finding]]
+check = "RAIL-12"
+subjects = ["net +4V2_B", "net /VBUS_B", "part U2"]
+confidence = "estimate"
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +4V2_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +4V2_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

@@ -46,7 +46,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a reference or a linear regulator for the pin, or a ferrite or a small resistor with the capacitors on the pin's side
   warning    RAIL-20 #q1p   reference input U1.1 (VREF+) on /VREF_A has no capacitor: the current it draws at each conversion moves the reference
                             net /VREF_A, pin U1.1
-                            fix: the capacitors the datasheet gives for the reference, from the pin to the analog ground
+                            fix: the capacitors the datasheet gives for the reference, from the pin to the ground pin beside it
 ```
 
 RAIL-20 also fires on the test schematics of other checks: `ana-17_ratiometric_sensors`.

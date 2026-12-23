@@ -83,7 +83,7 @@ impl Check for Gnd3 {
                     ))
             };
             out.push(
-                f.fix("one joint, at the mixed-signal part or the supply entry; or one plane and no split (GND-1)")
+                f.fix("one plane and no split (GND-1); a local ground of a single regulator keeps one joint, to its power ground")
                     .build(),
             );
         }

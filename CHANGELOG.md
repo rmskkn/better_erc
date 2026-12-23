@@ -53,6 +53,20 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - `RPT-28`: Text and Markdown show similar findings as one block that names every one of them.
 - `RPT-28`, `RPT-29`: The Findings page shows similar findings as one entry and consequences under their cause.
 
+### Changed
+
+- `DRAW-13`: One finding per sheet lists all its symbols and pins. Waivers of the old findings must be renewed.
+- `DBG-19`: A series resistor of up to 100 Ω in VTref is accepted (`series_resistor_min`).
+- `RAIL-9`, `RAIL-12`, `RAIL-25`: The lowest VBUS is 4.75 V for Type-C and 4.40 V for older connectors.
+- `TEST-6`: The fix names a solder mask opening on fast and RF lines. A reset button is no test point.
+- `GND-1`: The local ground of a single regulator is not reported. No text advises to split a ground without isolation.
+- `SER-13`: A single 60 Ω on a CAN bus is a suggestion where the bus leaves the board, else fine.
+- `SER-13`: A fixed 120 Ω is a suggestion while the project does not state `bus_end`. The check needs no project file.
+- `SER-3`: The fix is 120 Ω behind a switch, a mechanical relay or a solder jumper, with reasons from data sheets.
+- `SER-3`: It covers RS-485 too, and says when the termination is absent until the board has power.
+- `SER-9`: On RS-485, a single 60 Ω and a fixed 120 Ω with no stated `bus_end` are suggestions.
+- `SER-25`: New hint: a termination on the open contact of a non-latching relay is absent without power.
+
 ## [0.19.0] - 2026-12-23
 
 ### Added

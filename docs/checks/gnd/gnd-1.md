@@ -6,7 +6,7 @@
 |---|---|---|
 | warning | <span class="berc-dot berc-done">●</span> done | mid, depends on NET-5, NET-7 |
 
-**Data it needs:** graph, part classes, values, rails, signal following.
+**Data it needs:** graph, part classes, values, rails, pin roles, signal following.
 
 <!-- berc:facts-end -->
 
@@ -20,11 +20,13 @@
 
 **How to check.** Put the grounds that parts join into one domain. A domain with two or more named grounds is a finding, with the parts that join them. Not counted: a chassis or earth net, a ground with fewer than `min_parts` parts of its own (a sense line), and two grounds that an optocoupler, transformer or isolated gate driver may keep apart. Grounds that nothing joins are [GND-3](gnd-3.md)'s.
 
+The local ground of a single regulator is not reported either: the ground of its signal pins (`AGND`, `SGND`), with only the parts of that regulator on it (feedback divider, soft start, compensation), joined to its power ground at one point. A second IC on that ground or a second joint makes it a split again.
+
 The default of `min_parts` is a chosen value, not a datasheet figure.
 
-**Fix.** One ground plane, partitioned by placement (analog parts over the analog area, digital over the digital area), and no trace of one area routed through the other; split only across real isolation. A split joined at one point under a single converter, with no trace across it, also works: waive the finding there.
+**Fix.** One ground plane, partitioned by placement (analog parts over the analog area, digital over the digital area), and no trace of one area routed through the other; split only across real isolation.
 
-**References.** H. W. Ott, *Electromagnetic Compatibility Engineering*, Wiley 2009: 17.1 "Split ground planes" (pages 660 to 662, the loop of a trace that crosses the split), 17.2 (page 663, one partitioned plane), 17.3 (page 666, the split under a single converter), 17.4 "When should split ground planes be used?" (pages 668 and 669). TI SLYT512 "Grounding in mixed-signal systems demystified, Part 2", pages 1 and 2: a single partitioned plane is preferable. Analog Devices MT-031 "Grounding Data Converters and Solving the Mystery of AGND and DGND" takes the other side: page 12, a split joined at the converter works in a system with one board and one converter; page 15, start with split planes and jumpers when in doubt.
+**References.** H. W. Ott, *Electromagnetic Compatibility Engineering*, Wiley 2009: 17.1 "Split ground planes" (pages 660 to 662, the loop of a trace that crosses the split), 17.2 (page 663, one partitioned plane), 17.4 "When should split ground planes be used?" (pages 668 and 669). TI SLYT512 "Grounding in mixed-signal systems demystified, Part 2", pages 1 and 2: a single partitioned plane is preferable. Analog Devices MT-031 "Grounding Data Converters and Solving the Mystery of AGND and DGND" explains the names: AGND and DGND of a converter say which part of the chip the pin serves, not which plane it goes to. Its advice to begin with split planes is not followed here.
 
 <!-- berc:generated (written by `just book`) -->
 
@@ -39,6 +41,20 @@ Set them in the project file under `[checks."GND-1"]`, or for one run with `--se
 ## Test schematics
 
 Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only GND-1` reports on it.
+
+### `gnd-1_regulator_grounds`
+
+<div class="berc-sheet" markdown>
+![The test schematic gnd-1_regulator_grounds](../../assets/schematics/gnd-1_regulator_grounds.svg#only-light){ width="2273" }
+![The test schematic gnd-1_regulator_grounds](../../assets/schematics/gnd-1_regulator_grounds-dark.svg#only-dark){ width="2273" }
+</div>
+
+```text
+  warning    GND-1 #309     AGND_2, AGND_3 and GND are split but not isolated from each other, joined by NT2, NT3, R13, U2 and U3: every signal between their sides returns through that joint instead of under its own trace
+                            net AGND_2, net AGND_3, net GND
+                            related: part NT2, part NT3, part R13, part U2, part U3
+                            fix: one ground net and one plane, with the analog and the digital parts in areas of their own; split only across an isolation barrier (Ott, Electromagnetic Compatibility Engineering, 17.1 to 17.4, pages 660 to 669; TI SLYT512, pages 1 and 2)
+```
 
 ### `gnd-1_split_grounds`
 
