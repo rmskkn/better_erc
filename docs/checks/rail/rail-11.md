@@ -18,7 +18,7 @@
 
 **Example.** A 1.0 V FPGA core buck sensing before a 0.1 Ω ferrite: at 2 A the core sees 0.8 V, below its 0.95 V minimum.
 
-**How to check.** Follow the top resistor of the divider to its net. The check reports the regulator if one part, or several in parallel, carries all current from that net to supply pins behind it. A series resistor is reported if it drops more than `max_drop` of the rail's voltage at the regulator's rated current, so it needs the rating from the part database.
+**How to check.** Follow the top resistor of the divider to its net. For a buck converter, the net behind its output inductor counts as its output, also without a rail's name. The check reports the regulator if one part, or several in parallel, carries all current from that net to supply pins behind it. A series resistor is reported if it drops more than `max_drop` of the rail's voltage at the regulator's rated current, so it needs the rating from the part database. `max_drop` (1 %) and `max_feed` (100 Ω) are chosen values.
 
 Nothing is reported if a part takes its supply directly from the sensed net: a ferrite to one analog supply beside the main load is normal design. The same applies if the net has a connector or any other part that may draw current, if another regulator is the only load, if the far side has a second source, or if the regulator also senses there. Fuses, diodes and mechanical switches are not judged.
 
