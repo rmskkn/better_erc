@@ -176,7 +176,8 @@ fn set_volts(h: &mut Harness<'static, BetterErcApp>, text: &str) {
     }
     h.run();
     h.key_press(Key::Enter);
-    h.run();
+    // Not `run`: the write and the reload it starts ask for frames until they end
+    h.run_steps(2);
 }
 
 fn stated(h: &Harness<'static, BetterErcApp>) -> Option<String> {
