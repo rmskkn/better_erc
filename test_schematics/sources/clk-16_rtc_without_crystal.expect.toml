@@ -9,8 +9,16 @@ check = "CLK-16"
 subjects = ["pin U1.3"]
 
 [[finding]]
+check = "CLK-16"
+subjects = ["pin U6.3"]
+
+[[finding]]
 check = "DBG-3"
-subjects = ["part U1", "part U2", "part U3", "part U4"]
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V6"]
 
 [[finding]]
 check = "DBG-4"
@@ -33,6 +41,14 @@ check = "DBG-4"
 subjects = ["net /VBAT2"]
 
 [[finding]]
+check = "DBG-4"
+subjects = ["net /VBAT_OR"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V6"]
+
+[[finding]]
 check = "DEC-1"
 subjects = ["net /+3V0"]
 
@@ -51,6 +67,10 @@ subjects = ["net /VBAT1"]
 [[finding]]
 check = "DEC-1"
 subjects = ["net /VBAT2"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /VBAT_OR"]
 
 [[finding]]
 check = "LEAK-3"
@@ -63,6 +83,14 @@ subjects = ["part U3"]
 [[finding]]
 check = "LEAK-3"
 subjects = ["part U4"]
+
+[[finding]]
+check = "LEAK-3"
+subjects = ["part U6"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V6", "net /VBAT_OR", "part U6"]
 
 [[finding]]
 check = "LVL-7"
@@ -90,6 +118,10 @@ subjects = ["net /VBAT2", "pin BT2.1"]
 
 [[finding]]
 check = "PIN-4"
+subjects = ["net +3V6", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
 subjects = ["net /CELL", "pin BT3.1"]
 
 [[finding]]
@@ -107,6 +139,10 @@ also = ["RAIL-1"]
 
 [[finding]]
 check = "TEST-4"
+subjects = ["net +3V6"]
+
+[[finding]]
+check = "TEST-4"
 subjects = ["net /+3V0"]
 
 [[finding]]
@@ -119,12 +155,16 @@ subjects = ["net /CELL"]
 
 [[finding]]
 check = "TEST-4"
-subjects = ["net /GND"]
-
-[[finding]]
-check = "TEST-4"
 subjects = ["net /VBAT1"]
 
 [[finding]]
 check = "TEST-4"
 subjects = ["net /VBAT2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBAT_OR"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

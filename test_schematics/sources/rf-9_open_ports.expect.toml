@@ -10,7 +10,7 @@ subjects = ["net +3V3"]
 
 [[finding]]
 check = "DBG-3"
-subjects = ["part U8"]
+subjects = ["part U10", "part U8"]
 
 [[finding]]
 check = "DBG-4"
@@ -31,6 +31,10 @@ subjects = ["part AE1"]
 [[finding]]
 check = "RF-9"
 subjects = ["pin U1.4"]
+
+[[finding]]
+check = "RF-9"
+subjects = ["pin U11.4"]
 
 [[finding]]
 check = "RF-9"
