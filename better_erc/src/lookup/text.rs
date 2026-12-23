@@ -7,16 +7,16 @@ use super::{
 use anstyle::{AnsiColor, Style};
 use std::fmt::Write as _;
 
-pub(super) const BOLD: Style = Style::new().bold();
-pub(super) const DIM: Style = Style::new().dimmed();
+pub(crate) const BOLD: Style = Style::new().bold();
+pub(crate) const DIM: Style = Style::new().dimmed();
 pub(super) const ROLE: Style = AnsiColor::Cyan.on_default();
-pub(super) const WARN: Style = AnsiColor::Yellow.on_default().bold();
+pub(crate) const WARN: Style = AnsiColor::Yellow.on_default().bold();
 
 /// Text with the style it is shown in when colour is on
-struct Cell(String, Style);
+pub(crate) struct Cell(pub(crate) String, pub(crate) Style);
 
 /// Text in a style, or plain without colour
-pub(super) fn paint(colour: bool, style: Style, text: &str) -> String {
+pub(crate) fn paint(colour: bool, style: Style, text: &str) -> String {
     if colour && !text.is_empty() {
         format!("{}{text}{}", style.render(), style.render_reset())
     } else {
@@ -26,7 +26,7 @@ pub(super) fn paint(colour: bool, style: Style, text: &str) -> String {
 
 /// Rows with their columns padded to the widest cell, each line after `indent`; a column empty in every row is
 /// dropped
-fn table(out: &mut String, indent: &str, rows: &[Vec<Cell>], colour: bool) {
+pub(crate) fn table(out: &mut String, indent: &str, rows: &[Vec<Cell>], colour: bool) {
     let columns = rows.iter().map(Vec::len).max().unwrap_or(0);
     let widths: Vec<usize> = (0..columns)
         .map(|c| {
@@ -55,7 +55,7 @@ fn table(out: &mut String, indent: &str, rows: &[Vec<Cell>], colour: bool) {
     }
 }
 
-fn plain(s: impl Into<String>) -> Cell {
+pub(crate) fn plain(s: impl Into<String>) -> Cell {
     Cell(s.into(), Style::new())
 }
 

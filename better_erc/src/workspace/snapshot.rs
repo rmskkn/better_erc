@@ -4,16 +4,29 @@ use super::inputs::Inputs;
 use super::item::{Item, ItemRef};
 use super::names::Names;
 use super::{OpenSpec, ProjectName};
+use crate::review::{self, Review, ReviewEdit, ReviewError, Reviews, Standing};
+use erc_analysis::Interfaces;
 use erc_analysis::class::PartClasses;
+use erc_analysis::conduction::Conduction;
+use erc_analysis::feed::Feeds;
 use erc_analysis::i2c::I2cBuses;
 use erc_analysis::i2c_address::{AddressInputs, I2cDevice};
+use erc_analysis::passive_role::PassiveRoles;
+use erc_analysis::passive_tech::PassiveTech;
+use erc_analysis::pins::Pins;
 use erc_analysis::power::Power;
 use erc_analysis::power_states::{PowerState, PowerStates};
 use erc_analysis::power_tree::PowerTree;
+use erc_analysis::value::Values;
+use erc_calc::ProjectFacts;
+use erc_checks::project_file::edit::{Edit, EditError, Seen};
+use erc_checks::project_file::{self, ProjectFile};
 use erc_checks::{CheckError, CheckRun, Config, Ctx, Project};
+use erc_model::part_data::McuPins;
 use erc_model::system::SystemMap;
-use erc_model::{Board, BoardId, Design, NetId, PartId, PinId, Subject, VariantId, View};
+use erc_model::{Board, BoardId, Design, NetId, PartId, PinId, Subject, Time, VariantId, View};
 use erc_parts::PartsLock;
+use erc_parts::db::{BoardParts, ProjectParts};
 use std::collections::{BTreeMap, BTreeSet};
 use std::path::PathBuf;
 use std::sync::Arc;
@@ -43,6 +56,10 @@ pub struct Snapshot {
     /// With links, each board analysed by itself: what a connector pin carries before it is plugged in
     pub(super) alone: Vec<Alone>,
     pub(super) names: Names,
+    /// What the project file says; `None` without one
+    pub project_file: Option<Arc<ProjectFile>>,
+    /// The verdicts on its nets and parts, or why the review file cannot be used
+    pub reviews: Result<Arc<Reviews>, Arc<ReviewError>>,
     /// The files it was read from
     pub(super) inputs: Inputs,
 }
@@ -69,10 +86,27 @@ pub struct Circuit {
 #[derive(Clone, Debug)]
 pub struct Analyses {
     pub classes: PartClasses,
+    pub values: Values,
     pub power: Power,
+    pub feeds: Feeds,
+    /// The part files' entries for the board's parts
+    pub part_data: BoardParts,
+    /// The project's own part files
+    pub part_files: ProjectParts,
+    pub mcu: McuPins,
+    pub pins: Pins,
+    pub conduction: Conduction,
+    pub passive_roles: PassiveRoles,
+    pub passive_tech: PassiveTech,
+    /// The parts snapshot of the project
+    pub lock: Option<PartsLock>,
+    /// What the project states for the calculations
+    pub facts: ProjectFacts,
     pub power_tree: PowerTree,
     pub power_states: PowerStates,
     pub i2c: I2cBuses,
+    /// The interfaces besides I2C
+    pub interfaces: Interfaces,
     /// The parts whose I2C addresses the part data gives
     pub i2c_devices: Vec<I2cDevice>,
 }
@@ -108,6 +142,7 @@ impl Snapshot {
         } else {
             alone(&design, variant, &config, lock.as_deref())
         };
+        let reviews = Reviews::load(&project.dir.join(review::file_name(&project.main)), name);
         Snapshot {
             project: name.clone(),
             generation: 0,
@@ -120,8 +155,106 @@ impl Snapshot {
             dir: project.dir,
             main: project.main,
             importer: project.importer,
+            project_file: project.file.map(Arc::new),
+            reviews: reviews.map(Arc::new).map_err(Arc::new),
             inputs: Inputs::default(),
         }
+    }
+
+    /// Does `edits` to the project file, all of them or none, and gives its path; a design without one gets it. It
+    /// reads and writes the disk: not for the thread of a UI. The snapshot stays as it is: hand the path to
+    /// [`Workspace::files_changed`](super::Workspace::files_changed) for the next one.
+    ///
+    /// # Errors
+    ///
+    /// The file changed since this snapshot was read, or an edit cannot be done; the file is as it was.
+    pub fn edit(&self, edits: &[Edit]) -> Result<PathBuf, EditError> {
+        let seen = match &self.project_file {
+            Some(file) => &file.seen,
+            None => &Seen::Absent,
+        };
+        project_file::write(&self.dir, &self.main, seen, edits)
+    }
+
+    /// The review file, whether it is there or not
+    pub fn review_path(&self) -> PathBuf {
+        self.dir.join(review::file_name(&self.main))
+    }
+
+    /// Whether `item` has a verdict that holds. A net or part whose connections are others than those judged has lost
+    /// its verdict.
+    pub fn standing(&self, item: &ItemRef) -> Standing {
+        let reviews = match &self.reviews {
+            Ok(reviews) => reviews,
+            Err(e) => return Standing::Unknown(e.to_string()),
+        };
+        match reviews.get(item) {
+            None => Standing::Open,
+            Some(r) if self.connections(item).as_ref() == Some(&r.connections) => {
+                Standing::Given(r.clone())
+            }
+            Some(r) => Standing::Changed(r.clone()),
+        }
+    }
+
+    /// The hash of the connections of a net or part of the project's own boards
+    fn connections(&self, item: &ItemRef) -> Option<String> {
+        let subject = self.resolve(item)?;
+        let is_own = self.is_own(subject.board());
+        is_own.then(|| review::connections(&self.design, subject))?
+    }
+
+    /// Does `edits` to the review file, all of them or none, and gives its path. A verdict given on `today` rests on
+    /// the connections in this snapshot. Like [`Snapshot::edit`] it reads and writes the disk and leaves the snapshot
+    /// as it is. Verdicts on other items written meanwhile stay.
+    ///
+    /// # Errors
+    ///
+    /// The review file cannot be used or written, or an item is no net or part of the project's own boards; the file
+    /// is as it was.
+    pub fn review(&self, edits: &[ReviewEdit], today: Time) -> Result<PathBuf, ReviewError> {
+        let mut changes = Vec::with_capacity(edits.len());
+        for edit in edits {
+            changes.push(match edit {
+                ReviewEdit::TakeBack(item) => (item.clone(), None),
+                ReviewEdit::Give {
+                    item,
+                    verdict,
+                    comment,
+                    audience,
+                } => {
+                    let connections = self
+                        .connections(item)
+                        .ok_or_else(|| ReviewError::NoSuchItem(Box::new(item.clone())))?;
+                    let review = Review {
+                        item: item.clone(),
+                        verdict: *verdict,
+                        comment: comment.clone(),
+                        audience: audience.clone(),
+                        date: today,
+                        connections,
+                    };
+                    (item.clone(), Some(review))
+                }
+            });
+        }
+        let path = self.review_path();
+        review::write(&path, &self.project, &changes)?;
+        Ok(path)
+    }
+
+    /// This load with the review file as it is now, for a change of nothing else
+    pub(super) fn with_reviews_of_now(&self) -> Snapshot {
+        let reviews = Reviews::load(&self.review_path(), &self.project);
+        Snapshot {
+            reviews: reviews.map(Arc::new).map_err(Arc::new),
+            ..self.clone()
+        }
+    }
+
+    /// Whether the board is the project's own, not one linked to it
+    pub fn is_own(&self, board: BoardId) -> bool {
+        board.index() < self.own_boards
     }
 
     /// Whether other boards are linked to the project's
@@ -278,6 +411,30 @@ impl Circuit {
         name.and_then(|name| states.iter().find(|s| s.name == name))
             .or_else(|| states.first())
     }
+
+    /// What a calculation reads, in the state [`Circuit::state`] gives for `state`
+    pub fn calc(&self, state: Option<&str>) -> erc_calc::Circuit<'_> {
+        let of = &*self.analyses;
+        erc_calc::Circuit {
+            view: self.view(),
+            classes: &of.classes,
+            values: &of.values,
+            power: &of.power,
+            feeds: &of.feeds,
+            data: &of.part_data,
+            part_files: &of.part_files,
+            mcu: &of.mcu,
+            pins: &of.pins,
+            tree: &of.power_tree,
+            conduction: &of.conduction,
+            states: &of.power_states,
+            state: self.state(state),
+            roles: &of.passive_roles,
+            tech: &of.passive_tech,
+            lock: of.lock.as_ref(),
+            project: &of.facts,
+        }
+    }
 }
 
 impl Analyses {
@@ -294,13 +451,35 @@ impl Analyses {
         .devices();
         Analyses {
             classes: cx.classes().clone(),
+            values: cx.values().clone(),
             power: cx.power().clone(),
+            feeds: cx.feeds().clone(),
+            part_data: cx.part_data().clone(),
+            part_files: cx.config().part_files.clone(),
+            mcu: cx.mcu_pins().clone(),
+            pins: cx.pins().clone(),
+            conduction: cx.conduction().clone(),
+            passive_roles: cx.passive_roles().clone(),
+            passive_tech: cx.passive_tech().clone(),
+            lock: cx.parts().cloned(),
+            facts: crate::calc::project_facts(cx),
             power_tree: cx.power_tree().clone(),
             power_states: cx.power_states().clone(),
             i2c: cx.i2c().clone(),
+            interfaces: cx.interfaces().clone(),
             i2c_devices,
         }
     }
+}
+
+/// The circuits of an opened project without a run of the checks, for a command that shows only them
+pub(crate) fn circuits_of(
+    project: &Project,
+    variant: Option<&str>,
+    config: &Config,
+) -> Vec<Circuit> {
+    let design = applied(&project.imported.design, config);
+    circuits(&design, variant, config, project.parts.as_deref())
 }
 
 /// The design with its linked boards, needles and internals, as the engine checks it

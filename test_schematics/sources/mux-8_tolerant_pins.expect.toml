@@ -73,6 +73,7 @@ subjects = ["net /LEVEL", "part R3", "part R4"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net /+5V", "part R3", "part R4"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-3"

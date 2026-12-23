@@ -1,18 +1,21 @@
 //! The pins of each controller (VIEW-42) and the report a firmware programmer needs of them (RPT-13).
 
 mod circuit;
+pub(crate) mod panel;
 mod query;
 mod report;
 mod rom;
 mod table;
 
+pub use panel::McuFilter;
 pub use query::McuQuery;
 
-use crate::draw;
+use crate::draw::{self, Filtered};
 use crate::session::{Session, ViewScope};
 use crate::task;
+use panel::gone;
 use query::Controller;
-use table::{Choice, Table, toolbar};
+use table::{Choice, Table, place, toolbar};
 use ve_app::prelude::*;
 use ve_dash::Message;
 use ve_theme::{ActionButton, Tone};
@@ -45,17 +48,27 @@ impl Widget for McuView {
         let scope = self.scope.of(&focus);
         let mcus = session.ask(&scope, &McuQuery);
 
+        let filter = session.filters(&scope).mcu;
+        let page = Filtered {
+            scope: &scope,
+            current: filter.as_ref(),
+        };
+
         let mut out = Vec::new();
         ui.push_id(id, |ui| {
             let answer = mcus.value.as_deref();
             if let Some(mcus) = answer {
-                self.table.follow(&focus, mcus, &mut self.choice);
+                self.table.follow(&focus, mcus, page, &mut out);
             }
-            let place = answer.and_then(|m| self.choice.place(m));
-            let shown = answer.zip(place).map(|(m, place)| &m.controllers[place]);
-            toolbar(ui, &mut self.choice, answer, |ui| {
+            let shown = answer.and_then(|m| Some(&m.controllers[place(m, page.current)?]));
+            toolbar(ui, &mut self.choice, shown, |ui| {
+                page.chip(ui, &mut out);
                 draw::scope_picker(ui, &mut self.scope, &session);
-                report_buttons(ui, &session, shown);
+                let why_off = match page.current {
+                    Some(filter) if answer.is_some() => gone(filter),
+                    _ => "No controller is shown".to_owned(),
+                };
+                report_buttons(ui, &session, shown.ok_or(why_off));
             });
             draw::content(
                 ui,
@@ -63,10 +76,12 @@ impl Widget for McuView {
                 (WHAT, &mcus),
                 &mut out,
                 |ui, mcus, out| {
-                    self.table.show(ui, &focus, mcus, &mut self.choice, out);
+                    self.table
+                        .show(ui, (&focus, page), mcus, &mut self.choice, out);
                 },
             );
         });
+        self.table.own(&out);
         session.apply(out);
     }
 
@@ -88,14 +103,14 @@ inventory::submit!(WidgetInfo {
 });
 
 /// The report on the shown controller, to the clipboard or to a file
-fn report_buttons(ui: &mut Ui, session: &Session, shown: Option<&Controller>) {
-    let why_off = shown.is_none().then_some("No controller is shown");
+fn report_buttons(ui: &mut Ui, session: &Session, shown: Result<&Controller, String>) {
+    let why_off = shown.as_ref().err().map(String::as_str);
     let copy = ActionButton::new(
         "Copy as Markdown",
         "Copy the report on this controller for a firmware programmer: every pin, whatever the filter",
     );
     if ui.add(copy.disabled_because(why_off)).clicked()
-        && let Some(controller) = shown
+        && let Ok(controller) = shown
     {
         ui.ctx().copy_text(report::markdown(controller));
     }
@@ -104,7 +119,7 @@ fn report_buttons(ui: &mut Ui, session: &Session, shown: Option<&Controller>) {
         "Save the report on this controller in a file",
     );
     if ui.add(save.disabled_because(why_off)).clicked()
-        && let Some(controller) = shown
+        && let Ok(controller) = shown
     {
         save_report(session, controller);
     }

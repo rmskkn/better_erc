@@ -79,38 +79,47 @@ subjects = ["item power VDD", "sheet /"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /EN5", "pin U5.3"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /N1", "pin U1.2"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /N2", "pin U2.2"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /N3", "pin U3.2"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /N4", "pin U4.2"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /P1", "pin U1.3"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /P2", "pin U2.3"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /P3", "pin U3.3"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /P4", "pin U4.3"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "NAME-7"
@@ -119,6 +128,7 @@ subjects = ["board draw-12_right_to_left"]
 [[finding]]
 check = "RAIL-1"
 subjects = ["net /VIN5", "part U5"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "RAIL-5"

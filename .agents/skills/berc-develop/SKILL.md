@@ -8,7 +8,7 @@ Read `CLAUDE.md` first: commands, features/ and CHANGELOG.md rules, check catalo
 
 ## The workspace
 
-Core chain: `erc_model` (board model, facts with provenance, values, importer trait), `erc_kicad` (KiCad 8/9/10 reader), then `erc_import` (Altium, OrCAD, PnP, Smart PDF), `erc_analysis` (part classes, values, rails, I2C, pulls, names), `erc_checks` (engine, one file per check, embedded catalogue, reports). `better_erc` re-exports core; `berc` = CLI, `better_erc_app` = egui app, `better_erc_cxx` = bridge KiCad fork calls. Also `erc_parts` (parts snapshot), `erc_step` (STEP reader), `draw_check` (drawing geometry, text boxes, pair sweep and line-up behind DRAW-7/9/34/36/45; no better_erc types), `erc_levels` (signal levels), `erc_book` (writes book's check pages), `erc_fake_mx3`, `test_schematics/` (`erc_cases`, `generate_netlists`).
+Core chain: `erc_model` (board model, facts with provenance, values, importer trait), `erc_kicad` (KiCad 8/9/10 reader), then `erc_import` (Altium, OrCAD, PnP, Smart PDF), `erc_analysis` (part classes, values, rails, I2C, pulls, names), `erc_checks` (engine, one file per check, embedded catalogue, reports). `better_erc` re-exports core; `berc` = CLI, `better_erc_app` = egui app, `better_erc_cxx` = bridge KiCad fork calls. Also `erc_calc` (calculations: figures of circuits with tolerances, one file each, tested on `test_support::Bench`), `erc_parts` (parts snapshot), `erc_step` (STEP reader), `draw_check` (drawing geometry, text boxes, pair sweep and line-up behind DRAW-7/9/34/36/45; no better_erc types), `erc_levels` (signal levels), `erc_book` (writes book's check pages), `erc_fake_mx3`, `test_schematics/` (`erc_cases`, `generate_netlists`).
 
 ## Commands
 

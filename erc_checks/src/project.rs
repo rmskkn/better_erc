@@ -7,7 +7,8 @@ use crate::engine::{RunError, RunOptions, run_imported};
 use crate::finding::{BaselineState, Finding};
 use crate::kicad_libraries::KicadLibraries;
 use crate::meta::{Need, Severity};
-use crate::project_file::waiver;
+use crate::project_file::edit::{Edit, EditError, Seen};
+use crate::project_file::waiver::{self, Accepted};
 use crate::project_file::{self, ProjectFile, ProjectFileError};
 use crate::report::Note;
 use crate::report::{Render, Report, SCHEMA_VERSION};
@@ -18,7 +19,7 @@ use erc_model::{
 };
 use erc_parts::{LockError, PartsLock};
 use serde::{Deserialize, Serialize};
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 use std::fmt;
 use std::path::{Path, PathBuf};
 use std::sync::Arc;
@@ -554,6 +555,8 @@ impl Project {
                 .into_iter()
                 .map(note),
         );
+        let absent = project_file::power_states::absent_nets(config, &self.imported.design);
+        notes.extend(absent.into_iter().map(note));
         let mut part_errors: Vec<String> = (0..self.imported.design.boards.len())
             .map(|i| Ctx::new(&self.imported.design, BoardId::from_index(i), None, config))
             .flat_map(|cx| cx.part_data().errors.clone())
@@ -590,28 +593,29 @@ impl Project {
         notes
     }
 
-    /// Appends a waiver of `finding` to the project file (creating `<name>.berc.toml` beside the design when there
-    /// is none), pinned to the finding's input hash, and names the board when the design has several; the waiver
-    /// and the file written
+    /// Adds a waiver of each of `findings` to the project file (creating `<name>.berc.toml` beside the design when
+    /// there is none), pinned to the finding's input hash, and names the board when the design has several; the
+    /// waivers and the file written
     pub fn waive(
         &self,
-        finding: &Finding,
-        who: &str,
-        reason: &str,
-        expires: Option<Time>,
-        today: Time,
-    ) -> std::io::Result<(waiver::Waiver, PathBuf)> {
-        let w = waiver::Waiver {
-            fingerprint: finding.fingerprint.clone(),
-            board: (self.imported.design.boards.len() > 1).then(|| finding.board.clone()),
-            input_hash: finding.input_hash.clone(),
-            who: who.to_owned(),
-            date: today,
-            reason: reason.to_owned(),
-            expires,
-        };
-        let path = project_file::append_waiver(&self.dir, &self.main, &w)?;
-        Ok((w, path))
+        findings: &[&Finding],
+        accepted: &Accepted,
+    ) -> Result<(Vec<waiver::Waiver>, PathBuf), EditError> {
+        let boards = self.imported.design.boards.len();
+        let waivers: Vec<waiver::Waiver> = findings
+            .iter()
+            .map(|finding| waiver::Waiver::of(finding, boards, accepted))
+            .collect();
+        let edits: Vec<Edit> = waivers.iter().cloned().map(Edit::AddWaiver).collect();
+        let path = project_file::write(&self.dir, &self.main, &self.seen(), &edits)?;
+        Ok((waivers, path))
+    }
+
+    /// The project file this was read with, for [`project_file::write`]
+    pub fn seen(&self) -> Seen {
+        self.file
+            .as_ref()
+            .map_or(Seen::Absent, |file| file.seen.clone())
     }
 
     /// Where the parts snapshot is: the project file's `[parts] lock`, else `parts.lock.toml`, in [`Project::dir`]
@@ -833,15 +837,24 @@ pub fn read_baseline(file: &Path) -> Result<Report, CheckError> {
 }
 
 /// The verdict on a report: a missing required need first, then findings at or above `fail_on` (only the new
-/// ones when the report was compared with a baseline); candidates never count
+/// ones when the report was compared with a baseline); candidates never count. Each finding is judged by the severity
+/// its own check gave it; those with one cause ([`crate::cause`]) count as one.
 pub fn verdict(report: &Report, fail_on: Severity, unavailable: Vec<Unavailable>) -> Verdict {
-    let failing = report
+    let failing: BTreeSet<_> = report
         .findings
         .iter()
-        .filter(|f| f.severity <= fail_on)
+        .filter(|f| f.severity() <= fail_on)
         .filter(|f| f.baseline != Some(BaselineState::Unchanged))
         .filter(|f| !f.waived())
-        .count();
+        .map(|f| {
+            let shown = f
+                .folded_into
+                .as_ref()
+                .map_or(&f.fingerprint, |r| &r.fingerprint);
+            (&f.board, &f.state, shown)
+        })
+        .collect();
+    let failing = failing.len();
     let exit = if !unavailable.is_empty() {
         Exit::Unavailable
     } else if failing > 0 {

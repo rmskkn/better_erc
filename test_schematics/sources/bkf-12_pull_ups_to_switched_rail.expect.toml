@@ -83,6 +83,7 @@ subjects = ["net /SENS_EN", "pin U3.3"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3_SENS", "part R10", "part R11"]
+cause = "IO-16"
 
 [[finding]]
 check = "LVL-2"
@@ -124,10 +125,12 @@ subjects = ["net GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /A_SCL"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /A_SDA"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-6"

@@ -1,7 +1,8 @@
 //! The drawing: it reads the rows and the focus, and returns what the person asked for as requests.
 
+use super::panel::NetsFilter;
 use super::query::NetFilter;
-use crate::draw::{self, Shown};
+use crate::draw::{self, Filtered, Shown};
 use crate::session::{Focus, Request};
 use better_erc::workspace::query::NetRow;
 use egui::{Align, Layout, Ui};
@@ -33,7 +34,7 @@ const COLUMNS: [(&str, &str); 5] = [
 /// What the table keeps between frames, none of it saved
 #[derive(Default)]
 pub(super) struct Table {
-    shown: Shown<Vec<NetRow>, NetFilter>,
+    shown: Shown<Vec<NetRow>, (NetFilter, Option<NetsFilter>)>,
     follow: draw::Follow,
 }
 
@@ -67,14 +68,19 @@ impl Table {
     pub(super) fn show(
         &mut self,
         ui: &mut Ui,
-        focus: &Focus,
+        (focus, page): (&Focus, Filtered<'_, NetsFilter>),
         nets: &Arc<Vec<NetRow>>,
         filter: &mut NetFilter,
         out: &mut Vec<Request>,
     ) {
-        let shown = self.shown.rows(nets, filter, |nets, f| f.rows(nets));
+        let key = (filter.clone(), page.current.cloned());
+        let shown = (self.shown).rows(nets, &key, |nets, (f, p)| f.rows(nets, p.as_ref()));
         if shown.is_empty() {
-            return none_left(ui, nets.is_empty(), filter);
+            if none_left(ui, nets.is_empty()) {
+                *filter = NetFilter::default();
+                page.clear(out);
+            }
+            return;
         }
         let place = || shown.iter().position(|i| focus.selects(&nets[*i].members));
         let name = Column::initial(NAME_WIDTH).at_least(80.0).clip(true);
@@ -129,18 +135,17 @@ fn net_row(row: &mut TableRow<'_, '_>, focus: &Focus, net: &NetRow, out: &mut Ve
     });
 }
 
-fn none_left(ui: &mut Ui, has_none: bool, filter: &mut NetFilter) {
+/// Says why no row is there; whether the person wants every net back
+fn none_left(ui: &mut Ui, has_none: bool) -> bool {
     if has_none {
         let _nothing_to_click = EmptyState::new("No nets")
             .text("The boards in scope have no nets.")
             .show(ui);
-        return;
+        return false;
     }
-    let clear = EmptyAction::new(CLEAR, "Clear the filter", "Show every net again");
-    let shown = EmptyState::new("No net matches the filter")
+    let clear = EmptyAction::new(CLEAR, "Clear the filters", "Show every net again");
+    let shown = EmptyState::new("No net matches the filters")
         .action(clear)
         .show(ui);
-    if shown.clicked.is_some() {
-        *filter = NetFilter::default();
-    }
+    shown.clicked.is_some()
 }

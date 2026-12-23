@@ -56,6 +56,9 @@
 //! rotation = 180
 //! side = "bottom"
 //!
+//! [power_states.sleep]
+//! off = ["+3V3_SENS"]
+//!
 //! [[waiver]]
 //! fingerprint = "I2C-1:net /SDA|part R5"
 //! input_hash = "in1:0123456789abcdef"
@@ -66,11 +69,13 @@
 //! ```
 
 pub mod derating;
+pub mod edit;
 pub mod intent;
 mod links;
 mod measure;
 pub mod nets;
 pub mod part_files;
+pub mod power_states;
 pub mod rgmii;
 pub mod waiver;
 
@@ -79,6 +84,7 @@ use crate::ctx::Config;
 use crate::meta::Severity;
 use crate::units::Units;
 use derating::{Derating, SetError};
+use edit::Seen;
 use erc_model::{Time, Unit};
 use nets::{NetFacts, NetUse, NetVoltage, SleepLevel, toml_key};
 use std::collections::BTreeMap;
@@ -97,6 +103,8 @@ pub const FALLBACK_NAME: &str = "berc.toml";
 pub struct ProjectFile {
     /// The file name, relative to the project directory
     pub file: String,
+    /// The text it was read from, for an edit
+    pub seen: Seen,
     /// Nets, intent, connectors, derating and check settings, for the run
     pub config: Config,
     pub waivers: Vec<Waiver>,
@@ -315,12 +323,16 @@ impl ProjectFile {
                 "parts" => parts = read_parts(&mut r, v, &mut config)?,
                 "internals" => read_internals(&mut r, v, &mut config)?,
                 "links" => links::read(&mut r, v, &mut config)?,
+                power_states::TABLE => {
+                    power_states::read(&mut r, v, &mut config.power_states)?;
+                }
                 "report" => read_report(&mut r, v, &mut config)?,
                 _ => r.unknown(key),
             }
         }
         Ok(ProjectFile {
             file: file.to_owned(),
+            seen: Seen::file(file, text),
             config,
             waivers,
             parts,
@@ -886,7 +898,7 @@ fn read_waiver(r: &mut Reader, path: &str, e: &Value) -> Result<Waiver, ProjectF
 #[cfg(feature = "import")]
 mod fs;
 #[cfg(feature = "import")]
-pub use fs::{append_waiver, find, load};
+pub use fs::{Staged, find, load, write};
 
 #[cfg(test)]
 mod tests;

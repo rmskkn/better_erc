@@ -137,6 +137,12 @@ impl<'s> Wiring<'s> {
         self.circuit.analyses.power.volts(net)
     }
 
+    /// Whether the vendor's pin data has the controller, so that the checks of its pins look at it
+    pub(super) fn has_vendor_pins(&self, part: PartId) -> bool {
+        let mut pins = self.board().part(part).pins.iter();
+        pins.any(|pin| self.mcu.pins.contains_key(pin) || self.mcu.reset_roles.contains_key(pin))
+    }
+
     /// The pins of a controller, in no order
     pub(super) fn pins(&self, part: PartId) -> Vec<PinRow> {
         let rom = self

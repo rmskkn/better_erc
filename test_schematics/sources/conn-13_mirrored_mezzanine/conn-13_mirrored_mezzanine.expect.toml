@@ -55,6 +55,7 @@ subjects = ["net /PWM = fan/PWM", "part R4", "part fan/R1"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3 = +5V = /INT = mezz/GND = fan/GND", "part R4", "part fan/R1"]
+cause = "IO-16"
 
 [[finding]]
 check = "NAME-7"
@@ -75,18 +76,22 @@ subjects = ["net GND = mezz/+3V3 = mezz/+5V = mezz/INT = fan/GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL = mezz/SDA"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA = mezz/SCL"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net mezz/SCL_S"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net mezz/SDA_S"]
+cause = "DBG-18"
 
 [[finding]]
 check = "WIRE-1"

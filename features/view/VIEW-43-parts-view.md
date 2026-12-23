@@ -12,7 +12,7 @@ related: [VIEW-1, APP-8]
 ---
 
 A click on a column's title orders the rows by it, a second click turns the order round. A part that lacks the value
-stays last both ways. `With findings` and `Not fitted` hide the other parts.
+stays last both ways. The page's panel (VIEW-44) leaves the parts of a type, those with findings or those not fitted.
 
 Missing: a part with several order codes shows the first; the inspector shows all.
 

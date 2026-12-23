@@ -187,9 +187,18 @@ impl std::error::Error for ItemRefError {}
 impl fmt::Display for ItemRef {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         let project = escaped(self.project.as_str(), &[':']);
-        write!(f, "{project}:{}", self.board.text(&['/']))?;
+        write!(f, "{project}:{}", self.without_project())
+    }
+}
+
+/// The board and the item on it, as [`ItemRef`]'s text form has them after the project
+struct OnBoard<'a>(&'a ItemRef);
+
+impl fmt::Display for OnBoard<'_> {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        write!(f, "{}", self.0.board.text(&['/']))?;
         // A `:` marks a kind, so a designator or a pin number has none
-        match &self.item {
+        match &self.0.item {
             Item::Board => Ok(()),
             Item::Part(part) => write!(f, "/{}", part.text(&['.', ':'])),
             Item::Pin { part, pin } => {
@@ -214,12 +223,28 @@ impl FromStr for ItemRef {
         let no_project = || ItemRefError::NoProject(text.to_owned());
         let (project, rest) = text.split_once(':').ok_or_else(no_project)?;
         let project = ProjectName::new(&unescaped(project)?).ok_or_else(no_project)?;
-        let (board, item) = match rest.split_once('/') {
+        ItemRef::in_project(&project, rest)
+    }
+}
+
+impl ItemRef {
+    /// The text form without the project (`bluepill@A/U501`), for a file that belongs to the project
+    pub fn without_project(&self) -> String {
+        OnBoard(self).to_string()
+    }
+
+    /// The item of `project` that a text of [`ItemRef::without_project`] names
+    ///
+    /// # Errors
+    ///
+    /// The text names no item.
+    pub fn in_project(project: &ProjectName, text: &str) -> Result<ItemRef, ItemRefError> {
+        let (board, item) = match text.split_once('/') {
             Some((board, item)) => (board, Some(item)),
-            None => (rest, None),
+            None => (text, None),
         };
         Ok(ItemRef {
-            project,
+            project: project.clone(),
             board: Nth::parse(board)?,
             item: item.map_or(Ok(Item::Board), Item::parse)?,
         })

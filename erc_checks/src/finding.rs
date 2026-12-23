@@ -123,6 +123,32 @@ pub struct Finding {
     /// fingerprint and state ([`crate::short_id`]); empty until the run assigns it
     #[serde(default, skip_serializing_if = "String::is_empty")]
     pub short_id: String,
+    /// The severity its own check gave it, where a consequence folded under it is more severe and raised
+    /// [`Finding::severity`] ([`crate::cause`])
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub own_severity: Option<Severity>,
+    /// The finding that names the cause of this one, and that a report shows in its place ([`crate::cause`])
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub folded_into: Option<FindingRef>,
+}
+
+/// Another finding of the same run and board
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct FindingRef {
+    pub check: String,
+    pub fingerprint: String,
+    #[serde(default, skip_serializing_if = "String::is_empty")]
+    pub short_id: String,
+}
+
+impl FindingRef {
+    pub fn to(f: &Finding) -> FindingRef {
+        FindingRef {
+            check: f.check.clone(),
+            fingerprint: f.fingerprint.clone(),
+            short_id: f.short_id.clone(),
+        }
+    }
 }
 
 /// A finding against a baseline report, matched by board and fingerprint
@@ -138,9 +164,6 @@ pub enum BaselineState {
 /// The version prefix of [`input_hash`]
 pub const INPUT_HASH_VERSION: &str = "in1";
 
-/// The hash of what a verdict rests on: `in1:` and 16 hex digits, the first 8 bytes of the SHA-256 of the
-/// `name=value` lines sorted by name and joined by `\n`. The same inputs in any order give the same hash; any
-/// changed name or value gives another.
 /// 8 hex digits of the SHA-256 of `keys` joined by newlines: a fingerprint's tail for [`FindingBuilder::key`]
 fn key_hash(keys: &[String]) -> String {
     use sha2::{Digest, Sha256};
@@ -148,6 +171,9 @@ fn key_hash(keys: &[String]) -> String {
     digest[..4].iter().map(|b| format!("{b:02x}")).collect()
 }
 
+/// The hash of what a verdict rests on: `in1:` and 16 hex digits, the first 8 bytes of the SHA-256 of the
+/// `name=value` lines sorted by name and joined by `\n`. The same inputs in any order give the same hash; any
+/// changed name or value gives another.
 pub fn input_hash<N: AsRef<str>, V: AsRef<str>>(inputs: &[(N, V)]) -> String {
     use sha2::{Digest, Sha256};
     let mut lines: Vec<String> = inputs
@@ -175,6 +201,27 @@ impl Finding {
     /// Whether a waiver of the project file applies to it
     pub fn waived(&self) -> bool {
         self.waiver.as_ref().is_some_and(FindingWaiver::applied)
+    }
+
+    /// The severity its own check gave it, whatever is folded under it
+    pub fn severity(&self) -> Severity {
+        self.own_severity.unwrap_or(self.severity)
+    }
+
+    /// Whether it is a consequence folded under `cause`
+    pub fn is_folded_into(&self, cause: &Finding) -> bool {
+        self.folded_into.as_ref().is_some_and(|r| {
+            r.fingerprint == cause.fingerprint
+                && self.board == cause.board
+                && self.variant == cause.variant
+                && self.state == cause.state
+        })
+    }
+
+    /// Makes it the finding its own check reported, not folded and at its own severity
+    pub fn unfold(&mut self) {
+        self.folded_into = None;
+        self.severity = self.own_severity.take().unwrap_or(self.severity);
     }
 
     /// The subject names as a sorted set, for comparing findings of different checks
@@ -485,6 +532,8 @@ impl<'c, 'a> FindingBuilder<'c, 'a> {
             input_hash: (!self.inputs.is_empty()).then(|| input_hash(&self.inputs)),
             waiver: None,
             short_id: String::new(),
+            own_severity: None,
+            folded_into: None,
         }
     }
 }

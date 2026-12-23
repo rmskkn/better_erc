@@ -6,10 +6,11 @@
 
 use super::circuit::Wiring;
 use crate::session::Query;
-use better_erc::Severity;
+use better_erc::checks::Status;
 use better_erc::model::{PartId, natural_cmp};
 use better_erc::workspace::query::{FindingFilter, FindingRow, GroupBy, I2cBusRow, Named};
-use better_erc::workspace::{ItemRef, Selection};
+use better_erc::workspace::{ItemRef, Selection, Snapshot};
+use better_erc::{NotRun, Severity};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeSet;
 
@@ -18,6 +19,8 @@ use std::collections::BTreeSet;
 const CONFLICT_CATEGORIES: [&str; 2] = ["BOOT", "MUX"];
 /// The one of the `IO` category: a pin the bootloader drives against a pull
 const CONFLICT_CHECK: &str = "IO-9";
+/// How the need of a check that waits for a project setting starts ([`better_erc::Need::name`])
+const SETTING_NEED: &str = "project file: ";
 
 /// The controllers with their pins
 #[derive(Clone, Debug, PartialEq, Eq, Hash)]
@@ -41,8 +44,8 @@ pub struct Controller {
     pub pins: Vec<PinRow>,
     /// The findings that stop a pin from doing its job, worst first
     pub conflicts: Vec<Conflict>,
-    /// Whether the checks ran, so that no conflict means none
-    pub is_checked: bool,
+    /// Why there can be conflicts that no check looked for; `None` when no conflict means none
+    pub not_known: Option<String>,
     /// The interfaces its pins are used for (`USART1`), in natural order
     pub interfaces: Vec<String>,
     /// The parts on its I2C buses with their addresses
@@ -271,8 +274,8 @@ impl Query for McuQuery {
                 };
                 let parts: Vec<PartId> = circuit.view().fitted_components().filter(own).collect();
                 for part in parts {
-                    let is_checked = snapshot.run.is_ok();
-                    found.push(controller(&wiring, part, &findings, &buses, is_checked));
+                    let not_known = not_known(snapshot, &wiring, part);
+                    found.push(controller(&wiring, part, &findings, &buses, not_known));
                 }
             }
             found.sort_by(|a, b| natural_cmp(&a.part.name, &b.part.name));
@@ -287,7 +290,7 @@ fn controller(
     part: PartId,
     findings: &[FindingRow],
     buses: &[I2cBusRow],
-    is_checked: bool,
+    not_known: Option<String>,
 ) -> Controller {
     let named = wiring.part(part);
     let mut pins = wiring.pins(part);
@@ -334,9 +337,36 @@ fn controller(
         part: named,
         pins,
         conflicts,
-        is_checked,
+        not_known,
         interfaces,
     }
+}
+
+/// Why conflicts of a controller can be missed: the checks did not run, the vendor data does not have the part, or a
+/// check lacks data of the design
+///
+/// A check that only waits for a project setting is left out: what it looks for matters only to a design that sets it.
+fn not_known(snapshot: &Snapshot, wiring: &Wiring<'_>, part: PartId) -> Option<String> {
+    let run = match &snapshot.run {
+        Ok(run) => run,
+        Err(error) => return Some(error.to_string()),
+    };
+    if !wiring.has_vendor_pins(part) {
+        return Some(format!(
+            "the vendor pin data does not have {}: give the full part number in its value or MPN field",
+            wiring.part(part).name
+        ));
+    }
+    let lacks_data = |why: &&NotRun| is_conflict(&why.check) && !why.need.starts_with(SETTING_NEED);
+    let mut not_run = run.report.checks.iter().filter_map(|c| match &c.status {
+        Status::NotRun(why) => Some(why),
+        _ => None,
+    });
+    let why = not_run.find(lacks_data)?;
+    // The rest of the hint is the check page's text on what it looks at
+    let hint = why.hint.split(" (the check looks at: ").next();
+    let hint = hint.unwrap_or(&why.hint).replace('`', "");
+    Some(format!("{} did not run: {hint}", why.check))
 }
 
 fn is_conflict(check: &str) -> bool {

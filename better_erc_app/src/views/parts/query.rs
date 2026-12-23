@@ -1,5 +1,6 @@
 //! What the view asks, which rows of the answer it shows, and in which order.
 
+use super::panel::PartsFilter;
 use crate::session::Query;
 use better_erc::model::natural_cmp;
 use better_erc::workspace::Selection;
@@ -40,19 +41,17 @@ pub(super) enum By {
 pub(super) struct PartChoice {
     /// A part of any text of the row, in any case
     pub(super) text: String,
-    pub(super) with_findings: bool,
-    pub(super) not_fitted: bool,
     pub(super) by: By,
     /// From the last to the first
     pub(super) reverse: bool,
 }
 
 impl PartChoice {
-    /// The places in `parts` of those that show, in their order
-    pub(super) fn rows(&self, parts: &[PartRow]) -> Vec<usize> {
+    /// The places in `parts` of those that show under the page's filter `on_page`, in their order
+    pub(super) fn rows(&self, parts: &[PartRow], on_page: Option<&PartsFilter>) -> Vec<usize> {
         let text = self.text.trim().to_lowercase();
         let mut rows: Vec<usize> = (0..parts.len())
-            .filter(|i| self.shows(&parts[*i], &text))
+            .filter(|i| on_page.is_none_or(|f| f.shows(&parts[*i])) && has(&parts[*i], &text))
             .collect();
         rows.sort_by(|a, b| self.order(&parts[*a], &parts[*b]));
         rows
@@ -71,23 +70,6 @@ impl PartChoice {
     pub(super) fn order_by(&mut self, by: By) {
         self.reverse = self.by == by && !self.reverse;
         self.by = by;
-    }
-
-    fn shows(&self, part: &PartRow, text: &str) -> bool {
-        let texts = [
-            Some(&part.part.name),
-            part.value.as_ref(),
-            part.class.as_ref(),
-            part.mpn.as_ref(),
-            part.footprint.as_ref(),
-            Some(&part.sheet),
-        ];
-        let has_text = texts
-            .into_iter()
-            .flatten()
-            .any(|t| t.to_lowercase().contains(text));
-        let has_findings = part.findings.is_some_and(|f| rank(&f) != [0; 4]);
-        has_text && (has_findings || !self.with_findings) && (!part.fitted || !self.not_fitted)
     }
 
     /// A missing value stands last in both directions; equal parts keep the order of their designators
@@ -124,8 +106,22 @@ impl PartChoice {
     }
 }
 
+/// Whether `text`, in lower case, is in what the row shows
+fn has(part: &PartRow, text: &str) -> bool {
+    let texts = [
+        Some(&part.part.name),
+        part.value.as_ref(),
+        part.class.as_ref(),
+        part.mpn.as_ref(),
+        part.footprint.as_ref(),
+        Some(&part.sheet),
+    ];
+    let mut texts = texts.into_iter().flatten();
+    texts.any(|t| t.to_lowercase().contains(text))
+}
+
 /// How bad the findings are: one error is worse than any number of warnings
-fn rank(counts: &FindingCounts) -> [usize; 4] {
+pub(super) fn rank(counts: &FindingCounts) -> [usize; 4] {
     [
         counts.errors,
         counts.warnings,

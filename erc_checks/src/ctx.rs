@@ -10,7 +10,9 @@ use crate::project_file::derating::Derating;
 use crate::project_file::intent::{ConnectorFacts, Intent};
 use crate::project_file::nets::{NetFacts, ProjectNets};
 use crate::project_file::part_files;
+use crate::project_file::power_states::{self, PowerStateDef};
 use crate::units::Units;
+use erc_analysis::buses::Inputs as InterfaceInputs;
 use erc_analysis::conduction::Conduction;
 use erc_analysis::drawing::Drawing;
 use erc_analysis::passive_role::{Circuit, PassiveRoles};
@@ -19,7 +21,7 @@ use erc_analysis::pins::Pins;
 use erc_analysis::power_states::PowerStates;
 use erc_analysis::power_tree::PowerTree;
 use erc_analysis::scene::Scene;
-use erc_analysis::{Feeds, I2cBuses, PartClasses, Power, PowerOptions, Values};
+use erc_analysis::{Feeds, I2cBuses, Interfaces, PartClasses, Power, PowerOptions, Values};
 use erc_model::geometry::{Colour, Theme};
 use erc_model::part_data::McuPins;
 use erc_model::{Board, BoardId, Design, PartId, Provenance, VariantId, View};
@@ -48,6 +50,9 @@ pub struct Config {
     /// What the project states about nets, by net name
     #[serde(default)]
     pub nets: BTreeMap<String, NetFacts>,
+    /// The power states the project names (NET-8)
+    #[serde(default)]
+    pub power_states: BTreeMap<String, PowerStateDef>,
     /// Derating factors per part class and technology
     #[serde(default)]
     pub derating: Derating,
@@ -619,6 +624,7 @@ pub struct Ctx<'a> {
     passive_roles: OnceLock<PassiveRoles>,
     passive_tech: OnceLock<PassiveTech>,
     i2c: OnceLock<I2cBuses>,
+    interfaces: OnceLock<Interfaces>,
     drawing: OnceLock<Drawing>,
     scenes: OnceLock<Vec<Scene<'a>>>,
     arranged: OnceLock<Vec<crate::draw::arrange::SheetPlan>>,
@@ -654,6 +660,7 @@ impl<'a> Ctx<'a> {
             passive_roles: OnceLock::new(),
             passive_tech: OnceLock::new(),
             i2c: OnceLock::new(),
+            interfaces: OnceLock::new(),
             drawing: OnceLock::new(),
             scenes: OnceLock::new(),
             arranged: OnceLock::new(),
@@ -830,7 +837,7 @@ impl<'a> Ctx<'a> {
     /// Which rails can be off while others are on, and why (Need::PowerStates)
     pub fn power_states(&self) -> &PowerStates {
         self.power_states.get_or_init(|| {
-            PowerStates::of(
+            let mut states = PowerStates::of(
                 self.view(),
                 self.classes(),
                 self.power(),
@@ -838,7 +845,11 @@ impl<'a> Ctx<'a> {
                 self.pins(),
                 self.power_tree(),
                 self.conduction(),
-            )
+            );
+            let board = self.board();
+            let given = power_states::given(self.config(), board);
+            states.give(given, self.power_tree(), board);
+            states
         })
     }
 
@@ -878,6 +889,21 @@ impl<'a> Ctx<'a> {
     pub fn i2c(&self) -> &I2cBuses {
         self.i2c
             .get_or_init(|| I2cBuses::on(self.view(), self.classes()))
+    }
+
+    /// The interfaces besides I2C of the parts fitted in the variant checked (Need::Graph, Need::PartClasses)
+    pub fn interfaces(&self) -> &Interfaces {
+        self.interfaces.get_or_init(|| {
+            Interfaces::of(InterfaceInputs {
+                view: self.view(),
+                classes: self.classes(),
+                values: self.values(),
+                power: self.power(),
+                pins: self.pins(),
+                mcu: self.mcu_pins(),
+                conduction: self.conduction(),
+            })
+        })
     }
 
     /// Labels with their scopes, sheet pins, no-connect flags (Need::Drawing)

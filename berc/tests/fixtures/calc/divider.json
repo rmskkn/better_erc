@@ -1,0 +1,680 @@
+{
+  "schema_version": 1,
+  "design": "lookup.kicad_sch",
+  "state": "everything on",
+  "sections": [
+    {
+      "name": "divider",
+      "title": "Voltage dividers",
+      "summary": "The ratio and tap voltage of each divider that an IC reads, and the highest voltage it takes.",
+      "entries": [
+        {
+          "has_known": true,
+          "title": "/VBUS_SENSE from +5V",
+          "subjects": [
+            {
+              "kind": "net",
+              "name": "/VBUS_SENSE"
+            },
+            {
+              "kind": "net",
+              "name": "+5V"
+            },
+            {
+              "kind": "part",
+              "name": "R1"
+            },
+            {
+              "kind": "part",
+              "name": "R2"
+            },
+            {
+              "kind": "part",
+              "name": "U1"
+            }
+          ],
+          "figures": [
+            {
+              "name": "Tap voltage",
+              "help": "The voltage on the tap without a load.",
+              "value": {
+                "kind": "number",
+                "nominal": 3.333333333333333,
+                "low": 3.2203389830508473,
+                "high": 3.442622950819672,
+                "unit": "volt"
+              },
+              "inputs": [
+                {
+                  "name": "+5V",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 5.0,
+                    "low": 5.0,
+                    "high": 5.0,
+                    "unit": "volt"
+                  },
+                  "source": {
+                    "Derived": {
+                      "rule": "voltage from the net name"
+                    }
+                  }
+                },
+                {
+                  "name": "R1",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 10000.0,
+                    "low": 10000.0,
+                    "high": 10000.0,
+                    "unit": "ohm"
+                  },
+                  "source": {
+                    "Schematic": {
+                      "file": "lookup.kicad_sch"
+                    }
+                  }
+                },
+                {
+                  "name": "R1 tolerance",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 5.0,
+                    "low": 5.0,
+                    "high": 5.0,
+                    "unit": "percent"
+                  },
+                  "source": {
+                    "Assumed": {
+                      "rule": "5 %, no source states the tolerance"
+                    }
+                  }
+                },
+                {
+                  "name": "R2",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 20000.0,
+                    "low": 20000.0,
+                    "high": 20000.0,
+                    "unit": "ohm"
+                  },
+                  "source": {
+                    "Schematic": {
+                      "file": "lookup.kicad_sch"
+                    }
+                  }
+                },
+                {
+                  "name": "R2 tolerance",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 5.0,
+                    "low": 5.0,
+                    "high": 5.0,
+                    "unit": "percent"
+                  },
+                  "source": {
+                    "Assumed": {
+                      "rule": "5 %, no source states the tolerance"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Top voltage",
+              "help": "The voltage that the divider divides.",
+              "value": {
+                "kind": "number",
+                "nominal": 5.0,
+                "low": 5.0,
+                "high": 5.0,
+                "unit": "volt"
+              },
+              "inputs": [
+                {
+                  "name": "+5V",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 5.0,
+                    "low": 5.0,
+                    "high": 5.0,
+                    "unit": "volt"
+                  },
+                  "source": {
+                    "Derived": {
+                      "rule": "voltage from the net name"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Ratio",
+              "help": "The tap voltage as a share of the top voltage.",
+              "value": {
+                "kind": "number",
+                "nominal": 0.6666666666666666,
+                "low": 0.6440677966101694,
+                "high": 0.6885245901639344,
+                "unit": "one"
+              },
+              "inputs": [
+                {
+                  "name": "R1",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 10000.0,
+                    "low": 10000.0,
+                    "high": 10000.0,
+                    "unit": "ohm"
+                  },
+                  "source": {
+                    "Schematic": {
+                      "file": "lookup.kicad_sch"
+                    }
+                  }
+                },
+                {
+                  "name": "R1 tolerance",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 5.0,
+                    "low": 5.0,
+                    "high": 5.0,
+                    "unit": "percent"
+                  },
+                  "source": {
+                    "Assumed": {
+                      "rule": "5 %, no source states the tolerance"
+                    }
+                  }
+                },
+                {
+                  "name": "R2",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 20000.0,
+                    "low": 20000.0,
+                    "high": 20000.0,
+                    "unit": "ohm"
+                  },
+                  "source": {
+                    "Schematic": {
+                      "file": "lookup.kicad_sch"
+                    }
+                  }
+                },
+                {
+                  "name": "R2 tolerance",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 5.0,
+                    "low": 5.0,
+                    "high": 5.0,
+                    "unit": "percent"
+                  },
+                  "source": {
+                    "Assumed": {
+                      "rule": "5 %, no source states the tolerance"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Coefficient",
+              "help": "The factor from the tap voltage back to the top voltage, for the firmware that reads the tap.",
+              "value": {
+                "kind": "number",
+                "nominal": 1.5,
+                "low": 1.4523809523809523,
+                "high": 1.5526315789473686,
+                "unit": "one"
+              },
+              "inputs": [
+                {
+                  "name": "R1",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 10000.0,
+                    "low": 10000.0,
+                    "high": 10000.0,
+                    "unit": "ohm"
+                  },
+                  "source": {
+                    "Schematic": {
+                      "file": "lookup.kicad_sch"
+                    }
+                  }
+                },
+                {
+                  "name": "R1 tolerance",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 5.0,
+                    "low": 5.0,
+                    "high": 5.0,
+                    "unit": "percent"
+                  },
+                  "source": {
+                    "Assumed": {
+                      "rule": "5 %, no source states the tolerance"
+                    }
+                  }
+                },
+                {
+                  "name": "R2",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 20000.0,
+                    "low": 20000.0,
+                    "high": 20000.0,
+                    "unit": "ohm"
+                  },
+                  "source": {
+                    "Schematic": {
+                      "file": "lookup.kicad_sch"
+                    }
+                  }
+                },
+                {
+                  "name": "R2 tolerance",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 5.0,
+                    "low": 5.0,
+                    "high": 5.0,
+                    "unit": "percent"
+                  },
+                  "source": {
+                    "Assumed": {
+                      "rule": "5 %, no source states the tolerance"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Source impedance",
+              "help": "The resistance that the pin on the tap sees: both sides of the divider in parallel.",
+              "value": {
+                "kind": "number",
+                "nominal": 6666.666666666666,
+                "low": 6333.333333333333,
+                "high": 6999.999999999999,
+                "unit": "ohm"
+              },
+              "inputs": [
+                {
+                  "name": "R1",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 10000.0,
+                    "low": 10000.0,
+                    "high": 10000.0,
+                    "unit": "ohm"
+                  },
+                  "source": {
+                    "Schematic": {
+                      "file": "lookup.kicad_sch"
+                    }
+                  }
+                },
+                {
+                  "name": "R1 tolerance",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 5.0,
+                    "low": 5.0,
+                    "high": 5.0,
+                    "unit": "percent"
+                  },
+                  "source": {
+                    "Assumed": {
+                      "rule": "5 %, no source states the tolerance"
+                    }
+                  }
+                },
+                {
+                  "name": "R2",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 20000.0,
+                    "low": 20000.0,
+                    "high": 20000.0,
+                    "unit": "ohm"
+                  },
+                  "source": {
+                    "Schematic": {
+                      "file": "lookup.kicad_sch"
+                    }
+                  }
+                },
+                {
+                  "name": "R2 tolerance",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 5.0,
+                    "low": 5.0,
+                    "high": 5.0,
+                    "unit": "percent"
+                  },
+                  "source": {
+                    "Assumed": {
+                      "rule": "5 %, no source states the tolerance"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Divider current",
+              "help": "The current that the divider takes from the net on its top.",
+              "value": {
+                "kind": "number",
+                "nominal": 0.00016666666666666666,
+                "low": 0.00015873015873015873,
+                "high": 0.00017543859649122806,
+                "unit": "ampere"
+              },
+              "inputs": [
+                {
+                  "name": "+5V",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 5.0,
+                    "low": 5.0,
+                    "high": 5.0,
+                    "unit": "volt"
+                  },
+                  "source": {
+                    "Derived": {
+                      "rule": "voltage from the net name"
+                    }
+                  }
+                },
+                {
+                  "name": "R1",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 10000.0,
+                    "low": 10000.0,
+                    "high": 10000.0,
+                    "unit": "ohm"
+                  },
+                  "source": {
+                    "Schematic": {
+                      "file": "lookup.kicad_sch"
+                    }
+                  }
+                },
+                {
+                  "name": "R1 tolerance",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 5.0,
+                    "low": 5.0,
+                    "high": 5.0,
+                    "unit": "percent"
+                  },
+                  "source": {
+                    "Assumed": {
+                      "rule": "5 %, no source states the tolerance"
+                    }
+                  }
+                },
+                {
+                  "name": "R2",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 20000.0,
+                    "low": 20000.0,
+                    "high": 20000.0,
+                    "unit": "ohm"
+                  },
+                  "source": {
+                    "Schematic": {
+                      "file": "lookup.kicad_sch"
+                    }
+                  }
+                },
+                {
+                  "name": "R2 tolerance",
+                  "value": {
+                    "kind": "number",
+                    "nominal": 5.0,
+                    "low": 5.0,
+                    "high": 5.0,
+                    "unit": "percent"
+                  },
+                  "source": {
+                    "Assumed": {
+                      "rule": "5 %, no source states the tolerance"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Shift by leakage",
+              "help": "How far the leakage current of the pins on the tap can move the tap voltage, up or down.",
+              "value": {
+                "kind": "unknown",
+                "reason": "No source states the leakage current of U1.3: a part file for its MPN would."
+              },
+              "inputs": []
+            },
+            {
+              "name": "Highest voltage, resistors",
+              "help": "The highest top voltage at which no resistor is over its working voltage or its power, with the tolerances at their worst.",
+              "value": {
+                "kind": "unknown",
+                "reason": "No source states the working voltage of R1: an MPN with data in the parts snapshot or a part file would."
+              },
+              "inputs": []
+            },
+            {
+              "name": "Highest voltage, pins",
+              "help": "The highest top voltage at which no pin on the tap is over the voltage it may see, with the tolerances at their worst.",
+              "value": {
+                "kind": "unknown",
+                "reason": "No source states the highest voltage of U1.3: a part file for its MPN would."
+              },
+              "inputs": []
+            }
+          ],
+          "tables": [
+            {
+              "name": "Resistors",
+              "columns": [
+                {
+                  "title": "Part",
+                  "help": "From the top down to the ground"
+                },
+                {
+                  "title": "Value",
+                  "help": "The resistance"
+                },
+                {
+                  "title": "Voltage",
+                  "help": "The voltage across it"
+                },
+                {
+                  "title": "Power",
+                  "help": "The power it turns into heat"
+                },
+                {
+                  "title": "Highest top voltage",
+                  "help": "The top voltage that brings this resistor to its working voltage or its rated power"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "cell": "item",
+                    "item": {
+                      "kind": "part",
+                      "name": "R1"
+                    }
+                  },
+                  {
+                    "cell": "value",
+                    "value": {
+                      "kind": "number",
+                      "nominal": 10000.0,
+                      "low": 9500.0,
+                      "high": 10500.0,
+                      "unit": "ohm"
+                    }
+                  },
+                  {
+                    "cell": "value",
+                    "value": {
+                      "kind": "number",
+                      "nominal": 1.6666666666666665,
+                      "low": 1.557377049180328,
+                      "high": 1.7796610169491525,
+                      "unit": "volt"
+                    }
+                  },
+                  {
+                    "cell": "value",
+                    "value": {
+                      "kind": "number",
+                      "nominal": 0.0002777777777777777,
+                      "low": 0.0002553077129803817,
+                      "high": 0.0003016374604998563,
+                      "unit": "watt"
+                    }
+                  },
+                  {
+                    "cell": "value",
+                    "value": {
+                      "kind": "unknown",
+                      "reason": "No source states the working voltage of R1: an MPN with data in the parts snapshot or a part file would."
+                    }
+                  }
+                ],
+                [
+                  {
+                    "cell": "item",
+                    "item": {
+                      "kind": "part",
+                      "name": "R2"
+                    }
+                  },
+                  {
+                    "cell": "value",
+                    "value": {
+                      "kind": "number",
+                      "nominal": 20000.0,
+                      "low": 19000.0,
+                      "high": 21000.0,
+                      "unit": "ohm"
+                    }
+                  },
+                  {
+                    "cell": "value",
+                    "value": {
+                      "kind": "number",
+                      "nominal": 3.333333333333333,
+                      "low": 3.2203389830508473,
+                      "high": 3.442622950819672,
+                      "unit": "volt"
+                    }
+                  },
+                  {
+                    "cell": "value",
+                    "value": {
+                      "kind": "number",
+                      "nominal": 0.0005555555555555554,
+                      "low": 0.000529100529100529,
+                      "high": 0.0005847953216374268,
+                      "unit": "watt"
+                    }
+                  },
+                  {
+                    "cell": "value",
+                    "value": {
+                      "kind": "unknown",
+                      "reason": "No source states the working voltage of R2: an MPN with data in the parts snapshot or a part file would."
+                    }
+                  }
+                ]
+              ]
+            }
+          ],
+          "curves": [
+            {
+              "name": "Tap voltage",
+              "x": {
+                "name": "Top voltage",
+                "unit": "volt",
+                "scale": "linear"
+              },
+              "y": {
+                "name": "Tap voltage",
+                "unit": "volt",
+                "scale": "linear"
+              },
+              "lines": [
+                {
+                  "name": "Nominal",
+                  "points": [
+                    [
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      6.25,
+                      4.166666666666666
+                    ]
+                  ]
+                },
+                {
+                  "name": "Lowest",
+                  "points": [
+                    [
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      6.25,
+                      4.025423728813559
+                    ]
+                  ]
+                },
+                {
+                  "name": "Highest",
+                  "points": [
+                    [
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      6.25,
+                      4.30327868852459
+                    ]
+                  ]
+                }
+              ],
+              "marks": [
+                {
+                  "name": "On this board",
+                  "at": [
+                    5.0,
+                    3.333333333333333
+                  ]
+                }
+              ]
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "notes": []
+    }
+  ]
+}

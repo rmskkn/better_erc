@@ -1,8 +1,9 @@
 //! The workspace: linked projects and one alone, reloads that never show half a change, item references, queries.
 
+use better_erc::checks::Severity;
 use better_erc::model::layout::PadId;
 use better_erc::model::{BoardId, LabelId, NetId, PartId, PinId, SheetId, Subject};
-use better_erc::workspace::query::{NetDetail, PowerGraph, Supply, SwitchOff};
+use better_erc::workspace::query::{FindingRow, NetDetail, PowerGraph, Supply, SwitchOff, arrange};
 use better_erc::workspace::{
     Event, Events, FindingFilter, GroupBy, Item, ItemRef, LoadState, OpenSpec, PowerStateError,
     ProjectInfo, ProjectName, Scope, Snapshot, Workspace, WorkspaceOptions,
@@ -341,6 +342,52 @@ fn queries_over_linked_boards() {
     assert!(system.not_checked().is_empty());
 }
 
+/// The rows of a list as the reports show them: each once, a consequence under its cause or, without it, alone
+#[test]
+fn findings_are_arranged_by_cause_and_message() {
+    let dir = std::path::Path::new(env!("CARGO_TARGET_TMPDIR")).join("arranged");
+    std::fs::create_dir_all(&dir).unwrap();
+    let source = concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/../test_schematics/sources/rail-9_no_headroom.kicad_sch"
+    );
+    // A 3.3 V regulator on a rail named for 3.6 V, fed from 3.5 V: RAIL-3 and, for that reason, RAIL-9
+    let text = std::fs::read_to_string(source).unwrap();
+    let path = dir.join("arranged.kicad_sch");
+    std::fs::write(&path, text.replace("+3V3_B", "+3V6_B")).unwrap();
+    let (workspace, events) = unwatched();
+    let name = workspace.open(OpenSpec::new(path));
+    loaded(&workspace, &name);
+    drain(&events);
+    let on = workspace.select(&Scope::Project(name));
+    let groups = on.findings(&FindingFilter::default(), GroupBy::Severity);
+    let rows: Vec<&FindingRow> = groups.iter().flat_map(|g| &g.findings).collect();
+
+    let blocks = arrange(&rows);
+    let members = blocks.iter().flat_map(|b| &b.members);
+    let mut places: Vec<usize> = members
+        .flat_map(|m| std::iter::once(m.row).chain(m.consequences.iter().copied()))
+        .collect();
+    places.sort_unstable();
+    assert_eq!(places, (0..rows.len()).collect::<Vec<_>>());
+    assert!(blocks.iter().any(|b| b.members.len() > 1));
+
+    let is_folded = |r: &&FindingRow| r.check == "RAIL-9" && r.cause.is_some();
+    let folded = rows.iter().position(is_folded).unwrap();
+    let mut members = blocks.iter().flat_map(|b| &b.members);
+    let cause = members
+        .find(|m| m.consequences.contains(&folded))
+        .expect("RAIL-9 is under its cause");
+    let cause = rows[cause.row];
+    assert_eq!(cause.check, "RAIL-3");
+    assert_eq!(cause.severity, Severity::Error);
+    assert_eq!(cause.own_severity, Some(Severity::Warning));
+
+    let alone = arrange(&[rows[folded]]);
+    assert_eq!(alone[0].members[0].row, 0);
+    assert_eq!(alone[0].message, rows[folded].message);
+}
+
 fn rail<'g>(graph: &'g PowerGraph, name: &str) -> &'g better_erc::workspace::query::RailRow {
     graph.rails.iter().find(|r| r.net.name == name).unwrap()
 }
@@ -484,4 +531,62 @@ fn an_i2c_bus_with_its_parts() {
     assert!(pull_up.scl_value.is_some() && pull_up.supply.is_some());
     let devices = buses.iter().flat_map(|b| &b.nodes);
     assert!(devices.filter_map(|n| n.device.as_ref()).count() > 0);
+}
+
+/// The entries name items of the snapshot, and an input goes to its own calculation
+#[test]
+fn calculations_name_items_and_take_inputs() {
+    use better_erc::calc::{Given, Value};
+    use std::collections::BTreeMap;
+
+    let (workspace, _events) = unwatched();
+    let path = sources().join("pas-23_high_voltage_divider.kicad_sch");
+    let name = workspace.open(OpenSpec::new(path));
+    let snapshot = loaded(&workspace, &name);
+    let selection = workspace.select(&Scope::Project(name));
+    let dividers = |given: &BTreeMap<String, Given>| {
+        let sections = selection.calculate(given);
+        let divider = sections.into_iter().find(|s| s.name == "divider");
+        divider.expect("dividers are a calculation")
+    };
+    let found = dividers(&BTreeMap::new());
+    assert!(!found.entries.is_empty());
+    assert_eq!(found.entries[0].on, None, "one board needs no name");
+    for item in found.entries.iter().flat_map(|e| &e.entry.subjects) {
+        assert!(!item.members.is_empty(), "{:?}", item.named);
+        for member in &item.members {
+            assert!(snapshot.resolve(member).is_some(), "{member}");
+        }
+    }
+
+    let given = |key: &str, value: &str| {
+        let inputs = Given::from([(key.to_owned(), value.to_owned())]);
+        BTreeMap::from([("divider".to_owned(), inputs)])
+    };
+    let at_top = dividers(&given("top", "100"));
+    let mut tops = at_top.entries[0].entry.figures.iter();
+    let top = tops.find(|f| f.name == "Top voltage").unwrap();
+    assert!(
+        matches!(top.value, Value::Number { nominal: 100.0, .. }),
+        "{top:?}"
+    );
+    let wrong = dividers(&given("top", "high"));
+    assert!(wrong.entries.is_empty());
+    assert!(wrong.error.is_some());
+}
+
+#[test]
+fn calculations_read_the_projects_part_files() {
+    let (main, _) = linked_copy("part-files");
+    let parts = main.parent().unwrap().join("parts");
+    std::fs::create_dir_all(&parts).unwrap();
+    let data = "[docs]\nTEST = \"Made up for this test\"\n\n[[part]]\nname = \"BENCH\"\nmatch = [\"BENCH\"]\n\n\
+                [part.bias]\nleft = [[0, 1.0], [10, 0.5]]\ndoc = \"TEST p. 1\"\n";
+    std::fs::write(parts.join("bench.toml"), data).unwrap();
+    let (workspace, _events) = unwatched();
+    let name = workspace.open(OpenSpec::new(&main));
+    let snapshot = loaded(&workspace, &name);
+    let cx = snapshot.circuits[0].calc(None);
+    let texts: Vec<&String> = cx.part_files.values().collect();
+    assert_eq!(texts, [data]);
 }

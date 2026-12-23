@@ -202,7 +202,7 @@ pub fn parts_list(args: &PartsListArgs) -> ExitCode {
 }
 
 /// A report on stdout: JSON, or text coloured on a terminal (anstream drops the colour on a pipe or with NO_COLOR)
-fn show(json: Option<serde_json::Result<String>>, text: impl Fn(bool) -> String) -> ExitCode {
+pub fn show(json: Option<serde_json::Result<String>>, text: impl Fn(bool) -> String) -> ExitCode {
     if let Some(json) = json {
         return match json {
             Ok(j) => {
@@ -216,7 +216,7 @@ fn show(json: Option<serde_json::Result<String>>, text: impl Fn(bool) -> String)
     ExitCode::SUCCESS
 }
 
-fn fail(msg: &str) -> ExitCode {
+pub fn fail(msg: &str) -> ExitCode {
     error(msg);
     ExitCode::from(CheckError::EXIT_CODE)
 }

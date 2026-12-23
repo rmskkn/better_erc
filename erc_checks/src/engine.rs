@@ -1,8 +1,9 @@
 //! A run: work out what data each board has, run every check whose needs are there (in parallel, over one
 //! shared context per board), report the others as not run with what would enable them, fold overlapping
-//! findings, order the result.
+//! findings and those with one [cause](crate::cause), order the result.
 
 use crate::catalogue::{catalogue, needs_text, order_key};
+use crate::cause;
 use crate::ctx::{Availability, Config, Ctx};
 use crate::finding::{Confidence, Finding, NotRun, sorted_names};
 use crate::libraries::Libraries;
@@ -202,45 +203,37 @@ pub fn run_with(
     let mut all = fold_overlaps(checks, all);
     // Ids among every finding of the run, before a waiver or a `#id` selector leaves any out
     short_id::assign(all.iter_mut());
-    let wanted: Vec<&String> = opts.only.iter().filter(|o| short_id::is_query(o)).collect();
-    if !wanted.is_empty() {
-        all.retain(|f| wanted.iter().any(|q| short_id::matches(f, q)));
-    }
-    for s in &mut statuses {
-        if let Status::Ran { findings, .. } = &mut s.status {
-            *findings = all.iter().filter(|f| f.check == s.id).count();
-        }
-    }
     let (mut candidates, mut findings): (Vec<Finding>, Vec<Finding>) = all
         .into_iter()
         .partition(|f| f.confidence == Confidence::Candidate);
-    sort(&mut findings);
+    let wanted: Vec<&String> = opts.only.iter().filter(|o| short_id::is_query(o)).collect();
+    if !wanted.is_empty() {
+        let picked = |f: &Finding| wanted.iter().any(|q| short_id::matches(f, q));
+        // A finding brings the consequences folded under it
+        cause::fold(&mut findings);
+        let causes: Vec<Finding> = findings.iter().filter(|f| picked(f)).cloned().collect();
+        findings.retain(|f| picked(f) || causes.iter().any(|c| f.is_folded_into(c)));
+        candidates.retain(picked);
+    }
+    for s in &mut statuses {
+        if let Status::Ran { findings: n, .. } = &mut s.status {
+            let all = findings.iter().chain(&candidates);
+            *n = all.filter(|f| f.check == s.id).count();
+        }
+    }
     sort(&mut candidates);
 
-    let count = |s: Severity| findings.iter().filter(|f| f.severity == s).count();
+    let count = |of: fn(&Status) -> bool| statuses.iter().filter(|s| of(&s.status)).count();
     let summary = Summary {
         boards: design.boards.iter().map(board_summary).collect(),
         variant: opts.variant.clone(),
-        errors: count(Severity::Error),
-        warnings: count(Severity::Warning),
-        suggestions: count(Severity::Suggestion),
-        infos: count(Severity::Info),
-        waived: 0,
         candidates: candidates.len(),
-        ran: statuses
-            .iter()
-            .filter(|s| matches!(s.status, Status::Ran { .. }))
-            .count(),
-        not_run: statuses
-            .iter()
-            .filter(|s| matches!(s.status, Status::NotRun(_)))
-            .count(),
-        planned: statuses
-            .iter()
-            .filter(|s| matches!(s.status, Status::Planned))
-            .count(),
+        ran: count(|s| matches!(s, Status::Ran { .. })),
+        not_run: count(|s| matches!(s, Status::NotRun(_))),
+        planned: count(|s| matches!(s, Status::Planned)),
+        ..Summary::default()
     };
-    Ok(Report {
+    let mut report = Report {
         schema: crate::report::SCHEMA_VERSION,
         tool: format!("better_erc {}", env!("CARGO_PKG_VERSION")),
         summary,
@@ -250,12 +243,36 @@ pub fn run_with(
         notes,
         timing: Timing {
             checks_micros,
-            total_micros: start.elapsed().as_micros() as u64,
+            total_micros: 0,
         },
         baseline: None,
         waivers: Vec::new(),
         needles: crate::needles::tables(design, &opts.config),
-    })
+    };
+    settle(&mut report);
+    report.timing.total_micros = start.elapsed().as_micros() as u64;
+    Ok(report)
+}
+
+/// Folds the findings under their causes, orders them and counts them; again after waivers changed what is a cause
+pub(crate) fn settle(report: &mut Report) {
+    cause::fold(&mut report.findings);
+    sort(&mut report.findings);
+    let findings = &report.findings;
+    let count = |s: Severity| {
+        let shown = findings
+            .iter()
+            .filter(|f| !f.waived() && f.folded_into.is_none());
+        shown.filter(|f| f.severity == s).count()
+    };
+    let s = &mut report.summary;
+    s.errors = count(Severity::Error);
+    s.warnings = count(Severity::Warning);
+    s.suggestions = count(Severity::Suggestion);
+    s.infos = count(Severity::Info);
+    s.waived = findings.iter().filter(|f| f.waived()).count();
+    let folded = findings.iter().filter(|f| f.folded_into.is_some());
+    s.folded = folded.filter(|f| !f.waived()).count();
 }
 
 /// Runs `selected` on each board of `design`; with boards joined through connectors, the electrical checks run
@@ -567,7 +584,7 @@ fn not_run(id: &str, need: Need, why: &str) -> NotRun {
 }
 
 /// A finding of a check that overlaps another (`≈`) supersedes that one's finding on the same subjects: the other
-/// is dropped and named in `also`. So is one on subjects that the finding [covers](FindingBuilder::covers), unless it
+/// is dropped and named in `also`, and the finding kept has the higher severity of the two. So is one on subjects that the finding [covers](FindingBuilder::covers), unless it
 /// is more severe.
 fn fold_overlaps(checks: &[&'static dyn Check], mut all: Vec<Finding>) -> Vec<Finding> {
     let overlaps = |id: &str| -> &'static [&'static str] {
@@ -586,6 +603,7 @@ fn fold_overlaps(checks: &[&'static dyn Check], mut all: Vec<Finding>) -> Vec<Fi
             for (j, (c2, s2)) in keys.iter().enumerate() {
                 if !drop[j] && c2 == other && s2 == subjects && all[i].board == all[j].board {
                     drop[j] = true;
+                    all[i].severity = all[i].severity.min(all[j].severity);
                     add_also(&mut all[i], other);
                 }
             }

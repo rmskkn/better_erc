@@ -5,12 +5,11 @@
 
 use crate::catalogue::catalogue;
 use crate::finding::Finding;
-use crate::meta::Severity;
 use crate::report::{Report, Status};
 use crate::short_id;
 use erc_model::Time;
 use serde::{Deserialize, Serialize};
-use std::fmt::Write as _;
+use std::path::Path;
 
 /// One `[[waiver]]` entry
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -29,6 +28,28 @@ pub struct Waiver {
     /// The day after which it no longer applies
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub expires: Option<Time>,
+}
+
+/// Who accepted a finding, when and why
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Accepted {
+    pub who: String,
+    pub reason: String,
+    pub date: Time,
+    /// The day after which it no longer applies
+    pub expires: Option<Time>,
+}
+
+/// `git config user.name` as it is in `dir`, when git is there and it is set. It starts a program: not for the thread
+/// of a UI.
+pub fn git_user(dir: &Path) -> Option<String> {
+    let out = std::process::Command::new("git")
+        .args(["config", "user.name"])
+        .current_dir(dir)
+        .output()
+        .ok()?;
+    let name = String::from_utf8(out.stdout).ok()?.trim().to_owned();
+    (out.status.success() && !name.is_empty()).then_some(name)
 }
 
 /// What became of a waiver on one finding
@@ -72,6 +93,19 @@ pub struct WaiverOutcome {
 }
 
 impl Waiver {
+    /// A waiver of `finding`, pinned to its input hash. In a design of several `boards` it is for the finding's own.
+    pub fn of(finding: &Finding, boards: usize, accepted: &Accepted) -> Waiver {
+        Waiver {
+            fingerprint: finding.fingerprint.clone(),
+            board: (boards > 1).then(|| finding.board.clone()),
+            input_hash: finding.input_hash.clone(),
+            who: accepted.who.clone(),
+            date: accepted.date,
+            reason: accepted.reason.clone(),
+            expires: accepted.expires,
+        }
+    }
+
     /// Whether it is for this finding
     fn matches(&self, f: &Finding) -> bool {
         self.fingerprint == f.fingerprint && self.board.as_ref().is_none_or(|b| *b == f.board)
@@ -103,7 +137,8 @@ impl FindingWaiver {
 }
 
 /// Applies the waivers to the report's findings and candidates, on `today`: marks each finding a waiver matches,
-/// takes the waived ones out of the severity counts into `summary.waived`, and lists every waiver with what it met
+/// takes the waived ones out of the severity counts into `summary.waived`, folds the rest again (a waived finding is
+/// no [cause](crate::cause)), and lists every waiver with what it met
 pub fn apply(report: &mut Report, waivers: &[Waiver], today: Time) {
     let mut outcomes: Vec<WaiverOutcome> = waivers
         .iter()
@@ -113,7 +148,6 @@ pub fn apply(report: &mut Report, waivers: &[Waiver], today: Time) {
             findings: 0,
         })
         .collect();
-    let mut waived = Vec::new();
     for f in report
         .findings
         .iter_mut()
@@ -140,11 +174,6 @@ pub fn apply(report: &mut Report, waivers: &[Waiver], today: Time) {
         }
         if let Some((i, status)) = chosen {
             let w = &waivers[i];
-            if status == WaiverStatus::Applied
-                && f.confidence != crate::finding::Confidence::Candidate
-            {
-                waived.push(f.severity);
-            }
             f.waiver = Some(FindingWaiver {
                 status,
                 who: w.who.clone(),
@@ -154,17 +183,7 @@ pub fn apply(report: &mut Report, waivers: &[Waiver], today: Time) {
             });
         }
     }
-    let s = &mut report.summary;
-    for sev in waived {
-        let n = match sev {
-            Severity::Error => &mut s.errors,
-            Severity::Warning => &mut s.warnings,
-            Severity::Suggestion => &mut s.suggestions,
-            Severity::Info => &mut s.infos,
-        };
-        *n = n.saturating_sub(1);
-        s.waived += 1;
-    }
+    crate::engine::settle(report);
     report.waivers = outcomes;
 }
 
@@ -191,24 +210,4 @@ pub fn day(t: Time) -> String {
     let mut s = t.to_string();
     s.truncate(10);
     s
-}
-
-/// The `[[waiver]]` entry for `w` as TOML text, a blank line first, for appending to a project file
-pub fn entry_text(w: &Waiver) -> String {
-    let q = |s: &str| toml::Value::String(s.to_owned()).to_string();
-    let mut out = String::from("\n[[waiver]]\n");
-    writeln!(out, "fingerprint = {}", q(&w.fingerprint)).expect("writes to a String");
-    if let Some(b) = &w.board {
-        writeln!(out, "board = {}", q(b)).expect("writes to a String");
-    }
-    if let Some(h) = &w.input_hash {
-        writeln!(out, "input_hash = {}", q(h)).expect("writes to a String");
-    }
-    writeln!(out, "who = {}", q(&w.who)).expect("writes to a String");
-    writeln!(out, "date = {}", day(w.date)).expect("writes to a String");
-    writeln!(out, "reason = {}", q(&w.reason)).expect("writes to a String");
-    if let Some(e) = w.expires {
-        writeln!(out, "expires = {}", day(e)).expect("writes to a String");
-    }
-    out
 }

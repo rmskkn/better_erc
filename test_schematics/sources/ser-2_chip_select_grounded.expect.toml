@@ -43,6 +43,7 @@ subjects = ["net /CS_GPIO", "part U4"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /CS_GPIO", "pin U4.1"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "RAIL-5"
@@ -90,27 +91,34 @@ subjects = ["net GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_FIXED"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_GPIO"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_PULLED_LOW"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /I2C_SCL"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /I2C_SDA"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SPI2_SCK"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SPI_SCK"]
+cause = "DBG-18"

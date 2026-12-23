@@ -67,10 +67,12 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /NRST", "pin U1.5"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-8"
 subjects = ["net /RPM", "pin J7.3"]
+cause = "LOGIC-7"
 
 [[finding]]
 check = "LOGIC-7"

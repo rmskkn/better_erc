@@ -63,7 +63,7 @@ fn show_details(ui: &mut Ui, focus: &Focus, details: &Reply<Details>, out: &mut 
 
 fn one(ui: &mut Ui, focus: &Focus, detail: &Detail, out: &mut Vec<Request>) {
     match &detail.what {
-        What::Net(net, stated) => net::show(ui, focus, net, stated, out),
+        What::Net(net, more) => net::show(ui, focus, net, more, out),
         What::Part(part, more) => part::show(ui, focus, part, more, out),
         What::Pin(pin, part, volts) => {
             part::show_pin(ui, focus, pin, part, volts.as_ref(), out);

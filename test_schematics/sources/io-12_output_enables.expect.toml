@@ -23,6 +23,7 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /OE_OPEN", "pin U9.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-12"
@@ -79,30 +80,37 @@ subjects = ["net /OE_RESET_LOW", "part U6"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /OE_BUF", "pin U7.1"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /OE_BUF_DEFAULT_ON", "pin U8.1"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /OE_NO_PULL", "pin U2.13", "pin U3.13"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /OE_OPEN", "pin U9.1"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /OE_PULLED_OFF", "pin U5.13"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /OE_PULLED_ON", "pin U4.13"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /OE_RESET_LOW", "pin U6.13"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "RAIL-5"

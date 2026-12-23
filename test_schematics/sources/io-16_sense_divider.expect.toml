@@ -31,6 +31,7 @@ subjects = ["net /STRAP", "part R3", "part R4"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R3", "part R4"]
+cause = "IO-16"
 
 [[finding]]
 check = "RAIL-5"

@@ -12,7 +12,7 @@ description: Use when running `berc check` on a design, reading its findings, en
 berc check hw/board                  # dir with one design, a .kicad_pro, root .kicad_sch, netlist, EDIF, pstxnet, PnP or Smart PDF
 berc check                           # the design in the current directory
 berc check hw/board --only I2C,BOM-5 # categories and check IDs; '#k3f' keeps one finding
-berc check hw/board --no-merge       # every finding in full (text folds repeats after 3 per check and severity)
+berc check hw/board --no-merge       # every finding in full (text shows findings that say the same as one block)
 berc check hw/board --variant V      # a KiCad 10 variant, DNP flags and field overrides applied
 berc check hw/board --format json    # also sarif, md; JSON and SARIF always list every finding
 berc explain I2C-9                   # what a check catches, why, how to fix
@@ -37,6 +37,7 @@ Severity, check ID, finding id, message, subjects, facts with source, fix. Keep 
 - Fingerprint (check ID plus sorted subject names, in JSON report) is durable. Waivers and baselines key on it. Moving parts keeps it; renaming subject changes it.
 - `confidence`: `estimate` = one fact assumed (part class from designator prefix, position-bound PDF property). `candidate` = list for person or LLM to judge, never fails run.
 - `(also RAIL-1)` = overlapping check's finding on same subjects folded in.
+- `leads to error RAIL-9 #326: ...` under a finding = consequence. Fix the cause first. `(warning by itself)` = severity raised by a consequence. JSON: `folded_into`, `own_severity`.
 
 Exit codes: 0 clean, 1 findings at or above `--fail-on` (default `error`; with `--baseline`, new ones only), 2 usage or import error, 3 a `--require`d need missing (wins over 1).
 
