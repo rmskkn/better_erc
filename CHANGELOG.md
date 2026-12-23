@@ -22,6 +22,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - `RAIL-9`, `RAIL-12`, `RAIL-25`: The lowest VBUS is 4.75 V for Type-C and 4.40 V for older connectors.
 - `TEST-6`: The fix names a solder mask opening on fast and RF lines. A reset button is no test point.
 - `GND-1`: The local ground of a single regulator is not reported. No text advises to split a ground without isolation.
+- `SER-13`: A single 60 Ω on a CAN bus is a suggestion where the bus leaves the board, else fine.
 
 ## [0.19.0] - 2026-12-23
 
