@@ -2,7 +2,7 @@
 
 [[finding]]
 check = "BKF-11"
-subjects = ["net VBUS", "part J1", "part J2"]
+subjects = ["net VBUS_1", "part J1", "part J2"]
 
 [[finding]]
 check = "BOM-14"
@@ -50,7 +50,7 @@ subjects = ["net /VBUS_7"]
 
 [[finding]]
 check = "DBG-4"
-subjects = ["net VBUS"]
+subjects = ["net VBUS_1"]
 
 [[finding]]
 check = "DBG-4"
@@ -78,7 +78,7 @@ subjects = ["net +3V3", "net unconnected-(U5-VBAT-Pad4)", "part U5"]
 
 [[finding]]
 check = "NAME-3"
-subjects = ["net VBUS", "part J2"]
+subjects = ["net VBUS_1", "part J2"]
 
 [[finding]]
 check = "NAME-5"
@@ -130,7 +130,7 @@ subjects = ["net GND"]
 
 [[finding]]
 check = "TEST-4"
-subjects = ["net VBUS"]
+subjects = ["net VBUS_1"]
 
 [[finding]]
 check = "TEST-4"
