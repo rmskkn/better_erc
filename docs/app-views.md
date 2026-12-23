@@ -22,6 +22,10 @@ Add the module and the widget type to `views/mod.rs`. A view that belongs in a f
 5. **Draw inside `draw::content`.** It shows what stands in for the rows when no project is open, a load runs or a load failed. The view draws only the rows, and says so when there are none.
 6. **Return requests.** The drawing changes nothing shared: it adds `Request`s, and the widget hands them to `Session::apply`.
 
+## Around the views
+
+`better_erc_app/src/panels/` holds the workspace panel on the left, the inspector on the right and the power state picker in the top bar. They are built like views: a query, a drawing, requests. The panel and the picker set what `Session::ask` answers for, so a view does nothing for them. The inspector shows the selection of any view.
+
 ## The parts to draw with
 
 `better_erc_app/src/draw/` has the parts that look and work the same in every view:
@@ -46,4 +50,4 @@ Everything else comes from `ve_theme` and `ve_device`. Colours come from `ui.tok
 
 ## Tests
 
-`tests/it/support.rs` starts the app without a window on a test schematic and waits for the loads and the answers. A view has one test with a picture (`h.snapshot("nets")`) and tests for what a click does and for the state without a project. `UPDATE_SNAPSHOTS=1 cargo nextest run -p better_erc_app` writes the pictures again; look at each one before it is committed.
+`tests/it/support.rs` starts the app without a window on a test schematic and waits for the loads and the answers. A view has one test with a picture (`h.snapshot("nets")`) and tests for what a click does and for the state without a project. `fixed_shell` leaves the side panels out, so a view's picture does not change with them; `tests/it/panels.rs` puts them back. `UPDATE_SNAPSHOTS=1 cargo nextest run -p better_erc_app` writes the pictures again; look at each one before it is committed.

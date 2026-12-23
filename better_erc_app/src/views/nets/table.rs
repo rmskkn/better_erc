@@ -53,7 +53,7 @@ impl Table {
                     filter_field(ui, &mut filter.text, "Filter by name or class");
                 },
             );
-            ui.checkbox(&mut filter.power_only, "Power only")
+            ui.check(&mut filter.power_only, "Power only")
                 .on_hover_text("Show the rails and grounds, not the signals");
             scope(ui);
             if let Some(total) = total {

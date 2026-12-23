@@ -27,7 +27,10 @@ pub fn schematic(name: &str) -> PathBuf {
 /// The app's shell without the machine's part: a fixed build, the brand colours, a clock that stands still, and a
 /// fresh layout of `layout`
 pub fn fixed_shell(layout: fn() -> Layout) -> ShellOptions {
-    let mut options = shell_options().default_layout(layout);
+    let mut options = shell_options()
+        .default_layout(layout)
+        // A view's picture stays the same when the panels change
+        .slot_panels(false, false);
     options.shell.build_info = BuildInfo {
         name: "better_erc_app",
         version: "1.2.3",

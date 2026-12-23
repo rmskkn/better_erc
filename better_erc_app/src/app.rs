@@ -1,6 +1,7 @@
 //! The window: `ve_app`'s shell with the app's menus and the session behind the views.
 
 use crate::open_dialog::Picker;
+use crate::panels::{Inspector, PICKER, PICKER_WIDTH, PowerStates, WorkspacePanel};
 use crate::session::{self, Session, SessionOptions};
 use crate::views;
 use std::path::PathBuf;
@@ -50,6 +51,7 @@ pub fn shell_options() -> ShellOptions {
         .description("Shows electronics designs with their findings, nets and parts, and reviews footprints.")
         .actions(actions())
         .layout_version(LAYOUT_VERSION)
+        .slot_panels(true, true)
         .default_widgets(views::fresh)
 }
 
@@ -78,6 +80,11 @@ pub struct BetterErcApp {
     shell: Shell,
     session: Session,
     picker: Picker,
+    /// Whether the left and the right panel are there
+    panels: [bool; 2],
+    workspace: WorkspacePanel,
+    inspector: Inspector,
+    power_states: PowerStates,
     guard: Option<StartupGuard>,
 }
 
@@ -90,6 +97,7 @@ impl BetterErcApp {
             better_erc_review::register_gpu(&cc.egui_ctx, render_state);
         }
         let mut shell_options = options.shell;
+        let panels = shell_options.shell.slot_panels;
         if let Some(icon) = ve_basics::load_icon(&cc.egui_ctx, "app-icon", crate::ICON_PNG) {
             // The options hold no texture handle, so the icon stays for the life of the app
             let source = egui::load::SizedTexture::from_handle(&icon);
@@ -126,6 +134,10 @@ impl BetterErcApp {
             shell,
             session,
             picker,
+            panels,
+            workspace: WorkspacePanel,
+            inspector: Inspector::default(),
+            power_states: PowerStates::default(),
             guard: options.guard,
         }
     }
@@ -188,7 +200,17 @@ impl eframe::App for BetterErcApp {
 
     fn ui(&mut self, ui: &mut egui::Ui, _frame: &mut eframe::Frame) {
         self.set_menus();
-        let out = self.shell.show(ui, Slots::new());
+        let session = &self.session;
+        let mut slots = Slots::new().top_right(PICKER, PICKER_WIDTH, |ui| {
+            self.power_states.show(ui, session);
+        });
+        if self.panels[0] {
+            slots = slots.left("Workspace", |ui| self.workspace.show(ui, session));
+        }
+        if self.panels[1] {
+            slots = slots.right("Inspector", |ui| self.inspector.show(ui, session));
+        }
+        let out = self.shell.show(ui, slots);
         for fired in &out.fired {
             self.run(fired);
         }
