@@ -22,7 +22,7 @@
 
 **How to check.** The fuse's rated current comes from its part data, its order code or its value; a polyfuse counts with its hold current from the part database. The contact rating is `contact_current` under `[connectors.REF]` in the project file, times the contacts of that connector on the fused net. The fuse must not carry more than the contacts do.
 
-A connector is in the path when only beads, inductors, closed jumpers, switches, net ties and resistors up to `shunt_ohms` (0.1 Ω) lie between it and the fuse. Behind a second fuse, that one protects it. A connector on the supply side counts when the board has no source of its own there. The check says nothing about connectors without a stated contact rating, about a connector behind a transistor or a diode, or about the cable and the trace, whose limits no source states.
+A connector is in the path when only beads, inductors, closed jumpers, switches, net ties and resistors up to `shunt_ohms` (0.1 Ω, a chosen value) lie between it and the fuse. Behind a second fuse, that one protects it. A connector on the supply side counts when the board has no source of its own there. The check says nothing about connectors without a stated contact rating, about a connector behind a transistor or a diode, or about the cable and the trace, whose limits no source states.
 
 **Fix.** A fuse rated at or below the weakest conductor, or a heavier connector and cable. Size traces with IPC-2152 (by title: *Standard for Determining Current Carrying Capacity in Printed Board Design*).
 

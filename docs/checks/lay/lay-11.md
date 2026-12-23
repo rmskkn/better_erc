@@ -20,7 +20,7 @@
 
 **Example.** A prototype meant for hand assembly has its 0402 resistors and capacitors in a tight cluster around an IC, although there is free board area beside them. Spreading them out makes room for the iron and the tweezers.
 
-**How to check.** Only for boards the project file marks as hand assembled: `assembly = "hand"` under `[checks."LAY-8"]`; without that setting the check does not run. Measure the gap between the pads of neighbouring small parts on one side. Parts closer than `gap` form a cluster, and clusters of at least `cluster` parts are reported in one finding for the board, the largest first. Copper between the parts does not matter here, so the fill of the zones changes nothing. Larger parts beside a small one are not judged.
+**How to check.** Only for boards the project file marks as hand assembled: `assembly = "hand"` under `[checks."LAY-8"]`; without that setting the check does not run. Measure the gap between the pads of neighbouring small parts on one side. Parts closer than `gap` form a cluster, and clusters of at least `cluster` parts are reported in one finding for the board, the largest first. Copper between the parts does not matter here, so the fill of the zones changes nothing. Larger parts beside a small one are not judged. The 0.4 mm of `gap` and the four parts of `cluster` are chosen values.
 
 **Fix.** Spread the parts where the layout allows; use 0603 where density is not the constraint.
 

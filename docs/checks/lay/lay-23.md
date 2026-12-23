@@ -20,7 +20,7 @@
 
 **Example.** Reference designators at 0.6 mm height with 0.1 mm lines, sent to a fab whose minimum is 1.0 mm text and 0.15 mm lines: the assembly house sees blurred blobs and works from the drawing only.
 
-**How to check.** Follow each silk line and count its length on a pad that is open in the mask on that side: from `overlap` on, it is reported, once per library footprint that draws it, apart for its own pads and for pads of others. A text counts when its anchor lies on a pad. Silk texts lower than `text_height` are one finding for the board. Texts on the silk or outer copper of a side that read backwards from it are one finding per side. A footprint kept out of the BOM, such as a logo of silk and copper, may draw over its own pads.
+**How to check.** Follow each silk line and count its length on a pad that is open in the mask on that side: from `overlap` on, it is reported, once per library footprint that draws it, apart for its own pads and for pads of others. A text counts when its anchor lies on a pad. Silk texts lower than `text_height` are one finding for the board. Texts on the silk or outer copper of a side that read backwards from it are one finding per side. A footprint kept out of the BOM, such as a logo of silk and copper, may draw over its own pads. The 0.2 mm of `overlap` is a chosen value.
 
 **Fix.** Keep silk clear of pads (KLC asks for 0.2 mm), text at or above the fab's minimum, bottom text mirrored.
 
