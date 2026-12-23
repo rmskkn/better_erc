@@ -932,11 +932,12 @@ fn rated_current(cx: &Circuit, part: PartId) -> Reading {
 /// voltage not above it
 fn on_ohms(cx: &Circuit, part: PartId, drive: &Reading) -> Reading {
     let name = cx.part_name(part);
-    let lowest = part_figure(cx, part, "rds_on_vgs").and_then(spread_of);
+    // The on-resistance is stated for the lowest gate voltage that the figure gives
+    let lowest = part_figure(cx, part, "rds_on_vgs").and_then(|f| f.min.or(f.typ).or(f.max));
     let stages = [
         ("rds_on_10v", Some(10.0)),
         ("rds_on_4v5", Some(4.5)),
-        ("rds_on", lowest.map(|s| s.nominal)),
+        ("rds_on", lowest),
     ];
     let mut known: Vec<(f64, &str)> = stages
         .into_iter()
