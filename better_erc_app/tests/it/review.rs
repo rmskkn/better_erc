@@ -1,36 +1,354 @@
-//! The Review page (VIEW-17) and the verdicts a view gives.
+//! The review on a test schematic: 16 nets and 12 parts, so 28 items to review.
 
 use crate::support::{app, copy, options, settle, settle_until};
-use better_erc::review::{ReviewEdit, Standing, Verdict};
+use better_erc::review::{ReviewEdit, Standing, Verdict, connections};
 use better_erc_app::BetterErcApp;
+use better_erc_app::pages::Page;
 use better_erc_app::session::{Query, Request};
 use better_erc_app::views::{ReviewFilter, ReviewQuery, ReviewRow, ReviewView, Reviewed};
+use egui::accesskit::Role;
 use egui_kittest::Harness;
-use egui_kittest::kittest::Queryable;
+use egui_kittest::kittest::{NodeT, Queryable};
+use std::fmt::Write;
+use std::path::{Path, PathBuf};
 use ve_app::Layout;
 
 const DESIGN: &str = "i2c-11_device_off_on_live_bus";
+const NETS: usize = 16;
+const PARTS: usize = 12;
+/// A schematic with nothing on it
+const EMPTY: &str = r#"(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0")
+(uuid "d0000000-0000-4000-8000-000000000000")
+(paper "A4")
+(lib_symbols)
+(sheet_instances (path "/" (page "1")))
+)
+"#;
 
-fn open(scratch: &str) -> Harness<'static, BetterErcApp> {
-    let path = copy(DESIGN, scratch, "");
-    app(options(vec![path], || {
-        Layout::tabs_of(vec![Box::<ReviewView>::default()])
-    }))
+type App = Harness<'static, BetterErcApp>;
+
+fn layout() -> Layout {
+    Layout::tabs_of(vec![Box::<ReviewView>::default()])
+}
+
+fn open(scratch: &str) -> App {
+    open_path(copy(DESIGN, scratch, ""))
+}
+
+fn open_path(path: PathBuf) -> App {
+    app(options(vec![path], layout))
+}
+
+/// The Review page with its panel
+fn with_panel(path: PathBuf) -> App {
+    let mut options = options(vec![path], layout);
+    options.shell = options.shell.slot_panels(true, false);
+    let mut h = app(options);
+    h.get_all_by_label("Review").next().unwrap().click();
+    settle(&mut h);
+    assert_eq!(h.state().shell().page(), Page::Review.key());
+    h
+}
+
+fn review_file(schematic: &Path) -> PathBuf {
+    schematic.with_extension("review.toml")
+}
+
+fn rows(h: &App, what: Reviewed) -> Vec<ReviewRow> {
+    let session = h.state().session();
+    let selection = session.workspace().select(&session.focus().scope);
+    ReviewQuery { what }.run(&selection)
 }
 
 /// The row of a net or part as the view's query answers now
-fn row(h: &Harness<'static, BetterErcApp>, what: Reviewed, name: &str) -> ReviewRow {
-    let session = h.state().session();
-    let selection = session.workspace().select(&session.focus().scope);
-    let rows = ReviewQuery { what }.run(&selection);
-    let row = rows.into_iter().find(|r| r.item.name == name);
+fn row(h: &App, what: Reviewed, name: &str) -> ReviewRow {
+    let row = rows(h, what).into_iter().find(|r| r.item.name == name);
     row.expect("an item of the design")
 }
 
+/// A verdict for the review file
+struct Entry {
+    row: ReviewRow,
+    verdict: &'static str,
+    /// Lines for the comment and whom it is for
+    text: &'static str,
+    /// Whether the item has other connections now
+    is_changed: bool,
+}
+
+/// Writes the review file with a fixed day and has the project read again
+fn write(h: &mut App, schematic: &Path, entries: &[Entry]) {
+    let session = h.state().session().clone();
+    let project = entries[0].row.item.item.project.clone();
+    let snapshot = session.workspace().snapshot(&project).unwrap();
+    let mut text = String::new();
+    for entry in entries {
+        let item = &entry.row.item.item;
+        let now = connections(&snapshot.design, snapshot.resolve(item).unwrap()).unwrap();
+        let hash = match entry.is_changed {
+            true => "in1:0000",
+            false => now.as_str(),
+        };
+        let (item, verdict, more) = (item.without_project(), entry.verdict, entry.text);
+        writeln!(
+            text,
+            "[[review]]\nitem = \"{item}\"\nverdict = \"{verdict}\"\n{more}\ndate = 2026-12-01\nconnections = \"{hash}\"\n"
+        )
+        .unwrap();
+    }
+    std::fs::write(review_file(schematic), text).unwrap();
+    session.apply([Request::Reload(project)]);
+    let (last, what) = (entries.last().unwrap(), "the verdicts");
+    settle_until(h, what, |h| {
+        let all = [Reviewed::Nets, Reviewed::Parts].map(|what| rows(h, what));
+        let mut all = all.iter().flatten();
+        all.any(|r| r.item == last.row.item && r.standing != Standing::Open)
+    });
+}
+
+/// One net approved, one with a comment, one changed since its verdict, and one part rejected
+fn write_some(h: &mut App, schematic: &Path) {
+    let entry = |row, verdict, text, is_changed| Entry {
+        row,
+        verdict,
+        text,
+        is_changed,
+    };
+    let entries = [
+        entry(row(h, Reviewed::Nets, "/A_SDA"), "approved", "", false),
+        entry(
+            row(h, Reviewed::Nets, "/A_SCL"),
+            "comment",
+            "comment = \"Keep it away from the converter\"\naudience = \"layout\"",
+            false,
+        ),
+        entry(row(h, Reviewed::Nets, "/B_SDA"), "approved", "", true),
+        entry(
+            row(h, Reviewed::Parts, "U2"),
+            "rejected",
+            "comment = \"Two pins have no net\"",
+            false,
+        ),
+    ];
+    write(h, schematic, &entries);
+}
+
+fn count(h: &App, what: Reviewed, filter: ReviewFilter) -> usize {
+    let rows = rows(h, what);
+    rows.iter().filter(|r| filter.shows(r)).count()
+}
+
+fn is_off(h: &App, label: &str) -> bool {
+    h.get_by_label(label).accesskit_node().is_disabled()
+}
+
+fn pick(h: &mut App, what: &str) {
+    h.get_by_role_and_label(Role::RadioButton, what).click();
+    settle(h);
+}
+
+/// Opens an item by its name in the list
+fn open_item(h: &mut App, name: &str) {
+    h.get_all_by_label(name).next().unwrap().click();
+    settle(h);
+}
+
+fn type_comment(h: &mut App, text: &str) {
+    h.get_by_role_and_label(Role::MultilineTextInput, "Comment")
+        .focus();
+    h.run();
+    h.get_by_role_and_label(Role::MultilineTextInput, "Comment")
+        .type_text(text);
+    settle(h);
+}
+
+fn comment(h: &App) -> String {
+    let field = h.get_by_role_and_label(Role::MultilineTextInput, "Comment");
+    field.accesskit_node().value().unwrap_or_default()
+}
+
+fn is_selected(h: &App, row: &ReviewRow) -> bool {
+    h.state().session().focus().selects(&row.members)
+}
+
 #[test]
-fn the_page_says_that_it_is_not_there_yet() {
-    let h = open("review-empty");
-    h.get_by_label("The review is not there yet");
+fn the_groups_have_the_items_by_their_verdict() {
+    let path = copy(DESIGN, "review-groups", "");
+    let mut h = with_panel(path.clone());
+    assert_eq!(rows(&h, Reviewed::Nets).len(), NETS);
+    assert_eq!(rows(&h, Reviewed::Parts).len(), PARTS);
+    assert!(is_off(&h, "Approved") && is_off(&h, "Rejected") && is_off(&h, "Changed since"));
+    assert!(!is_off(&h, "To review"));
+
+    write_some(&mut h, &path);
+    settle(&mut h);
+    // The net with a comment is still to review
+    assert_eq!(count(&h, Reviewed::Nets, ReviewFilter::Open), NETS - 2);
+    assert_eq!(count(&h, Reviewed::Parts, ReviewFilter::Open), PARTS - 1);
+    assert_eq!(count(&h, Reviewed::Nets, ReviewFilter::Approved), 1);
+    assert_eq!(count(&h, Reviewed::Nets, ReviewFilter::Changed), 1);
+    assert_eq!(count(&h, Reviewed::Parts, ReviewFilter::Rejected), 1);
+    h.snapshot("review_panel");
+
+    h.get_by_label("Changed since").click();
+    settle(&mut h);
+    h.get_by_label("1 of 16");
+    h.get_by_label_contains("It was approved on 2026-12-01");
+    h.get_by_label("To review").click();
+    settle(&mut h);
+    h.get_by_label("14 of 16");
+    pick(&mut h, "Parts");
+    h.get_by_label("11 of 12");
+}
+
+#[test]
+fn an_item_shows_with_its_verdict_interface_and_findings() {
+    let path = copy(DESIGN, "review-page", "");
+    let mut h = open_path(path.clone());
+    write_some(&mut h, &path);
+    open_item(&mut h, "/A_SCL");
+    assert!(h.query_all_by_label("I2C SCL").count() > 0);
+    h.get_by_label("Pulled up to +3V3 by");
+    h.get_by_label("Pins (5)");
+    assert_eq!(comment(&h), "Keep it away from the converter");
+    h.snapshot("review");
+}
+
+#[test]
+fn a_file_that_cannot_be_used_leaves_the_verdicts_unknown() {
+    let path = copy(DESIGN, "review-unknown", "");
+    std::fs::write(review_file(&path), "review = 3").unwrap();
+    let mut h = with_panel(path);
+    h.get_by_label_contains("The verdicts of i2c-11_device_off_on_live_bus are not known");
+    // Unknown is not none: the groups are on
+    for group in ["To review", "Changed since", "Approved", "Rejected"] {
+        assert!(!is_off(&h, group), "{group}");
+    }
+    for button in ["Approve", "Reject", "Comment only", "Take back"] {
+        assert!(is_off(&h, button), "{button}");
+    }
+    h.get_by_label("To review").click();
+    settle(&mut h);
+    h.get_by_label("No net matches the filters");
+    h.get_by_label("Clear the filters").click();
+    settle(&mut h);
+    h.get_by_label("16 of 16");
+}
+
+#[test]
+fn a_verdict_goes_on_to_the_next_item() {
+    let mut h = open("review-next");
+    open_item(&mut h, "/A_SDA");
+    type_comment(&mut h, "Too long");
+    h.get_by_label("Reject").click();
+    settle_until(&mut h, "the verdict", |h| {
+        ReviewFilter::Rejected.shows(&row(h, Reviewed::Nets, "/A_SDA"))
+    });
+    settle(&mut h);
+    let Standing::Given(review) = row(&h, Reviewed::Nets, "/A_SDA").standing else {
+        panic!("the verdict does not hold");
+    };
+    assert_eq!(review.comment.as_deref(), Some("Too long"));
+    let nets = rows(&h, Reviewed::Nets);
+    let at = nets.iter().position(|r| r.item.name == "/A_SDA").unwrap();
+    assert!(is_selected(&h, &nets[at + 1]));
+    assert_eq!(comment(&h), "");
+
+    open_item(&mut h, "/A_SDA");
+    assert_eq!(comment(&h), "Too long");
+    assert!(is_off(&h, "Reject") && !is_off(&h, "Approve"));
+    h.get_by_label("Take back").click();
+    settle_until(&mut h, "the end of the verdict", |h| {
+        row(h, Reviewed::Nets, "/A_SDA").standing == Standing::Open
+    });
+    settle(&mut h);
+    assert!(is_selected(&h, &nets[at]), "it stays open");
+    assert!(is_off(&h, "Take back"));
+}
+
+#[test]
+fn a_comment_needs_a_text_and_stays_on_the_item() {
+    let mut h = open("review-comment");
+    open_item(&mut h, "/B_SCL");
+    assert!(is_off(&h, "Comment only"));
+    type_comment(&mut h, "Where is the test point?");
+    h.get_by_label("Comment only").click();
+    settle_until(&mut h, "the comment", |h| {
+        row(h, Reviewed::Nets, "/B_SCL").standing != Standing::Open
+    });
+    settle(&mut h);
+    let net = row(&h, Reviewed::Nets, "/B_SCL");
+    assert!(ReviewFilter::Open.shows(&net) && is_selected(&h, &net));
+}
+
+#[test]
+fn a_refused_verdict_says_why_and_keeps_the_text() {
+    let path = copy(DESIGN, "review-refused", "");
+    let mut h = open_path(path.clone());
+    open_item(&mut h, "/A_SDA");
+    type_comment(&mut h, "Too long");
+    // Broken by another program after it was read
+    std::fs::write(review_file(&path), "review = 3").unwrap();
+    h.get_by_label("Approve").click();
+    settle_until(&mut h, "the refusal", |h| {
+        h.query_all_by_label_contains("not a review file").count() > 0
+    });
+    let net = row(&h, Reviewed::Nets, "/A_SDA");
+    assert!(is_selected(&h, &net));
+    assert_eq!(comment(&h), "Too long");
+    assert_eq!(
+        std::fs::read_to_string(review_file(&path)).unwrap(),
+        "review = 3"
+    );
+}
+
+#[test]
+fn the_steps_go_through_the_list() {
+    let mut h = open("review-steps");
+    let nets = rows(&h, Reviewed::Nets);
+    assert!(is_off(&h, "Previous"));
+    h.get_by_label("Next").click();
+    settle(&mut h);
+    assert!(is_selected(&h, &nets[1]));
+    h.get_by_label("Previous").click();
+    settle(&mut h);
+    assert!(is_selected(&h, &nets[0]));
+}
+
+#[test]
+fn a_reviewed_kind_leads_to_the_other() {
+    let path = copy(DESIGN, "review-done", "");
+    let mut h = open_path(path.clone());
+    let entries = rows(&h, Reviewed::Nets).into_iter().map(|row| Entry {
+        row,
+        verdict: "approved",
+        text: "",
+        is_changed: false,
+    });
+    let entries: Vec<Entry> = entries.collect();
+    write(&mut h, &path, &entries);
+    let session = h.state().session().clone();
+    let scope = session.focus().scope;
+    session.apply([Request::Filter(scope, ReviewFilter::Open.into())]);
+    settle(&mut h);
+    h.get_by_label("Every net has a verdict");
+    h.get_by_label_contains("12 parts are still to review");
+    h.get_by_label("Review the parts").click();
+    settle(&mut h);
+    h.get_by_label("12 of 12");
+}
+
+#[test]
+fn an_empty_design_has_nothing_to_review() {
+    let path = copy(DESIGN, "review-empty", "");
+    std::fs::write(&path, EMPTY).unwrap();
+    let mut h = with_panel(path);
+    for group in ["To review", "Changed since", "Approved", "Rejected"] {
+        assert!(is_off(&h, group), "{group}");
+    }
+    h.get_by_label("No nets");
+    pick(&mut h, "Parts");
+    h.get_by_label("No parts");
 }
 
 #[test]
