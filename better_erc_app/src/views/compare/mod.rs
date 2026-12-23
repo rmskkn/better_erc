@@ -12,12 +12,12 @@ pub use panel::CompareFilter;
 pub use query::CompareQuery;
 
 use crate::draw::{self, Filtered};
-use crate::session::{Reply, Request, Session};
+use crate::session::{Reply, Request, Session, ViewScope};
 use better_erc::diff::revision::Revision;
 use better_erc::workspace::{ProjectInfo, ProjectName, Scope};
 use rows::Changes;
 use table::Table;
-use toolbar::Picks;
+use toolbar::Choice;
 use ve_app::prelude::*;
 use ve_theme::{EmptyAction, EmptyState};
 
@@ -30,12 +30,13 @@ const AGAIN: &str = "again";
 #[derive(Default, Serialize, Deserialize)]
 #[serde(default)]
 pub struct CompareView {
+    scope: ViewScope,
     /// The filter by text
     text: String,
     #[serde(skip)]
     table: Table,
     #[serde(skip)]
-    picks: Picks,
+    choice: Choice,
 }
 
 /// The project `scope` is about, when it is open
@@ -55,7 +56,7 @@ fn without_project(
 ) {
     if scope.project().is_none() && !projects.is_empty() {
         let _nothing_to_click = EmptyState::new("Choose one project")
-            .text("One design at a time is compared with an older revision of it.")
+            .text("One design at a time is compared with an older revision of it: pick it in the list above.")
             .show(ui);
         return;
     }
@@ -91,7 +92,7 @@ impl Widget for CompareView {
         let session = Session::of(cx);
         let focus = session.focus();
         let projects = session.workspace().projects();
-        let scope = &focus.scope;
+        let scope = &self.scope.of(&focus);
         let project = open_project(scope, &projects);
         let old = session.compared_with(scope);
         let asked = project.zip(old.clone());
@@ -104,11 +105,11 @@ impl Widget for CompareView {
         };
 
         let mut out = Vec::new();
-        self.picks.take(&mut out);
+        self.choice.take(&mut out);
         ui.push_id(id, |ui| {
             ui.horizontal_wrapped(|ui| {
-                let choice = (project, old.as_ref());
-                toolbar::revision(ui, &session, choice, &self.picks, &mut out);
+                let from = (project, old.as_ref());
+                toolbar::revision(ui, &session, from, &mut self.choice, &mut out);
             });
             ui.horizontal_wrapped(|ui| {
                 let answer = reply.as_ref().and_then(|r| r.value.as_deref());
@@ -118,6 +119,7 @@ impl Widget for CompareView {
                 };
                 self.table.filter(ui, &mut self.text, total);
                 page.chip(ui, &mut out);
+                draw::scope_picker(ui, &mut self.scope, &session);
             });
             let about = (projects.as_slice(), scope);
             let Some(project) = project else {

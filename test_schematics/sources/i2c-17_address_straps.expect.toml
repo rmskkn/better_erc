@@ -40,6 +40,7 @@ confidence = "estimate"
 [[finding]]
 check = "IO-1"
 subjects = ["net /A0_OPEN", "pin U1.21"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
@@ -48,6 +49,7 @@ subjects = ["net /ADDR_BOTH", "pin U3.5", "pin U4.5"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /EE_A0", "pin U6.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "LOGIC-3"
@@ -77,10 +79,12 @@ subjects = ["net GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA"]
+cause = "DBG-18"
 
 [[finding]]
 check = "WIRE-1"

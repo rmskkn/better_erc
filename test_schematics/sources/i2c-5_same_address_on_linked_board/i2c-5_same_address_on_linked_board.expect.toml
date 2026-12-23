@@ -71,10 +71,12 @@ subjects = ["net GND = sensor/GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL = sensor/SCL"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA = sensor/SDA"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-6"

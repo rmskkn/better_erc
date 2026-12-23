@@ -72,6 +72,11 @@ subjects = ["part R3"]
 also = ["BOM-5"]          # optional
 confidence = "estimate"   # optional, "certain" by default
 
+[[finding]]
+check = "SHORT-6"
+subjects = ["net +3V3", "pin U1.21"]
+cause = "WIRE-5"          # optional, the check whose finding it is folded under
+
 [[not_run]]                # written by hand, only where a check page says so
 check = "LAY-1"
 need = "layout"

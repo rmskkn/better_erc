@@ -60,17 +60,31 @@ Some checks judge only how the drawing looks, such as text that reads vertically
 
 ## When a check fires many times
 
-One check often fires on many parts of a design, such as a missing field on every resistor. To keep such repeats from burying the rest, the report merges them. Of each check and severity, it shows the first three findings in full and folds the rest into one line. That line counts the folded findings and names their parts, or their pins or nets where a finding names no part:
+One check often fires on many parts of a design, such as a missing field on every resistor. The report shows findings of one check that say the same as one block: the message once, with `…` where they differ, then a line for every finding with its id and what is different in it:
 
 ```text
-  warning    IO-1 #rpm      U6.3 (CP) on unconnected-(U6-CP-Pad3): nothing drives the net, the input floats
-                            net unconnected-(U6-CP-Pad3), pin U6.3
+  warning    IO-1 (5)       … on …: nothing drives the net, the input floats
                             fix: a driver, or a pull to the safe level
-  ...
-  warning    IO-1           2 more of the same: U9.3, U9.5
+                            #rpm  U6.3 (CP) · unconnected-(U6-CP-Pad3)
+                            #rjt  U7.3 (CP) · unconnected-(U7-CP-Pad3)
+                            #mv5  U8.3 (CP) · unconnected-(U8-CP-Pad3)
+                            #6rw  U9.3 (CP) · unconnected-(U9-CP-Pad3)
+                            #5pk  U9.5 (OE) · unconnected-(U9-OE-Pad5)
 ```
 
-A check with four findings shows all four, since a line for one finding saves nothing. A long list of names ends with a count, such as `and 12 others`. When the folded findings name more parts than there are findings, the line says how many parts, as in `3 more of the same (17 parts)`. To see every finding in full, with its finding id, add `--no-merge`. Merging changes only what the text and Markdown reports show. The exit code, the counts in the last line, and the JSON and SARIF reports always include every finding.
+Every finding is named, however many there are. Findings of different severities are never in one block, so an error is not hidden among suggestions. A block leaves out the facts each finding rests on; add `--no-merge` to see every finding in full.
+
+## When one mistake causes several findings
+
+Several checks can report what one mistake does. A 3.3 V regulator on a rail named for 3.6 V is one mistake, and the regulator then also lacks headroom. The report shows the finding that names the cause, with what follows from it below:
+
+```text
+  error      RAIL-3 #mw8    +3V6_B is named for 3.6 V but U2 (TLV70233) makes 3.3 V (warning by itself)
+                            ...
+                            leads to error RAIL-9 #326: U2 makes 3.3 V from +3V5 at 3.5 V: that leaves 200 mV for its dropout of 375 mV at 300 mA (estimate)
+```
+
+The finding shown has the highest severity of all of them. `warning by itself` is the severity it would have without its consequences. Correct the cause first: the consequences go with it.
 
 ## Read the summary line
 
@@ -80,7 +94,7 @@ The last line sums the run up:
 1 error, 7 warnings, 11 suggestions, 0 info, 0 candidates · checks: 160 ran, 14 not run, 458 planned · 3 ms
 ```
 
-When the report merged findings, the line also says how many, as in `· 86 merged (--no-merge shows all)`. The exit code is 1 when any finding is an error, and 0 otherwise. [Checks in CI](ci.md) shows how to change that threshold.
+Findings shown under their cause are not in the counts: the line says how many there are, as in `, 1 under their cause`. The exit code is 1 when any finding is an error by itself, and 0 otherwise. [Checks in CI](ci.md) shows how to change that threshold.
 
 ## Learn what a check is about
 

@@ -323,10 +323,12 @@ subjects = ["net /NET_C", "part R10", "part R13", "part R9"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R10", "part R13"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R10", "part R9"]
+cause = "IO-16"
 
 [[finding]]
 check = "SHORT-2"

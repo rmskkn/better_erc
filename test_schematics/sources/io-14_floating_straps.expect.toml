@@ -23,18 +23,22 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /DIR_NO_DATA", "pin U8.5"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /DIR_OPEN", "pin U1.5"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /DIR_PULLED_INSIDE", "pin U3.5"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /IN_OPEN", "pin U4.6"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-14"

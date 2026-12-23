@@ -2,7 +2,7 @@
 id: VIEW-44
 title: Page panels and filters
 status: done
-summary: "The left panel is a rail of page icons with the groups of the page beside it; a click on a group filters every view of the page."
+summary: "A rail of page icons with the groups of the page beside it; a click on a group filters every view of the page."
 code:
   - better_erc_app/src/draw/group.rs
   - better_erc_app/src/pages.rs

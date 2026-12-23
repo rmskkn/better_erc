@@ -52,8 +52,15 @@ fn line(out: &mut String, text: &str) {
 
 fn conflicts(out: &mut String, c: &Controller) {
     line(out, "## Conflicts");
-    if !c.is_checked {
-        return line(out, "The checks did not run, so conflicts are not known.");
+    if let Some(why) = &c.not_known {
+        let what = match c.conflicts.is_empty() {
+            true => "Conflicts are not known",
+            false => "There may be more conflicts",
+        };
+        line(out, &format!("{what}: {}.", one_line(why)));
+        if c.conflicts.is_empty() {
+            return;
+        }
     }
     if c.conflicts.is_empty() {
         return line(out, "None found.");

@@ -27,10 +27,12 @@ subjects = ["net /+3V3"]
 [[finding]]
 check = "IO-8"
 subjects = ["net /RST", "pin U1.3"]
+cause = "LOGIC-7"
 
 [[finding]]
 check = "IO-8"
 subjects = ["net /RST_R", "pin U1.4"]
+cause = "LOGIC-7"
 
 [[finding]]
 check = "LOGIC-7"

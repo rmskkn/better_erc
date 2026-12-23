@@ -6,7 +6,7 @@ The first answer to a finding is a better design. A waiver is for what holds on 
 
 ## Waive a finding
 
-Every finding in a text report ends its first line with a finding id, such as `#ttq`. Pass that id to `berc waive` with a reason:
+Every finding in a text report has a finding id, such as `#ttq`. Pass that id to `berc waive` with a reason:
 
 ```console
 $ berc waive hw/board '#ttq' --reason "Fast-mode Plus bus, 1 kΩ by design" --expires 2027-06-30
@@ -41,6 +41,22 @@ I2C - I2C
 ```
 
 A waived finding does not count in the error and warning totals and does not fail the run; the summary counts it as waived. SARIF marks it as an accepted external suppression.
+
+## Waive a finding in the app
+
+Open the finding on the Findings page and choose "Waive…". The form asks for the reason and for who accepts the finding, at first the `user.name` of git. If the waiver should end, type its last day as `2027-06-30`. The "Waive" button writes the same entry to the project file as `berc waive`, and the design is checked again. The button is off until there is a reason, a name, and a valid day, and its hover text says what is missing.
+
+The waived finding leaves the list. "Waived" in the toolbar shows it again, with who accepted it, when, and why. "Remove waiver" takes the entry out of the project file.
+
+When a waiver has expired, or when what the check judged has changed, the open finding says so. "Waive again…" starts with the old reason and replaces the old entry.
+
+In a design with linked boards the waiver names its board.
+
+## Causes and consequences
+
+A finding shown [under its cause](start.md#when-one-mistake-causes-several-findings) has a fingerprint and an id of its own, and is waived like any other. It then stays under its cause and no longer raises the severity.
+
+Waiving the cause does not waive its consequences. They appear as findings of their own, since accepting a rail's name does not accept a regulator without headroom.
 
 ## Pick a finding without its id
 

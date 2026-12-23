@@ -2,22 +2,24 @@
 
 use super::list::items_wrapped;
 use super::page::{self, Pages};
-use super::query::{Row, WaiverState};
+use super::query::{Findings, Key, Row, WaiverState};
 use super::sign::{self, sign};
 use super::{copy, query, waive};
 use crate::session::{Focus, Request};
-use egui::{Id, Label, RichText, ScrollArea, Ui};
+use egui::{CursorIcon, Id, Label, RichText, ScrollArea, Sense, Ui};
 use ve_theme::props::{Facts, SubPane, notice};
 use ve_theme::{ActionButton, Tone, UiExt};
 
-/// Draws the finding in a pane of its own
+/// Draws the finding in a pane of its own and gives back the one to open instead, a click on its cause or on what it
+/// leads to
 pub(super) fn show(
     ui: &mut Ui,
     focus: &Focus,
-    row: &Row,
+    (findings, row): (&Findings, &Row),
     pages: &mut Pages,
     out: &mut Vec<Request>,
-) {
+) -> Option<Key> {
+    let mut linked = None;
     // Another finding starts at its top
     let area = ScrollArea::vertical().id_salt(row.key()).auto_shrink(false);
     area.show(ui, |ui| {
@@ -42,6 +44,11 @@ pub(super) fn show(
                     ui.add(Label::new(fix).wrap())
                 });
             }
+            let places = row.cause.as_slice();
+            let help = "The finding that names its cause: correcting that one settles this one too";
+            linked = others(ui, findings, ("Follows from", help), places);
+            let help = "Its consequences: correcting this one settles them too";
+            linked = others(ui, findings, ("Leads to", help), &row.leads_to).or(linked.take());
             if !row.subjects.is_empty() {
                 ui.section_header(
                     "About",
@@ -61,6 +68,35 @@ pub(super) fn show(
             check_page(ui, row, pages);
         });
     });
+    linked
+}
+
+/// Findings that belong to the open one, by their places, under a header when there are any; the one clicked
+fn others(
+    ui: &mut Ui,
+    findings: &Findings,
+    (name, help): (&str, &str),
+    places: &[usize],
+) -> Option<Key> {
+    if places.is_empty() {
+        return None;
+    }
+    ui.section_header(name, help);
+    let mut clicked = None;
+    for other in places.iter().map(|at| &findings.rows[*at]) {
+        let found = &other.found;
+        ui.horizontal_top(|ui| {
+            sign(ui, found.severity);
+            let severity = found.severity.name();
+            let text = format!("{severity} {}: {}", found.check, found.message);
+            let label = Label::new(text).wrap().sense(Sense::click());
+            let label = ui.add(label).on_hover_cursor(CursorIcon::PointingHand);
+            if label.on_hover_text("Click: open it").clicked() {
+                clicked = Some(other.key());
+            }
+        });
+    }
+    clicked
 }
 
 fn head(ui: &mut Ui, row: &Row) {

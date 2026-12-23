@@ -1,6 +1,6 @@
 //! The MCU pins view on test schematics.
 
-use crate::support::{app, copy, options, schematic, settle};
+use crate::support::{app, copy, options, schematic, settle, settle_until};
 use better_erc_app::BetterErcApp;
 use better_erc_app::session::Request;
 use better_erc_app::views::McuView;
@@ -230,6 +230,66 @@ fn conflicts_that_are_not_known_say_why() {
     let why = h.get_by_label_contains("How many is not known");
     let text = why.accesskit_node().value().unwrap_or_default();
     assert!(text.contains("drawing.notes"), "{text}");
+}
+
+/// The design with the text of one property of a part changed
+fn with_property(path: &PathBuf, part: &str, property: &str, to: &str) {
+    let text = std::fs::read_to_string(path).unwrap();
+    let part = text.find(&format!("\"Reference\" \"{part}\"")).unwrap();
+    let key = format!("(property \"{property}\" \"");
+    // The reference's own key starts before it
+    let from = part.saturating_sub("(property ".len());
+    let at = from + text[from..].find(&key).unwrap() + key.len();
+    let end = at + text[at..].find('"').unwrap();
+    std::fs::write(path, format!("{}{to}{}", &text[..at], &text[end..])).unwrap();
+}
+
+#[test]
+fn a_controller_that_is_gone_does_not_show_another() {
+    let path = copy(DESIGN, "mcu_gone", "");
+    let mut h = with_panel(path.clone());
+    click(&mut h, "U8");
+    // KiCad reads the reference of the instance
+    let text = std::fs::read_to_string(&path).unwrap();
+    std::fs::write(&path, text.replace("\"U8\"", "\"U9\"")).unwrap();
+    let session = h.state().session().clone();
+    let project = session.workspace().projects()[0].name.clone();
+    session.apply([Request::Reload(project)]);
+    settle_until(&mut h, "the renamed controller", |h| {
+        h.query_by_label("U9 STM32G0B1CBT6").is_some()
+    });
+    settle(&mut h);
+    h.get_by_label("U8 is not on the boards in scope");
+    assert!(h.query_by_label("/USB_SEL").is_none());
+    assert!(h.get_by_label(COPY).accesskit_node().is_disabled());
+    click(&mut h, "Clear the filter");
+    h.get_by_label("/USB_SEL");
+    assert!(!h.get_by_label(COPY).accesskit_node().is_disabled());
+}
+
+#[test]
+fn a_controller_the_checks_do_not_know_has_no_known_conflicts() {
+    let path = copy(DESIGN, "mcu_unknown_part", "");
+    with_property(&path, "U8", "Value", "STM32");
+    let mut h = with_panel(path);
+    // The checks ran for the other controllers of the board
+    click(&mut h, "U8");
+    assert!(h.query_by_label("No conflicts").is_none());
+    h.get_by_label("Conflicts are not known").hover();
+    settle(&mut h);
+    let why = "the vendor pin data does not have U8";
+    h.get_by_label_contains(why);
+    let text = copied(&mut h, COPY);
+    let said = format!("## Conflicts\n\nConflicts are not known: {why}");
+    assert!(text.contains(&said), "{text}");
+}
+
+#[test]
+fn a_check_that_lacks_a_setting_leaves_the_conflicts_known() {
+    // BOOT-5 did not run: the design has no project file
+    let mut h = with_panel(schematic(DESIGN));
+    click(&mut h, "U8");
+    h.get_by_label("No conflicts");
 }
 
 #[test]

@@ -27,6 +27,7 @@ subjects = ["net /PMIC2_INT", "pin U3.3"]
 [[finding]]
 check = "LOGIC-7"
 subjects = ["net /PMIC2_INT", "part U3"]
+cause = "IO-15"
 
 [[finding]]
 check = "NAME-10"

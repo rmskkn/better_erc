@@ -20,7 +20,9 @@ use crate::unit::Unit;
 use erc_analysis::analog::{AmpUnit, amp_supplies, amp_units};
 use erc_analysis::conduction::{Edge, Element};
 use erc_analysis::graph::net_pins;
+use erc_analysis::pins::Drive as PinDrive;
 use erc_model::{NetId, NetKind, PartClass, PartId, PinId, Provenance};
+use std::cell::Cell as StdCell;
 use std::collections::{BTreeMap, BTreeSet};
 use std::f64::consts::{SQRT_2, TAU};
 
@@ -34,11 +36,11 @@ const RAIL_TO_RAIL_ROOM: f64 = 0.1;
 /// The frequencies that are searched for corners, hertz, and the steps per decade
 const SEARCH: (f64, f64) = (1e-2, 1e9);
 const SEARCH_STEPS: usize = 20;
-/// The factor around a corner at nominal values within which it is searched at the ends of the tolerances: small, so
-/// that the other corner of a narrow band stays outside
-const CORNER_REACH: f64 = 2.0;
-/// Halvings of that range, for a result good to better than one part in a million
-const CORNER_HALVINGS: usize = 30;
+/// The factor around a peak or a corner at nominal values within which it is searched at the ends of the tolerances
+const REACH: f64 = 2.0;
+/// Steps that close in on a corner or a peak between two searched frequencies, for a result good to better than one
+/// part in a million
+const CLOSING_STEPS: usize = 24;
 /// A gain or a feedback share below this is none
 const NEGLIGIBLE: f64 = 1e-9;
 /// A gain that rises by less than this from one searched frequency to the next is flat
@@ -94,6 +96,17 @@ const INPUTS: &[InputSpec] = &[
             default: None,
             min: 1.0,
             max: 1e12,
+        },
+    },
+    InputSpec {
+        key: "capacitance",
+        title: "Source capacitance",
+        help: "The capacitance at the inverting input of a transimpedance amplifier: that of the photodiode or sensor at its voltage, and of the op-amp's input. Without it, the bandwidth of such a stage is unknown.",
+        kind: InputKind::Number {
+            unit: Unit::Farad,
+            default: None,
+            min: 0.0,
+            max: 1.0,
         },
     },
 ];
@@ -304,6 +317,16 @@ impl Network {
         moved / weights.out().re
     }
 
+    /// Adds a capacitor from the − input to a fixed voltage, with its value at the place `value`
+    fn load_minus(&mut self, value: usize) {
+        self.links.push(Link {
+            kind: Kind::Capacitor,
+            value,
+            ends: [self.minus, Node::Source(self.sources)],
+        });
+        self.sources += 1;
+    }
+
     /// Whether the negative feedback outweighs the positive one at every frequency
     fn is_stable(&self, values: &[f64]) -> bool {
         let shares: Vec<f64> = search()
@@ -379,6 +402,16 @@ fn solve(mut matrix: Vec<Vec<Phasor>>, mut right: Vec<Phasor>) -> Vec<Phasor> {
     found
 }
 
+/// The searched frequencies within [`REACH`] of one
+fn search_near(near: f64) -> impl DoubleEndedIterator<Item = f64> {
+    let (from, to) = SEARCH;
+    let steps = (REACH.log10() * SEARCH_STEPS as f64).ceil() as i32;
+    let around = move |i: i32| near * 10f64.powf(f64::from(i) / SEARCH_STEPS as f64);
+    (-steps..=steps)
+        .map(around)
+        .filter(move |hertz| (from..=to).contains(hertz))
+}
+
 /// The frequencies that are searched, from the lowest up
 fn search() -> impl Iterator<Item = f64> {
     let (from, to) = SEARCH;
@@ -386,7 +419,7 @@ fn search() -> impl Iterator<Item = f64> {
     (0..=last).map(move |i| from * 10f64.powf(i as f64 / SEARCH_STEPS as f64))
 }
 
-/// The largest gain over the frequency and where the gain is 3 dB below it, roughly
+/// The largest gain over the frequency and where the gain is 3 dB below it
 #[derive(Clone, Copy, Debug, PartialEq)]
 struct Shape {
     peak_at: f64,
@@ -397,37 +430,97 @@ struct Shape {
 
 impl Shape {
     fn of(size: impl Fn(f64) -> f64) -> Option<Shape> {
-        let points: Vec<(f64, f64)> = search().map(|hertz| (hertz, size(hertz))).collect();
-        if points.iter().any(|(_, gain)| !gain.is_finite()) {
-            return None;
-        }
-        // The first of equals: a flat gain is the largest from the lowest frequency on
-        let mut top = 0;
-        for (at, (_, gain)) in points.iter().enumerate() {
-            if *gain > points[top].1 * (1.0 + FLAT) {
-                top = at;
-            }
-        }
-        let (peak_at, peak) = points[top];
-        let is_low = |(_, gain): &(f64, f64)| *gain < peak / SQRT_2;
+        let all: Vec<f64> = search().collect();
+        let (peak_at, peak) = peak(all.iter().copied(), &size)?;
+        let below = all.iter().rev().filter(|f| **f < peak_at);
+        let above = all.iter().filter(|f| **f > peak_at);
         Some(Shape {
             peak_at,
             peak,
-            lower: points[..top].iter().rfind(|p| is_low(p)).map(|p| p.0),
-            upper: points[top..].iter().find(|p| is_low(p)).map(|p| p.0),
+            lower: corner((peak_at, peak), below.copied(), &size),
+            upper: corner((peak_at, peak), above.copied(), &size),
+        })
+    }
+
+    /// The shape at other values, which move it a little: a part that is not found close to where it was is missing
+    fn moved(&self, size: impl Fn(f64) -> f64) -> Option<Shape> {
+        let top = peak(search_near(self.peak_at), &size)?;
+        let below = |near: f64| corner(top, search_near(near).rev().filter(|f| *f < top.0), &size);
+        let above = |near: f64| corner(top, search_near(near).filter(|f| *f > top.0), &size);
+        Some(Shape {
+            peak_at: top.0,
+            peak: top.1,
+            lower: self.lower.and_then(below),
+            upper: self.upper.and_then(above),
         })
     }
 }
 
-/// The frequency near `near` where `size` passes `level`; no number when it does not
-fn crossing(near: f64, level: f64, size: impl Fn(f64) -> f64) -> f64 {
-    let (mut from, mut to) = (near / CORNER_REACH, near * CORNER_REACH);
+/// Where the gain is the largest and how large it is, among rising frequencies and between them; none where a gain is
+/// no number
+fn peak(hertz: impl Iterator<Item = f64>, size: impl Fn(f64) -> f64) -> Option<(f64, f64)> {
+    let points: Vec<(f64, f64)> = hertz.map(|hertz| (hertz, size(hertz))).collect();
+    if points.iter().any(|(_, gain)| !gain.is_finite()) {
+        return None;
+    }
+    // The first of equals: a flat gain is the largest from the lowest frequency on
+    let mut top = 0;
+    for (at, (_, gain)) in points.iter().enumerate() {
+        if *gain > points[top].1 * (1.0 + FLAT) {
+            top = at;
+        }
+    }
+    let best = *points.get(top)?;
+    let is_lower = |(_, gain): &(f64, f64)| gain * (1.0 + FLAT) < best.1;
+    let before = top.checked_sub(1).map(|at| points[at]).filter(is_lower);
+    let after = points.get(top + 1).copied().filter(is_lower);
+    // The peak of a narrow band is between two of the frequencies
+    let (Some(before), Some(after)) = (before, after) else {
+        return Some(best);
+    };
+    let closer = summit((before.0, after.0), &size);
+    let gain = size(closer);
+    Some(if gain > best.1 { (closer, gain) } else { best })
+}
+
+/// Where the gain falls 3 dB below its peak, along frequencies that lead away from the peak
+fn corner(
+    (peak_at, peak): (f64, f64),
+    outwards: impl Iterator<Item = f64>,
+    size: impl Fn(f64) -> f64,
+) -> Option<f64> {
+    let level = peak / SQRT_2;
+    let mut inside = peak_at;
+    for hertz in outwards {
+        if size(hertz) < level {
+            return Some(crossing((inside, hertz), level, &size));
+        }
+        inside = hertz;
+    }
+    None
+}
+
+/// Where `size` is the largest in a range with one peak
+fn summit((mut from, mut to): (f64, f64), size: impl Fn(f64) -> f64) -> f64 {
+    for _ in 0..CLOSING_STEPS {
+        let third = (to / from).cbrt();
+        if size(from * third) < size(to / third) {
+            from *= third;
+        } else {
+            to /= third;
+        }
+    }
+    (from * to).sqrt()
+}
+
+/// The frequency in a range where `size` passes `level`; no number when it does not
+fn crossing((mut from, mut to): (f64, f64), level: f64, size: impl Fn(f64) -> f64) -> f64 {
     let is_above = |hertz: f64| size(hertz) > level;
     let starts_above = is_above(from);
     if starts_above == is_above(to) {
         return f64::NAN;
     }
-    for _ in 0..CORNER_HALVINGS {
+    for _ in 0..CLOSING_STEPS {
         let middle = (from * to).sqrt();
         match is_above(middle) == starts_above {
             true => from = middle,
@@ -570,7 +663,7 @@ impl<'a> Builder<'a> {
                 }
                 if is_clamp(&cx, part, *net) {
                     self.clamps.insert(part);
-                } else if !is_passive(&cx, part, *net) && !is_plus_input(&cx, pin) {
+                } else if !is_passive(&cx, part, *net) && !only_reads(&cx, pin) {
                     found.push(pin);
                 }
             }
@@ -691,15 +784,16 @@ fn is_passive(cx: &Circuit, part: PartId, net: NetId) -> bool {
         || cx.conduction.edges_at(net).any(is_link)
 }
 
-/// Whether a pin is the + input of an amplifier, which only reads the net. The − input of another op-amp is held at
-/// a voltage by its feedback.
-fn is_plus_input(cx: &Circuit, pin: PinId) -> bool {
+/// Whether a pin only reads the net: an input, but not the − input of another op-amp, whose feedback holds it at a
+/// voltage
+fn only_reads(cx: &Circuit, pin: PinId) -> bool {
     let part = cx.board().pin(pin).part;
-    let class = cx.classes.get(part);
-    matches!(class, PartClass::Opamp | PartClass::Comparator)
-        && amp_units(cx.board(), part)
-            .iter()
-            .any(|unit| unit.inp == Some(pin))
+    let units = || amp_units(cx.board(), part).into_iter();
+    match cx.classes.get(part) {
+        PartClass::Opamp => units().any(|unit| unit.inp == Some(pin)),
+        PartClass::Comparator => units().any(|unit| [unit.inp, unit.inn].contains(&Some(pin))),
+        _ => cx.pins.drive(pin) == Some(PinDrive::Input),
+    }
 }
 
 /// Whether nothing but the op-amp itself is on its output: how an unused channel is parked
@@ -727,6 +821,7 @@ struct Amplifier {
     offset: Reading,
     /// The current of the + and of the − input
     currents: [Reading; 2],
+    /// Missing also when it says nothing without another value that is missing
     gbw: Reading,
 }
 
@@ -804,7 +899,7 @@ impl<'a> Stage<'a> {
         let plus_node = builder.node(plus.1);
         builder.grow()?;
 
-        let (network, parts, resistors) = builder.network(plus_node, minus_node);
+        let (mut network, parts, resistors) = builder.network(plus_node, minus_node);
         let around = network.reach(minus_node, |_| true);
         if !around.contains(&OUT) {
             return Err(NO_FEEDBACK.to_owned());
@@ -820,14 +915,17 @@ impl<'a> Stage<'a> {
             minus: sources_of(&network.reach(minus_node, |link| !is_load(link))),
         };
         let others: BTreeSet<PartId> = others.iter().map(|p| cx.board().pin(*p).part).collect();
-        // A diode from a supply is the source of a transimpedance amplifier when nothing else drives the input
-        let has_current = sides.minus.is_empty() && !(others.is_empty() && on_minus.is_empty());
+        // A diode from a supply is the source of a transimpedance amplifier when no signal drives either input; with
+        // one on the + input it is a clamp
+        let has_signal = sides.plus.iter().any(|at| !builder.is_power(*at));
+        let has_diode = !on_minus.is_empty() && !has_signal;
+        let has_current = sides.minus.is_empty() && (!others.is_empty() || has_diode);
         builder.check_loop(unit.part, &out_nets, &others, &sides)?;
         let (mode, drives) = match has_current {
             true => (Mode::Transimpedance, vec![CURRENT]),
             false => builder.mode(&network, &sides),
         };
-        let values: Vec<Reading> = parts.iter().map(|p| cx.main_value(*p)).collect();
+        let mut values: Vec<Reading> = parts.iter().map(|p| cx.main_value(*p)).collect();
         if let Some(values) = nominal(&values)
             && !network.is_stable(&values)
         {
@@ -847,6 +945,11 @@ impl<'a> Stage<'a> {
                 ))
             })
         };
+        let capacitance = given("capacitance", "Source capacitance");
+        if has_current && capacitance.is_ok() {
+            network.load_minus(values.len());
+            values.push(capacitance.clone());
+        }
         let current = |pin| match inputs.known("bias", "Input current") {
             Some(known) => Ok(known),
             None => leakage(&cx, pin),
@@ -877,7 +980,11 @@ impl<'a> Stage<'a> {
             amplifier: Amplifier {
                 offset: given("offset", "Offset voltage"),
                 currents: [current(plus.0), current(minus.0)],
-                gbw: given("gbw", "Gain-bandwidth product"),
+                gbw: match has_current {
+                    // The source's capacitance and the feedback resistor slow the loop down
+                    true => capacitance.and_then(|_| given("gbw", "Gain-bandwidth product")),
+                    false => given("gbw", "Gain-bandwidth product"),
+                },
             },
         })
     }
@@ -1076,6 +1183,10 @@ impl Builder<'_> {
 /// The lowest and highest value of a range
 type Range = (f64, f64);
 
+/// The range of an input when no voltage of it works
+const NO_INPUT: Range = (f64::INFINITY, f64::NEG_INFINITY);
+const NO_INPUT_WORKS: &str = "No input works: with the tolerances, a voltage that the input does not change is outside the range of the op-amp's inputs or output.";
+
 impl Network {
     /// The gain from every source at 0 Hz, the output's own place first with −1
     fn dc_gains(&self, ohms: &[f64]) -> Vec<f64> {
@@ -1115,10 +1226,15 @@ impl Network {
     }
 }
 
-/// The values of x that keep `gain` × x + `rest` in a range; all of them when x has no influence
+/// The values of x that keep `gain` × x + `rest` in a range. When x has no influence, they are all of them or none,
+/// whose range is [`NO_INPUT`].
 fn drive_range((low, high): Range, gain: f64, rest: f64) -> Range {
     if gain.abs() < NEGLIGIBLE {
-        return (f64::NEG_INFINITY, f64::INFINITY);
+        let is_inside = rest >= low - NEGLIGIBLE && rest <= high + NEGLIGIBLE;
+        return match is_inside {
+            true => (f64::NEG_INFINITY, f64::INFINITY),
+            false => NO_INPUT,
+        };
     }
     let (a, b) = ((low - rest) / gain, (high - rest) / gain);
     (a.min(b), a.max(b))
@@ -1366,7 +1482,8 @@ impl Stage<'_> {
                 .ok_or_else(|| Missing::new("The gain passes 1 at no frequency up to 1 GHz."))
                 .and_then(|near| {
                     self.compute(Unit::Hertz, Band::Ac, &[], |v, _| {
-                        crossing(near, 1.0, |hertz| size(v, hertz, None))
+                        let around = (near / REACH, near * REACH);
+                        crossing(around, 1.0, |hertz| size(v, hertz, None))
                     })
                 });
             figures.push(Figure::new(
@@ -1385,15 +1502,14 @@ impl Stage<'_> {
         let bandwidth = gbw.clone().and_then(|known| {
             let nominal = Some(known.spread.nominal);
             let shape = Shape::of(|hertz| size(&values, hertz, nominal));
-            let Some((shape, near)) = shape.and_then(|s| Some((s, s.upper?))) else {
+            let Some(shape) = shape.filter(|shape| shape.upper.is_some()) else {
                 return Err(Missing::new(
                     "The gain falls by 3 dB at no frequency up to 1 GHz.",
                 ));
             };
             self.compute(Unit::Hertz, Band::Ac, &[gbw], |v, gbw| {
-                let gbw = Some(gbw[0]);
-                let level = size(v, shape.peak_at, gbw) / SQRT_2;
-                crossing(near, level, |hertz| size(v, hertz, gbw))
+                let moved = shape.moved(|hertz| size(v, hertz, Some(gbw[0])));
+                moved.and_then(|shape| shape.upper).unwrap_or(f64::NAN)
             })
         });
         figures.push(Figure::new("Bandwidth", BANDWIDTH_HELP, &bandwidth));
@@ -1411,6 +1527,13 @@ impl Stage<'_> {
         else {
             return figures;
         };
+        // The peak moves with the values, so it is searched again for each set of them
+        let by_shape = |unit: Unit, pick: fn(&Shape) -> Option<f64>| {
+            self.compute(unit, Band::Ac, &[], |v, _| {
+                let moved = shape.moved(|hertz| size(v, hertz));
+                moved.as_ref().and_then(pick).unwrap_or(f64::NAN)
+            })
+        };
         let at_dc = self.network.dc_gain(&values[..self.resistors], drive).abs();
         // Also when the gain at 0 Hz is no number
         let is_flat = (shape.peak - at_dc).abs() <= 0.01 * shape.peak;
@@ -1419,31 +1542,26 @@ impl Stage<'_> {
                 Drive::Current => Unit::Ohm,
                 _ => Unit::One,
             };
-            let largest = self.compute(unit, Band::Ac, &[], |v, _| size(v, shape.peak_at));
+            let largest = by_shape(unit, |shape| Some(shape.peak));
             figures.push(Figure::new(
                 "Largest gain",
                 "The largest gain at any frequency without its sign: that of the signals which the capacitors let through.",
                 &largest,
             ));
         }
-        for (near, name, help) in [
-            (
-                shape.lower,
+        if shape.lower.is_some() {
+            figures.push(Figure::new(
                 "Lower corner",
                 "The frequency below which the capacitors make the gain more than 3 dB lower than its largest value.",
-            ),
-            (
-                shape.upper,
+                &by_shape(Unit::Hertz, |shape| shape.lower),
+            ));
+        }
+        if shape.upper.is_some() {
+            figures.push(Figure::new(
                 "Upper corner",
                 "The frequency above which the capacitors make the gain more than 3 dB lower than its largest value, with an op-amp that is fast enough.",
-            ),
-        ] {
-            let Some(near) = near else { continue };
-            let corner = self.compute(Unit::Hertz, Band::Ac, &[], |v, _| {
-                let level = size(v, shape.peak_at) / SQRT_2;
-                crossing(near, level, |hertz| size(v, hertz))
-            });
-            figures.push(Figure::new(name, help, &corner));
+                &by_shape(Unit::Hertz, |shape| shape.upper),
+            ));
         }
         figures
     }
@@ -1611,7 +1729,8 @@ impl Stage<'_> {
             Drive::Current => Unit::Ampere,
             _ => Unit::Volt,
         };
-        self.at_dc(unit, &known, |ohms, known| {
+        let is_stuck = StdCell::new(false);
+        let end = self.at_dc(unit, &known, |ohms, known| {
             let (volts, rooms) = known.split_at(nets.len());
             let levels: Vec<(usize, f64)> = places.iter().map(|(s, at)| (*s, volts[*at])).collect();
             let output = (volts[0] + rooms[0], volts[1] - rooms[1]);
@@ -1619,11 +1738,18 @@ impl Stage<'_> {
             let ends = self
                 .network
                 .window(ohms, input.drive, &levels, [output, common]);
+            if ends.0 == NO_INPUT.0 || ends.1 == NO_INPUT.1 {
+                is_stuck.set(true);
+            }
             match is_high {
                 true => ends.1,
                 false => ends.0,
             }
-        })
+        });
+        match is_stuck.get() {
+            true => Err(Missing::new(NO_INPUT_WORKS)),
+            false => end,
+        }
     }
 
     fn sources_table(&self) -> Table {
@@ -1689,6 +1815,13 @@ impl Stage<'_> {
                 "No input keeps the output and the op-amp's inputs in their ranges at once."
                     .to_owned(),
             );
+        }
+        let is_stuck = |figure: &Figure| {
+            let value = &figure.value;
+            matches!(value, Value::Unknown { reason } if reason == NO_INPUT_WORKS)
+        };
+        if entry.figures.iter().any(is_stuck) {
+            notes.push(NO_INPUT_WORKS.to_owned());
         }
         if self.mode != Mode::Integrator {
             for input in self.inputs.iter().filter(|i| i.drive != Drive::Current) {
@@ -1892,7 +2025,7 @@ mod tests {
             stage.gain(&values, unity, Drive::Source(1), None).size(),
             1.0,
         );
-        let found = crossing(1e3, 1.0, |hertz| {
+        let found = crossing((1e3, 2e3), 1.0, |hertz| {
             stage.gain(&values, hertz, Drive::Source(1), None).size()
         });
         close(found, unity);

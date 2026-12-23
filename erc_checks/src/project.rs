@@ -19,7 +19,7 @@ use erc_model::{
 };
 use erc_parts::{LockError, PartsLock};
 use serde::{Deserialize, Serialize};
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 use std::fmt;
 use std::path::{Path, PathBuf};
 use std::sync::Arc;
@@ -837,15 +837,24 @@ pub fn read_baseline(file: &Path) -> Result<Report, CheckError> {
 }
 
 /// The verdict on a report: a missing required need first, then findings at or above `fail_on` (only the new
-/// ones when the report was compared with a baseline); candidates never count
+/// ones when the report was compared with a baseline); candidates never count. Each finding is judged by the severity
+/// its own check gave it; those with one cause ([`crate::cause`]) count as one.
 pub fn verdict(report: &Report, fail_on: Severity, unavailable: Vec<Unavailable>) -> Verdict {
-    let failing = report
+    let failing: BTreeSet<_> = report
         .findings
         .iter()
-        .filter(|f| f.severity <= fail_on)
+        .filter(|f| f.severity() <= fail_on)
         .filter(|f| f.baseline != Some(BaselineState::Unchanged))
         .filter(|f| !f.waived())
-        .count();
+        .map(|f| {
+            let shown = f
+                .folded_into
+                .as_ref()
+                .map_or(&f.fingerprint, |r| &r.fingerprint);
+            (&f.board, &f.state, shown)
+        })
+        .collect();
+    let failing = failing.len();
     let exit = if !unavailable.is_empty() {
         Exit::Unavailable
     } else if failing > 0 {

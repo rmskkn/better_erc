@@ -59,26 +59,32 @@ subjects = ["net /S4_C", "part R12", "part R13"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R1", "part R2"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R10", "part R11"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R12", "part R13"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R3", "part R4"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R6", "part R7"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R8", "part R9"]
+cause = "IO-16"
 
 [[finding]]
 check = "RAIL-5"

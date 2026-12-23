@@ -59,10 +59,12 @@ subjects = ["net /SCL1_3V3", "net /SCL_U7", "net /SDA1_3V3", "net /SDA_U7", "par
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U501-BOOT0-Pad1)", "pin U501.1"]
+cause = "BOOT-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U501-NRST-Pad4)", "pin U501.4"]
+cause = "CLK-5"
 
 [[finding]]
 check = "NAME-5"
@@ -105,26 +107,32 @@ subjects = ["net VCC_3V3"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL1_1V8"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL1_3V3"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL_U7"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA1_1V8"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA1_3V3"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA_U7"]
+cause = "DBG-18"
 
 [[finding]]
 check = "WIRE-8"

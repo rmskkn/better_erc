@@ -1,7 +1,8 @@
 //! The report as Markdown for a pull request comment: a headline with the counts, the baseline delta, a table of
 //! the findings worst first, and the style checks' findings, fixed findings, candidates, not-run checks and notes folded away.
 
-use super::merge::{self, Item};
+use super::list::{self, Lines, Shown};
+use super::text::Said;
 use super::{Render, Report, plural};
 use crate::finding::{BaselineState, Confidence, Finding};
 use crate::meta::Severity;
@@ -13,7 +14,7 @@ impl Report {
         self.to_markdown_with(Render::default())
     }
 
-    /// [`Report::to_markdown`] with or without the related subjects, repeats merged or not (`render.color` is not
+    /// [`Report::to_markdown`] with or without the related subjects, similar ones in blocks or not (`render.color` is not
     /// used)
     pub fn to_markdown_with(&self, render: Render) -> String {
         let s = &self.summary;
@@ -26,7 +27,10 @@ impl Report {
                 plural(s.errors, "error"),
                 plural(s.warnings, "warning"),
                 plural(s.suggestions, "suggestion")
-            )
+            ) + &match s.folded {
+                0 => String::new(),
+                n => format!(", {n} under their cause"),
+            }
         };
         writeln!(out, "### better_erc: {headline}\n").unwrap();
         for b in &s.boards {
@@ -59,13 +63,13 @@ impl Report {
         }
         if !self.findings.is_empty() {
             out.push('\n');
-            let (items, style) = merge::split_style(merge::items(&self.findings, render.merge));
-            if !items.is_empty() {
-                rows(&mut out, items, render);
+            let (lines, style) = list::split_style(list::lines(&self.findings, render.merge));
+            if !lines.is_empty() {
+                rows(&mut out, &lines, render);
             }
             if style.count > 0 {
                 details(&mut out, &format!("Drawing style ({})", style.count), |o| {
-                    rows(o, style.items, render);
+                    rows(o, &style.lines, render);
                 });
             }
         }
@@ -105,13 +109,9 @@ impl Report {
                 }
             });
         }
-        let merged = match self.merged(render) {
-            0 => String::new(),
-            n => format!(" · {n} merged (`--no-merge` shows all)"),
-        };
         writeln!(
             out,
-            "\n<sub>{} · checks: {} ran, {} not run, {} planned{merged} · `berc explain ID` for any check</sub>",
+            "\n<sub>{} · checks: {} ran, {} not run, {} planned · `berc explain ID` for any check</sub>",
             self.tool, s.ran, s.not_run, s.planned
         )
         .unwrap();
@@ -120,81 +120,126 @@ impl Report {
 }
 
 fn table(out: &mut String, findings: &[Finding], render: Render) {
-    rows(out, merge::items(findings, render.merge), render);
+    rows(out, &list::lines(findings, render.merge), render);
 }
 
-fn rows(out: &mut String, items: Vec<Item>, render: Render) {
+fn rows(out: &mut String, lines: &[Lines], render: Render) {
     writeln!(out, "| | Check | Finding | Subjects |").unwrap();
     writeln!(out, "|---|---|---|---|").unwrap();
-    for item in items {
-        let f = match item {
-            Item::Full(f) => f,
-            Item::Rest(r) => {
-                let new = if r.new > 0 {
-                    format!(" (**{} new**)", r.new)
-                } else {
-                    String::new()
-                };
-                writeln!(
-                    out,
-                    "| {} | `{}` | {} more of the same{new}{} | {} |",
-                    severity_emoji(r.severity),
-                    r.check,
-                    r.count,
-                    r.names_count(),
-                    cell(&r.subjects())
-                )
-                .unwrap();
-                continue;
+    for l in lines {
+        let first = l.shown[0].0.finding;
+        let mut message = cell(&l.message);
+        if let [(one, _)] = &l.shown[..] {
+            message += &marks(first);
+            if let Some(fix) = &first.fix {
+                write!(message, "<br>Fix: {}", cell(fix)).unwrap();
             }
-        };
-        let mut message = cell(&f.message);
-        if f.confidence == Confidence::Estimate {
-            message += " *(estimate)*";
-        }
-        if !f.also.is_empty() {
-            write!(message, " (also {})", f.also.join(", ")).unwrap();
-        }
-        if f.baseline == Some(BaselineState::New) {
-            message += " **new**";
-        }
-        if let Some(w) = &f.waiver {
-            let state = if w.applied() {
-                "waived"
-            } else {
-                "waiver stale or expired"
-            };
-            write!(
-                message,
-                "<br>*{state}: {} ({})*",
-                cell(&w.reason),
-                cell(&w.who)
+            message += &consequences(one);
+            writeln!(
+                out,
+                "| {} | `{}` `#{}` | {message} | {} |",
+                emoji(first),
+                first.check,
+                first.short_id,
+                subjects(first, render.related)
             )
             .unwrap();
+            continue;
         }
-        if let Some(fix) = &f.fix {
+        if let Some(fix) = l.fix() {
             write!(message, "<br>Fix: {}", cell(fix)).unwrap();
         }
-        let subjects: Vec<String> = f.subjects.iter().map(|s| s.to_string()).collect();
-        let mut subjects = cell(&subjects.join(", "));
-        if render.related && !f.related.is_empty() {
-            let names: Vec<String> = f.related.iter().map(|s| s.to_string()).collect();
-            write!(
-                subjects,
-                "<br><sub>related: {}</sub>",
-                cell(&names.join(", "))
-            )
-            .unwrap();
-        }
+        let each: Vec<String> = l
+            .shown
+            .iter()
+            .map(|(shown, values)| member(shown, values, l, render))
+            .collect();
         writeln!(
             out,
-            "| {} | `{}` `#{}` | {message} | {subjects} |",
-            emoji(f),
-            f.check,
-            f.short_id,
+            "| {} | `{}` ({}) | {message} | {} |",
+            emoji(first),
+            first.check,
+            l.shown.len(),
+            each.join("<br>")
         )
         .unwrap();
     }
+}
+
+/// One finding of a block
+fn member(shown: &Shown, values: &[String], of: &Lines, render: Render) -> String {
+    let f = shown.finding;
+    let said = Said::of(f, &of.message, values);
+    let mut out = format!("`#{}` {}{}", f.short_id, cell(&said.what), marks(f));
+    if render.related && !said.related.is_empty() {
+        write!(
+            out,
+            " <sub>related: {}</sub>",
+            cell(&said.related.join(", "))
+        )
+        .unwrap();
+    }
+    if let Some(fix) = f.fix.as_ref().filter(|_| of.fix().is_none()) {
+        write!(out, "<br>Fix: {}", cell(fix)).unwrap();
+    }
+    out + &consequences(shown)
+}
+
+/// The findings folded under one
+fn consequences(shown: &Shown) -> String {
+    let mut out = String::new();
+    for f in &shown.consequences {
+        write!(
+            out,
+            "<br>Leads to {} `{}` `#{}`: {}{} ({})",
+            emoji(f),
+            f.check,
+            f.short_id,
+            cell(&f.message),
+            marks(f),
+            subjects(f, false)
+        )
+        .unwrap();
+    }
+    out
+}
+
+/// What sets a finding apart, after its message
+fn marks(f: &Finding) -> String {
+    let mut out = String::new();
+    if f.confidence == Confidence::Estimate {
+        out += " *(estimate)*";
+    }
+    if !f.also.is_empty() {
+        write!(out, " (also {})", f.also.join(", ")).unwrap();
+    }
+    if let Some(own) = f.own_severity {
+        write!(out, " ({} by itself)", own.name()).unwrap();
+    }
+    if f.baseline == Some(BaselineState::New) {
+        out += " **new**";
+    }
+    if let Some(w) = &f.waiver {
+        let state = if w.applied() {
+            "waived"
+        } else {
+            "waiver stale or expired"
+        };
+        write!(out, "<br>*{state}: {} ({})*", cell(&w.reason), cell(&w.who)).unwrap();
+    }
+    out
+}
+
+fn subjects(f: &Finding, related: bool) -> String {
+    let names = |refs: &[crate::SubjectRef]| {
+        let names: Vec<String> = refs.iter().map(ToString::to_string).collect();
+        cell(&names.join(", "))
+    };
+    let mut out = names(&f.subjects);
+    if related && !f.related.is_empty() {
+        write!(out, "<br><sub>related: {}</sub>", names(&f.related)).unwrap();
+    }
+    out
 }
 
 fn details(out: &mut String, summary: &str, body: impl FnOnce(&mut String)) {
@@ -208,11 +253,7 @@ fn emoji(f: &Finding) -> &'static str {
     if f.confidence == Confidence::Candidate {
         return "🔎";
     }
-    severity_emoji(f.severity)
-}
-
-fn severity_emoji(s: Severity) -> &'static str {
-    match s {
+    match f.severity {
         Severity::Error => "🛑",
         Severity::Warning => "⚠️",
         Severity::Suggestion => "💡",
