@@ -15,6 +15,7 @@ mod request;
 mod saved;
 
 pub use answers::{AnswerOptions, Query, Reply};
+use bridge::Bridge;
 pub(crate) use bridge::{Bar, reload_asked};
 pub use focus::{Focus, ViewScope};
 pub use request::Request;
@@ -23,9 +24,11 @@ pub(crate) use saved::{load, save};
 
 use better_erc::OpenOptions;
 use better_erc::workspace::{Events, OpenSpec, ProjectName, Workspace, WorkspaceOptions};
+use better_erc_review::{Wake, Waker};
 use std::collections::BTreeMap;
 use std::path::PathBuf;
-use std::sync::{Arc, Mutex, MutexGuard, OnceLock, PoisonError, Weak};
+use std::sync::{Arc, Mutex, MutexGuard, PoisonError, Weak};
+use std::thread::JoinHandle;
 use ve_app::prelude::Context;
 use ve_dash::Message;
 
@@ -67,8 +70,12 @@ struct Inner {
     answers: answers::Answers,
     /// A view asked for the dialog that opens files
     open_files: Mutex<bool>,
-    /// The bottom bar and the window to repaint, once there is one
-    bar: OnceLock<Bar>,
+    /// Has the window's context for the threads, until [`Session::end`]
+    waker: Waker,
+    /// What shows the workspace's events, once there is a window and until [`Session::end`]
+    bridge: Arc<Mutex<Option<Bridge>>>,
+    /// The thread that reads the events
+    reader: Mutex<Option<JoinHandle<()>>>,
 }
 
 /// What the workspace does not give back of a project
@@ -95,7 +102,9 @@ impl Session {
             focus: Mutex::default(),
             answers: answers::Answers::new(options.answers),
             open_files: Mutex::default(),
-            bar: OnceLock::new(),
+            waker: Waker::default(),
+            bridge: Arc::default(),
+            reader: Mutex::default(),
         }));
         (session, events)
     }
@@ -163,8 +172,35 @@ impl Session {
 
     /// Shows a message in the bottom bar
     pub fn say(&self, message: Message) {
-        if let Some(bar) = self.0.bar.get() {
-            bar.messages.push(message);
+        if let Some(bridge) = lock(&self.0.bridge).as_ref() {
+            bridge.say(message);
+        }
+    }
+
+    /// What a thread asks for a frame with
+    pub(crate) fn wake(&self) -> Wake {
+        self.0.waker.handle()
+    }
+
+    /// Takes the window's context, jobs and messages back from the threads, closes the projects and waits for the
+    /// thread of the events. The app calls it on the UI thread when it closes. A load or a query under way still ends
+    /// by itself, but has nothing of the window left to free.
+    pub(crate) fn end(&self) {
+        self.0.waker.end();
+        let bridge = lock(&self.0.bridge).take();
+        drop(bridge);
+        // The event of a closed project wakes the reader, which ends without a bridge. With no project open it may
+        // wait for an event that never comes: it ends with the workspace, and until then has only weak handles.
+        let mut woken = false;
+        for project in self.0.workspace.projects() {
+            woken |= self.0.workspace.close(&project.name);
+        }
+        let reader = lock(&self.0.reader).take();
+        if let Some(reader) = reader
+            && (woken || reader.is_finished())
+            && reader.join().is_err()
+        {
+            log::error!("the thread of the workspace's events panicked");
         }
     }
 

@@ -796,14 +796,14 @@ impl FootprintReview {
             ..fpm::ModelOptions::default()
         };
         let (tx, rx) = std::sync::mpsc::channel();
-        let wake = self.threads_wake().then(|| ctx.clone());
+        let wake = self.wake(ctx);
         std::thread::Builder::new()
             .name("fp review model".into())
             .spawn(move || {
                 let vm = fpm::for_view(&sourced, &opts);
                 let _ = tx.send(build(key, vm, &pads));
-                if let Some(ctx) = wake {
-                    ctx.request_repaint();
+                if let Some(wake) = wake {
+                    wake.wake();
                 }
             })
             .ok();
