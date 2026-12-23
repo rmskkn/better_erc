@@ -1,19 +1,21 @@
 //! The way of a signal (VIEW-6): from a net or a pin through the parts that pass it to its ends, across linked
-//! boards. This file has the widget and what it keeps, `query.rs` what it asks, `follow.rs` how that is worked out,
-//! `diagram.rs` how the answer is drawn.
+//! boards. This file has the widget and what it keeps, `find.rs` the field that finds a start, `query.rs` what they
+//! ask, `follow.rs` how a trace is worked out, `diagram.rs` how it is drawn.
 
 mod diagram;
+mod find;
 mod follow;
 mod query;
 
 pub use query::TraceQuery;
 
 use crate::draw;
-use crate::session::{Focus, Session};
+use crate::session::{Focus, Request, Session};
 use better_erc::workspace::{Item, ItemRef, Scope};
-use diagram::{Canvas, counted};
+use diagram::{Asked, Canvas, counted};
 use egui::DragValue;
-use query::{Trace, Traced};
+use find::Finder;
+use query::{Start, Trace, Traced};
 use std::collections::BTreeSet;
 use std::sync::Arc;
 use ve_app::prelude::*;
@@ -26,8 +28,10 @@ const WHAT: &str = "signals";
 const PARTS_MAX: usize = 8;
 /// The highest limit to set
 const PARTS_LIMIT: usize = 32;
+/// How many starts ‘Back’ remembers
+const BACK_MAX: usize = 50;
 
-/// The way of the selected net's or pin's signal.
+/// The way of the signal of a net or pin, found by name or selected.
 ///
 /// A net or pin selected in another view starts a new trace; one selected in this view does not, or a click would
 /// take the picture away.
@@ -38,6 +42,11 @@ pub struct TraceView {
     parts_max: usize,
     #[serde(skip)]
     further: Vec<ItemRef>,
+    /// The starts before this one, the last one last
+    #[serde(skip)]
+    before: Vec<ItemRef>,
+    #[serde(skip)]
+    finder: Finder,
     /// The selection as this view knows it, so that another view's change shows
     #[serde(skip)]
     seen: Arc<BTreeSet<ItemRef>>,
@@ -53,6 +62,8 @@ impl Default for TraceView {
             start: None,
             parts_max: PARTS_MAX,
             further: Vec::new(),
+            before: Vec::new(),
+            finder: Finder::default(),
             seen: Arc::default(),
             last: None,
             canvas: Canvas::default(),
@@ -70,6 +81,25 @@ impl TraceView {
     }
 
     fn start_at(&mut self, start: ItemRef) {
+        if let Some(before) = self.start.take()
+            && before != start
+        {
+            if self.before.len() == BACK_MAX {
+                self.before.remove(0);
+            }
+            self.before.push(before);
+        }
+        self.show_from(start);
+    }
+
+    /// Starts where the trace started before; the selection stays
+    fn go_back(&mut self) {
+        if let Some(start) = self.before.pop() {
+            self.show_from(start);
+        }
+    }
+
+    fn show_from(&mut self, start: ItemRef) {
         self.start = Some(start);
         self.further.clear();
         self.canvas.reset();
@@ -88,12 +118,28 @@ impl TraceView {
         }
     }
 
-    fn toolbar(&mut self, ui: &mut Ui, focus: &Focus, traced: Option<&Traced>) {
+    /// What the person chose in the search field
+    fn toolbar(
+        &mut self,
+        ui: &mut Ui,
+        (session, focus): (&Session, &Focus),
+        traced: Option<&Traced>,
+    ) -> Option<Start> {
         ui.horizontal_wrapped(|ui| {
+            let found = self.finder.show(ui, session);
+            let back = ActionButton::new("Back", "Show the trace from the start before this one")
+                .disabled_because(
+                    self.before
+                        .is_empty()
+                        .then_some("The trace has had no other start yet."),
+                );
+            if ui.add(back).clicked() {
+                self.go_back();
+            }
             let selected = traceable(focus);
             let why_not = match selected {
-                None => Some("Select a net or a pin first."),
-                Some(item) if self.start.as_ref() == Some(item) => {
+                None => Some("Select a net or a pin first, in any view."),
+                Some(_) if self.start.as_ref().is_some_and(|s| focus.selection.contains(s)) => {
                     Some("The trace starts there already.")
                 }
                 Some(_) => None,
@@ -117,7 +163,9 @@ impl TraceView {
                 let (summary, help) = summary(trace);
                 ui.muted_label(summary).on_hover_text(help);
             }
-        });
+            found
+        })
+        .inner
     }
 }
 
@@ -147,22 +195,36 @@ impl Widget for TraceView {
         let traced = session.ask(&scope, &query).or_last(&mut self.last);
 
         let mut out = Vec::new();
+        let mut chosen = None;
+        let mut asked = None;
         ui.push_id(id, |ui| {
-            self.toolbar(ui, &focus, traced.value.as_deref());
+            chosen = self.toolbar(ui, (&session, &focus), traced.value.as_deref());
             draw::content(
                 ui,
                 (&projects, &scope),
                 (WHAT, &traced),
                 &mut out,
                 |ui, traced, out| match &**traced {
-                    Traced::Trace(trace) => {
-                        self.further
-                            .extend(self.canvas.show(ui, &focus, trace, out));
+                    Traced::Trace(trace) => asked = self.canvas.show(ui, &focus, trace, out),
+                    other => {
+                        nothing_to_follow(ui, other);
+                        let gap = ui.tokens().space.l;
+                        ui.add_space(gap);
+                        let found = ui.vertical_centered(|ui| self.finder.show(ui, &session));
+                        chosen = chosen.take().or(found.inner);
                     }
-                    other => nothing_to_follow(ui, other),
                 },
             );
         });
+        match asked {
+            Some(Asked::GoOn(net)) => self.further.push(net),
+            Some(Asked::Start(start)) => self.start_at(start),
+            None => {}
+        }
+        if let Some(start) = chosen {
+            out.push(Request::Select(start.items));
+            self.start_at(start.item);
+        }
         session.apply(out.iter().cloned());
         if out.iter().any(selects) {
             self.seen = session.focus().selection;
@@ -171,7 +233,7 @@ impl Widget for TraceView {
 
     fn frame_spec(&self) -> FrameSpec {
         FrameSpec {
-            about: "Where the signal of the selected net or pin goes: through resistors, switches, level \
+            about: "Where the signal of a net or pin goes, found by name or selected in any view: through resistors, switches, level \
                     translators and connectors to the pins it ends at, also on linked boards."
                 .into(),
             ..FrameSpec::default()
@@ -186,8 +248,7 @@ inventory::submit!(WidgetInfo {
     spawn_fn: || Box::<TraceView>::default(),
 });
 
-fn selects(request: &crate::session::Request) -> bool {
-    use crate::session::Request;
+fn selects(request: &Request) -> bool {
     matches!(request, Request::Select(_) | Request::Toggle(_))
 }
 
@@ -218,12 +279,13 @@ fn summary(trace: &Trace) -> (String, &'static str) {
 fn nothing_to_follow(ui: &mut Ui, traced: &Traced) {
     let (title, text) = match traced {
         Traced::NoStart | Traced::Trace(_) => (
-            "No net or pin is selected".to_owned(),
-            "Select one in another view: its signal shows here with every part it passes.".to_owned(),
+            "Find a net or a pin".to_owned(),
+            "Its signal shows here with every part it passes. One selected in another view shows here too."
+                .to_owned(),
         ),
         Traced::Gone => (
             "The start is gone".to_owned(),
-            "The net or pin is not in the open designs any more. Select another one.".to_owned(),
+            "The net or pin is not in the open designs any more. Find another one.".to_owned(),
         ),
         Traced::NotConnected(pin) => (
             format!("{pin} is not connected"),
@@ -231,7 +293,7 @@ fn nothing_to_follow(ui: &mut Ui, traced: &Traced) {
         ),
         Traced::Power(net) => (
             format!("{net} is a supply"),
-            "A rail or ground feeds parts and carries no signal. Select a signal net or a pin on one."
+            "A rail or ground feeds parts and carries no signal. Find a signal net, or a pin on one."
                 .to_owned(),
         ),
     };

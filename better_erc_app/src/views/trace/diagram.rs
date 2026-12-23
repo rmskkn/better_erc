@@ -25,14 +25,38 @@ const VALUED_MAX: usize = 2;
 const START: &str = "start";
 const DASH: &str = "—";
 
+const START_HERE: &str = "Double click: start the trace here.";
+const IS_START: &str = "The trace starts here.";
+
+/// What the person asked the view for in the diagram
+#[derive(Debug, PartialEq)]
+pub(super) enum Asked {
+    /// Follow the signal on from this net
+    GoOn(ItemRef),
+    /// Start at this net or pin
+    Start(ItemRef),
+}
+
 /// What a box stands for
 enum Target {
     /// A click selects these
     Items(Vec<ItemRef>),
+    /// A click selects these, a double click starts the trace at `start`
+    Start { items: Vec<ItemRef>, start: ItemRef },
     /// A click follows the signal on from this net
     GoOn(ItemRef),
     /// Several pins; only its fold mark takes a click
     Group,
+}
+
+impl Target {
+    /// What a click selects
+    fn items(&self) -> Option<&[ItemRef]> {
+        match self {
+            Target::Items(items) | Target::Start { items, .. } => Some(items),
+            Target::GoOn(_) | Target::Group => None,
+        }
+    }
 }
 
 /// The canvas, and which boxes the person folded or opened
@@ -41,6 +65,8 @@ pub(super) struct Canvas {
     view: DiagramView,
     /// The boxes that are not as they come
     flipped: BTreeSet<NodeId>,
+    /// The box clicked last: both clicks of a double click have to meet the same one, as the first may move them
+    clicked: Option<NodeId>,
 }
 
 impl Default for Canvas {
@@ -48,6 +74,7 @@ impl Default for Canvas {
         Canvas {
             view: DiagramView::new("trace").title("Signal trace"),
             flipped: BTreeSet::new(),
+            clicked: None,
         }
     }
 }
@@ -58,14 +85,14 @@ impl Canvas {
         *self = Canvas::default();
     }
 
-    /// Draws the trace; the net to go on from when the person asked for that
+    /// Draws the trace; what the person asked for beside the requests in `out`
     pub(super) fn show(
         &mut self,
         ui: &mut Ui,
         focus: &Focus,
         trace: &Trace,
         out: &mut Vec<Request>,
-    ) -> Option<ItemRef> {
+    ) -> Option<Asked> {
         let categories = ui.tokens().colors.cat;
         let mut drawing = Drawing {
             diagram: Diagram::new(),
@@ -80,10 +107,9 @@ impl Canvas {
         } = drawing;
 
         let place = |lit: &dyn Fn(&[ItemRef]) -> bool| {
-            targets.iter().find_map(|(id, target)| match target {
-                Target::Items(items) if lit(items) => Some(Item::Node(id.clone())),
-                _ => None,
-            })
+            let mut targets = targets.iter();
+            let (id, _) = targets.find(|(_, target)| target.items().is_some_and(lit))?;
+            Some(Item::Node(id.clone()))
         };
         self.view.select(place(&|items| focus.selects(items)));
         if let Some(item) = place(&|items| focus.hovers(items)) {
@@ -99,13 +125,24 @@ impl Canvas {
             let Some(Item::Node(id)) = item else {
                 return None;
             };
-            targets.iter().find(|(t, _)| *t == id).map(|(_, t)| t)
+            targets.iter().find(|(t, _)| *t == id)
         };
-        if let Some(Target::Items(items)) = target(shown.hovered) {
-            out.push(Request::Hover(items.clone()));
+        if let Some(items) = target(shown.hovered).and_then(|(_, t)| t.items()) {
+            out.push(Request::Hover(items.to_vec()));
         }
-        match target(shown.clicked)? {
-            Target::Items(items) => {
+        let (id, target) = target(shown.clicked)?;
+        let is_second = self.clicked.replace(id.clone()).as_ref() == Some(id);
+        let is_double = is_second
+            && ui.input(|i| {
+                i.pointer
+                    .button_double_clicked(egui::PointerButton::Primary)
+            });
+        match target {
+            Target::Start { items, start } if is_double => {
+                out.push(Request::Select(items.clone()));
+                Some(Asked::Start(start.clone()))
+            }
+            Target::Items(items) | Target::Start { items, .. } => {
                 let adds = ui.input(|i| i.modifiers.command);
                 out.push(match adds {
                     true => Request::Toggle(items.clone()),
@@ -113,7 +150,7 @@ impl Canvas {
                 });
                 None
             }
-            Target::GoOn(net) => Some(net.clone()),
+            Target::GoOn(net) => Some(Asked::GoOn(net.clone())),
             Target::Group => None,
         }
     }
@@ -139,7 +176,7 @@ impl Drawing {
             }
         }
         if let Some(start) = &trace.start {
-            let node = self.end(START, start).column(Column::First);
+            let node = self.end(START, start, IS_START).column(Column::First);
             self.add(
                 node,
                 trace.wires[0].board,
@@ -216,14 +253,23 @@ impl Drawing {
             count if is_folded => format!("{} with {}", net.net.name, counted(count, "side part")),
             _ => net.net.name.clone(),
         };
-        let mut node = Node::new(id.as_str(), title).color(self.net).tooltip("Net");
+        let mut node = Node::new(id.as_str(), title).color(self.net).tooltip(
+            match at == 0 && trace.start.is_none() {
+                true => format!("Net. {IS_START}"),
+                false => format!("Net. {START_HERE}"),
+            },
+        );
         if !net.sides.is_empty() {
             node = node.folded(is_folded);
         }
         for side in &net.sides {
             node = node.row(side_row(side));
         }
-        self.add(node, net.board, Target::Items(net.members.clone()));
+        let target = Target::Start {
+            items: net.members.clone(),
+            start: net.net.item.clone(),
+        };
+        self.add(node, net.board, target);
 
         if net.ends.len() > ENDS_MAX {
             for (part, ends) in net.ends.chunks(LINES_MAX).enumerate() {
@@ -231,6 +277,7 @@ impl Drawing {
                 let title = format!("{} of {}", counted(ends.len(), "end"), net.net.name);
                 let mut node = Node::new(group.as_str(), title)
                     .color(self.end)
+                    .tooltip("Find one of these pins in the search field to start the trace there.")
                     .folded(!is_flipped(&group));
                 for end in ends {
                     node = node.row(Row::new(end.title.as_str(), end_line(end)));
@@ -241,8 +288,12 @@ impl Drawing {
         } else {
             for (place, end) in net.ends.iter().enumerate() {
                 let end_id = format!("end{at}.{place}");
-                let node = self.end(&end_id, end);
-                self.add(node, net.board, Target::Items(vec![end.pin.item.clone()]));
+                let node = self.end(&end_id, end, START_HERE);
+                let target = Target::Start {
+                    items: vec![end.pin.item.clone()],
+                    start: end.pin.item.clone(),
+                };
+                self.add(node, net.board, target);
                 self.wire_to_end(&id, &end_id, end, arrow(end.direction));
             }
         }
@@ -275,10 +326,12 @@ impl Drawing {
         });
     }
 
-    fn end(&self, id: &str, end: &End) -> Node {
+    /// A pin, with `hint` on what a double click does
+    fn end(&self, id: &str, end: &End, hint: &str) -> Node {
+        let class = end.class.as_deref().unwrap_or("Pin");
         let mut node = Node::new(id, end.title.as_str())
             .color(self.end)
-            .tooltip(end.class.as_deref().unwrap_or("Pin"));
+            .tooltip(format!("{class}. {hint}"));
         if let EndSupply::Rail(rail) = &end.supply {
             node = with_flow(node, std::slice::from_ref(rail));
         }
@@ -551,6 +604,19 @@ mod tests {
         let opened = drawn(SIDES_MAX + 1, 0, &["net0"]);
         assert_eq!(opened.nodes()[0].folded, Some(false));
         assert_eq!(opened.nodes()[0].rows.len(), SIDES_MAX + 1);
+    }
+
+    #[test]
+    fn the_hover_text_says_where_a_double_click_starts() {
+        let drawn = drawn(0, 1, &[]);
+        let tooltips: Vec<&str> = drawn.nodes().iter().map(|n| &*n.tooltip).collect();
+        assert_eq!(
+            tooltips,
+            [
+                "Net. The trace starts here.",
+                "Pin. Double click: start the trace here."
+            ]
+        );
     }
 
     #[test]
