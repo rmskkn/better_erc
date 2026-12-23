@@ -1,11 +1,14 @@
 //! The Buses view on test schematics.
 
 use crate::support::{app, no_views, options, schematic, settle};
+use better_erc::analysis::buses::InterfaceKind;
 use better_erc_app::BetterErcApp;
-use better_erc_app::views::BusesView;
+use better_erc_app::views::{BusesFilter, BusesView};
 use egui::accesskit::Role;
+use egui::{Key, Modifiers};
 use egui_kittest::Harness;
 use egui_kittest::kittest::Queryable;
+use std::path::PathBuf;
 use ve_app::Layout;
 
 /// A multiplexer with three buses behind it, two of them with a device at 0x40
@@ -135,4 +138,71 @@ fn nothing_open_is_no_empty_table() {
     h.get_by_label("No project is open");
     let h = app(options(Vec::new(), no_views));
     assert!(h.query_by_label("No project is open").is_none());
+}
+
+/// The Buses page with its panel
+fn with_panel(paths: Vec<PathBuf>, layout: fn() -> Layout) -> Harness<'static, BetterErcApp> {
+    let mut options = options(paths, layout);
+    options.shell = options.shell.slot_panels(true, false);
+    let mut h = app(options);
+    h.key_press_modifiers(Modifiers::COMMAND, Key::Num6);
+    settle(&mut h);
+    h
+}
+
+/// Clicks a group of the panel, which is left of a box of the diagram with the same name
+fn click_group(h: &mut Harness<'static, BetterErcApp>, name: &str) {
+    let named = h.get_all_by_role_and_label(Role::Button, name);
+    let left = named.min_by(|a, b| a.rect().left().total_cmp(&b.rect().left()));
+    left.unwrap().click();
+    settle(h);
+}
+
+/// What the page is filtered by
+fn page_filter(h: &Harness<'static, BetterErcApp>) -> Option<BusesFilter> {
+    let session = h.state().session();
+    session.filters(&session.focus().scope).buses
+}
+
+#[test]
+fn a_bus_of_the_panel_shows_with_its_tree() {
+    let mut h = with_panel(vec![schematic(ADDRESSES)], buses_view);
+    assert!(!has_box(&h, "U5"));
+    click_group(&mut h, "/I2C_B");
+    let Some(BusesFilter::Bus(bus)) = page_filter(&h) else {
+        panic!("the page is filtered by the bus");
+    };
+    assert_eq!(bus.name, "/I2C_B");
+    assert!(has_box(&h, "U5") && !has_box(&h, "U1"));
+    h.snapshot("buses_panel");
+    click_group(&mut h, "/I2C_B");
+    assert_eq!(page_filter(&h), None);
+}
+
+#[test]
+fn a_kind_of_the_panel_shows_its_interfaces() {
+    let mut h = with_panel(vec![schematic(OTHERS)], buses_view);
+    assert!(h.query_by_role_and_label(Role::Button, "CAN").is_none());
+    click_group(&mut h, "UART");
+    let uart = BusesFilter::Interface(InterfaceKind::Uart);
+    assert_eq!(page_filter(&h), Some(uart));
+    h.get_by_label("/EXT_TX");
+    assert!(h.query_by_label("/SPI1_SCK").is_none());
+    h.snapshot("buses_panel_interfaces");
+    click_group(&mut h, "UART");
+    h.get_by_label("/SPI1_SCK");
+}
+
+#[test]
+fn the_panel_of_a_design_without_i2c_says_so() {
+    let h = with_panel(vec![schematic("dbg-11_uart_spi_resistors")], no_views);
+    h.get_by_label("No I2C bus");
+    assert!(h.query_by_role_and_label(Role::Button, "UART").is_some());
+    assert!(h.query_by_role_and_label(Role::Button, "SPI").is_some());
+}
+
+#[test]
+fn the_panel_without_a_project_says_so() {
+    let h = with_panel(Vec::new(), no_views);
+    h.get_by_label("No project is open");
 }
