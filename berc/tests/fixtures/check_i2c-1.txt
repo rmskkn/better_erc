@@ -4,12 +4,10 @@ I2C - I2C
   error      I2C-1 #e6r     I2C bus /I2C1: no pull-ups on SCL and SDA
                             net /SCL1, net /SDA1
                             fix: one pull-up pair per bus segment, to the IO rail of the devices on it
-  error      I2C-3 #z68     I2C bus /I2C2: pull-ups R202 and R201 meet on /I2C1_EN, which reaches no rail
-                            net /I2C1_EN, net /SCL2, net /SDA2, part R201, part R202
+  error      I2C-3 (2)      I2C bus …: pull-ups … meet on …, which reaches no rail
                             fix: pull up straight from the rail
-  error      I2C-3 #7df     I2C bus /I2C3: pull-ups R204 and R203 meet on /I2C3_P, which reaches no rail
-                            net /I2C3_P, net /SCL3, net /SDA3, part R203, part R204
-                            fix: pull up straight from the rail
+                            #z68  /I2C2 · R202 and R201 · /I2C1_EN (net /SCL2, net /SDA2)
+                            #7df  /I2C3 · R204 and R203 · /I2C3_P (net /SCL3, net /SDA3)
 
 Not run
   I2C-11   needs rail voltages: no rail name carries a voltage (`+3V3`, `VDD_1V8`, `-5V`); set them under `[nets]` in the project file (CFG-2) (the check looks at: the I2C buses with their pull-ups, the supply of each device, which rails can be off while others are on, and the part data of SCL and SDA)

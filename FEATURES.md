@@ -827,34 +827,35 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 ## Reports and calculators (`RPT`)
 
-- 📋 [RPT-1 Decoupling per net](features/rpt/RPT-1-decoupling-per-net.md): Decoupling capacitance per net, derated at working voltage.
-- 📋 [RPT-2 Consumption](features/rpt/RPT-2-consumption.md): Quiescent or consumption current for a chosen power state.
-- 📋 [RPT-3 DC-DC report](features/rpt/RPT-3-dc-dc-report.md): DC-DC: input and output caps, inductor value, saturation current.
-- 📋 [RPT-4 MOSFET losses](features/rpt/RPT-4-mosfet-losses.md): DC-DC power MOSFET losses.
-- 📋 [RPT-5 Rail sensitivity](features/rpt/RPT-5-rail-sensitivity.md): Rail sensitivity, such as a battery on 3V3 going down to 3 V or lower.
+- ✅ [RPT-1 Decoupling per net](features/rpt/RPT-1-decoupling-per-net.md): Decoupling capacitance per net, derated at working voltage.
+- 🚧 [RPT-2 Consumption](features/rpt/RPT-2-consumption.md): Quiescent or consumption current for a chosen power state.
+- ✅ [RPT-3 DC-DC report](features/rpt/RPT-3-dc-dc-report.md): DC-DC: input and output caps, inductor value, saturation current.
+- ✅ [RPT-4 MOSFET losses](features/rpt/RPT-4-mosfet-losses.md): DC-DC power MOSFET losses.
+- ✅ [RPT-5 Rail sensitivity](features/rpt/RPT-5-rail-sensitivity.md): Rail sensitivity, such as a battery on 3V3 going down to 3 V or lower.
 - ✅ [RPT-6 Voltage dividers](features/rpt/RPT-6-voltage-dividers.md): Voltage dividers: ratio, coefficient, tap voltage, and the highest voltage a chain of resistors takes.
-- 📋 [RPT-7 Divider bandwidth](features/rpt/RPT-7-divider-bandwidth.md): Divider with a cap: bandwidth.
-- 📋 [RPT-8 Zener across a divider](features/rpt/RPT-8-zener-across-a-divider.md): Zener in parallel with a voltage divider: offset graph.
-- 📋 [RPT-9 Filter characteristics](features/rpt/RPT-9-filter-characteristics.md): Filter characteristics.
-- 📋 [RPT-10 Op-amp report](features/rpt/RPT-10-op-amp-report.md): Op-amp: gain, mode, rail-to-rail, leakage, offset, transfer function.
-- 📋 [RPT-11 Shunt ranges](features/rpt/RPT-11-shunt-ranges.md): Shunt voltages with optional amplifier: resulting values and current ranges.
-- 📋 [RPT-12 Resistance between nets](features/rpt/RPT-12-resistance-between-nets.md): Resistance between two nets through connectors, resistors, FETs, switches, zeners.
+- ✅ [RPT-7 Divider bandwidth](features/rpt/RPT-7-divider-bandwidth.md): Divider with a capacitor: corner frequency, pass-band gain, gain and phase over frequency.
+- ✅ [RPT-8 Zener across a divider](features/rpt/RPT-8-zener-across-a-divider.md): Zener in parallel with a voltage divider: offset graph.
+- ✅ [RPT-9 Filter characteristics](features/rpt/RPT-9-filter-characteristics.md): RC and LC filters: corner frequencies, pass-band gain, resonance and its peak, gain and phase over frequency.
+- ✅ [RPT-10 Op-amp report](features/rpt/RPT-10-op-amp-report.md): Op-amp: gain, mode, rail-to-rail, leakage, offset, transfer function.
+- ✅ [RPT-11 Shunt ranges](features/rpt/RPT-11-shunt-ranges.md): Shunt voltages with optional amplifier: resulting values and current ranges.
+- 🚧 [RPT-12 Resistance between nets](features/rpt/RPT-12-resistance-between-nets.md): Resistance between two nets through connectors, resistors, FETs, switches, zeners.
 - 🚧 [RPT-13 Programmer report](features/rpt/RPT-13-programmer-report.md): Programmer report: a controller's pins, conflicts, free pins, I2C addresses, limits and alternate functions as Markdown.
 - 📋 [RPT-14 Logic truth tables](features/rpt/RPT-14-logic-truth-tables.md): Logic ICs: truth tables across several ICs.
 - 📋 [RPT-15 Test point coverage](features/rpt/RPT-15-test-point-coverage.md): Test points vs nets: power nets and buses without a test point.
 - 🚧 [RPT-16 Netlist change report](features/rpt/RPT-16-netlist-change-report.md): Netlist change report: `berc diff --nets A B` between two files.
 - 📋 [RPT-17 BOM change report](features/rpt/RPT-17-bom-change-report.md): BOM change report.
 - 📋 [RPT-18 Revision page](features/rpt/RPT-18-revision-page.md): Revision page: group net changes, add descriptions.
-- 📋 [RPT-19 Revision resistors](features/rpt/RPT-19-revision-resistors.md): Revision resistor calculator (table to alpha or numeric value).
+- ✅ [RPT-19 Revision resistors](features/rpt/RPT-19-revision-resistors.md): Revision resistor calculator (table to alpha or numeric value).
 - 🚧 [RPT-20 Batch mode](features/rpt/RPT-20-batch-mode.md): Batch mode: `berc check PROJECT` with formats, baseline and exit codes.
 - 📋 [RPT-21 Origin of a finding](features/rpt/RPT-21-origin-of-a-finding.md): Mark findings as found by hand-written rules or by AI.
 - ✅ [RPT-22 Run report](features/rpt/RPT-22-run-report.md): Report of a run: JSON with a versioned schema and a text rendering.
 - ✅ [RPT-23 Baseline delta](features/rpt/RPT-23-baseline-delta.md): Baseline delta: each finding new or unchanged against a previous report, fixed ones listed.
 - ✅ [RPT-24 SARIF output](features/rpt/RPT-24-sarif-output.md): SARIF 2.1.0 output for GitHub code scanning.
 - ✅ [RPT-25 Markdown report](features/rpt/RPT-25-markdown-report.md): Markdown report for a pull request comment.
-- 📋 [RPT-26 Passive calculators](features/rpt/RPT-26-passive-calculators.md): Passive calculators: leakage, electrolytic life, resistor drift, NTC self-heating, pulse energy; shared by the PAS and RATE checks.
+- ✅ [RPT-26 Passive calculators](features/rpt/RPT-26-passive-calculators.md): Passive calculators: leakage, electrolytic life, resistor drift, NTC self-heating, pulse energy; shared by the PAS and RATE checks.
 - ✅ [RPT-27 Short finding ids](features/rpt/RPT-27-short-finding-ids.md): Short finding ids (`BOM-14 #2s5`), unique in a run and stable while the finding stays.
-- ✅ [RPT-28 Merged repeats](features/rpt/RPT-28-merged-repeats.md): Repeats merged in text and Markdown: three findings per check and severity, the rest on one line.
+- 🚧 [RPT-28 Similar findings as one block](features/rpt/RPT-28-merged-repeats.md): Findings of one check that say the same are one block in text, Markdown and the workspace query, every one named.
+- 🚧 [RPT-29 Consequences under their cause](features/rpt/RPT-29-consequences-under-their-cause.md): A finding that follows from another check's finding is shown under it, and raises its severity.
 
 ## Views (`VIEW`)
 

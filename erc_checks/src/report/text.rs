@@ -164,8 +164,15 @@ fn write_consequences(out: &mut String, shown: &Shown, st: &Styles, render: Rend
         )
         .unwrap();
         if render.merge {
-            let subjects: Vec<String> = f.subjects.iter().map(ToString::to_string).collect();
-            writeln!(out, "{INDENT}  {}", subjects.join(", ")).unwrap();
+            let unnamed: Vec<String> = f
+                .subjects
+                .iter()
+                .filter(|s| !f.message.contains(&s.name))
+                .map(ToString::to_string)
+                .collect();
+            if !unnamed.is_empty() {
+                writeln!(out, "{INDENT}  {}", unnamed.join(", ")).unwrap();
+            }
             write_waiver(out, f);
         } else {
             write_details(out, f, st, render.related);

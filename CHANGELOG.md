@@ -14,6 +14,12 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 ### Added
 
 - `VIEW-43`: An icon shows the type of each part, in the Parts view and the inspector.
+- `RPT-29`: A finding that follows from another is shown under it, and the cause takes the highest severity.
+- `RPT-29`: JSON and SARIF mark a consequence with `folded_into` and a raised finding with `own_severity`.
+
+### Changed
+
+- `RPT-28`: Text and Markdown show similar findings as one block that names every one of them.
 
 ## [0.19.0] - 2026-12-23
 

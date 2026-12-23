@@ -36,6 +36,9 @@ struct ExpectFinding {
     confidence: String,
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     also: Vec<String>,
+    /// The check whose finding names the cause of this one, which is folded under it
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    cause: Option<String>,
 }
 
 fn certain() -> String {
@@ -65,6 +68,7 @@ fn actual(report: &Report) -> Expect {
             }
             .into(),
             also: f.also.clone(),
+            cause: f.folded_into.as_ref().map(|c| c.check.clone()),
         })
         .collect();
     findings.sort();
@@ -91,6 +95,9 @@ fn write_sidecar(path: &Path, name: &str, e: &Expect) {
         }
         if !f.also.is_empty() {
             writeln!(out, "also = {:?}", f.also).unwrap();
+        }
+        if let Some(cause) = &f.cause {
+            writeln!(out, "cause = {cause:?}").unwrap();
         }
     }
     for n in &e.not_run {

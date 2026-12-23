@@ -39,6 +39,14 @@ pub struct Member {
     pub values: Vec<String>,
 }
 
+/// The findings whose messages have the same fixed texts
+struct Shape<'m> {
+    /// The severity, then the place of the check
+    order: (Severity, usize),
+    texts: Vec<&'m str>,
+    members: Vec<Member>,
+}
+
 /// The blocks of a list of findings: worst first, and as the list has them within one severity. A check's blocks of
 /// one severity follow each other.
 pub fn blocks(list: &[Statement]) -> Vec<Block> {
@@ -48,23 +56,27 @@ pub fn blocks(list: &[Statement]) -> Vec<Block> {
         checks.entry((s.severity, s.check)).or_insert(next);
     }
     let mut places: BTreeMap<(Severity, usize, Vec<&str>), usize> = BTreeMap::new();
-    let mut found: Vec<((Severity, usize), Vec<&str>, Vec<Member>)> = Vec::new();
+    let mut found: Vec<Shape> = Vec::new();
     for (at, s) in list.iter().enumerate() {
         let (texts, values) = split(s.message, &s.names);
         let check = checks[&(s.severity, s.check)];
         let place = *places
             .entry((s.severity, check, texts.clone()))
             .or_insert_with(|| {
-                found.push(((s.severity, check), texts, Vec::new()));
+                found.push(Shape {
+                    order: (s.severity, check),
+                    texts,
+                    members: Vec::new(),
+                });
                 found.len() - 1
             });
         let values = values.into_iter().map(str::to_owned).collect();
-        found[place].2.push(Member { at, values });
+        found[place].members.push(Member { at, values });
     }
-    found.sort_by_key(|(order, ..)| *order);
+    found.sort_by_key(|s| s.order);
     found
         .into_iter()
-        .map(|(_, texts, members)| block(&texts, members))
+        .map(|s| block(&s.texts, s.members))
         .collect()
 }
 
@@ -155,18 +167,23 @@ fn is_value(word: &str) -> bool {
 fn is_list(between: &str) -> bool {
     matches!(
         between,
-        ", " | " and " | " or " | ", and " | ", or " | "/" | " / " | " (" | ") "
+        ", " | " and " | " or " | ", and " | ", or " | "/" | " / "
     )
 }
 
-/// The length of ` (CP)` at the start of `rest`, a word in brackets that tells more of the name before it
+/// The length of ` (CP)` or ` (10 kΩ)` at the start of `rest`: a word or a value in brackets that tells more of the
+/// name before it
 fn bracketed(rest: &str) -> usize {
     let Some(inner) = rest.strip_prefix(" (") else {
         return 0;
     };
-    match inner.find(|c: char| c.is_whitespace() || c == ')') {
-        Some(end) if inner[end..].starts_with(')') => 2 + end + 1,
-        _ => 0,
+    let end = inner.find(')').unwrap_or(0);
+    let value = inner.starts_with(|c: char| c.is_ascii_digit());
+    let words = inner[..end].split_whitespace().count();
+    if words == 1 || (words == 2 && value) {
+        2 + end + 1
+    } else {
+        0
     }
 }
 
@@ -260,6 +277,31 @@ mod tests {
             [(
                 "… have no value".to_owned(),
                 vec![(0, "R1, R2 and R3".to_owned()), (1, "R4 and R5".to_owned())]
+            )]
+        );
+    }
+
+    #[test]
+    fn a_value_in_brackets_belongs_to_the_name_before_it() {
+        let list = [
+            of(
+                "MUX-4",
+                Error,
+                "PF2 is pulled to GND by R1 (10 kΩ): held",
+                &["R1"],
+            ),
+            of(
+                "MUX-4",
+                Error,
+                "PF2 is pulled to GND by R4 (4.7 kΩ): held",
+                &["R4"],
+            ),
+        ];
+        assert_eq!(
+            told(&list),
+            [(
+                "PF2 is pulled to GND by …: held".to_owned(),
+                vec![(0, "R1 (10 kΩ)".to_owned()), (1, "R4 (4.7 kΩ)".to_owned())]
             )]
         );
     }

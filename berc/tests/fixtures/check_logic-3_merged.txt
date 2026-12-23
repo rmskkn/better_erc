@@ -1,18 +1,15 @@
 logic-3_fan_out (kicad: 1 sheets, 9 parts, 10 nets)
 
 IO - Default states and pulls
-  warning    IO-1 #rpm      U6.3 (CP) on unconnected-(U6-CP-Pad3): nothing drives the net, the input floats
-                            net unconnected-(U6-CP-Pad3), pin U6.3
+  warning    IO-1 (5)       … on …: nothing drives the net, the input floats
                             fix: a driver, or a pull to the safe level
-  warning    IO-1 #rjt      U7.3 (CP) on unconnected-(U7-CP-Pad3): nothing drives the net, the input floats
-                            net unconnected-(U7-CP-Pad3), pin U7.3
-                            fix: a driver, or a pull to the safe level
-  warning    IO-1 #mv5      U8.3 (CP) on unconnected-(U8-CP-Pad3): nothing drives the net, the input floats
-                            net unconnected-(U8-CP-Pad3), pin U8.3
-                            fix: a driver, or a pull to the safe level
-  warning    IO-1           2 more of the same: U9.3, U9.5
+                            #rpm  U6.3 (CP) · unconnected-(U6-CP-Pad3)
+                            #rjt  U7.3 (CP) · unconnected-(U7-CP-Pad3)
+                            #mv5  U8.3 (CP) · unconnected-(U8-CP-Pad3)
+                            #6rw  U9.3 (CP) · unconnected-(U9-CP-Pad3)
+                            #5pk  U9.5 (OE) · unconnected-(U9-OE-Pad5)
 
 Notes
   coverage logic-3_fan_out: part classes: 1 of 9 parts have a class from the library symbol or its description (8 by designator prefix, assumed; 0 unknown); checks ran on those
 
-0 errors, 5 warnings, 0 suggestions, 0 info, 0 candidates · 2 merged (--no-merge shows all) · checks: 1 ran, 0 not run, N planned · N ms
+0 errors, 5 warnings, 0 suggestions, 0 info, 0 candidates · checks: 1 ran, 0 not run, N planned · N ms
