@@ -1,8 +1,9 @@
-//! What the view asks.
+//! What the view and the panel ask.
 
-use crate::session::Query;
-use better_erc::diff::revision::{DesignDiff, Revision, RevisionError, compare};
-use better_erc::workspace::Selection;
+use super::rows::Changes;
+use crate::session::{Query, Reply, Session};
+use better_erc::diff::revision::{Revision, RevisionError, compare};
+use better_erc::workspace::{ProjectName, Scope, Selection};
 
 /// What changed from an older revision to the project selected
 #[derive(Clone, Debug, PartialEq, Eq, Hash)]
@@ -11,12 +12,22 @@ pub struct CompareQuery {
 }
 
 impl Query for CompareQuery {
-    /// `None` when no project is selected; the first one is compared
-    type Answer = Option<Result<DesignDiff, RevisionError>>;
+    /// `None` when no project is selected
+    type Answer = Option<Result<Changes, RevisionError>>;
 
     fn run(&self, on: &Selection) -> Self::Answer {
         let snapshot = &on.projects.first()?.snapshot;
         let main = snapshot.dir.join(&snapshot.main);
-        Some(compare(&snapshot.design, &main, &self.old))
+        let diff = compare(&snapshot.design, &main, &self.old);
+        Some(diff.map(|diff| Changes::new(&diff, on)))
     }
+}
+
+/// What changed in `project` since `old`, asked with the boards linked to it: a net's members on them light up too
+pub(super) fn changes(
+    session: &Session,
+    project: &ProjectName,
+    old: Revision,
+) -> Reply<<CompareQuery as Query>::Answer> {
+    session.ask(&Scope::System(project.clone()), &CompareQuery { old })
 }
