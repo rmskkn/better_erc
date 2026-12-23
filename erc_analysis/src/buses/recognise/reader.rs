@@ -122,8 +122,8 @@ impl<'a> Reader<'a> {
         parts.filter(|p| self.is_member(*p)).collect()
     }
 
-    /// The members on a net and on those that series parts join to it
-    fn ends(&self, net: NetId) -> BTreeSet<PartId> {
+    /// A net and those that series parts join to it
+    fn joined(&self, net: NetId) -> BTreeSet<NetId> {
         let mut nets = BTreeSet::from([net]);
         let mut open = vec![net];
         while let Some(net) = open.pop() {
@@ -133,7 +133,13 @@ impl<'a> Reader<'a> {
                 }
             }
         }
-        nets.into_iter().flat_map(|n| self.members(n)).collect()
+        nets
+    }
+
+    /// The members on a net and on those that series parts join to it
+    fn ends(&self, net: NetId) -> BTreeSet<PartId> {
+        let nets = self.joined(net).into_iter();
+        nets.flat_map(|n| self.members(n)).collect()
     }
 
     /// The ways from a net on to others: resistors up to `ohms_max`, what has no resistance, the coupling capacitors of a
@@ -185,12 +191,13 @@ impl<'a> Reader<'a> {
         Some((words::read(own)?, sheet.to_owned()))
     }
 
-    /// Whether a net ends at an Ethernet PHY alone: a strap, or a line that its mode leaves unused
+    /// Whether a net ends at one Ethernet PHY alone: a strap, or a line that its mode leaves unused
     fn is_strap(&self, net: NetId) -> bool {
         let is_phy = |part: &PartId| self.uses(*part).contains(&Use::EthernetPhy);
         let is_probe = |part: &PartId| self.class(*part) == PartClass::TestPoint;
         let ends = self.ends(net);
-        ends.iter().any(is_phy) && ends.iter().all(|p| is_phy(p) || is_probe(p))
+        ends.iter().filter(|p| is_phy(p)).count() == 1
+            && ends.iter().all(|p| is_phy(p) || is_probe(p))
     }
 
     /// Whether the name of a net says that it is no line
@@ -235,7 +242,7 @@ impl<'a> Reader<'a> {
             self.settle_direction(&readings, &mut word, &mut told);
         }
         if kind == InterfaceKind::Uart && told == Told::NetName && !is_sure {
-            self.settle_side(net, &readings, &mut word, &mut told);
+            self.settle_side(net, &mut word, &mut told);
         }
         let mut ties = BTreeSet::from([Tie::Net(net)]);
         if let Some((name, sheet)) = named.filter(|(name, _)| family(name.kind) == kind) {
@@ -276,9 +283,9 @@ impl<'a> Reader<'a> {
         }
     }
 
-    /// The signal of a UART line from the controller's side where the net is named from the other: the pins on it have
-    /// to agree
-    fn settle_side(&self, net: NetId, readings: &[Reading], word: &mut Word, told: &mut Told) {
+    /// The signal of a UART line from the controller's side where the net is named from the other: the pins on it
+    /// and behind its series resistors have to agree
+    fn settle_side(&self, net: NetId, word: &mut Word, told: &mut Told) {
         let pair = match &*word.signal {
             "TX" | "RX" => ["TX", "RX"],
             "RTS" | "CTS" => ["RTS", "CTS"],
@@ -291,10 +298,14 @@ impl<'a> Reader<'a> {
         {
             return;
         }
+        let nets = self.joined(net).into_iter();
+        let readings = nets.flat_map(|n| self.pins(n).filter_map(move |p| self.pin(n, p)));
+        let readings: Vec<Reading> = readings.collect();
         // The pins of a connector may be named from either side
         let sided = readings
             .iter()
-            .filter(|r| self.class(r.part).is_ic() && pair.contains(&&*r.word.signal));
+            .filter(|r| r.word.kind == InterfaceKind::Uart && self.class(r.part).is_ic())
+            .filter(|r| pair.contains(&&*r.word.signal));
         let sided: Vec<&Reading> = sided.collect();
         let Some(first) = sided.first() else {
             return;

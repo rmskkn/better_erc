@@ -211,6 +211,12 @@ pub(super) fn read_as(use_: Use, name: &str) -> Option<Word> {
         }
         // Either interface of a part with both, as its strap pins say
         Use::SpiDevice { .. } if is_i2c(name) => None,
+        // `COL/CRS_DV` of a PHY: the first is a line of MII only
+        Use::EthernetPhy => {
+            let mut words = name.split('/').filter_map(|one| function(use_, one));
+            let first = words.next()?;
+            Some(words.find(|w| w.signal == "CRS_DV").unwrap_or(first))
+        }
         _ => name.split('/').find_map(|one| function(use_, one)),
     }
 }
@@ -412,6 +418,7 @@ mod tests {
             (Use::Audio { sck: true }, "SCK", I2s, "BCLK"),
             (Use::Audio { sck: false }, "DIN", I2s, "SD"),
             (Use::SpiDevice { ce: true }, "~{CE}", Spi, "CS"),
+            (Use::EthernetPhy, "COL/CRS_DV/MODE2", Rmii, "CRS_DV"),
             (SPI, "SO/IO_{1}", Spi, "MISO"),
             (SPI, "~{WP}/IO_{2}", Spi, "IO2"),
             (SPI, "DI(IO0)", Spi, "MOSI"),
