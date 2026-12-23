@@ -9,17 +9,22 @@ use crate::entry::{Cell, Entry, Figure, Table};
 use crate::input::{InputKind, InputSpec, Inputs};
 use crate::reading::{Known, Missing, Reading, Spread, compute};
 use crate::registry::{Answer, Calculation};
-use crate::sag::{Stretch, Supplies, from_figure, is_backup, stated, stated_current};
+use crate::sag::{
+    Feeder, Stretch, Supplies, from_figure, is_backup, stated, stated_current, unfed_note,
+};
 use crate::unit::Unit;
 use erc_analysis::conduction::{Edge, Element};
 use erc_analysis::graph::net_pins;
 use erc_analysis::pins::{Drive, named_pins};
 use erc_analysis::power_tree::{Converter, ConverterKind};
-use erc_model::{NetId, PartId, PinId};
+use erc_model::class::DiodeKind;
+use erc_model::{NetId, PartClass, PartId, PinId};
 use std::collections::{BTreeMap, BTreeSet};
 
 /// The resistance that a link of 0 Ω counts with
 const LINK_OHMS: f64 = 1e-3;
+/// Two nets within this many volts of each other pass no current through a diode
+const SAME_VOLTS: f64 = 1e-3;
 /// The efficiency of a switching converter when none is given, percent
 const EFFICIENCY_ASSUMED: f64 = 85.0;
 
@@ -187,20 +192,65 @@ struct Draw {
     stated: Option<Known>,
     /// The parts whose current is not known
     unknown: BTreeSet<PartId>,
+    /// The connectors that hand the supply on to what is not on the board
+    outlets: BTreeSet<PartId>,
+}
+
+impl Draw {
+    fn is_empty(&self) -> bool {
+        self.rows.is_empty() && self.switched.is_empty() && self.counted.is_err()
+    }
+
+    /// Whether the current of one part at least is known
+    fn is_known(&self) -> bool {
+        let mut rows = self.rows.iter().chain(&self.switched);
+        self.counted.is_ok() || rows.any(|r| r.current.is_ok())
+    }
+}
+
+/// What a converter takes from its input
+#[derive(Default)]
+struct Taken {
+    row: Option<Row>,
+    /// The parts behind it whose current is not known
+    unknown: BTreeSet<PartId>,
+    /// The connectors behind it
+    outlets: BTreeSet<PartId>,
+}
+
+impl Taken {
+    fn row(row: Row) -> Self {
+        Self {
+            row: Some(row),
+            ..Self::default()
+        }
+    }
 }
 
 fn run(cx: &Circuit, inputs: &Inputs) -> Answer {
     let supplies = Supplies::of(cx);
     let consumers = Consumers::of(cx, &supplies, inputs);
-    let roots = supplies.roots().into_iter();
-    let entries = roots.filter_map(|root| {
-        let draw = consumers.draw(root, &mut BTreeSet::new())?;
-        Some(consumers.entry(root, &draw))
-    });
+    let (fed, unfed) = supplies.rails();
+    let mut entries = Vec::new();
+    let mut unknown = Vec::new();
+    for root in fed {
+        match consumers.draw(root, &mut BTreeSet::new()) {
+            Some(draw) if draw.is_known() => entries.push(consumers.entry(root, &draw)),
+            Some(_) => unknown.push(root),
+            None => {}
+        }
+    }
     let mut answer = Answer::of(
-        entries.collect(),
-        "The board has no supply that is on with an IC, a converter, an LED or resistors on it.",
+        entries,
+        "The board has no supply that is on with an IC and a known current on it.",
     );
+    if !unknown.is_empty() {
+        answer.notes.push(format!(
+            "No source states the current of any part on these supplies: {}.",
+            supplies.names(&unknown)
+        ));
+    }
+    answer.notes.extend(unfed_note(&supplies, &unfed));
     answer.notes.extend(consumers.notes);
     answer
 }
@@ -304,12 +354,21 @@ impl<'a> Consumers<'a> {
     fn resistors(&mut self) {
         for island in self.islands() {
             let pulls = self.pulls(&island);
+            let clamp = self.clamp(&island);
             for group in island.ends.iter().copied().flatten() {
                 if self.supplies.is_off(group) {
                     continue;
                 }
                 let part = island.links[0].part;
                 let names = self.names(island.links.iter().map(|l| l.part));
+                if let Some(clamp) = clamp {
+                    let clamp = self.cx.part_name(clamp);
+                    let current = Err(Missing::new(format!(
+                        "{clamp} conducts beside {names}, and what it takes is not worked out here."
+                    )));
+                    self.add(group, false, part, format!("{names} with {clamp}"), current);
+                    continue;
+                }
                 if island.ends.len() > 1 {
                     let current = self.island_current(&island, group, &BTreeSet::new());
                     // A lower rail takes current from the network instead
@@ -404,6 +463,54 @@ impl<'a> Consumers<'a> {
         island.nets.iter().copied().filter(is_pulled).collect()
     }
 
+    /// A diode or Zener diode that conducts at a net of an island, or may: the resistors alone do not tell the current
+    /// then. A TVS is made not to conduct in use, and an LED has a row of its own.
+    fn clamp(&self, island: &Island) -> Option<PartId> {
+        let cx = self.cx;
+        let supplies: Vec<usize> = island.ends.iter().copied().flatten().collect();
+        let nominal = |r: Reading| r.ok().map(|k| k.spread.nominal);
+        let volts: Option<Vec<f64>> = supplies
+            .iter()
+            .map(|g| nominal(self.volts(Some(*g))))
+            .collect();
+        let ohms: Option<Vec<f64>> = island.links.iter().map(|l| nominal(self.ohms(l))).collect();
+        let nodes = volts.zip(ohms).map(|(volts, ohms)| {
+            self.network(island, &supplies, &BTreeSet::new())
+                .node_volts(&volts, &ohms)
+        });
+        let at = |net: NetId| match self.terminal(net) {
+            Some(terminal) => nominal(self.volts(terminal)),
+            None => {
+                let place = island.nets.iter().position(|n| *n == net)?;
+                nodes.as_ref().map(|n| n[supplies.len() + 1 + place])
+            }
+        };
+        let is_known = |net: NetId| self.terminal(net).is_some() || island.nets.contains(&net);
+        let conducts = |edge: &&Edge| {
+            let class = cx.classes.get(edge.part);
+            let is_tvs = matches!(
+                class,
+                PartClass::Diode {
+                    kind: Some(DiodeKind::Tvs { .. })
+                }
+            );
+            let is_zener = edge.element == Element::Zener;
+            let is_diode = is_zener || edge.element == Element::Diode;
+            if !is_diode || is_tvs || class.is_led() || !is_known(edge.a) || !is_known(edge.b) {
+                return false;
+            }
+            let Some((anode, cathode)) = at(edge.a).zip(at(edge.b)) else {
+                return is_zener;
+            };
+            let breakdown = stated(cx, edge.part, "zener_voltage", Unit::Volt);
+            let breakdown = breakdown.map_or(0.0, |k| k.spread.low);
+            anode - cathode > SAME_VOLTS
+                || (is_zener && cathode - anode > breakdown.max(SAME_VOLTS))
+        };
+        let mut edges = island.nets.iter().flat_map(|n| cx.conduction.edges_at(*n));
+        edges.find(conducts).map(|e| e.part)
+    }
+
     /// The IC pin that can drive a net
     fn driver(&self, net: NetId) -> Option<PinId> {
         let cx = self.cx;
@@ -414,30 +521,37 @@ impl<'a> Consumers<'a> {
         net_pins(cx.board(), net).find(drives)
     }
 
-    /// The current that a supply gives into an island; with nets pulled to ground, what that adds
-    fn island_current(&self, island: &Island, group: usize, pulls: &BTreeSet<NetId>) -> Reading {
-        let supplies: Vec<usize> = island.ends.iter().copied().flatten().collect();
+    /// The resistors of an island with its supplies as fixed nodes, some of its nets taken to ground
+    fn network(&self, island: &Island, supplies: &[usize], pulls: &BTreeSet<NetId>) -> Network {
         let fixed = supplies.len() + 1;
         let node = |net: NetId| match self.terminal(net) {
+            _ if pulls.contains(&net) => 0,
             Some(None) => 0,
             Some(Some(group)) => 1 + supplies.iter().position(|g| *g == group).unwrap_or(0),
             None => fixed + island.nets.iter().position(|n| *n == net).unwrap_or(0),
         };
-        let network = |pulls: &BTreeSet<NetId>| {
-            let at = |net: NetId| if pulls.contains(&net) { 0 } else { node(net) };
-            Network {
-                fixed,
-                free: island.nets.len(),
-                links: island.links.iter().map(|l| (at(l.a), at(l.b))).collect(),
-            }
-        };
-        let (usual, pulled) = (network(&BTreeSet::new()), network(pulls));
+        Network {
+            fixed,
+            free: island.nets.len(),
+            links: island
+                .links
+                .iter()
+                .map(|l| (node(l.a), node(l.b)))
+                .collect(),
+        }
+    }
+
+    /// The current that a supply gives into an island; with nets pulled to ground, what that adds
+    fn island_current(&self, island: &Island, group: usize, pulls: &BTreeSet<NetId>) -> Reading {
+        let supplies: Vec<usize> = island.ends.iter().copied().flatten().collect();
+        let usual = self.network(island, &supplies, &BTreeSet::new());
+        let pulled = self.network(island, &supplies, pulls);
         let mut from: Vec<Reading> = supplies.iter().map(|g| self.volts(Some(*g))).collect();
         from.extend(island.links.iter().map(|l| self.ohms(l)));
         let own = 1 + supplies.iter().position(|g| *g == group).unwrap_or(0);
         let from: Vec<&Reading> = from.iter().collect();
         compute(Unit::Ampere, &from, |v| {
-            let (volts, ohms) = v.split_at(fixed - 1);
+            let (volts, ohms) = v.split_at(supplies.len());
             let current = match pulls.is_empty() {
                 true => usual.drawn(own, volts, ohms),
                 false => pulled.drawn(own, volts, ohms) - usual.drawn(own, volts, ohms),
@@ -461,15 +575,16 @@ impl<'a> Consumers<'a> {
     /// The LEDs, each series path once
     fn leds(&mut self) {
         let cx = self.cx;
-        let mut seen: BTreeSet<PinId> = BTreeSet::new();
+        // By both pins: several LEDs of one part may have an anode in common
+        let mut seen: BTreeSet<(PinId, PinId)> = BTreeSet::new();
         let is_led = |e: &&Edge| e.element == Element::Diode && cx.classes.get(e.part).is_led();
         for led in cx.conduction.edges.iter().filter(is_led) {
-            if seen.contains(&led.pins.0) {
+            if seen.contains(&led.pins) {
                 continue;
             }
             let (up, down) = (self.way(led, true), self.way(led, false));
             let diodes: Vec<Edge> = [&up.diodes[..], &[*led], &down.diodes[..]].concat();
-            seen.extend(diodes.iter().map(|d| d.pins.0));
+            seen.extend(diodes.iter().map(|d| d.pins));
             let supply = |end: End| match end {
                 End::At(terminal) => terminal,
                 End::Pin(pin) => {
@@ -670,7 +785,37 @@ impl<'a> Consumers<'a> {
         })
     }
 
-    /// What a supply gives with everything behind it; `None` when nothing takes current there
+    /// The connectors on a rail that the board makes or passes on, which hand it to something else
+    fn outlets(&self, stretch: &Stretch) -> BTreeSet<PartId> {
+        let cx = self.cx;
+        let mut nets = stretch.nets.iter();
+        if stretch.from.is_none() && !nets.any(|n| cx.tree.made_by(*n).is_some()) {
+            return BTreeSet::new();
+        }
+        let pins = stretch.nets.iter().flat_map(|n| net_pins(cx.board(), *n));
+        let parts = pins.map(|p| cx.board().pin(p).part);
+        parts
+            .filter(|p| cx.view.fitted(*p) && cx.classes.get(*p).is_connector())
+            .collect()
+    }
+
+    /// The load of a group that a supply feeds beside others
+    fn shared_load(&self, part: PartId, rail: NetId, behind: usize) -> Row {
+        let cx = self.cx;
+        let net = cx.net_name(self.supplies.name(behind));
+        let feeders = self.supplies.feeders(behind);
+        let names = self.names(feeders.iter().map(|f| f.part));
+        Row {
+            part,
+            rail,
+            what: format!("Load on {net}"),
+            current: Err(Missing::new(format!(
+                "{names} feed {net} together, and no source states how they share its current."
+            ))),
+        }
+    }
+
+    /// What a supply gives with everything behind it; `None` for a net that is no supply and one looked at already
     fn draw(&self, root: usize, seen: &mut BTreeSet<usize>) -> Option<Draw> {
         if !self.supplies.is_supply(root) || !seen.insert(root) {
             return None;
@@ -683,6 +828,7 @@ impl<'a> Consumers<'a> {
             counted: Err(Missing::new("Nothing on this supply has a known current.")),
             stated: stated_current(cx, &stretches[0].nets),
             unknown: BTreeSet::new(),
+            outlets: BTreeSet::new(),
             stretches: Vec::new(),
         };
         let mut counted: Vec<Reading> = Vec::new();
@@ -704,13 +850,20 @@ impl<'a> Consumers<'a> {
                     .unwrap_or_default()
             };
             let mut rows = of(&self.rows);
-            for (row, behind) in self.converters(stretch, seen) {
+            for taken in self.converters(stretch, seen) {
                 if !is_covered {
-                    draw.unknown.extend(behind);
+                    draw.unknown.extend(taken.unknown);
+                    draw.outlets.extend(taken.outlets);
                 }
-                rows.push(row);
+                rows.extend(taken.row);
+            }
+            for (part, behind) in group.map_or_else(Vec::new, |g| self.supplies.shared(g)) {
+                if self.draw(behind, seen).is_some_and(|d| !d.is_empty()) {
+                    rows.push(self.shared_load(part, stretch.net, behind));
+                }
             }
             if !is_covered {
+                draw.outlets.extend(self.outlets(stretch));
                 let missing = rows.iter().filter(|r| r.current.is_err()).map(|r| r.part);
                 draw.unknown.extend(missing);
                 let known = rows.iter().filter(|r| r.current.is_ok());
@@ -720,9 +873,6 @@ impl<'a> Consumers<'a> {
             draw.switched.extend(of(&self.switched));
         }
         seen.remove(&root);
-        if draw.rows.is_empty() && draw.switched.is_empty() && counted.is_empty() {
-            return None;
-        }
         if !counted.is_empty() {
             let from: Vec<&Reading> = counted.iter().collect();
             draw.counted = compute(Unit::Ampere, &from, |v| v.iter().sum());
@@ -731,16 +881,14 @@ impl<'a> Consumers<'a> {
         Some(draw)
     }
 
-    /// What the converters on a stretch take, each with the parts behind it whose current is not known
-    fn converters(
-        &self,
-        stretch: &Stretch,
-        seen: &mut BTreeSet<usize>,
-    ) -> Vec<(Row, BTreeSet<PartId>)> {
+    /// What the converters on a stretch take
+    fn converters(&self, stretch: &Stretch, seen: &mut BTreeSet<usize>) -> Vec<Taken> {
         let cx = self.cx;
         let group = self.supplies.group(stretch.net);
         let mut out = Vec::new();
         let mut own = BTreeSet::new();
+        // Converters in parallel have one load
+        let mut loads = BTreeSet::new();
         let is_on = |c: &&Converter| c.inputs.iter().any(|n| stretch.nets.contains(n));
         for c in cx.tree.converters.iter().filter(is_on) {
             let row = |what: String, current: Reading| Row {
@@ -760,10 +908,7 @@ impl<'a> Consumers<'a> {
                     (None, Some(group)) => Err(self.no_current(c.part, group)),
                     (None, None) => continue,
                 };
-                out.push((
-                    row("Own supply current".to_owned(), current),
-                    BTreeSet::new(),
-                ));
+                out.push(Taken::row(row("Own supply current".to_owned(), current)));
             }
             // A load switch passes its load on: the parts behind it are in the stretches
             if !is_main || c.kind == ConverterKind::LoadSwitch {
@@ -773,19 +918,33 @@ impl<'a> Consumers<'a> {
                 let current = Err(Missing::new(format!(
                     "The current through {name} depends on the state of the battery."
                 )));
-                out.push((row("Charging current".to_owned(), current), BTreeSet::new()));
+                out.push(Taken::row(row("Charging current".to_owned(), current)));
                 continue;
             }
             let Some(output) = c.output else { continue };
             let Some(behind) = self.supplies.group(output) else {
                 continue;
             };
-            if self.supplies.is_off(behind) {
+            if self.supplies.is_off(behind) || loads.contains(&behind) {
                 continue;
             }
             let Some(draw) = self.draw(behind, seen) else {
                 continue;
             };
+            loads.insert(behind);
+            if draw.is_empty() {
+                out.push(Taken {
+                    outlets: draw.outlets,
+                    ..Taken::default()
+                });
+                continue;
+            }
+            let feeders = self.supplies.feeders(behind);
+            let is_like = |f: &Feeder| f.kind == Some(c.kind) && f.from == group;
+            if !feeders.iter().all(is_like) {
+                out.push(Taken::row(self.shared_load(c.part, stretch.net, behind)));
+                continue;
+            }
             let current = match c.kind {
                 ConverterKind::Linear => draw.counted,
                 _ => {
@@ -796,8 +955,16 @@ impl<'a> Consumers<'a> {
                     })
                 }
             };
-            let what = format!("Load on {}", cx.net_name(output));
-            out.push((row(what, current), draw.unknown));
+            let mut what = format!("Load on {}", cx.net_name(output));
+            if feeders.len() > 1 {
+                let names = self.names(feeders.iter().map(|f| f.part));
+                what = format!("{what} through {names}");
+            }
+            out.push(Taken {
+                row: Some(row(what, current)),
+                unknown: draw.unknown,
+                outlets: draw.outlets,
+            });
         }
         out
     }
@@ -825,6 +992,12 @@ impl<'a> Consumers<'a> {
             entry
                 .notes
                 .push(format!("In the power state `{}`.", state.name));
+        }
+        if !draw.outlets.is_empty() {
+            entry.notes.push(format!(
+                "What takes current at {} is not on the board and does not count.",
+                self.names(draw.outlets.iter().copied())
+            ));
         }
         if draw.stated.is_some() {
             entry.notes.push(
