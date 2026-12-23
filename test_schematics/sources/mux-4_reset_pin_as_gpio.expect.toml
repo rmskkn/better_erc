@@ -18,14 +18,6 @@ subjects = ["net /CLK_OUT", "pin U4.7"]
 
 [[finding]]
 check = "CLK-5"
-subjects = ["net /HUB2_RESET", "pin U12.26"]
-
-[[finding]]
-check = "CLK-5"
-subjects = ["net /HUB_RESET", "pin U8.26"]
-
-[[finding]]
-check = "CLK-5"
 subjects = ["net unconnected-(U5-PG10-NRST-Pad7)", "pin U5.7"]
 
 [[finding]]

@@ -41,7 +41,7 @@ References used throughout:
 | [`DRV-12` BJT base driven from a logic pin without a base resistor](drv-12.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-13` Low-side switch under a load whose signals are ground-referenced elsewhere: the load's ground floats when off](drv-13.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-14` Inductive load (solenoid, motor, coil, transformer) switched without a freewheel diode, TVS or snubber ≈ DRV-9](drv-14.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`DRV-15` Half bridge driven by one signal and its inverter with no dead time: both transistors on during the edge](drv-15.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRV-15` Half bridge driven by one signal and its inverter with no dead time: both transistors on during the edge](drv-15.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`DRV-16` Gate driver bootstrap diode or capacitor missing](drv-16.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-17` LED driven from a GPIO or a rail without a series resistor or current limit](drv-17.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-18` LED forward voltage above its rail (a white or blue LED on 1.8 V, two in series on 3.3 V): never lights](drv-18.md) | error | <span class="berc-dot berc-done">●</span> done |

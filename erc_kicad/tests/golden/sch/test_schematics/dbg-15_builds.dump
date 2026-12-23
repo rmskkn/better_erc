@@ -1,0 +1,309 @@
+board dbg-15_builds
+label / local EN_2 at 22.86,35.56 net /EN_2
+label / local EN_2 at 71.12,27.94 net /EN_2
+label / local EN_4 at 119.38,35.56 net /EN_4
+label / local EN_4 at 167.64,27.94 net /EN_4
+label / local ID_3 at 119.38,38.1 net /ID_3
+label / local ID_3 at 223.52,26.67 net /ID_3
+label / local OUT2 at 71.12,30.48 net /OUT2
+label / local OUT4 at 167.64,30.48 net /OUT4
+label / local SCL at 30.48,74.93 net /SCL
+label / local SCL at 264.16,35.56 net /SCL
+label / local SCL at 312.42,27.94 net /SCL
+label / local SDA at 78.74,74.93 net /SDA
+label / local SDA at 264.16,38.1 net /SDA
+label / local SDA at 312.42,30.48 net /SDA
+label / power +3V3 at 22.86,22.86 net +3V3
+label / power +3V3 at 30.48,67.31 net +3V3
+label / power +3V3 at 71.12,22.86 net +3V3
+label / power +3V3 at 78.74,67.31 net +3V3
+label / power +3V3 at 119.38,22.86 net +3V3
+label / power +3V3 at 167.64,22.86 net +3V3
+label / power +3V3 at 264.16,22.86 net +3V3
+label / power +3V3 at 312.42,22.86 net +3V3
+label / power GND at 22.86,25.4 net GND
+label / power GND at 71.12,25.4 net GND
+label / power GND at 119.38,25.4 net GND
+label / power GND at 167.64,25.4 net GND
+label / power GND at 223.52,34.29 net GND
+label / power GND at 264.16,25.4 net GND
+label / power GND at 312.42,25.4 net GND
+label / power GND at 312.42,33.02 net GND
+nc / at 22.86,27.94 pin U1 3
+nc / at 22.86,30.48 pin U1 4
+nc / at 22.86,33.02 pin U1 5
+nc / at 22.86,38.1 pin U1 7
+nc / at 119.38,27.94 pin U3 3
+nc / at 119.38,30.48 pin U3 4
+nc / at 119.38,33.02 pin U3 5
+nc / at 264.16,27.94 pin U5 3
+nc / at 264.16,30.48 pin U5 4
+nc / at 264.16,33.02 pin U5 5
+net +3V3 class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net +3V3 kind power
+net /EN_2 class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net /EN_2 kind named
+net /EN_4 class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net /EN_4 kind named
+net /ID_3 class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net /ID_3 kind named
+net /OUT2 class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net /OUT2 kind named
+net /OUT4 class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net /OUT4 kind named
+net /SCL class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net /SCL kind named
+net /SDA class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net /SDA kind named
+net GND class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PA1-Pad7) class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net unconnected-(U1-PA1-Pad7) kind unconnected
+net unconnected-(U1-SWCLK-Pad5) class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net unconnected-(U1-SWCLK-Pad5) kind unconnected
+net unconnected-(U1-SWDIO-Pad4) class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net unconnected-(U1-SWDIO-Pad4) kind unconnected
+net unconnected-(U1-~{RESET}-Pad3) class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net unconnected-(U1-~{RESET}-Pad3) kind unconnected
+net unconnected-(U3-SWCLK-Pad5) class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net unconnected-(U3-SWCLK-Pad5) kind unconnected
+net unconnected-(U3-SWDIO-Pad4) class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net unconnected-(U3-SWDIO-Pad4) kind unconnected
+net unconnected-(U3-~{RESET}-Pad3) class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net unconnected-(U3-~{RESET}-Pad3) kind unconnected
+net unconnected-(U5-SWCLK-Pad5) class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net unconnected-(U5-SWCLK-Pad5) kind unconnected
+net unconnected-(U5-SWDIO-Pad4) class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net unconnected-(U5-SWDIO-Pad4) kind unconnected
+net unconnected-(U5-~{RESET}-Pad3) class = Default @ sch dbg-15_builds.kicad_sch note "effective net class"
+net unconnected-(U5-~{RESET}-Pad3) kind unconnected
+part R1 field Value = 10k @ sch dbg-15_builds.kicad_sch
+part R1 flag dnp = no @ sch dbg-15_builds.kicad_sch
+part R1 flag exclude_from_sim = no @ sch dbg-15_builds.kicad_sch
+part R1 flag in_bom = yes @ sch dbg-15_builds.kicad_sch
+part R1 flag on_board = yes @ sch dbg-15_builds.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 31444bd4-0000-4000-8000-000000000057 line 196 at 223.52,30.48 rot 0
+part R1 value = text 10k @ sch dbg-15_builds.kicad_sch note "from the Value field"
+part R1 variant Full
+part R1 variant Full flag dnp = no @ sch dbg-15_builds.kicad_sch
+part R1 variant Lite
+part R1 variant Lite flag dnp = yes @ sch dbg-15_builds.kicad_sch
+part R2 field Value = 4.7k @ sch dbg-15_builds.kicad_sch
+part R2 flag dnp = no @ sch dbg-15_builds.kicad_sch
+part R2 flag exclude_from_sim = no @ sch dbg-15_builds.kicad_sch
+part R2 flag in_bom = yes @ sch dbg-15_builds.kicad_sch
+part R2 flag on_board = yes @ sch dbg-15_builds.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 31444bd4-0000-4000-8000-000000000094 line 278 at 30.48,71.12 rot 0
+part R2 value = text 4.7k @ sch dbg-15_builds.kicad_sch note "from the Value field"
+part R3 field Value = 4.7k @ sch dbg-15_builds.kicad_sch
+part R3 flag dnp = no @ sch dbg-15_builds.kicad_sch
+part R3 flag exclude_from_sim = no @ sch dbg-15_builds.kicad_sch
+part R3 flag in_bom = yes @ sch dbg-15_builds.kicad_sch
+part R3 flag on_board = yes @ sch dbg-15_builds.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 31444bd4-0000-4000-8000-000000000100 line 294 at 78.74,71.12 rot 0
+part R3 value = text 4.7k @ sch dbg-15_builds.kicad_sch note "from the Value field"
+part U1 field Value = MCU_RST @ sch dbg-15_builds.kicad_sch
+part U1 flag dnp = no @ sch dbg-15_builds.kicad_sch
+part U1 flag exclude_from_sim = no @ sch dbg-15_builds.kicad_sch
+part U1 flag in_bom = yes @ sch dbg-15_builds.kicad_sch
+part U1 flag on_board = yes @ sch dbg-15_builds.kicad_sch
+part U1 lib MCU_Fixture:MCU_RST sheet / symbol MCU_Fixture:MCU_RST
+part U1 unit 1 sheet / uuid 31444bd4-0000-4000-8000-000000000001 line 80 at 30.48,30.48 rot 0
+part U1 value = text MCU_RST @ sch dbg-15_builds.kicad_sch note "from the Value field"
+part U2 field Value = SW_HIGH @ sch dbg-15_builds.kicad_sch
+part U2 flag dnp = no @ sch dbg-15_builds.kicad_sch
+part U2 flag exclude_from_sim = no @ sch dbg-15_builds.kicad_sch
+part U2 flag in_bom = yes @ sch dbg-15_builds.kicad_sch
+part U2 flag on_board = yes @ sch dbg-15_builds.kicad_sch
+part U2 lib Power_Fixture:SW_HIGH sheet / symbol Power_Fixture:SW_HIGH
+part U2 unit 1 sheet / uuid 31444bd4-0000-4000-8000-000000000018 line 112 at 78.74,30.48 rot 0
+part U2 value = text SW_HIGH @ sch dbg-15_builds.kicad_sch note "from the Value field"
+part U2 variant Full
+part U2 variant Full flag dnp = no @ sch dbg-15_builds.kicad_sch
+part U2 variant Lite
+part U2 variant Lite flag dnp = yes @ sch dbg-15_builds.kicad_sch
+part U3 field Value = MCU_RST @ sch dbg-15_builds.kicad_sch
+part U3 flag dnp = no @ sch dbg-15_builds.kicad_sch
+part U3 flag exclude_from_sim = no @ sch dbg-15_builds.kicad_sch
+part U3 flag in_bom = yes @ sch dbg-15_builds.kicad_sch
+part U3 flag on_board = yes @ sch dbg-15_builds.kicad_sch
+part U3 lib MCU_Fixture:MCU_RST sheet / symbol MCU_Fixture:MCU_RST
+part U3 unit 1 sheet / uuid 31444bd4-0000-4000-8000-000000000029 line 138 at 127,30.48 rot 0
+part U3 value = text MCU_RST @ sch dbg-15_builds.kicad_sch note "from the Value field"
+part U4 field Value = SW_HIGH @ sch dbg-15_builds.kicad_sch
+part U4 flag dnp = no @ sch dbg-15_builds.kicad_sch
+part U4 flag exclude_from_sim = no @ sch dbg-15_builds.kicad_sch
+part U4 flag in_bom = yes @ sch dbg-15_builds.kicad_sch
+part U4 flag on_board = yes @ sch dbg-15_builds.kicad_sch
+part U4 lib Power_Fixture:SW_HIGH sheet / symbol Power_Fixture:SW_HIGH
+part U4 unit 1 sheet / uuid 31444bd4-0000-4000-8000-000000000046 line 170 at 175.26,30.48 rot 0
+part U4 value = text SW_HIGH @ sch dbg-15_builds.kicad_sch note "from the Value field"
+part U4 variant Full
+part U4 variant Full flag dnp = no @ sch dbg-15_builds.kicad_sch
+part U4 variant Lite
+part U4 variant Lite flag dnp = yes @ sch dbg-15_builds.kicad_sch
+part U5 field Value = MCU_RST @ sch dbg-15_builds.kicad_sch
+part U5 flag dnp = no @ sch dbg-15_builds.kicad_sch
+part U5 flag exclude_from_sim = no @ sch dbg-15_builds.kicad_sch
+part U5 flag in_bom = yes @ sch dbg-15_builds.kicad_sch
+part U5 flag on_board = yes @ sch dbg-15_builds.kicad_sch
+part U5 lib MCU_Fixture:MCU_RST sheet / symbol MCU_Fixture:MCU_RST
+part U5 unit 1 sheet / uuid 31444bd4-0000-4000-8000-000000000063 line 212 at 271.78,30.48 rot 0
+part U5 value = text MCU_RST @ sch dbg-15_builds.kicad_sch note "from the Value field"
+part U6 field Value = Temp @ sch dbg-15_builds.kicad_sch
+part U6 flag dnp = no @ sch dbg-15_builds.kicad_sch
+part U6 flag exclude_from_sim = no @ sch dbg-15_builds.kicad_sch
+part U6 flag in_bom = yes @ sch dbg-15_builds.kicad_sch
+part U6 flag on_board = yes @ sch dbg-15_builds.kicad_sch
+part U6 lib Sensor_Fixture:Temp sheet / symbol Sensor_Fixture:Temp
+part U6 unit 1 sheet / uuid 31444bd4-0000-4000-8000-000000000080 line 244 at 320.04,30.48 rot 0
+part U6 value = text Temp @ sch dbg-15_builds.kicad_sch note "from the Value field"
+part U6 variant Full
+part U6 variant Full flag dnp = no @ sch dbg-15_builds.kicad_sch
+part U6 variant Lite
+part U6 variant Lite flag dnp = yes @ sch dbg-15_builds.kicad_sch
+pin R1 1 name ~ unit 1 net /ID_3
+pin R1 1 type = passive @ sch dbg-15_builds.kicad_sch
+pin R1 2 name ~ unit 1 net GND
+pin R1 2 type = passive @ sch dbg-15_builds.kicad_sch
+pin R2 1 name ~ unit 1 net +3V3
+pin R2 1 type = passive @ sch dbg-15_builds.kicad_sch
+pin R2 2 name ~ unit 1 net /SCL
+pin R2 2 type = passive @ sch dbg-15_builds.kicad_sch
+pin R3 1 name ~ unit 1 net +3V3
+pin R3 1 type = passive @ sch dbg-15_builds.kicad_sch
+pin R3 2 name ~ unit 1 net /SDA
+pin R3 2 type = passive @ sch dbg-15_builds.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch dbg-15_builds.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch dbg-15_builds.kicad_sch
+pin U1 3 name ~{RESET} unit 1 nc net unconnected-(U1-~{RESET}-Pad3)
+pin U1 3 type = input @ sch dbg-15_builds.kicad_sch
+pin U1 4 name SWDIO unit 1 nc net unconnected-(U1-SWDIO-Pad4)
+pin U1 4 type = bidirectional @ sch dbg-15_builds.kicad_sch
+pin U1 5 name SWCLK unit 1 nc net unconnected-(U1-SWCLK-Pad5)
+pin U1 5 type = bidirectional @ sch dbg-15_builds.kicad_sch
+pin U1 6 name PA0 unit 1 net /EN_2
+pin U1 6 type = bidirectional @ sch dbg-15_builds.kicad_sch
+pin U1 7 name PA1 unit 1 nc net unconnected-(U1-PA1-Pad7)
+pin U1 7 type = bidirectional @ sch dbg-15_builds.kicad_sch
+pin U2 1 name IN unit 1 net +3V3
+pin U2 1 type = power_in @ sch dbg-15_builds.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch dbg-15_builds.kicad_sch
+pin U2 3 name EN unit 1 net /EN_2
+pin U2 3 type = input @ sch dbg-15_builds.kicad_sch
+pin U2 4 name OUT unit 1 net /OUT2
+pin U2 4 type = power_out @ sch dbg-15_builds.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch dbg-15_builds.kicad_sch
+pin U3 2 name VSS unit 1 net GND
+pin U3 2 type = power_in @ sch dbg-15_builds.kicad_sch
+pin U3 3 name ~{RESET} unit 1 nc net unconnected-(U3-~{RESET}-Pad3)
+pin U3 3 type = input @ sch dbg-15_builds.kicad_sch
+pin U3 4 name SWDIO unit 1 nc net unconnected-(U3-SWDIO-Pad4)
+pin U3 4 type = bidirectional @ sch dbg-15_builds.kicad_sch
+pin U3 5 name SWCLK unit 1 nc net unconnected-(U3-SWCLK-Pad5)
+pin U3 5 type = bidirectional @ sch dbg-15_builds.kicad_sch
+pin U3 6 name PA0 unit 1 net /EN_4
+pin U3 6 type = bidirectional @ sch dbg-15_builds.kicad_sch
+pin U3 7 name PA1 unit 1 net /ID_3
+pin U3 7 type = bidirectional @ sch dbg-15_builds.kicad_sch
+pin U4 1 name IN unit 1 net +3V3
+pin U4 1 type = power_in @ sch dbg-15_builds.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch dbg-15_builds.kicad_sch
+pin U4 3 name EN unit 1 net /EN_4
+pin U4 3 type = input @ sch dbg-15_builds.kicad_sch
+pin U4 4 name OUT unit 1 net /OUT4
+pin U4 4 type = power_out @ sch dbg-15_builds.kicad_sch
+pin U5 1 name VDD unit 1 net +3V3
+pin U5 1 type = power_in @ sch dbg-15_builds.kicad_sch
+pin U5 2 name VSS unit 1 net GND
+pin U5 2 type = power_in @ sch dbg-15_builds.kicad_sch
+pin U5 3 name ~{RESET} unit 1 nc net unconnected-(U5-~{RESET}-Pad3)
+pin U5 3 type = input @ sch dbg-15_builds.kicad_sch
+pin U5 4 name SWDIO unit 1 nc net unconnected-(U5-SWDIO-Pad4)
+pin U5 4 type = bidirectional @ sch dbg-15_builds.kicad_sch
+pin U5 5 name SWCLK unit 1 nc net unconnected-(U5-SWCLK-Pad5)
+pin U5 5 type = bidirectional @ sch dbg-15_builds.kicad_sch
+pin U5 6 name PA0 unit 1 net /SCL
+pin U5 6 type = bidirectional @ sch dbg-15_builds.kicad_sch
+pin U5 7 name PA1 unit 1 net /SDA
+pin U5 7 type = bidirectional @ sch dbg-15_builds.kicad_sch
+pin U6 1 name VDD unit 1 net +3V3
+pin U6 1 type = power_in @ sch dbg-15_builds.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch dbg-15_builds.kicad_sch
+pin U6 3 name SCL unit 1 net /SCL
+pin U6 3 type = input @ sch dbg-15_builds.kicad_sch
+pin U6 4 name SDA unit 1 net /SDA
+pin U6 4 type = bidirectional @ sch dbg-15_builds.kicad_sch
+pin U6 5 name ADDR unit 1 net GND
+pin U6 5 type = input @ sch dbg-15_builds.kicad_sch
+sheet / name "" file dbg-15_builds.kicad_sch uuid /
+source file dbg-15_builds.kicad_sch
+source tool kicad
+source version 10.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name ~ type passive style line
+symbol Device:R pin 2 unit 1 body 1 name ~ type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_RST description "Fixture microcontroller with reset and debug pins"
+symbol MCU_Fixture:MCU_RST field Description "Fixture microcontroller with reset and debug pins"
+symbol MCU_Fixture:MCU_RST field Reference U
+symbol MCU_Fixture:MCU_RST field Value MCU_RST
+symbol MCU_Fixture:MCU_RST hash 51ac615e61629212
+symbol MCU_Fixture:MCU_RST pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_RST pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_RST pin 3 unit 1 body 1 name ~{RESET} type input style line
+symbol MCU_Fixture:MCU_RST pin 4 unit 1 body 1 name SWDIO type bidirectional style line
+symbol MCU_Fixture:MCU_RST pin 5 unit 1 body 1 name SWCLK type bidirectional style line
+symbol MCU_Fixture:MCU_RST pin 6 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_RST pin 7 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_RST units 1
+symbol Power_Fixture:SW_HIGH description "Load switch, enable active high"
+symbol Power_Fixture:SW_HIGH field Description "Load switch, enable active high"
+symbol Power_Fixture:SW_HIGH field Reference U
+symbol Power_Fixture:SW_HIGH field Value SW_HIGH
+symbol Power_Fixture:SW_HIGH hash 58d8362c7039d6e2
+symbol Power_Fixture:SW_HIGH pin 1 unit 1 body 1 name IN type power_in style line
+symbol Power_Fixture:SW_HIGH pin 2 unit 1 body 1 name GND type power_in style line
+symbol Power_Fixture:SW_HIGH pin 3 unit 1 body 1 name EN type input style line
+symbol Power_Fixture:SW_HIGH pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Power_Fixture:SW_HIGH units 1
+symbol Sensor_Fixture:Temp description "Temperature sensor with an address input"
+symbol Sensor_Fixture:Temp field Description "Temperature sensor with an address input"
+symbol Sensor_Fixture:Temp field Reference U
+symbol Sensor_Fixture:Temp field Value Temp
+symbol Sensor_Fixture:Temp hash e25de0000bfa5ed3
+symbol Sensor_Fixture:Temp pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Sensor_Fixture:Temp pin 2 unit 1 body 1 name GND type power_in style line
+symbol Sensor_Fixture:Temp pin 3 unit 1 body 1 name SCL type input style line
+symbol Sensor_Fixture:Temp pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Sensor_Fixture:Temp pin 5 unit 1 body 1 name ADDR type input style line
+symbol Sensor_Fixture:Temp units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+variant Full
+variant Lite

@@ -1,0 +1,11 @@
+[docs]
+R31DS0112EU0108 = "Renesas 9FGL02x1, 9FGL04x1, 9FGL06x1, 9FGL08x1D, R31DS0112EU0108, rev. 1.08, 5 June 2026"
+
+[[part]]
+name = "9FGL0x1"
+match = ["9FGL02[45]1*", "9FGL04[45]1*", "9FGL06[45]1*", "9FGL08[45]1*"]
+
+[part.clock_outputs]
+pins = ["DIF0", "DIF0#", "DIF1", "DIF1#", "DIF2", "DIF2#", "DIF3", "DIF3#", "DIF4", "DIF4#", "DIF5", "DIF5#", "DIF6", "DIF6#", "DIF7", "DIF7#"]
+standard = "low_power_hcsl"
+doc = "R31DS0112EU0108 features p. 1, table 18 p. 20, terminations inside"

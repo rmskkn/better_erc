@@ -68,6 +68,12 @@ pub const FIGURES: &[FigureKey] = &[
         "the highest source resistance an MCU's ADC converts at 12 bits, with its longest sampling time",
     ),
     key(
+        "ambient_range",
+        "°C",
+        Bound::Any,
+        "the ambient temperatures a part is specified for",
+    ),
+    key(
         "bus_short_current",
         "A",
         Bound::Max,
@@ -132,6 +138,30 @@ pub const FIGURES: &[FigureKey] = &[
         "",
         Bound::Max,
         "the largest error at 25 °C of the crystal a part may be given, as a fraction",
+    ),
+    key(
+        "core_flux_per_amp",
+        "T/A",
+        Bound::Any,
+        "the flux swing in the core of an inductor for each ampere of ripple, both from peak to peak",
+    ),
+    key(
+        "core_loss",
+        "W",
+        Bound::Any,
+        "the core loss of an inductor at 1 MHz and a flux swing of 0.1 T from peak to peak",
+    ),
+    key(
+        "core_loss_b_exp",
+        "",
+        Bound::Any,
+        "the power of the flux swing that the core loss grows with",
+    ),
+    key(
+        "core_loss_f_exp",
+        "",
+        Bound::Any,
+        "the power of the frequency that the core loss grows with",
     ),
     key(
         "ctr",
@@ -320,6 +350,18 @@ pub const FIGURES: &[FigureKey] = &[
         "the capacitance a converter needs at its supply input with what DC bias, tolerance and temperature take off already gone, where the datasheet asks for an effective value",
     ),
     key(
+        "io_sink_total",
+        "A",
+        Bound::Max,
+        "the absolute maximum of the current an MCU's pins sink together",
+    ),
+    key(
+        "io_source_total",
+        "A",
+        Bound::Max,
+        "the absolute maximum of the current an MCU's pins source together",
+    ),
+    key(
         "iout_max",
         "A",
         Bound::Max,
@@ -341,7 +383,7 @@ pub const FIGURES: &[FigureKey] = &[
         "junction_max",
         "°C",
         Bound::Max,
-        "a regulator's highest junction temperature",
+        "a regulator's or MOSFET's highest junction temperature",
     ),
     key(
         "led_trigger_current",
@@ -362,6 +404,12 @@ pub const FIGURES: &[FigureKey] = &[
         "the least load that a converter without feedback from its output needs, as a fraction of its full output",
     ),
     key(
+        "loss_rise_40k",
+        "W",
+        Bound::Any,
+        "the total loss that heats an inductor by 40 K",
+    ),
+    key(
         "low_speed_cap_load",
         "F",
         Bound::Max,
@@ -378,6 +426,24 @@ pub const FIGURES: &[FigureKey] = &[
         "S",
         Bound::Max,
         "the highest critical gain of a crystal that a low-speed (32.768 kHz) oscillator drives: `min` at its lowest drive level, `max` at its highest",
+    ),
+    key(
+        "luminous_current",
+        "A",
+        Bound::Any,
+        "the forward current an LED's luminous intensity is given at",
+    ),
+    key(
+        "luminous_intensity",
+        "cd",
+        Bound::Any,
+        "an LED's luminous intensity on its axis",
+    ),
+    key(
+        "melting_i2t",
+        "A²s",
+        Bound::Any,
+        "a one-time fuse's melting integral (I²t) for a pulse too short for the heat to leave the element",
     ),
     key(
         "on_time_min",
@@ -428,6 +494,12 @@ pub const FIGURES: &[FigureKey] = &[
         "the capacitance a regulator needs at its output with what DC bias, tolerance and temperature take off already gone, where the datasheet asks for an effective value",
     ),
     key(
+        "output_discharge",
+        "Ω",
+        Bound::Any,
+        "the resistance a load switch or regulator puts from its output to ground while it is off",
+    ),
+    key(
         "output_esr",
         "Ω",
         Bound::Any,
@@ -444,6 +516,30 @@ pub const FIGURES: &[FigureKey] = &[
         "W",
         Bound::Max,
         "the power a zener is rated to dissipate at 25 °C",
+    ),
+    key(
+        "power_off_volts",
+        "V",
+        Bound::Max,
+        "the voltage a supply has to fall below before the next power-on resets the part for certain",
+    ),
+    key(
+        "rds_on",
+        "Ω",
+        Bound::Max,
+        "a MOSFET's highest on-resistance at 25 °C at the gate voltage `rds_on_vgs`",
+    ),
+    key(
+        "rds_on_10v",
+        "Ω",
+        Bound::Max,
+        "the same at a gate voltage of 10 V",
+    ),
+    key(
+        "rds_on_4v5",
+        "Ω",
+        Bound::Max,
+        "the same at a gate voltage of 4.5 V",
     ),
     key(
         "rds_on_vgs",

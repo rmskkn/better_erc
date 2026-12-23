@@ -469,9 +469,11 @@ fn lib_pin(p: &Sexp, unit: u32, body: u32, ctx: &str, notes: &mut Notes) -> LibP
             style: a.arg(2).unwrap_or("line").to_string(),
         })
         .collect();
+    // KiCad reads a space in a pin's name or number as `_`, but keeps it in the name of an alternate
+    let text = |key: &str| p.value(key).unwrap_or("").replace(' ', "_");
     LibPin {
-        number: p.value("number").unwrap_or("").to_string(),
-        name: p.value("name").unwrap_or("").to_string(),
+        number: text("number"),
+        name: text("name"),
         unit,
         body_style: body,
         etype,

@@ -52,4 +52,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: end the leader on a 45 degree segment aimed at the body's centre, clear of the outline
 ```
 
+DRAW-46 also fires on the test schematics of other checks: `draw-38_leader_crossings`.
+
 <!-- berc:generated-end -->

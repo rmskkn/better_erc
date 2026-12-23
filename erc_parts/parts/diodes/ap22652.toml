@@ -10,6 +10,17 @@ reverse_blocked = { is = true, doc = "DS41186 p. 1, blocked during shutdown" }
 vin = { min = 3.0, max = 5.5, doc = "DS41186 p. 4" }
 vin_abs_max = { max = 6.0, doc = "DS41186 p. 4" }
 iout_max = { max = 2.1, doc = "DS41186 p. 4" }
+ambient_range = { min = -40.0, max = 85.0, doc = "DS41186 p. 4" }
+output_discharge = { typ = 600.0, doc = "DS41186 p. 5, while disabled" }
+
+[part.current_limit]
+pin = "ILIM"
+output = "OUT"
+min = { amps_at_1k = 28.955, power = 1.075 }
+typ = { amps_at_1k = 30.321, power = 1.055 }
+max = { amps_at_1k = 31.033, power = 1.031 }
+resistor = { min = 10e3, max = 210e3, doc = "DS41186 p. 10, recommended" }
+doc = "DS41186 p. 10, best-fit current-limit threshold equations"
 
 [[part.pin]]
 names = ["EN"]

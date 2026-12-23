@@ -1,0 +1,451 @@
+# What better_erc finds on mem-12_card_power.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board mem-12_card_power"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J4"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J5"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD1_CLK", "pin J1.5", "pin U1.8"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD1_CMD", "pin J1.3", "pin U1.7"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD1_D0", "pin J1.7", "pin U1.3"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD1_D1", "pin J1.8", "pin U1.4"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD1_D2", "pin J1.1", "pin U1.5"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD1_D3", "pin J1.2", "pin U1.6"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD2_CLK", "pin J2.5", "pin U2.8"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD2_CMD", "pin J2.3", "pin U2.7"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD2_D0", "pin J2.7", "pin U2.3"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD2_D1", "pin J2.8", "pin U2.4"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD2_D2", "pin J2.1", "pin U2.5"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD2_D3", "pin J2.2", "pin U2.6"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD3_CLK", "pin J3.5", "pin U3.8"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD3_CMD", "pin J3.3", "pin U3.7"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD3_D0", "pin J3.7", "pin U3.3"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD3_D1", "pin J3.8", "pin U3.4"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD3_D2", "pin J3.1", "pin U3.5"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD3_D3", "pin J3.2", "pin U3.6"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD4_CLK", "pin J4.5", "pin U4.8"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD4_CMD", "pin J4.3", "pin U4.7"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD4_D0", "pin J4.7", "pin U4.3"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD4_D1", "pin J4.8", "pin U4.4"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD4_D2", "pin J4.1", "pin U4.5"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD4_D3", "pin J4.2", "pin U4.6"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD5_CLK", "pin J5.5", "pin U5.8"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD5_CMD", "pin J5.3", "pin U5.7"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD5_D0", "pin J5.7", "pin U5.3"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD5_D1", "pin J5.8", "pin U5.4"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD5_D2", "pin J5.1", "pin U5.5"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD5_D3", "pin J5.2", "pin U5.6"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-13"
+subjects = ["part J1", "part J2", "part J3", "part J4", "part J5"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VDD_SD2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VDD_SD2_F"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VDD_SD3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VDD_SD4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VDD_SD5"]
+
+[[finding]]
+check = "DBG-5"
+subjects = ["part U22", "pin U22.4"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /SD4_EN", "pin U22.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-4"
+subjects = ["net +3V3", "net /VDD_SD2_F", "part FB1"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U1"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U2"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U22"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U3"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U4"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U5"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD1_CMD", "part J1", "pin J1.3"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD1_D0", "part J1", "pin J1.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD1_D1", "part J1", "pin J1.8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD1_D2", "part J1", "pin J1.1"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD1_D3", "part J1", "pin J1.2"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD2_CMD", "part J2", "pin J2.3"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD2_D0", "part J2", "pin J2.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD2_D1", "part J2", "pin J2.8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD2_D2", "part J2", "pin J2.1"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD2_D3", "part J2", "pin J2.2"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD3_CMD", "part J3", "pin J3.3"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD3_D0", "part J3", "pin J3.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD3_D1", "part J3", "pin J3.8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD3_D2", "part J3", "pin J3.1"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD3_D3", "part J3", "pin J3.2"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD4_CMD", "part J4", "pin J4.3"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD4_D0", "part J4", "pin J4.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD4_D1", "part J4", "pin J4.8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD4_D2", "part J4", "pin J4.1"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD4_D3", "part J4", "pin J4.2"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD5_CMD", "part J5", "pin J5.3"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD5_D0", "part J5", "pin J5.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD5_D1", "part J5", "pin J5.8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD5_D2", "part J5", "pin J5.1"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD5_D3", "part J5", "pin J5.2"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD6_CMD", "part J6", "pin J6.3"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD6_D0", "part J6", "pin J6.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD6_D1", "part J6", "pin J6.8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD6_D2", "part J6", "pin J6.1"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /SD6_D3", "part J6", "pin J6.2"]
+
+[[finding]]
+check = "MEM-12"
+subjects = ["pin J1.4"]
+
+[[finding]]
+check = "MEM-12"
+subjects = ["pin J2.4"]
+
+[[finding]]
+check = "MEM-12"
+subjects = ["pin J3.4"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net /VDD_SD3", "part U21"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part J20", "part J7"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U20", "part U5"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J20.1"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net +3V3", "pin J1.4"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net +3V3", "pin J6.4"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net +3V3", "pin J7.7"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net /VDD_SD5", "pin J5.4"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J20.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J20.1"]
+
+[[finding]]
+check = "SEQ-3"
+subjects = ["net +3V3", "part J1"]
+
+[[finding]]
+check = "SEQ-3"
+subjects = ["net +3V3", "part J6"]
+
+[[finding]]
+check = "SEQ-6"
+subjects = ["net /VDD_SD5", "part Q1"]
+confidence = "estimate"
+
+[[finding]]
+check = "SEQ-9"
+subjects = ["net /VDD_SD5", "part Q1"]
+confidence = "candidate"
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VDD_SD2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VDD_SD2_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VDD_SD3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VDD_SD4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VDD_SD5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /SD4_EN"]

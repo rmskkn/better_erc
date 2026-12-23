@@ -1,0 +1,190 @@
+# What better_erc finds on hs-3_buffered_clock.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board hs-3_buffered_clock"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /S1_CLK", "pin J1.5", "pin U1.26"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /S1_CMD", "pin J1.3", "pin U1.25"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /S1_DAT0", "pin J1.7", "pin U1.27"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /S1_DAT1", "pin J1.8", "pin U1.28"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /S1_DAT2", "pin J1.1", "pin U1.23"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /S1_DAT3", "pin J1.2", "pin U1.24"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /S2_CLK", "pin J2.5", "pin U1.32"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +1V8", "part U8"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U10"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U7"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U8"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U9"]
+
+[[finding]]
+check = "HS-3"
+subjects = ["part J2", "pin J2.1", "pin J2.2", "pin J2.3", "pin J2.5", "pin J2.7", "pin J2.8"]
+
+[[finding]]
+check = "HS-3"
+subjects = ["part U5", "pin U5.5", "pin U5.6"]
+
+[[finding]]
+check = "HS-3"
+subjects = ["part U7", "pin U7.5", "pin U7.6"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /F3_CS_1V8", "part U3"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /F4_CS", "part U4"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /F5_CS", "part U5"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /F6_CS", "part U6"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /F7_CS", "part U7"]
+
+[[finding]]
+check = "LVL-5"
+subjects = ["part U2"]
+
+[[finding]]
+check = "LVL-5"
+subjects = ["part U8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /S2_CMD_B", "part J2", "pin J2.3"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /S2_DAT0_B", "part J2", "pin J2.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /S2_DAT1_B", "part J2", "pin J2.8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /S2_DAT2_B", "part J2", "pin J2.1"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /S2_DAT3_B", "part J2", "pin J2.2"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /F3_CS_1V8", "pin U3.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /F4_CS", "pin U4.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /F5_CS", "pin U5.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /F6_CS", "pin U6.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /F7_CS", "pin U7.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.4"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J2.4"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +1V8"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SEQ-3"
+subjects = ["net +3V3", "part J1"]
+
+[[finding]]
+check = "SEQ-3"
+subjects = ["net +3V3", "part J2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

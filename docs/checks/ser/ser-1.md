@@ -64,6 +64,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: cross the UART: TX of one part to RX of the other
 ```
 
-SER-1 also fires on the test schematics of other checks: `dbg-11_uart_spi_resistors`, `mux-1_swapped_signals`.
+SER-1 also fires on the test schematics of other checks: `dbg-11_uart_spi_resistors`, `mux-1_swapped_signals`, `ser-21_modem_lines`.
 
 <!-- berc:generated-end -->

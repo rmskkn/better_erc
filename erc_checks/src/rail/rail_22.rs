@@ -60,16 +60,16 @@ impl Check for Rail22 {
 }
 
 /// The inductor of a converter
-struct Coil {
-    part: PartId,
-    henries: f64,
-    source: Provenance,
+pub(crate) struct Coil {
+    pub part: PartId,
+    pub henries: f64,
+    pub source: Provenance,
 }
 
 impl Coil {
     /// The one inductor at the switching node, with its Value, else the inductance of its MPNs in the parts snapshot
     /// when they agree
-    fn of(cx: &Ctx, c: &Converter) -> Option<Coil> {
+    pub(crate) fn of(cx: &Ctx, c: &Converter) -> Option<Coil> {
         let node = c.switch_node?;
         let mut coils: Vec<&Edge> = cx
             .conduction()

@@ -32,7 +32,7 @@ References used throughout:
 | [`RAIL-3` Net name carries a voltage (e.g. `_3V3`) that is wrong](rail-3.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-4` Fixed-output regulator whose output differs from the voltage stated for the rail it feeds, where the part data or the project file states it (RAIL-3 has the rail name against the part number) ≈ RAIL-3](rail-4.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RAIL-5` Power net with loads but no source: no regulator output, connector, switch, ferrite or 0R from a sourced net (`+5V_F` with nothing feeding it) ≈ RAIL-1](rail-5.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`RAIL-6` Current-limit resistor (ILIM, ISET, RLIM) vs the limit the design states: recompute from the datasheet formula](rail-6.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RAIL-6` Current-limit resistor (ILIM, ISET, RLIM) vs the limit the design states: recompute from the datasheet formula](rail-6.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RAIL-7` Feedback divider impedance outside the datasheet range: too high for the FB bias current and noise, too low for the quiescent budget](rail-7.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-8` LDO output capacitor not what the part needs for stability: value below the minimum, ceramic on a part that needs ESR, or the other way round](rail-8.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-9` LDO headroom below its dropout at load (3.3 V from a 3.6 V battery through a 0.5 V dropout part)](rail-9.md) | error | <span class="berc-dot berc-done">●</span> done |

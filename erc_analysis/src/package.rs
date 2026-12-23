@@ -90,6 +90,14 @@ impl CaseSize {
             .expect("every metric name in SIZES starts with two digits");
         f64::from(tenths) / 10.0
     }
+
+    /// The nominal body width in mm: the next two digits of the metric code, in tenths
+    pub fn width_mm(self) -> f64 {
+        let tenths: u32 = SIZES[self.0].1[2..4]
+            .parse()
+            .expect("every metric name in SIZES starts with four digits");
+        f64::from(tenths) / 10.0
+    }
 }
 
 /// Name tokens of through-hole packages
@@ -373,7 +381,8 @@ mod tests {
         assert!(CaseSize::parse("0201") < CaseSize::parse("0402"));
         assert_eq!(CaseSize::IMPERIAL_0402.length_mm(), 1.0);
         assert_eq!(CaseSize::parse("2512").map(CaseSize::length_mm), Some(6.3));
-        assert!(CaseSize::all().all(|c| c.length_mm() > 0.0));
+        assert_eq!(CaseSize::parse("2512").map(CaseSize::width_mm), Some(3.2));
+        assert!(CaseSize::all().all(|c| c.length_mm() > c.width_mm() && c.width_mm() > 0.0));
         assert_eq!(CaseSize::parse("0403"), None);
     }
 

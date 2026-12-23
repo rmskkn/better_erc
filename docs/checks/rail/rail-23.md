@@ -75,6 +75,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:d9e60460c19349c9
 ```
 
-RAIL-23 also fires on the test schematics of other checks: `rail-3_wrong_voltage_names`.
+RAIL-23 also fires on the test schematics of other checks: `bom-23_order_codes_differ`, `rail-3_wrong_voltage_names`.
 
 <!-- berc:generated-end -->

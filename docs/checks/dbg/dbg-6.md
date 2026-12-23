@@ -58,6 +58,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a divider from the rail to a free ADC pin, with a small capacitor at the pin; or a supply monitor on I2C where the current matters too
 ```
 
-DBG-6 also fires on the test schematics of other checks: `i2c-1_pull_ups_on_linked_board`, `io-2_switch_selects`, `pas-22_resistor_drift`, `pas-25_shunt_technology`, `pas-27_array_neighbours`, `short-5_fixture_short`.
+DBG-6 also fires on the test schematics of other checks: `i2c-1_pull_ups_on_linked_board`, `io-2_switch_selects`, `io-9_bootloader_outputs`, `logic-4_total_current`, `pas-22_resistor_drift`, `pas-25_shunt_technology`, `pas-27_array_neighbours`, `short-5_fixture_short`, `usb-12_battery_devices`.
 
 <!-- berc:generated-end -->

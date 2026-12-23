@@ -32,7 +32,7 @@ References used throughout:
 | [`BOM-12` Value field vs the MPN's parameters: resistance, capacitance, voltage, tolerance or package decoded from the part number disagree with the value or footprint (13k3 for 3k3)](bom-12.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`BOM-13` Variant: a part's DNP flag disagrees with its per-variant fields, or a variant BOM is built from the base DNP flags](bom-13.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`BOM-14` Mounted part without an MPN](bom-14.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`BOM-15` MPN not recommended for new designs, obsolete or single-source (DPO2036)](bom-15.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`BOM-15` MPN not recommended for new designs, obsolete or single-source (DPO2036)](bom-15.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`BOM-16` Tolerance missing or loose on a part in a precision role (regulator feedback, ADC reference divider, sense gain)](bom-16.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`BOM-17` One MPN with two different values (a copy-paste part)](bom-17.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`BOM-18` Parts of the vendor's typical application or reference design left out without a stated reason](bom-18.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
@@ -40,5 +40,6 @@ References used throughout:
 | [`BOM-20` MPN on the board but not in the parts snapshot (`parts.lock.toml`): its facts and footprint reviews go unchecked](bom-20.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`BOM-21` MPN whose maker is not settled: several parts in the part source and no `MfgN` beside it (the makers named), or an `MfgN` the source knows no part of that MPN by, or does not know at all (SN74LVC1G17DCKR by TI and UMW, maker-less stubs)](bom-21.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`BOM-22` Maker field (`MfgN`) filled without the MPN field it belongs beside (`MpnN`)](bom-22.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`BOM-23` Order codes of one part (`Mpn1`, `Mpn2`) that are not the same part: another output or zener voltage, gain, load capacitance, stand-off voltage or number of leads](bom-23.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 
 <!-- berc:checks-end -->

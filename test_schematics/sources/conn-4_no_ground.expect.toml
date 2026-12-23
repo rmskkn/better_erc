@@ -5,10 +5,6 @@ check = "BOM-14"
 subjects = ["board conn-4_no_ground"]
 
 [[finding]]
-check = "CONN-4"
-subjects = ["part J1"]
-
-[[finding]]
 check = "DBG-4"
 subjects = ["net +3V3"]
 
@@ -57,6 +53,11 @@ also = ["RAIL-1"]
 check = "RAIL-5"
 subjects = ["net +5V"]
 also = ["RAIL-1"]
+
+[[finding]]
+check = "SER-23"
+subjects = ["part J1"]
+also = ["CONN-4"]
 
 [[finding]]
 check = "TEST-1"

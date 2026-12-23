@@ -4,3 +4,4 @@
 pub mod bias;
 pub mod drift;
 pub mod leakage;
+pub mod ripple;

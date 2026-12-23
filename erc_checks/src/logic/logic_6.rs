@@ -60,10 +60,10 @@ const PARTS_MAX: usize = 4;
 
 /// An LED on the way with its forward voltage
 #[derive(Clone)]
-struct LedDrop {
-    part: PartId,
-    volts: f64,
-    source: Provenance,
+pub(super) struct LedDrop {
+    pub part: PartId,
+    pub volts: f64,
+    pub source: Provenance,
 }
 
 /// A way from the pin through resistors and LEDs, as far as it was followed
@@ -77,21 +77,21 @@ struct Step {
 }
 
 /// A way from the pin to a rail or ground, with the current it takes
-struct Load {
-    end: NetId,
-    amps: f64,
-    parts: Vec<PartId>,
-    leds: Vec<LedDrop>,
+pub(super) struct Load {
+    pub end: NetId,
+    pub amps: f64,
+    pub parts: Vec<PartId>,
+    pub leds: Vec<LedDrop>,
 }
 
 /// Every load of a pin at one level
-struct Total {
-    high: bool,
-    amps: f64,
-    loads: Vec<Load>,
+pub(super) struct Total {
+    pub high: bool,
+    pub amps: f64,
+    pub loads: Vec<Load>,
 }
 
-fn volts(cx: &Ctx, net: NetId) -> Option<f64> {
+pub(super) fn volts(cx: &Ctx, net: NetId) -> Option<f64> {
     if cx.power().is_ground(net) {
         Some(0.0)
     } else {
@@ -194,7 +194,7 @@ fn is_between(cx: &Ctx, net: NetId) -> bool {
 }
 
 /// What the pin at `level` volts drives, through each of the parts on its net the way that takes the most
-fn total(cx: &Ctx, net: NetId, level: f64, high: bool, drives: bool) -> Total {
+pub(super) fn total(cx: &Ctx, net: NetId, level: f64, high: bool, drives: bool) -> Total {
     let mut by_part: BTreeMap<(PinId, PinId), Load> = BTreeMap::new();
     for first in cx.conduction().edges_at(net) {
         let start = Step {
@@ -232,7 +232,7 @@ fn total(cx: &Ctx, net: NetId, level: f64, high: bool, drives: bool) -> Total {
 
 /// Whether the pin surely drives: by its type, or because an input of another part reads its net. A port that only
 /// has a resistor to a rail may be an input.
-fn surely_drives(cx: &Ctx, pin: PinId, net: NetId, drive: Drive) -> bool {
+pub(super) fn surely_drives(cx: &Ctx, pin: PinId, net: NetId, drive: Drive) -> bool {
     let b = cx.board();
     drive != Drive::Bidirectional
         || net_pins(b, net).any(|p| {

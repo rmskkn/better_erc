@@ -66,6 +66,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:d68c608e982884ed
 ```
 
-LVL-5 also fires on the test schematics of other checks: `i2c-14_push_pull_translator`, `lvl-11_loaded_shifters`.
+LVL-5 also fires on the test schematics of other checks: `hs-3_buffered_clock`, `i2c-14_push_pull_translator`, `lvl-11_loaded_shifters`.
 
 <!-- berc:generated-end -->

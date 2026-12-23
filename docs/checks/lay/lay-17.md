@@ -56,4 +56,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: move a small capacitor of the rail next to the pin, on the same side of the board, with a short via to ground
 ```
 
+LAY-17 also fires on the test schematics of other checks: `lay-16_narrow_supply_tracks`.
+
 <!-- berc:generated-end -->

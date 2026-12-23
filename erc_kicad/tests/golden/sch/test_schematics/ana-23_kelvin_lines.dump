@@ -1,0 +1,645 @@
+board ana-23_kelvin_lines
+fp FB1 lib Fixture:Pads value 30R side front at 120,140 rot 0 mount smd
+fp FB1 text F.Fab 30R at 120,142.5 size 1
+fp FB1 text F.SilkS FB1 at 120,137.5 size 1
+fp J1 lib Fixture:Pads value Supply side front at 95,100 rot 0 mount smd
+fp J1 text F.Fab Supply at 95,102.5 size 1
+fp J1 text F.SilkS J1 at 95,97.5 size 1
+fp J2 lib Fixture:Pads value Load side front at 135,100 rot 0 mount smd
+fp J2 text F.Fab Load at 135,102.5 size 1
+fp J2 text F.SilkS J2 at 135,97.5 size 1
+fp J3 lib Fixture:Pads value Supply side front at 95,114 rot 0 mount smd
+fp J3 text F.Fab Supply at 95,116.5 size 1
+fp J3 text F.SilkS J3 at 95,111.5 size 1
+fp J4 lib Fixture:Pads value Load side front at 135,120 rot 0 mount smd
+fp J4 text F.Fab Load at 135,122.5 size 1
+fp J4 text F.SilkS J4 at 135,117.5 size 1
+fp J5 lib Fixture:Pads value Supply side front at 95,140 rot 0 mount smd
+fp J5 text F.Fab Supply at 95,142.5 size 1
+fp J5 text F.SilkS J5 at 95,137.5 size 1
+fp J6 lib Fixture:Pads value Load side front at 135,140 rot 0 mount smd
+fp J6 text F.Fab Load at 135,142.5 size 1
+fp J6 text F.SilkS J6 at 135,137.5 size 1
+fp J7 lib Fixture:Pads value Supply side front at 95,160 rot 0 mount smd
+fp J7 text F.Fab Supply at 95,162.5 size 1
+fp J7 text F.SilkS J7 at 95,157.5 size 1
+fp J8 lib Fixture:Pads value Load side front at 135,160 rot 0 mount smd
+fp J8 text F.Fab Load at 135,162.5 size 1
+fp J8 text F.SilkS J8 at 135,157.5 size 1
+fp J9 lib Fixture:Pads value Supply side front at 95,180 rot 0 mount smd
+fp J9 text F.Fab Supply at 95,182.5 size 1
+fp J9 text F.SilkS J9 at 95,177.5 size 1
+fp J10 lib Fixture:Pads value Load side front at 135,180 rot 0 mount smd
+fp J10 text F.Fab Load at 135,182.5 size 1
+fp J10 text F.SilkS J10 at 135,177.5 size 1
+fp R1 lib Fixture:Pads value 5m side front at 110,100 rot 0 mount smd
+fp R1 text F.Fab 5m at 110,102.5 size 1
+fp R1 text F.SilkS R1 at 110,97.5 size 1
+fp R2 lib Fixture:Pads value 5m side front at 110,120 rot 0 mount smd
+fp R2 text F.Fab 5m at 110,122.5 size 1
+fp R2 text F.SilkS R2 at 110,117.5 size 1
+fp R3 lib Fixture:Pads value 5m side front at 110,140 rot 0 mount smd
+fp R3 text F.Fab 5m at 110,142.5 size 1
+fp R3 text F.SilkS R3 at 110,137.5 size 1
+fp R4 lib Fixture:Pads value 5m side front at 110,160 rot 0 mount smd
+fp R4 text F.Fab 5m at 110,162.5 size 1
+fp R4 text F.SilkS R4 at 110,157.5 size 1
+fp R5 lib Fixture:Pads value 100m side front at 110,180 rot 0 mount smd
+fp R5 text F.Fab 100m at 110,182.5 size 1
+fp R5 text F.SilkS R5 at 110,177.5 size 1
+fp U1 lib Fixture:Pads value INA181 side front at 110,108 rot 0 mount smd
+fp U1 text F.Fab INA181 at 110,110.5 size 1
+fp U1 text F.SilkS U1 at 110,105.5 size 1
+fp U2 lib Fixture:Pads value INA181 side front at 110,128 rot 0 mount smd
+fp U2 text F.Fab INA181 at 110,130.5 size 1
+fp U2 text F.SilkS U2 at 110,125.5 size 1
+fp U3 lib Fixture:Pads value INA181 side front at 110,148 rot 0 mount smd
+fp U3 text F.Fab INA181 at 110,150.5 size 1
+fp U3 text F.SilkS U3 at 110,145.5 size 1
+fp U4 lib Fixture:Pads value INA181 side front at 110,168 rot 0 mount smd
+fp U4 text F.Fab INA181 at 110,170.5 size 1
+fp U4 text F.SilkS U4 at 110,165.5 size 1
+fp U5 lib Fixture:Pads value INA181 side front at 110,188 rot 0 mount smd
+fp U5 text F.Fab INA181 at 110,190.5 size 1
+fp U5 text F.SilkS U5 at 110,185.5 size 1
+gfx Edge.Cuts width 0.1 rect 85,85 145,200
+label / local +3V3 at 93.98,73.66 net /+3V3
+label / local +3V3 at 93.98,111.76 net /+3V3
+label / local +3V3 at 132.08,35.56 net /+3V3
+label / local +3V3 at 284.48,35.56 net /+3V3
+label / local +3V3 at 284.48,73.66 net /+3V3
+label / local AFTER_3 at 25.4,72.39 net /AFTER_3
+label / local AFTER_3 at 93.98,71.12 net /AFTER_3
+label / local AFTER_3 at 139.7,80.01 net /AFTER_3
+label / local GND at 25.4,41.91 net /GND
+label / local GND at 25.4,80.01 net /GND
+label / local GND at 25.4,118.11 net /GND
+label / local GND at 63.5,41.91 net /GND
+label / local GND at 93.98,66.04 net /GND
+label / local GND at 93.98,76.2 net /GND
+label / local GND at 93.98,104.14 net /GND
+label / local GND at 93.98,114.3 net /GND
+label / local GND at 132.08,27.94 net /GND
+label / local GND at 132.08,38.1 net /GND
+label / local GND at 177.8,41.91 net /GND
+label / local GND at 177.8,80.01 net /GND
+label / local GND at 215.9,41.91 net /GND
+label / local GND at 215.9,80.01 net /GND
+label / local GND at 284.48,27.94 net /GND
+label / local GND at 284.48,38.1 net /GND
+label / local GND at 284.48,66.04 net /GND
+label / local GND at 284.48,76.2 net /GND
+label / local GND at 330.2,41.91 net /GND
+label / local GND at 330.2,80.01 net /GND
+label / local IN_1 at 25.4,34.29 net /IN_1
+label / local IN_1 at 101.6,34.29 net /IN_1
+label / local IN_1 at 132.08,30.48 net /IN_1
+label / local IN_2 at 177.8,34.29 net /IN_2
+label / local IN_2 at 254,34.29 net /IN_2
+label / local IN_2 at 284.48,30.48 net /IN_2
+label / local IN_3 at 63.5,72.39 net /IN_3
+label / local IN_3 at 93.98,68.58 net /IN_3
+label / local IN_3 at 330.2,34.29 net /IN_3
+label / local IN_4 at 177.8,72.39 net /IN_4
+label / local IN_4 at 254,72.39 net /IN_4
+label / local IN_4 at 284.48,68.58 net /IN_4
+label / local IN_5 at 63.5,110.49 net /IN_5
+label / local IN_5 at 93.98,106.68 net /IN_5
+label / local IN_5 at 330.2,72.39 net /IN_5
+label / local OUT_1 at 63.5,34.29 net /OUT_1
+label / local OUT_1 at 101.6,41.91 net /OUT_1
+label / local OUT_1 at 132.08,33.02 net /OUT_1
+label / local OUT_2 at 215.9,34.29 net /OUT_2
+label / local OUT_2 at 254,41.91 net /OUT_2
+label / local OUT_2 at 284.48,33.02 net /OUT_2
+label / local OUT_3 at 63.5,80.01 net /OUT_3
+label / local OUT_3 at 139.7,72.39 net /OUT_3
+label / local OUT_4 at 215.9,72.39 net /OUT_4
+label / local OUT_4 at 254,80.01 net /OUT_4
+label / local OUT_4 at 284.48,71.12 net /OUT_4
+label / local OUT_5 at 25.4,110.49 net /OUT_5
+label / local OUT_5 at 63.5,118.11 net /OUT_5
+label / local OUT_5 at 93.98,109.22 net /OUT_5
+label / local READING_1 at 132.08,25.4 net /READING_1
+label / local READING_2 at 284.48,25.4 net /READING_2
+label / local READING_3 at 93.98,63.5 net /READING_3
+label / local READING_4 at 284.48,63.5 net /READING_4
+label / local READING_5 at 93.98,101.6 net /READING_5
+layer 0 F.Cu signal
+layer 31 B.Cu signal
+layer 36 B.SilkS user user B.Silkscreen
+layer 37 F.SilkS user user F.Silkscreen
+layer 38 B.Mask user
+layer 39 F.Mask user
+layer 44 Edge.Cuts user
+layer 49 F.Fab user
+layout file ana-23_kelvin_lines.kicad_pcb
+net /+3V3 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /AFTER_3 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /AFTER_3 kind named
+net /GND class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /GND kind named
+net /IN_1 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /IN_1 kind named
+net /IN_2 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /IN_2 kind named
+net /IN_3 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /IN_3 kind named
+net /IN_4 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /IN_4 kind named
+net /IN_5 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /IN_5 kind named
+net /OUT_1 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /OUT_1 kind named
+net /OUT_2 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /OUT_2 kind named
+net /OUT_3 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /OUT_3 kind named
+net /OUT_4 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /OUT_4 kind named
+net /OUT_5 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /OUT_5 kind named
+net /READING_1 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /READING_1 kind named
+net /READING_2 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /READING_2 kind named
+net /READING_3 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /READING_3 kind named
+net /READING_4 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /READING_4 kind named
+net /READING_5 class = Default @ sch ana-23_kelvin_lines.kicad_sch note "effective net class"
+net /READING_5 kind named
+pad FB1 1 kind smd shape rect at 118.5,140 rot 0 size 1.5,2 layers F.Cu,F.Paste,F.Mask net /OUT_3
+pad FB1 2 kind smd shape rect at 121.5,140 rot 0 size 1.5,2 layers F.Cu,F.Paste,F.Mask net /AFTER_3
+pad J1 1 kind smd shape rect at 95,100 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /IN_1
+pad J1 2 kind smd shape rect at 95,103 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad J2 1 kind smd shape rect at 135,100 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /OUT_1
+pad J2 2 kind smd shape rect at 135,103 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad J3 1 kind smd shape rect at 95,114 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /IN_2
+pad J3 2 kind smd shape rect at 95,117 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad J4 1 kind smd shape rect at 135,120 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /OUT_2
+pad J4 2 kind smd shape rect at 135,123 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad J5 1 kind smd shape rect at 95,140 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /IN_3
+pad J5 2 kind smd shape rect at 95,143 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad J6 1 kind smd shape rect at 135,140 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /AFTER_3
+pad J6 2 kind smd shape rect at 135,143 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad J7 1 kind smd shape rect at 95,160 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /IN_4
+pad J7 2 kind smd shape rect at 95,163 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad J8 1 kind smd shape rect at 135,160 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /OUT_4
+pad J8 2 kind smd shape rect at 135,163 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad J9 1 kind smd shape rect at 95,180 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /IN_5
+pad J9 2 kind smd shape rect at 95,183 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad J10 1 kind smd shape rect at 135,180 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /OUT_5
+pad J10 2 kind smd shape rect at 135,183 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad R1 1 kind smd shape rect at 108.5,100 rot 0 size 1.5,2 layers F.Cu,F.Paste,F.Mask net /IN_1
+pad R1 2 kind smd shape rect at 111.5,100 rot 0 size 1.5,2 layers F.Cu,F.Paste,F.Mask net /OUT_1
+pad R2 1 kind smd shape rect at 108.5,120 rot 0 size 1.5,2 layers F.Cu,F.Paste,F.Mask net /IN_2
+pad R2 2 kind smd shape rect at 111.5,120 rot 0 size 1.5,2 layers F.Cu,F.Paste,F.Mask net /OUT_2
+pad R3 1 kind smd shape rect at 108.5,140 rot 0 size 1.5,2 layers F.Cu,F.Paste,F.Mask net /IN_3
+pad R3 2 kind smd shape rect at 111.5,140 rot 0 size 1.5,2 layers F.Cu,F.Paste,F.Mask net /OUT_3
+pad R4 1 kind smd shape rect at 108.5,160 rot 0 size 1.5,2 layers F.Cu,F.Paste,F.Mask net /IN_4
+pad R4 2 kind smd shape rect at 111.5,160 rot 0 size 1.5,2 layers F.Cu,F.Paste,F.Mask net /OUT_4
+pad R5 1 kind smd shape rect at 108.5,180 rot 0 size 1.5,2 layers F.Cu,F.Paste,F.Mask net /IN_5
+pad R5 2 kind smd shape rect at 111.5,180 rot 0 size 1.5,2 layers F.Cu,F.Paste,F.Mask net /OUT_5
+pad U1 1 kind smd shape rect at 108.5,110.5 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /READING_1
+pad U1 2 kind smd shape rect at 110,110.5 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /GND
+pad U1 3 kind smd shape rect at 108.5,108 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /IN_1
+pad U1 4 kind smd shape rect at 111.5,108 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /OUT_1
+pad U1 5 kind smd shape rect at 111.5,110.5 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /+3V3
+pad U1 6 kind smd shape rect at 110,112 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /GND
+pad U2 1 kind smd shape rect at 108.5,130.5 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /READING_2
+pad U2 2 kind smd shape rect at 110,130.5 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /GND
+pad U2 3 kind smd shape rect at 108.5,128 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /IN_2
+pad U2 4 kind smd shape rect at 111.5,128 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /OUT_2
+pad U2 5 kind smd shape rect at 111.5,130.5 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /+3V3
+pad U2 6 kind smd shape rect at 110,132 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /GND
+pad U3 1 kind smd shape rect at 108.5,150.5 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /READING_3
+pad U3 2 kind smd shape rect at 110,150.5 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /GND
+pad U3 3 kind smd shape rect at 108.5,148 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /IN_3
+pad U3 4 kind smd shape rect at 111.5,148 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /AFTER_3
+pad U3 5 kind smd shape rect at 111.5,150.5 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /+3V3
+pad U3 6 kind smd shape rect at 110,152 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /GND
+pad U4 1 kind smd shape rect at 108.5,170.5 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /READING_4
+pad U4 2 kind smd shape rect at 110,170.5 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /GND
+pad U4 3 kind smd shape rect at 108.5,168 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /IN_4
+pad U4 4 kind smd shape rect at 111.5,168 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /OUT_4
+pad U4 5 kind smd shape rect at 111.5,170.5 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /+3V3
+pad U4 6 kind smd shape rect at 110,172 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /GND
+pad U5 1 kind smd shape rect at 108.5,190.5 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /READING_5
+pad U5 2 kind smd shape rect at 110,190.5 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /GND
+pad U5 3 kind smd shape rect at 108.5,188 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /IN_5
+pad U5 4 kind smd shape rect at 111.5,188 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /OUT_5
+pad U5 5 kind smd shape rect at 111.5,190.5 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /+3V3
+pad U5 6 kind smd shape rect at 110,192 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /GND
+part FB1 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part FB1 field Value = 30R @ sch ana-23_kelvin_lines.kicad_sch
+part FB1 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part FB1 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part FB1 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part FB1 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part FB1 lib Device:FerriteBead sheet / symbol Device:FerriteBead
+part FB1 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000178 line 186 at 139.7,76.2 rot 0
+part FB1 value = qty 30 ohm @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part J1 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part J1 field Value = Supply @ sch ana-23_kelvin_lines.kicad_sch
+part J1 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part J1 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part J1 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J1 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000002 line 54 at 25.4,38.1 rot 0
+part J1 value = text Supply @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part J2 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part J2 field Value = Load @ sch ana-23_kelvin_lines.kicad_sch
+part J2 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part J2 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part J2 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J2 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000012 line 63 at 63.5,38.1 rot 0
+part J2 value = text Load @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part J3 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part J3 field Value = Supply @ sch ana-23_kelvin_lines.kicad_sch
+part J3 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part J3 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part J3 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J3 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000061 line 98 at 177.8,38.1 rot 0
+part J3 value = text Supply @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part J4 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part J4 field Value = Load @ sch ana-23_kelvin_lines.kicad_sch
+part J4 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part J4 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part J4 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J4 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000071 line 107 at 215.9,38.1 rot 0
+part J4 value = text Load @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part J5 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part J5 field Value = Supply @ sch ana-23_kelvin_lines.kicad_sch
+part J5 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part J5 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part J5 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J5 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J5 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000122 line 142 at 330.2,38.1 rot 0
+part J5 value = text Supply @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part J6 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part J6 field Value = Load @ sch ana-23_kelvin_lines.kicad_sch
+part J6 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part J6 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part J6 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J6 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J6 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J6 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000132 line 151 at 25.4,76.2 rot 0
+part J6 value = text Load @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part J7 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part J7 field Value = Supply @ sch ana-23_kelvin_lines.kicad_sch
+part J7 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part J7 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part J7 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J7 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J7 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J7 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000192 line 195 at 177.8,76.2 rot 0
+part J7 value = text Supply @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part J8 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part J8 field Value = Load @ sch ana-23_kelvin_lines.kicad_sch
+part J8 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part J8 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part J8 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J8 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J8 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J8 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000202 line 204 at 215.9,76.2 rot 0
+part J8 value = text Load @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part J9 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part J9 field Value = Supply @ sch ana-23_kelvin_lines.kicad_sch
+part J9 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part J9 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part J9 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J9 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J9 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J9 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000252 line 239 at 330.2,76.2 rot 0
+part J9 value = text Supply @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part J10 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part J10 field Value = Load @ sch ana-23_kelvin_lines.kicad_sch
+part J10 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part J10 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part J10 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J10 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part J10 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J10 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000262 line 248 at 25.4,114.3 rot 0
+part J10 value = text Load @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part R1 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part R1 field Value = 5m @ sch ana-23_kelvin_lines.kicad_sch
+part R1 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part R1 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part R1 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part R1 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000022 line 72 at 101.6,38.1 rot 0
+part R1 value = text 5m @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part R2 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part R2 field Value = 5m @ sch ana-23_kelvin_lines.kicad_sch
+part R2 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part R2 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part R2 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part R2 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000081 line 116 at 254,38.1 rot 0
+part R2 value = text 5m @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part R3 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part R3 field Value = 5m @ sch ana-23_kelvin_lines.kicad_sch
+part R3 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part R3 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part R3 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part R3 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000142 line 160 at 63.5,76.2 rot 0
+part R3 value = text 5m @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part R4 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part R4 field Value = 5m @ sch ana-23_kelvin_lines.kicad_sch
+part R4 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part R4 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part R4 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part R4 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000212 line 213 at 254,76.2 rot 0
+part R4 value = text 5m @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part R5 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part R5 field Value = 100m @ sch ana-23_kelvin_lines.kicad_sch
+part R5 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part R5 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part R5 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part R5 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000272 line 257 at 63.5,114.3 rot 0
+part R5 value = text 100m @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part U1 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part U1 field Value = INA181 @ sch ana-23_kelvin_lines.kicad_sch
+part U1 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part U1 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part U1 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part U1 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
+part U1 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000032 line 81 at 139.7,38.1 rot 0
+part U1 value = text INA181 @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part U2 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part U2 field Value = INA181 @ sch ana-23_kelvin_lines.kicad_sch
+part U2 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part U2 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part U2 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part U2 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
+part U2 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000091 line 125 at 292.1,38.1 rot 0
+part U2 value = text INA181 @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part U3 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part U3 field Value = INA181 @ sch ana-23_kelvin_lines.kicad_sch
+part U3 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part U3 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part U3 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part U3 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part U3 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
+part U3 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000152 line 169 at 101.6,76.2 rot 0
+part U3 value = text INA181 @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part U4 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part U4 field Value = INA181 @ sch ana-23_kelvin_lines.kicad_sch
+part U4 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part U4 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part U4 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part U4 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part U4 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
+part U4 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000222 line 222 at 292.1,76.2 rot 0
+part U4 value = text INA181 @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+part U5 field Footprint = Fixture:Pads @ sch ana-23_kelvin_lines.kicad_sch
+part U5 field Value = INA181 @ sch ana-23_kelvin_lines.kicad_sch
+part U5 flag dnp = no @ sch ana-23_kelvin_lines.kicad_sch
+part U5 flag exclude_from_sim = no @ sch ana-23_kelvin_lines.kicad_sch
+part U5 flag in_bom = yes @ sch ana-23_kelvin_lines.kicad_sch
+part U5 flag on_board = yes @ sch ana-23_kelvin_lines.kicad_sch
+part U5 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
+part U5 unit 1 sheet / uuid 1b230000-0000-4000-8000-000000000282 line 266 at 101.6,114.3 rot 0
+part U5 value = text INA181 @ sch ana-23_kelvin_lines.kicad_sch note "from the Value field"
+pcbnet /+3V3
+pcbnet /AFTER_3
+pcbnet /GND
+pcbnet /IN_1
+pcbnet /IN_2
+pcbnet /IN_3
+pcbnet /IN_4
+pcbnet /IN_5
+pcbnet /OUT_1
+pcbnet /OUT_2
+pcbnet /OUT_3
+pcbnet /OUT_4
+pcbnet /OUT_5
+pcbnet /READING_1
+pcbnet /READING_2
+pcbnet /READING_3
+pcbnet /READING_4
+pcbnet /READING_5
+pin FB1 1 name "" unit 1 net /OUT_3
+pin FB1 1 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin FB1 2 name "" unit 1 net /AFTER_3
+pin FB1 2 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /IN_1
+pin J1 1 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /GND
+pin J1 2 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /OUT_1
+pin J2 1 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /GND
+pin J2 2 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /IN_2
+pin J3 1 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /GND
+pin J3 2 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /OUT_2
+pin J4 1 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J4 2 name Pin_2 unit 1 net /GND
+pin J4 2 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /IN_3
+pin J5 1 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J5 2 name Pin_2 unit 1 net /GND
+pin J5 2 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J6 1 name Pin_1 unit 1 net /AFTER_3
+pin J6 1 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J6 2 name Pin_2 unit 1 net /GND
+pin J6 2 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J7 1 name Pin_1 unit 1 net /IN_4
+pin J7 1 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J7 2 name Pin_2 unit 1 net /GND
+pin J7 2 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J8 1 name Pin_1 unit 1 net /OUT_4
+pin J8 1 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J8 2 name Pin_2 unit 1 net /GND
+pin J8 2 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J9 1 name Pin_1 unit 1 net /IN_5
+pin J9 1 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J9 2 name Pin_2 unit 1 net /GND
+pin J9 2 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J10 1 name Pin_1 unit 1 net /OUT_5
+pin J10 1 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin J10 2 name Pin_2 unit 1 net /GND
+pin J10 2 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin R1 1 name "" unit 1 net /IN_1
+pin R1 1 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin R1 2 name "" unit 1 net /OUT_1
+pin R1 2 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin R2 1 name "" unit 1 net /IN_2
+pin R2 1 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin R2 2 name "" unit 1 net /OUT_2
+pin R2 2 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin R3 1 name "" unit 1 net /IN_3
+pin R3 1 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin R3 2 name "" unit 1 net /OUT_3
+pin R3 2 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin R4 1 name "" unit 1 net /IN_4
+pin R4 1 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin R4 2 name "" unit 1 net /OUT_4
+pin R4 2 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin R5 1 name "" unit 1 net /IN_5
+pin R5 1 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin R5 2 name "" unit 1 net /OUT_5
+pin R5 2 type = passive @ sch ana-23_kelvin_lines.kicad_sch
+pin U1 1 name OUT unit 1 net /READING_1
+pin U1 1 type = output @ sch ana-23_kelvin_lines.kicad_sch
+pin U1 2 name GND unit 1 net /GND
+pin U1 2 type = power_in @ sch ana-23_kelvin_lines.kicad_sch
+pin U1 3 name IN+ unit 1 net /IN_1
+pin U1 3 type = input @ sch ana-23_kelvin_lines.kicad_sch
+pin U1 4 name IN- unit 1 net /OUT_1
+pin U1 4 type = input @ sch ana-23_kelvin_lines.kicad_sch
+pin U1 5 name VS unit 1 net /+3V3
+pin U1 5 type = power_in @ sch ana-23_kelvin_lines.kicad_sch
+pin U1 6 name REF unit 1 net /GND
+pin U1 6 type = input @ sch ana-23_kelvin_lines.kicad_sch
+pin U2 1 name OUT unit 1 net /READING_2
+pin U2 1 type = output @ sch ana-23_kelvin_lines.kicad_sch
+pin U2 2 name GND unit 1 net /GND
+pin U2 2 type = power_in @ sch ana-23_kelvin_lines.kicad_sch
+pin U2 3 name IN+ unit 1 net /IN_2
+pin U2 3 type = input @ sch ana-23_kelvin_lines.kicad_sch
+pin U2 4 name IN- unit 1 net /OUT_2
+pin U2 4 type = input @ sch ana-23_kelvin_lines.kicad_sch
+pin U2 5 name VS unit 1 net /+3V3
+pin U2 5 type = power_in @ sch ana-23_kelvin_lines.kicad_sch
+pin U2 6 name REF unit 1 net /GND
+pin U2 6 type = input @ sch ana-23_kelvin_lines.kicad_sch
+pin U3 1 name OUT unit 1 net /READING_3
+pin U3 1 type = output @ sch ana-23_kelvin_lines.kicad_sch
+pin U3 2 name GND unit 1 net /GND
+pin U3 2 type = power_in @ sch ana-23_kelvin_lines.kicad_sch
+pin U3 3 name IN+ unit 1 net /IN_3
+pin U3 3 type = input @ sch ana-23_kelvin_lines.kicad_sch
+pin U3 4 name IN- unit 1 net /AFTER_3
+pin U3 4 type = input @ sch ana-23_kelvin_lines.kicad_sch
+pin U3 5 name VS unit 1 net /+3V3
+pin U3 5 type = power_in @ sch ana-23_kelvin_lines.kicad_sch
+pin U3 6 name REF unit 1 net /GND
+pin U3 6 type = input @ sch ana-23_kelvin_lines.kicad_sch
+pin U4 1 name OUT unit 1 net /READING_4
+pin U4 1 type = output @ sch ana-23_kelvin_lines.kicad_sch
+pin U4 2 name GND unit 1 net /GND
+pin U4 2 type = power_in @ sch ana-23_kelvin_lines.kicad_sch
+pin U4 3 name IN+ unit 1 net /IN_4
+pin U4 3 type = input @ sch ana-23_kelvin_lines.kicad_sch
+pin U4 4 name IN- unit 1 net /OUT_4
+pin U4 4 type = input @ sch ana-23_kelvin_lines.kicad_sch
+pin U4 5 name VS unit 1 net /+3V3
+pin U4 5 type = power_in @ sch ana-23_kelvin_lines.kicad_sch
+pin U4 6 name REF unit 1 net /GND
+pin U4 6 type = input @ sch ana-23_kelvin_lines.kicad_sch
+pin U5 1 name OUT unit 1 net /READING_5
+pin U5 1 type = output @ sch ana-23_kelvin_lines.kicad_sch
+pin U5 2 name GND unit 1 net /GND
+pin U5 2 type = power_in @ sch ana-23_kelvin_lines.kicad_sch
+pin U5 3 name IN+ unit 1 net /IN_5
+pin U5 3 type = input @ sch ana-23_kelvin_lines.kicad_sch
+pin U5 4 name IN- unit 1 net /OUT_5
+pin U5 4 type = input @ sch ana-23_kelvin_lines.kicad_sch
+pin U5 5 name VS unit 1 net /+3V3
+pin U5 5 type = power_in @ sch ana-23_kelvin_lines.kicad_sch
+pin U5 6 name REF unit 1 net /GND
+pin U5 6 type = input @ sch ana-23_kelvin_lines.kicad_sch
+sheet / name "" file ana-23_kelvin_lines.kicad_sch uuid /
+source file ana-23_kelvin_lines.kicad_pcb
+source file ana-23_kelvin_lines.kicad_sch
+source tool kicad
+source version 8.0
+symbol Amplifier_Current:INA181 description "Bidirectional, low- and high-side voltage output, current-sense amplifier"
+symbol Amplifier_Current:INA181 field Description "Bidirectional, low- and high-side voltage output, current-sense amplifier"
+symbol Amplifier_Current:INA181 field Reference U
+symbol Amplifier_Current:INA181 field Value INA181
+symbol Amplifier_Current:INA181 hash 16f77672694ad35f
+symbol Amplifier_Current:INA181 pin 1 unit 1 body 1 name OUT type output style line
+symbol Amplifier_Current:INA181 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Amplifier_Current:INA181 pin 3 unit 1 body 1 name IN+ type input style line
+symbol Amplifier_Current:INA181 pin 4 unit 1 body 1 name IN- type input style line
+symbol Amplifier_Current:INA181 pin 5 unit 1 body 1 name VS type power_in style line
+symbol Amplifier_Current:INA181 pin 6 unit 1 body 1 name REF type input style line
+symbol Amplifier_Current:INA181 units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:FerriteBead description "Ferrite bead"
+symbol Device:FerriteBead field Description "Ferrite bead"
+symbol Device:FerriteBead field Reference FB
+symbol Device:FerriteBead field Value FerriteBead
+symbol Device:FerriteBead hash 80acd11562c9b610
+symbol Device:FerriteBead pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+track F.Cu 95,100 107.9,100 width 2 net /IN_1
+track F.Cu 95,114 108.5,114 width 2 net /IN_2
+track F.Cu 95,140 107.9,140 width 2 net /IN_3
+track F.Cu 95,160 107.9,160 width 2 net /IN_4
+track F.Cu 95,180 107.9,180 width 2 net /IN_5
+track F.Cu 103.75,100 103.75,108 width 0.2 net /IN_1
+track F.Cu 103.75,108 108.5,108 width 0.2 net /IN_1
+track F.Cu 103.75,180 103.75,188 width 0.2 net /IN_5
+track F.Cu 103.75,188 108.5,188 width 0.2 net /IN_5
+track F.Cu 106.5,120.6 106.5,128 width 0.2 net /IN_2
+track F.Cu 106.5,128 108.5,128 width 0.2 net /IN_2
+track F.Cu 108.5,114 108.5,119.1 width 2 net /IN_2
+track F.Cu 108.5,120.6 106.5,120.6 width 0.2 net /IN_2
+track F.Cu 108.5,140 109.6,140 width 0.2 net /IN_3
+track F.Cu 108.5,160 109.6,160 width 0.2 net /IN_4
+track F.Cu 109.6,140 109.6,146 width 0.2 net /IN_3
+track F.Cu 109.6,146 108.5,148 width 0.2 net /IN_3
+track F.Cu 109.6,160 109.6,166 width 0.2 net /IN_4
+track F.Cu 109.6,166 108.5,168 width 0.2 net /IN_4
+track F.Cu 110.4,100 110.4,106 width 0.2 net /OUT_1
+track F.Cu 110.4,106 111.5,108 width 0.2 net /OUT_1
+track F.Cu 110.4,120 110.4,126 width 0.2 net /OUT_2
+track F.Cu 110.4,126 111.5,128 width 0.2 net /OUT_2
+track F.Cu 110.4,160 110.4,166 width 0.2 net /OUT_4
+track F.Cu 110.4,166 111.5,168 width 0.2 net /OUT_4
+track F.Cu 110.4,180 110.4,186 width 0.2 net /OUT_5
+track F.Cu 110.4,186 111.5,188 width 0.2 net /OUT_5
+track F.Cu 111.5,100 110.4,100 width 0.2 net /OUT_1
+track F.Cu 111.5,120 110.4,120 width 0.2 net /OUT_2
+track F.Cu 111.5,160 110.4,160 width 0.2 net /OUT_4
+track F.Cu 111.5,180 110.4,180 width 0.2 net /OUT_5
+track F.Cu 112.1,100 135,100 width 2 net /OUT_1
+track F.Cu 112.1,120 135,120 width 2 net /OUT_2
+track F.Cu 112.1,140 118.5,140 width 2 net /OUT_3
+track F.Cu 112.1,160 135,160 width 2 net /OUT_4
+track F.Cu 112.1,180 135,180 width 2 net /OUT_5
+track F.Cu 121.5,140 121.5,148 width 0.2 net /AFTER_3
+track F.Cu 121.5,140 135,140 width 2 net /AFTER_3
+track F.Cu 121.5,148 111.5,148 width 0.2 net /AFTER_3

@@ -18,7 +18,7 @@
 
 **Example.** An ESP32 module's EN pin routed to a header for an auto-reset circuit and nothing else: without the programmer attached, the module resets when the cable next to it moves.
 
-**How to check.** Reset-role pins (`IMP-1` names, part data `NET-7`) with no resistor to a rail; with a known internal pull-up, downgrade to a note. A net with a pin the known-parts table gives a permanent internal pull-up (`erc_analysis/src/internal_pull.rs`: STM32G0B1 and G0C1 NRST, 25-55 kΩ, DS13560 rev 6 Table 60) is not reported; the same pin on a part not in the table still is. Test schematic `clk-5_internal_pull` (U1, U2).
+**How to check.** Reset-role pins (`IMP-1` names, part data `NET-7`) with no resistor to a rail; with a known internal pull-up, downgrade to a note. A net with a pin the known-parts table gives a permanent internal pull-up (`erc_analysis/src/internal_pull.rs`: STM32G0B1 and G0C1 NRST, 25-55 kΩ, DS13560 rev 6 Table 60) is not reported; the same pin on a part not in the table still is. Test schematic `clk-5_internal_pull` (U1, U2). A fitted pull-down on a line that a controller also has a pin on is not reported: it holds the part in reset on purpose until the firmware releases it (`IO-13`, `ETH-12`).
 
 **Fix.** 10 kΩ pull-up to the part's IO rail (with `CLK-7`'s capacitor).
 

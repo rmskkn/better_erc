@@ -1,0 +1,59 @@
+# The parts snapshot of bom-15_lifecycle.kicad_sch: made-up parts and whether they are still made
+version = 1
+source = "file parts.toml"
+keys = ["lifecycle"]
+unknown_keys = []
+
+[[part]]
+mpn = "CAP-NRND"
+match = "found"
+missing = []
+facts = [
+    { key = "lifecycle", text = "Not For New Designs", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]
+
+[[part]]
+mpn = "CAP-OK"
+match = "found"
+missing = []
+facts = [
+    { key = "lifecycle", text = "Active", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]
+
+[[part]]
+mpn = "IC-LTB"
+match = "found"
+missing = []
+facts = [
+    { key = "lifecycle", text = "Last Time Buy", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]
+
+[[part]]
+mpn = "RES-DELISTED"
+match = "found"
+missing = []
+facts = [
+    { key = "lifecycle", text = "Discontinued at DigiKey", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]
+
+[[part]]
+mpn = "RES-OBS"
+match = "found"
+missing = []
+facts = [
+    { key = "lifecycle", text = "Obsolete", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]
+
+[[part]]
+mpn = "RES-OK"
+match = "found"
+missing = []
+facts = [
+    { key = "lifecycle", text = "Active", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]
+
+[[part]]
+mpn = "RES-UNKNOWN"
+match = "found"
+missing = ["lifecycle"]
+facts = []

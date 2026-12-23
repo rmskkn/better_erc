@@ -1,6 +1,6 @@
-//! The fact keys a refresh asks a part source for: what the component checks (BOM-12, LIB-6, RATE-1, RATE-2,
-//! RATE-9, RATE-15) and the footprint review compare. The names are mx3's curated parameter keys, the ones MPN
-//! schemes set (`mpn_schemes` keys), so a decoded value and a supplier's land on the same key.
+//! The fact keys a refresh asks a part source for: what the component checks (BOM-12, BOM-15, LIB-6, RATE-1,
+//! RATE-2, RATE-9, RATE-15) and the footprint review compare. The names are mx3's curated parameter keys, the ones
+//! MPN schemes set (`mpn_schemes` keys), so a decoded value and a supplier's land on the same key.
 //!
 //! A key is added here in the commit of the first check that reads it.
 
@@ -22,9 +22,14 @@ pub const FACT_KEYS: &[FactKey] = &[
         used_by: &["BOM-12"],
     },
     FactKey {
+        key: "case",
+        unit: "",
+        used_by: &["BOM-23"],
+    },
+    FactKey {
         key: "case_eia",
         unit: "",
-        used_by: &["LIB-6"],
+        used_by: &["LIB-6", "LIB-8"],
     },
     FactKey {
         key: "dcr",
@@ -40,6 +45,11 @@ pub const FACT_KEYS: &[FactKey] = &[
         key: "inductance",
         unit: "H",
         used_by: &["BOM-12"],
+    },
+    FactKey {
+        key: "lifecycle",
+        unit: "",
+        used_by: &["BOM-15"],
     },
     FactKey {
         key: "power",

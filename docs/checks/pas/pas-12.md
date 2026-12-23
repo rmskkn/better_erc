@@ -8,7 +8,7 @@
 
 **Missing:** resonant, class-D and dropper capacitors.
 
-**Data it needs:** graph, part classes, values, rail voltages, signal following, passive roles, passive technology. **Folds in:** [`RATE-25`](../rate/rate-25.md), [`RATE-30`](../rate/rate-30.md).
+**Data it needs:** graph, part classes, values, rail voltages, signal following, passive roles, passive technology. **Folds in:** [`RATE-25`](../rate/rate-25.md).
 
 <!-- berc:facts-end -->
 
@@ -65,5 +65,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a C0G (NP0) ceramic of the voltage rating, or a polypropylene film capacitor
                             input in1:a20f06f0498b72d6
 ```
+
+PAS-12 also fires on the test schematics of other checks: `rate-30_film_slew`.
 
 <!-- berc:generated-end -->

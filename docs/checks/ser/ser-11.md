@@ -67,4 +67,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: 1-10 kΩ from /RE5 to the ground of U5, so it receives until firmware takes over
 ```
 
+SER-11 also fires on the test schematics of other checks: `ser-23_bus_ground`.
+
 <!-- berc:generated-end -->

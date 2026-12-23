@@ -79,4 +79,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:d81c2ec554f1d73d
 ```
 
+DEC-13 also fires on the test schematics of other checks: `rail-6_current_limit`.
+
 <!-- berc:generated-end -->

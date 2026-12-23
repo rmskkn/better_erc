@@ -1,0 +1,486 @@
+board conn-20_floating_frames
+label / local CHASSIS_4 at 210.82,40.64 net /CHASSIS_4
+label / local CHASSIS_4 at 266.7,35.56 net /CHASSIS_4
+label / local ENC_A at 154.94,35.56 net /ENC_A
+label / local ENC_A at 208.28,115.57 net /ENC_A
+label / local ENC_A at 210.82,66.04 net /ENC_A
+label / local ENC_B at 154.94,38.1 net /ENC_B
+label / local ENC_B at 210.82,68.58 net /ENC_B
+label / local ENC_B at 233.68,115.57 net /ENC_B
+label / local ENC_SW at 154.94,43.18 net /ENC_SW
+label / local ENC_SW at 210.82,71.12 net /ENC_SW
+label / local ENC_SW at 259.08,115.57 net /ENC_SW
+label / local FRAME_1 at 132.08,102.87 net /FRAME_1
+label / local FRAME_1 at 157.48,102.87 net /FRAME_1
+label / local FRAME_1 at 266.7,60.96 net /FRAME_1
+label / local FRAME_1 at 266.7,63.5 net /FRAME_1
+label / local FRAME_2 at 43.18,66.04 net /FRAME_2
+label / local FRAME_2 at 43.18,68.58 net /FRAME_2
+label / local KEY_1 at 30.48,115.57 net /KEY_1
+label / local KEY_1 at 43.18,35.56 net /KEY_1
+label / local KEY_1 at 210.82,58.42 net /KEY_1
+label / local KEY_2 at 55.88,115.57 net /KEY_2
+label / local KEY_2 at 99.06,35.56 net /KEY_2
+label / local KEY_2 at 210.82,60.96 net /KEY_2
+label / local KEY_4 at 81.28,115.57 net /KEY_4
+label / local KEY_4 at 210.82,35.56 net /KEY_4
+label / local KEY_4 at 210.82,63.5 net /KEY_4
+label / local WIPER_1 at 99.06,63.5 net /WIPER_1
+label / local WIPER_1 at 106.68,102.87 net /WIPER_1
+label / local WIPER_1 at 210.82,73.66 net /WIPER_1
+label / local WIPER_1 at 266.7,55.88 net /WIPER_1
+label / local WIPER_2 at 43.18,60.96 net /WIPER_2
+label / local WIPER_2 at 182.88,102.87 net /WIPER_2
+label / local WIPER_2 at 210.82,76.2 net /WIPER_2
+label / power +3V3 at 30.48,102.87 net +3V3
+label / power +3V3 at 43.18,58.42 net +3V3
+label / power +3V3 at 55.88,102.87 net +3V3
+label / power +3V3 at 81.28,102.87 net +3V3
+label / power +3V3 at 99.06,58.42 net +3V3
+label / power +3V3 at 208.28,102.87 net +3V3
+label / power +3V3 at 210.82,78.74 net +3V3
+label / power +3V3 at 233.68,102.87 net +3V3
+label / power +3V3 at 259.08,102.87 net +3V3
+label / power +3V3 at 266.7,53.34 net +3V3
+label / power GND at 43.18,38.1 net GND
+label / power GND at 43.18,63.5 net GND
+label / power GND at 99.06,38.1 net GND
+label / power GND at 99.06,40.64 net GND
+label / power GND at 99.06,60.96 net GND
+label / power GND at 106.68,115.57 net GND
+label / power GND at 132.08,115.57 net GND
+label / power GND at 154.94,40.64 net GND
+label / power GND at 154.94,45.72 net GND
+label / power GND at 157.48,115.57 net GND
+label / power GND at 182.88,115.57 net GND
+label / power GND at 210.82,38.1 net GND
+label / power GND at 210.82,81.28 net GND
+label / power GND at 266.7,58.42 net GND
+nc / at 48.26,40.64 pin SW1 SH
+nc / at 104.14,66.04 pin U1 4
+nc / at 160.02,48.26 pin SW3 MP1
+nc / at 160.02,50.8 pin SW3 MP2
+net +3V3 class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net +3V3 kind power
+net /CHASSIS_4 class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net /CHASSIS_4 kind named
+net /ENC_A class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net /ENC_A kind named
+net /ENC_B class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net /ENC_B kind named
+net /ENC_SW class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net /ENC_SW kind named
+net /FRAME_1 class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net /FRAME_1 kind named
+net /FRAME_2 class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net /FRAME_2 kind named
+net /KEY_1 class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net /KEY_1 kind named
+net /KEY_2 class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net /KEY_2 kind named
+net /KEY_4 class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net /KEY_4 kind named
+net /WIPER_1 class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net /WIPER_1 kind named
+net /WIPER_2 class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net /WIPER_2 kind named
+net GND class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(SW1-B-PadSH) class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net unconnected-(SW1-B-PadSH) kind unconnected
+net unconnected-(SW3-PadMP1) class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net unconnected-(SW3-PadMP1) kind unconnected
+net unconnected-(SW3-PadMP2) class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net unconnected-(SW3-PadMP2) kind unconnected
+net unconnected-(U1-SH-Pad4) class = Default @ sch conn-20_floating_frames.kicad_sch note "effective net class"
+net unconnected-(U1-SH-Pad4) kind unconnected
+part C1 field Value = 100n @ sch conn-20_floating_frames.kicad_sch
+part C1 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part C1 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part C1 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part C1 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid c20000af-0000-4000-8000-000000000000 line 520 at 106.68,109.22 rot 0
+part C1 value = text 100n @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part C2 field Value = 100n @ sch conn-20_floating_frames.kicad_sch
+part C2 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part C2 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part C2 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part C2 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid c20000c7-0000-4000-8000-000000000000 line 580 at 182.88,109.22 rot 0
+part C2 value = text 100n @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part C11 field Value = 1n @ sch conn-20_floating_frames.kicad_sch
+part C11 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part C11 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part C11 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part C11 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part C11 lib Device:C sheet / symbol Device:C
+part C11 unit 1 sheet / uuid c20000bf-0000-4000-8000-000000000000 line 560 at 157.48,109.22 rot 0
+part C11 value = text 1n @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part H1 field Value = MountingHole_Pad @ sch conn-20_floating_frames.kicad_sch
+part H1 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part H1 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part H1 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part H1 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part H1 lib Mechanical:MountingHole_Pad sheet / symbol Mechanical:MountingHole_Pad
+part H1 unit 1 sheet / uuid c200003d-0000-4000-8000-000000000000 line 292 at 284.48,35.56 rot 0
+part H1 value = text MountingHole_Pad @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part J1 field Value = Conn_01x10 @ sch conn-20_floating_frames.kicad_sch
+part J1 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part J1 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part J1 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part J1 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part J1 lib Connector_Generic:Conn_01x10 sheet / symbol Connector_Generic:Conn_01x10
+part J1 unit 1 sheet / uuid c2000076-0000-4000-8000-000000000000 line 409 at 228.6,58.42 rot 0
+part J1 value = text Conn_01x10 @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch conn-20_floating_frames.kicad_sch
+part R1 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part R1 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part R1 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part R1 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid c2000097-0000-4000-8000-000000000000 line 460 at 30.48,109.22 rot 0
+part R1 value = text 10k @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch conn-20_floating_frames.kicad_sch
+part R2 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part R2 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part R2 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part R2 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid c200009f-0000-4000-8000-000000000000 line 480 at 55.88,109.22 rot 0
+part R2 value = text 10k @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch conn-20_floating_frames.kicad_sch
+part R4 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part R4 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part R4 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part R4 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid c20000a7-0000-4000-8000-000000000000 line 500 at 81.28,109.22 rot 0
+part R4 value = text 10k @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch conn-20_floating_frames.kicad_sch
+part R5 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part R5 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part R5 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part R5 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid c20000cf-0000-4000-8000-000000000000 line 600 at 208.28,109.22 rot 0
+part R5 value = text 10k @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch conn-20_floating_frames.kicad_sch
+part R6 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part R6 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part R6 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part R6 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid c20000d7-0000-4000-8000-000000000000 line 620 at 233.68,109.22 rot 0
+part R6 value = text 10k @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part R7 field Value = 10k @ sch conn-20_floating_frames.kicad_sch
+part R7 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part R7 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part R7 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part R7 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid c20000df-0000-4000-8000-000000000000 line 640 at 259.08,109.22 rot 0
+part R7 value = text 10k @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part R11 field Value = 1M @ sch conn-20_floating_frames.kicad_sch
+part R11 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part R11 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part R11 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part R11 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid c20000b7-0000-4000-8000-000000000000 line 540 at 132.08,109.22 rot 0
+part R11 value = text 1M @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part RV1 field Value = 10k @ sch conn-20_floating_frames.kicad_sch
+part RV1 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part RV1 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part RV1 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part RV1 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part RV1 lib Device:R_Potentiometer_MountingPin sheet / symbol Device:R_Potentiometer_MountingPin
+part RV1 unit 1 sheet / uuid c2000041-0000-4000-8000-000000000000 line 302 at 284.48,53.34 rot 0
+part RV1 value = text 10k @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part RV2 field Value = 10k @ sch conn-20_floating_frames.kicad_sch
+part RV2 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part RV2 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part RV2 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part RV2 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part RV2 lib Device:R_Potentiometer_MountingPin sheet / symbol Device:R_Potentiometer_MountingPin
+part RV2 unit 1 sheet / uuid c2000054-0000-4000-8000-000000000000 line 339 at 60.96,58.42 rot 0
+part RV2 value = text 10k @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part SW1 field Value = SW_Push_Shielded @ sch conn-20_floating_frames.kicad_sch
+part SW1 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part SW1 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part SW1 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part SW1 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part SW1 lib Switch:SW_Push_Shielded sheet / symbol Switch:SW_Push_Shielded
+part SW1 unit 1 sheet / uuid c2000002-0000-4000-8000-000000000000 line 173 at 60.96,35.56 rot 0
+part SW1 value = text SW_Push_Shielded @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part SW2 field Value = SW_Push_Shielded @ sch conn-20_floating_frames.kicad_sch
+part SW2 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part SW2 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part SW2 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part SW2 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part SW2 lib Switch:SW_Push_Shielded sheet / symbol Switch:SW_Push_Shielded
+part SW2 unit 1 sheet / uuid c200000d-0000-4000-8000-000000000000 line 196 at 116.84,35.56 rot 0
+part SW2 value = text SW_Push_Shielded @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part SW3 field Value = EC11 @ sch conn-20_floating_frames.kicad_sch
+part SW3 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part SW3 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part SW3 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part SW3 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part SW3 lib Device:RotaryEncoder_Switch_MP sheet / symbol Device:RotaryEncoder_Switch_MP
+part SW3 unit 1 sheet / uuid c200001a-0000-4000-8000-000000000000 line 227 at 172.72,35.56 rot 0
+part SW3 value = text EC11 @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part SW4 field Value = SW_Push_Shielded @ sch conn-20_floating_frames.kicad_sch
+part SW4 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part SW4 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part SW4 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part SW4 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part SW4 lib Switch:SW_Push_Shielded sheet / symbol Switch:SW_Push_Shielded
+part SW4 unit 1 sheet / uuid c2000031-0000-4000-8000-000000000000 line 268 at 228.6,35.56 rot 0
+part SW4 value = text SW_Push_Shielded @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+part U1 field Value = MCP4131 @ sch conn-20_floating_frames.kicad_sch
+part U1 flag dnp = no @ sch conn-20_floating_frames.kicad_sch
+part U1 flag exclude_from_sim = no @ sch conn-20_floating_frames.kicad_sch
+part U1 flag in_bom = yes @ sch conn-20_floating_frames.kicad_sch
+part U1 flag on_board = yes @ sch conn-20_floating_frames.kicad_sch
+part U1 lib Potentiometer_Digital:MCP4131 sheet / symbol Potentiometer_Digital:MCP4131
+part U1 unit 1 sheet / uuid c2000067-0000-4000-8000-000000000000 line 376 at 116.84,58.42 rot 0
+part U1 value = text MCP4131 @ sch conn-20_floating_frames.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /WIPER_1
+pin C1 1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin C2 1 name "" unit 1 net /WIPER_2
+pin C2 1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin C11 1 name "" unit 1 net /FRAME_1
+pin C11 1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin C11 2 name "" unit 1 net GND
+pin C11 2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin H1 1 name 1 unit 1 net /CHASSIS_4
+pin H1 1 type = input @ sch conn-20_floating_frames.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /KEY_1
+pin J1 1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /KEY_2
+pin J1 2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /KEY_4
+pin J1 3 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin J1 4 name Pin_4 unit 1 net /ENC_A
+pin J1 4 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin J1 5 name Pin_5 unit 1 net /ENC_B
+pin J1 5 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin J1 6 name Pin_6 unit 1 net /ENC_SW
+pin J1 6 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin J1 7 name Pin_7 unit 1 net /WIPER_1
+pin J1 7 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin J1 8 name Pin_8 unit 1 net /WIPER_2
+pin J1 8 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin J1 9 name Pin_9 unit 1 net +3V3
+pin J1 9 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin J1 10 name Pin_10 unit 1 net GND
+pin J1 10 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin R1 2 name "" unit 1 net /KEY_1
+pin R1 2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin R2 2 name "" unit 1 net /KEY_2
+pin R2 2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin R4 2 name "" unit 1 net /KEY_4
+pin R4 2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin R5 2 name "" unit 1 net /ENC_A
+pin R5 2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin R6 1 name "" unit 1 net +3V3
+pin R6 1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin R6 2 name "" unit 1 net /ENC_B
+pin R6 2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin R7 1 name "" unit 1 net +3V3
+pin R7 1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin R7 2 name "" unit 1 net /ENC_SW
+pin R7 2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin R11 1 name "" unit 1 net /FRAME_1
+pin R11 1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin R11 2 name "" unit 1 net GND
+pin R11 2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin RV1 1 name 1 unit 1 net +3V3
+pin RV1 1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin RV1 2 name 2 unit 1 net /WIPER_1
+pin RV1 2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin RV1 3 name 3 unit 1 net GND
+pin RV1 3 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin RV1 MP1 name MountPin1 unit 1 net /FRAME_1
+pin RV1 MP1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin RV1 MP2 name MountPin2 unit 1 net /FRAME_1
+pin RV1 MP2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin RV2 1 name 1 unit 1 net +3V3
+pin RV2 1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin RV2 2 name 2 unit 1 net /WIPER_2
+pin RV2 2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin RV2 3 name 3 unit 1 net GND
+pin RV2 3 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin RV2 MP1 name MountPin1 unit 1 net /FRAME_2
+pin RV2 MP1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin RV2 MP2 name MountPin2 unit 1 net /FRAME_2
+pin RV2 MP2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin SW1 1 name 1 unit 1 net /KEY_1
+pin SW1 1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin SW1 2 name 2 unit 1 net GND
+pin SW1 2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin SW1 SH name B unit 1 nc net unconnected-(SW1-B-PadSH)
+pin SW1 SH type = passive @ sch conn-20_floating_frames.kicad_sch
+pin SW2 1 name 1 unit 1 net /KEY_2
+pin SW2 1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin SW2 2 name 2 unit 1 net GND
+pin SW2 2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin SW2 SH name B unit 1 net GND
+pin SW2 SH type = passive @ sch conn-20_floating_frames.kicad_sch
+pin SW3 A name A unit 1 net /ENC_A
+pin SW3 A type = passive @ sch conn-20_floating_frames.kicad_sch
+pin SW3 B name B unit 1 net /ENC_B
+pin SW3 B type = passive @ sch conn-20_floating_frames.kicad_sch
+pin SW3 C name C unit 1 net GND
+pin SW3 C type = passive @ sch conn-20_floating_frames.kicad_sch
+pin SW3 MP1 name MP1 unit 1 nc net unconnected-(SW3-PadMP1)
+pin SW3 MP1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin SW3 MP2 name MP2 unit 1 nc net unconnected-(SW3-PadMP2)
+pin SW3 MP2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin SW3 S1 name S1 unit 1 net /ENC_SW
+pin SW3 S1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin SW3 S2 name S2 unit 1 net GND
+pin SW3 S2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin SW4 1 name 1 unit 1 net /KEY_4
+pin SW4 1 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin SW4 2 name 2 unit 1 net GND
+pin SW4 2 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin SW4 SH name B unit 1 net /CHASSIS_4
+pin SW4 SH type = passive @ sch conn-20_floating_frames.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch conn-20_floating_frames.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch conn-20_floating_frames.kicad_sch
+pin U1 3 name P0W unit 1 net /WIPER_1
+pin U1 3 type = passive @ sch conn-20_floating_frames.kicad_sch
+pin U1 4 name SH unit 1 nc net unconnected-(U1-SH-Pad4)
+pin U1 4 type = input @ sch conn-20_floating_frames.kicad_sch
+sheet / name "" file conn-20_floating_frames.kicad_sch uuid /
+source file conn-20_floating_frames.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x10 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x10 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x10 field Reference J
+symbol Connector_Generic:Conn_01x10 field Value Conn_01x10
+symbol Connector_Generic:Conn_01x10 hash f1eca9058452e271
+symbol Connector_Generic:Conn_01x10 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x10 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x10 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x10 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x10 pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_01x10 pin 6 unit 1 body 1 name Pin_6 type passive style line
+symbol Connector_Generic:Conn_01x10 pin 7 unit 1 body 1 name Pin_7 type passive style line
+symbol Connector_Generic:Conn_01x10 pin 8 unit 1 body 1 name Pin_8 type passive style line
+symbol Connector_Generic:Conn_01x10 pin 9 unit 1 body 1 name Pin_9 type passive style line
+symbol Connector_Generic:Conn_01x10 pin 10 unit 1 body 1 name Pin_10 type passive style line
+symbol Connector_Generic:Conn_01x10 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:D_Schottky description "Schottky diode"
+symbol Device:D_Schottky field Description "Schottky diode"
+symbol Device:D_Schottky field Reference D
+symbol Device:D_Schottky field Value D_Schottky
+symbol Device:D_Schottky hash 6555ff281469d822
+symbol Device:D_Schottky pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D_Schottky pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D_Schottky units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Device:R_Potentiometer_MountingPin description "Potentiometer with a mounting pin"
+symbol Device:R_Potentiometer_MountingPin field Description "Potentiometer with a mounting pin"
+symbol Device:R_Potentiometer_MountingPin field Reference RV
+symbol Device:R_Potentiometer_MountingPin field Value R_Potentiometer_MountingPin
+symbol Device:R_Potentiometer_MountingPin hash efe45f6fca81a60d
+symbol Device:R_Potentiometer_MountingPin pin 1 unit 1 body 1 name 1 type passive style line
+symbol Device:R_Potentiometer_MountingPin pin 2 unit 1 body 1 name 2 type passive style line
+symbol Device:R_Potentiometer_MountingPin pin 3 unit 1 body 1 name 3 type passive style line
+symbol Device:R_Potentiometer_MountingPin pin MP1 unit 1 body 1 name MountPin1 type passive style line
+symbol Device:R_Potentiometer_MountingPin pin MP2 unit 1 body 1 name MountPin2 type passive style line
+symbol Device:R_Potentiometer_MountingPin units 1
+symbol Device:RotaryEncoder_Switch_MP description "Rotary encoder, dual channel, incremental quadrate outputs, with switch and mounting pins"
+symbol Device:RotaryEncoder_Switch_MP field Description "Rotary encoder, dual channel, incremental quadrate outputs, with switch and mounting pins"
+symbol Device:RotaryEncoder_Switch_MP field Reference SW
+symbol Device:RotaryEncoder_Switch_MP field Value RotaryEncoder_Switch_MP
+symbol Device:RotaryEncoder_Switch_MP hash 18f793dbb38568f3
+symbol Device:RotaryEncoder_Switch_MP pin A unit 1 body 1 name A type passive style line
+symbol Device:RotaryEncoder_Switch_MP pin B unit 1 body 1 name B type passive style line
+symbol Device:RotaryEncoder_Switch_MP pin C unit 1 body 1 name C type passive style line
+symbol Device:RotaryEncoder_Switch_MP pin MP1 unit 1 body 1 name MP1 type passive style line
+symbol Device:RotaryEncoder_Switch_MP pin MP2 unit 1 body 1 name MP2 type passive style line
+symbol Device:RotaryEncoder_Switch_MP pin S1 unit 1 body 1 name S1 type passive style line
+symbol Device:RotaryEncoder_Switch_MP pin S2 unit 1 body 1 name S2 type passive style line
+symbol Device:RotaryEncoder_Switch_MP units 1
+symbol Mechanical:MountingHole_Pad description "Mounting hole with connection"
+symbol Mechanical:MountingHole_Pad field Description "Mounting hole with connection"
+symbol Mechanical:MountingHole_Pad field Reference H
+symbol Mechanical:MountingHole_Pad field Value MountingHole_Pad
+symbol Mechanical:MountingHole_Pad hash 4272b56c4604df8a
+symbol Mechanical:MountingHole_Pad pin 1 unit 1 body 1 name 1 type input style line
+symbol Mechanical:MountingHole_Pad units 1
+symbol Potentiometer_Digital:MCP4131 description "Digital potentiometer, SPI, single channel"
+symbol Potentiometer_Digital:MCP4131 field Description "Digital potentiometer, SPI, single channel"
+symbol Potentiometer_Digital:MCP4131 field Reference U
+symbol Potentiometer_Digital:MCP4131 field Value MCP4131
+symbol Potentiometer_Digital:MCP4131 hash 1022d84221148c61
+symbol Potentiometer_Digital:MCP4131 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Potentiometer_Digital:MCP4131 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol Potentiometer_Digital:MCP4131 pin 3 unit 1 body 1 name P0W type passive style line
+symbol Potentiometer_Digital:MCP4131 pin 4 unit 1 body 1 name SH type input style line
+symbol Potentiometer_Digital:MCP4131 units 1
+symbol Switch:SW_Push_Shielded description "Push button switch, two pins, with shield pin"
+symbol Switch:SW_Push_Shielded field Description "Push button switch, two pins, with shield pin"
+symbol Switch:SW_Push_Shielded field Reference SW
+symbol Switch:SW_Push_Shielded field Value SW_Push_Shielded
+symbol Switch:SW_Push_Shielded hash aa7df3e9d766ba48
+symbol Switch:SW_Push_Shielded pin 1 unit 1 body 1 name 1 type passive style line
+symbol Switch:SW_Push_Shielded pin 2 unit 1 body 1 name 2 type passive style line
+symbol Switch:SW_Push_Shielded pin SH unit 1 body 1 name B type passive style line
+symbol Switch:SW_Push_Shielded units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

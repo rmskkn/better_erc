@@ -1,0 +1,622 @@
+board eth-12_reset_before_clock
+label / local OSC_EN at 106.68,88.9 net /OSC_EN
+label / local OSC_EN at 170.18,50.8 net /OSC_EN
+label / local OSC_EN at 177.8,92.71 net /OSC_EN
+label / local PHY1_MDIO at 233.68,60.96 net /PHY1_MDIO
+label / local PHY1_MDIO at 304.8,54.61 net /PHY1_MDIO
+label / local PHY1_RST at 170.18,53.34 net /PHY1_RST
+label / local PHY1_RST at 233.68,58.42 net /PHY1_RST
+label / local PHY1_RST at 368.3,54.61 net /PHY1_RST
+label / local PHY2_MDIO at 50.8,100.33 net /PHY2_MDIO
+label / local PHY2_MDIO at 424.18,60.96 net /PHY2_MDIO
+label / local PHY3_MDIO at 233.68,106.68 net /PHY3_MDIO
+label / local PHY3_MDIO at 304.8,100.33 net /PHY3_MDIO
+label / local PHY3_RST at 170.18,55.88 net /PHY3_RST
+label / local PHY3_RST at 233.68,104.14 net /PHY3_RST
+label / local PHY3_RST at 368.3,92.71 net /PHY3_RST
+label / local PHY4_MDIO at 50.8,146.05 net /PHY4_MDIO
+label / local PHY4_MDIO at 424.18,106.68 net /PHY4_MDIO
+label / local PHY4_RST at 177.8,146.05 net /PHY4_RST
+label / local PHY4_RST at 424.18,104.14 net /PHY4_RST
+label / local PHY5_MDIO at 233.68,152.4 net /PHY5_MDIO
+label / local PHY5_MDIO at 304.8,146.05 net /PHY5_MDIO
+label / local PHY5_RST at 114.3,191.77 net /PHY5_RST
+label / local PHY5_RST at 233.68,149.86 net /PHY5_RST
+label / local PHY_CLK at 170.18,48.26 net /PHY_CLK
+label / local PHY_CLK at 233.68,53.34 net /PHY_CLK
+label / local PHY_CLK at 233.68,99.06 net /PHY_CLK
+label / local X1_OUT at 106.68,93.98 net /X1_OUT
+label / local X1_OUT at 424.18,53.34 net /X1_OUT
+label / local X2_OUT at 106.68,139.7 net /X2_OUT
+label / local X2_OUT at 424.18,99.06 net /X2_OUT
+label / local XTAL_A at 233.68,144.78 net /XTAL_A
+label / local XTAL_A at 360.68,134.62 net /XTAL_A
+label / local XTAL_A at 431.8,138.43 net /XTAL_A
+label / local XTAL_B at 50.8,184.15 net /XTAL_B
+label / local XTAL_B at 233.68,147.32 net /XTAL_B
+label / local XTAL_B at 360.68,139.7 net /XTAL_B
+label / power +3V3 at 50.8,92.71 net +3V3
+label / power +3V3 at 50.8,138.43 net +3V3
+label / power +3V3 at 106.68,48.26 net +3V3
+label / power +3V3 at 106.68,96.52 net +3V3
+label / power +3V3 at 106.68,134.62 net +3V3
+label / power +3V3 at 106.68,142.24 net +3V3
+label / power +3V3 at 114.3,184.15 net +3V3
+label / power +3V3 at 170.18,43.18 net +3V3
+label / power +3V3 at 177.8,138.43 net +3V3
+label / power +3V3 at 233.68,43.18 net +3V3
+label / power +3V3 at 233.68,45.72 net +3V3
+label / power +3V3 at 233.68,48.26 net +3V3
+label / power +3V3 at 233.68,88.9 net +3V3
+label / power +3V3 at 233.68,91.44 net +3V3
+label / power +3V3 at 233.68,93.98 net +3V3
+label / power +3V3 at 233.68,134.62 net +3V3
+label / power +3V3 at 233.68,137.16 net +3V3
+label / power +3V3 at 233.68,139.7 net +3V3
+label / power +3V3 at 304.8,46.99 net +3V3
+label / power +3V3 at 304.8,92.71 net +3V3
+label / power +3V3 at 304.8,138.43 net +3V3
+label / power +3V3 at 368.3,46.99 net +3V3
+label / power +3V3 at 424.18,43.18 net +3V3
+label / power +3V3 at 424.18,45.72 net +3V3
+label / power +3V3 at 424.18,48.26 net +3V3
+label / power +3V3 at 424.18,88.9 net +3V3
+label / power +3V3 at 424.18,91.44 net +3V3
+label / power +3V3 at 424.18,93.98 net +3V3
+label / power +5V at 45.72,43.18 net +5V
+label / power +5V at 106.68,43.18 net +5V
+label / power GND at 45.72,45.72 net GND
+label / power GND at 50.8,191.77 net GND
+label / power GND at 106.68,45.72 net GND
+label / power GND at 106.68,91.44 net GND
+label / power GND at 106.68,137.16 net GND
+label / power GND at 170.18,45.72 net GND
+label / power GND at 177.8,100.33 net GND
+label / power GND at 233.68,50.8 net GND
+label / power GND at 233.68,96.52 net GND
+label / power GND at 233.68,142.24 net GND
+label / power GND at 360.68,137.16 net GND
+label / power GND at 360.68,142.24 net GND
+label / power GND at 368.3,100.33 net GND
+label / power GND at 424.18,50.8 net GND
+label / power GND at 424.18,96.52 net GND
+label / power GND at 431.8,146.05 net GND
+nc / at 233.68,55.88 pin U1 4
+nc / at 233.68,63.5 pin U1 13
+nc / at 233.68,101.6 pin U3 4
+nc / at 233.68,109.22 pin U3 13
+nc / at 233.68,154.94 pin U5 13
+nc / at 424.18,55.88 pin U2 4
+nc / at 424.18,58.42 pin U2 15
+nc / at 424.18,63.5 pin U2 13
+nc / at 424.18,101.6 pin U4 4
+nc / at 424.18,109.22 pin U4 13
+net +3V3 class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net +5V kind power
+net /OSC_EN class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net /OSC_EN kind named
+net /PHY1_MDIO class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net /PHY1_MDIO kind named
+net /PHY1_RST class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net /PHY1_RST kind named
+net /PHY2_MDIO class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net /PHY2_MDIO kind named
+net /PHY3_MDIO class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net /PHY3_MDIO kind named
+net /PHY3_RST class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net /PHY3_RST kind named
+net /PHY4_MDIO class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net /PHY4_MDIO kind named
+net /PHY4_RST class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net /PHY4_RST kind named
+net /PHY5_MDIO class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net /PHY5_MDIO kind named
+net /PHY5_RST class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net /PHY5_RST kind named
+net /PHY_CLK class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net /PHY_CLK kind named
+net /X1_OUT class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net /X1_OUT kind named
+net /X2_OUT class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net /X2_OUT kind named
+net /XTAL_A class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net /XTAL_A kind named
+net /XTAL_B class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net /XTAL_B kind named
+net GND class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-MDC-Pad13) class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net unconnected-(U1-MDC-Pad13) kind unconnected
+net unconnected-(U1-XTAL2-Pad4) class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net unconnected-(U1-XTAL2-Pad4) kind unconnected
+net unconnected-(U2-MDC-Pad13) class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net unconnected-(U2-MDC-Pad13) kind unconnected
+net unconnected-(U2-XTAL2-Pad4) class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net unconnected-(U2-XTAL2-Pad4) kind unconnected
+net unconnected-(U2-~{RST}-Pad15) class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net unconnected-(U2-~{RST}-Pad15) kind unconnected
+net unconnected-(U3-MDC-Pad13) class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net unconnected-(U3-MDC-Pad13) kind unconnected
+net unconnected-(U3-XTAL2-Pad4) class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net unconnected-(U3-XTAL2-Pad4) kind unconnected
+net unconnected-(U4-MDC-Pad13) class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net unconnected-(U4-MDC-Pad13) kind unconnected
+net unconnected-(U4-XTAL2-Pad4) class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net unconnected-(U4-XTAL2-Pad4) kind unconnected
+net unconnected-(U5-MDC-Pad13) class = Default @ sch eth-12_reset_before_clock.kicad_sch note "effective net class"
+net unconnected-(U5-MDC-Pad13) kind unconnected
+part C1 field Value = 18p @ sch eth-12_reset_before_clock.kicad_sch
+part C1 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part C1 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part C1 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part C1 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000238 line 692 at 431.8,142.24 rot 0
+part C1 value = text 18p @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part C2 field Value = 18p @ sch eth-12_reset_before_clock.kicad_sch
+part C2 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part C2 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part C2 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part C2 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000244 line 708 at 50.8,187.96 rot 0
+part C2 value = text 18p @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part J20 field Value = PWR @ sch eth-12_reset_before_clock.kicad_sch
+part J20 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part J20 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part J20 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part J20 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part J20 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J20 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000003 line 142 at 50.8,50.8 rot 0
+part J20 value = text PWR @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch eth-12_reset_before_clock.kicad_sch
+part R1 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part R1 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part R1 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R1 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000064 line 288 at 368.3,50.8 rot 0
+part R1 value = text 10k @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch eth-12_reset_before_clock.kicad_sch
+part R2 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part R2 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part R2 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R2 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000110 line 394 at 177.8,96.52 rot 0
+part R2 value = text 10k @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch eth-12_reset_before_clock.kicad_sch
+part R3 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part R3 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part R3 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R3 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000145 line 474 at 368.3,96.52 rot 0
+part R3 value = text 10k @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch eth-12_reset_before_clock.kicad_sch
+part R4 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part R4 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part R4 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R4 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000192 line 586 at 177.8,142.24 rot 0
+part R4 value = text 10k @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch eth-12_reset_before_clock.kicad_sch
+part R5 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part R5 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part R5 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R5 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000250 line 724 at 114.3,187.96 rot 0
+part R5 value = text 10k @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part R11 field Value = 1.5k @ sch eth-12_reset_before_clock.kicad_sch
+part R11 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part R11 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part R11 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R11 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000058 line 272 at 304.8,50.8 rot 0
+part R11 value = text 1.5k @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part R12 field Value = 1.5k @ sch eth-12_reset_before_clock.kicad_sch
+part R12 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part R12 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part R12 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R12 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000093 line 352 at 50.8,96.52 rot 0
+part R12 value = text 1.5k @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part R13 field Value = 1.5k @ sch eth-12_reset_before_clock.kicad_sch
+part R13 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part R13 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part R13 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R13 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000139 line 458 at 304.8,96.52 rot 0
+part R13 value = text 1.5k @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part R14 field Value = 1.5k @ sch eth-12_reset_before_clock.kicad_sch
+part R14 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part R14 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part R14 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R14 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000174 line 538 at 50.8,142.24 rot 0
+part R14 value = text 1.5k @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part R15 field Value = 1.5k @ sch eth-12_reset_before_clock.kicad_sch
+part R15 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part R15 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part R15 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R15 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part R15 lib Device:R sheet / symbol Device:R
+part R15 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000221 line 650 at 304.8,142.24 rot 0
+part R15 value = text 1.5k @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part U1 field Value = LAN8720A @ sch eth-12_reset_before_clock.kicad_sch
+part U1 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part U1 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part U1 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part U1 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part U1 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U1 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000035 line 224 at 241.3,50.8 rot 0
+part U1 value = text LAN8720A @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part U2 field Value = LAN8720A @ sch eth-12_reset_before_clock.kicad_sch
+part U2 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part U2 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part U2 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part U2 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part U2 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U2 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000070 line 304 at 431.8,50.8 rot 0
+part U2 value = text LAN8720A @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part U3 field Value = LAN8720A @ sch eth-12_reset_before_clock.kicad_sch
+part U3 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part U3 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part U3 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part U3 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part U3 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U3 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000116 line 410 at 241.3,96.52 rot 0
+part U3 value = text LAN8720A @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part U4 field Value = LAN8720A @ sch eth-12_reset_before_clock.kicad_sch
+part U4 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part U4 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part U4 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part U4 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part U4 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U4 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000151 line 490 at 431.8,96.52 rot 0
+part U4 value = text LAN8720A @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part U5 field Value = LAN8720A @ sch eth-12_reset_before_clock.kicad_sch
+part U5 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part U5 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part U5 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part U5 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part U5 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U5 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000198 line 602 at 241.3,142.24 rot 0
+part U5 value = text LAN8720A @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part U9 field Value = STM32F407VGT6 @ sch eth-12_reset_before_clock.kicad_sch
+part U9 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part U9 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part U9 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part U9 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part U9 lib MCU_ST_STM32F4:STM32F407VGTx sheet / symbol MCU_ST_STM32F4:STM32F407VGTx
+part U9 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000020 line 194 at 177.8,50.8 rot 0
+part U9 value = text STM32F407VGT6 @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part U20 field Value = LDO_3V3 @ sch eth-12_reset_before_clock.kicad_sch
+part U20 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part U20 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part U20 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part U20 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part U20 lib Regulator_Linear:LDO sheet / symbol Regulator_Linear:LDO
+part U20 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000010 line 164 at 114.3,50.8 rot 0
+part U20 value = text LDO_3V3 @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part X1 field Value = 25MHz @ sch eth-12_reset_before_clock.kicad_sch
+part X1 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part X1 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part X1 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part X1 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part X1 lib Oscillator:ASE_Fixture sheet / symbol Oscillator:ASE_Fixture
+part X1 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000099 line 368 at 114.3,96.52 rot 0
+part X1 value = qty 25000000 Hz @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part X2 field Value = 25MHz @ sch eth-12_reset_before_clock.kicad_sch
+part X2 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part X2 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part X2 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part X2 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part X2 lib Oscillator:ASE_Fixture sheet / symbol Oscillator:ASE_Fixture
+part X2 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000180 line 554 at 114.3,142.24 rot 0
+part X2 value = qty 25000000 Hz @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+part Y1 field Value = 25MHz @ sch eth-12_reset_before_clock.kicad_sch
+part Y1 flag dnp = no @ sch eth-12_reset_before_clock.kicad_sch
+part Y1 flag exclude_from_sim = no @ sch eth-12_reset_before_clock.kicad_sch
+part Y1 flag in_bom = yes @ sch eth-12_reset_before_clock.kicad_sch
+part Y1 flag on_board = yes @ sch eth-12_reset_before_clock.kicad_sch
+part Y1 lib Device:Crystal_GND24 sheet / symbol Device:Crystal_GND24
+part Y1 unit 1 sheet / uuid e7120001-0000-4000-8000-000000000227 line 666 at 368.3,142.24 rot 0
+part Y1 value = qty 25000000 Hz @ sch eth-12_reset_before_clock.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /XTAL_A
+pin C1 1 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin C2 1 name "" unit 1 net /XTAL_B
+pin C2 1 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin J20 1 name Pin_1 unit 1 net +5V
+pin J20 1 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin J20 2 name Pin_2 unit 1 net GND
+pin J20 2 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R1 2 name "" unit 1 net /PHY1_RST
+pin R1 2 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R2 1 name "" unit 1 net /OSC_EN
+pin R2 1 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R3 1 name "" unit 1 net /PHY3_RST
+pin R3 1 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R4 2 name "" unit 1 net /PHY4_RST
+pin R4 2 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R5 2 name "" unit 1 net /PHY5_RST
+pin R5 2 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R11 1 name "" unit 1 net +3V3
+pin R11 1 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R11 2 name "" unit 1 net /PHY1_MDIO
+pin R11 2 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R12 1 name "" unit 1 net +3V3
+pin R12 1 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R12 2 name "" unit 1 net /PHY2_MDIO
+pin R12 2 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R13 1 name "" unit 1 net +3V3
+pin R13 1 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R13 2 name "" unit 1 net /PHY3_MDIO
+pin R13 2 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R14 1 name "" unit 1 net +3V3
+pin R14 1 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R14 2 name "" unit 1 net /PHY4_MDIO
+pin R14 2 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R15 1 name "" unit 1 net +3V3
+pin R15 1 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin R15 2 name "" unit 1 net /PHY5_MDIO
+pin R15 2 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin U1 1 name VDD2A unit 1 net +3V3
+pin U1 1 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U1 4 name XTAL2 unit 1 nc net unconnected-(U1-XTAL2-Pad4)
+pin U1 4 type = output @ sch eth-12_reset_before_clock.kicad_sch
+pin U1 5 name XTAL1/CLKIN unit 1 net /PHY_CLK
+pin U1 5 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin U1 9 name VDDIO unit 1 net +3V3
+pin U1 9 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U1 12 name MDIO unit 1 net /PHY1_MDIO
+pin U1 12 type = bidirectional @ sch eth-12_reset_before_clock.kicad_sch
+pin U1 13 name MDC unit 1 nc net unconnected-(U1-MDC-Pad13)
+pin U1 13 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin U1 15 name ~{RST} unit 1 net /PHY1_RST
+pin U1 15 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin U1 19 name VDD1A unit 1 net +3V3
+pin U1 19 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U1 25 name VSS unit 1 net GND
+pin U1 25 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U2 1 name VDD2A unit 1 net +3V3
+pin U2 1 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U2 4 name XTAL2 unit 1 nc net unconnected-(U2-XTAL2-Pad4)
+pin U2 4 type = output @ sch eth-12_reset_before_clock.kicad_sch
+pin U2 5 name XTAL1/CLKIN unit 1 net /X1_OUT
+pin U2 5 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin U2 9 name VDDIO unit 1 net +3V3
+pin U2 9 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U2 12 name MDIO unit 1 net /PHY2_MDIO
+pin U2 12 type = bidirectional @ sch eth-12_reset_before_clock.kicad_sch
+pin U2 13 name MDC unit 1 nc net unconnected-(U2-MDC-Pad13)
+pin U2 13 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin U2 15 name ~{RST} unit 1 nc net unconnected-(U2-~{RST}-Pad15)
+pin U2 15 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin U2 19 name VDD1A unit 1 net +3V3
+pin U2 19 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U2 25 name VSS unit 1 net GND
+pin U2 25 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U3 1 name VDD2A unit 1 net +3V3
+pin U3 1 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U3 4 name XTAL2 unit 1 nc net unconnected-(U3-XTAL2-Pad4)
+pin U3 4 type = output @ sch eth-12_reset_before_clock.kicad_sch
+pin U3 5 name XTAL1/CLKIN unit 1 net /PHY_CLK
+pin U3 5 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin U3 9 name VDDIO unit 1 net +3V3
+pin U3 9 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U3 12 name MDIO unit 1 net /PHY3_MDIO
+pin U3 12 type = bidirectional @ sch eth-12_reset_before_clock.kicad_sch
+pin U3 13 name MDC unit 1 nc net unconnected-(U3-MDC-Pad13)
+pin U3 13 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin U3 15 name ~{RST} unit 1 net /PHY3_RST
+pin U3 15 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin U3 19 name VDD1A unit 1 net +3V3
+pin U3 19 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U3 25 name VSS unit 1 net GND
+pin U3 25 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U4 1 name VDD2A unit 1 net +3V3
+pin U4 1 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U4 4 name XTAL2 unit 1 nc net unconnected-(U4-XTAL2-Pad4)
+pin U4 4 type = output @ sch eth-12_reset_before_clock.kicad_sch
+pin U4 5 name XTAL1/CLKIN unit 1 net /X2_OUT
+pin U4 5 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin U4 9 name VDDIO unit 1 net +3V3
+pin U4 9 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U4 12 name MDIO unit 1 net /PHY4_MDIO
+pin U4 12 type = bidirectional @ sch eth-12_reset_before_clock.kicad_sch
+pin U4 13 name MDC unit 1 nc net unconnected-(U4-MDC-Pad13)
+pin U4 13 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin U4 15 name ~{RST} unit 1 net /PHY4_RST
+pin U4 15 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin U4 19 name VDD1A unit 1 net +3V3
+pin U4 19 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U4 25 name VSS unit 1 net GND
+pin U4 25 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U5 1 name VDD2A unit 1 net +3V3
+pin U5 1 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U5 4 name XTAL2 unit 1 net /XTAL_B
+pin U5 4 type = output @ sch eth-12_reset_before_clock.kicad_sch
+pin U5 5 name XTAL1/CLKIN unit 1 net /XTAL_A
+pin U5 5 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin U5 9 name VDDIO unit 1 net +3V3
+pin U5 9 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U5 12 name MDIO unit 1 net /PHY5_MDIO
+pin U5 12 type = bidirectional @ sch eth-12_reset_before_clock.kicad_sch
+pin U5 13 name MDC unit 1 nc net unconnected-(U5-MDC-Pad13)
+pin U5 13 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin U5 15 name ~{RST} unit 1 net /PHY5_RST
+pin U5 15 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin U5 19 name VDD1A unit 1 net +3V3
+pin U5 19 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U5 25 name VSS unit 1 net GND
+pin U5 25 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U9 10 name VSS unit 1 net GND
+pin U9 10 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U9 11 name VDD unit 1 net +3V3
+pin U9 11 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U9 67 name PA8 unit 1 net /PHY_CLK
+pin U9 67 type = bidirectional @ sch eth-12_reset_before_clock.kicad_sch
+pin U9 81 name PD0 unit 1 net /OSC_EN
+pin U9 81 type = bidirectional @ sch eth-12_reset_before_clock.kicad_sch
+pin U9 82 name PD1 unit 1 net /PHY1_RST
+pin U9 82 type = bidirectional @ sch eth-12_reset_before_clock.kicad_sch
+pin U9 85 name PD4 unit 1 net /PHY3_RST
+pin U9 85 type = bidirectional @ sch eth-12_reset_before_clock.kicad_sch
+pin U20 1 name VI unit 1 net +5V
+pin U20 1 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U20 2 name GND unit 1 net GND
+pin U20 2 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin U20 3 name VO unit 1 net +3V3
+pin U20 3 type = power_out @ sch eth-12_reset_before_clock.kicad_sch
+pin X1 1 name EN unit 1 net /OSC_EN
+pin X1 1 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin X1 2 name GND unit 1 net GND
+pin X1 2 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin X1 3 name OUT unit 1 net /X1_OUT
+pin X1 3 type = output @ sch eth-12_reset_before_clock.kicad_sch
+pin X1 4 name VDD unit 1 net +3V3
+pin X1 4 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin X2 1 name EN unit 1 net +3V3
+pin X2 1 type = input @ sch eth-12_reset_before_clock.kicad_sch
+pin X2 2 name GND unit 1 net GND
+pin X2 2 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin X2 3 name OUT unit 1 net /X2_OUT
+pin X2 3 type = output @ sch eth-12_reset_before_clock.kicad_sch
+pin X2 4 name VDD unit 1 net +3V3
+pin X2 4 type = power_in @ sch eth-12_reset_before_clock.kicad_sch
+pin Y1 1 name 1 unit 1 net /XTAL_A
+pin Y1 1 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin Y1 2 name 2 unit 1 net GND
+pin Y1 2 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin Y1 3 name 3 unit 1 net /XTAL_B
+pin Y1 3 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+pin Y1 4 name 4 unit 1 net GND
+pin Y1 4 type = passive @ sch eth-12_reset_before_clock.kicad_sch
+sheet / name "" file eth-12_reset_before_clock.kicad_sch uuid /
+source file eth-12_reset_before_clock.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 9d5a102eadbd54ad
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:Crystal_GND24 description "Four pin crystal, GND on pins 2 and 4"
+symbol Device:Crystal_GND24 field Description "Four pin crystal, GND on pins 2 and 4"
+symbol Device:Crystal_GND24 field Reference Y
+symbol Device:Crystal_GND24 field Value Crystal_GND24
+symbol Device:Crystal_GND24 hash fc109fb71b036dac
+symbol Device:Crystal_GND24 pin 1 unit 1 body 1 name 1 type passive style line
+symbol Device:Crystal_GND24 pin 2 unit 1 body 1 name 2 type passive style line
+symbol Device:Crystal_GND24 pin 3 unit 1 body 1 name 3 type passive style line
+symbol Device:Crystal_GND24 pin 4 unit 1 body 1 name 4 type passive style line
+symbol Device:Crystal_GND24 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_Ethernet:LAN8720A description "10/100 Ethernet PHY with RMII, the pins this schematic uses"
+symbol Interface_Ethernet:LAN8720A field Description "10/100 Ethernet PHY with RMII, the pins this schematic uses"
+symbol Interface_Ethernet:LAN8720A field Reference U
+symbol Interface_Ethernet:LAN8720A field Value LAN8720A
+symbol Interface_Ethernet:LAN8720A hash 0feaeec3b6f26737
+symbol Interface_Ethernet:LAN8720A pin 1 unit 1 body 1 name VDD2A type power_in style line
+symbol Interface_Ethernet:LAN8720A pin 4 unit 1 body 1 name XTAL2 type output style line
+symbol Interface_Ethernet:LAN8720A pin 5 unit 1 body 1 name XTAL1/CLKIN type input style line
+symbol Interface_Ethernet:LAN8720A pin 9 unit 1 body 1 name VDDIO type power_in style line
+symbol Interface_Ethernet:LAN8720A pin 12 unit 1 body 1 name MDIO type bidirectional style line
+symbol Interface_Ethernet:LAN8720A pin 13 unit 1 body 1 name MDC type input style line
+symbol Interface_Ethernet:LAN8720A pin 15 unit 1 body 1 name ~{RST} type input style line
+symbol Interface_Ethernet:LAN8720A pin 19 unit 1 body 1 name VDD1A type power_in style line
+symbol Interface_Ethernet:LAN8720A pin 25 unit 1 body 1 name VSS type power_in style line
+symbol Interface_Ethernet:LAN8720A units 1
+symbol MCU_ST_STM32F4:STM32F407VGTx description "Arm Cortex-M4 MCU, the pins this schematic uses"
+symbol MCU_ST_STM32F4:STM32F407VGTx field Description "Arm Cortex-M4 MCU, the pins this schematic uses"
+symbol MCU_ST_STM32F4:STM32F407VGTx field Reference U
+symbol MCU_ST_STM32F4:STM32F407VGTx field Value STM32F407VGTx
+symbol MCU_ST_STM32F4:STM32F407VGTx hash 8c45df3eae330792
+symbol MCU_ST_STM32F4:STM32F407VGTx pin 10 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32F4:STM32F407VGTx pin 11 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32F4:STM32F407VGTx pin 67 unit 1 body 1 name PA8 type bidirectional style line
+symbol MCU_ST_STM32F4:STM32F407VGTx pin 81 unit 1 body 1 name PD0 type bidirectional style line
+symbol MCU_ST_STM32F4:STM32F407VGTx pin 82 unit 1 body 1 name PD1 type bidirectional style line
+symbol MCU_ST_STM32F4:STM32F407VGTx pin 85 unit 1 body 1 name PD4 type bidirectional style line
+symbol MCU_ST_STM32F4:STM32F407VGTx units 1
+symbol Oscillator:ASE_Fixture description "Crystal clock oscillator"
+symbol Oscillator:ASE_Fixture field Description "Crystal clock oscillator"
+symbol Oscillator:ASE_Fixture field Reference X
+symbol Oscillator:ASE_Fixture field Value ASE_Fixture
+symbol Oscillator:ASE_Fixture hash 52fc20ba4abb1285
+symbol Oscillator:ASE_Fixture pin 1 unit 1 body 1 name EN type input style line
+symbol Oscillator:ASE_Fixture pin 2 unit 1 body 1 name GND type power_in style line
+symbol Oscillator:ASE_Fixture pin 3 unit 1 body 1 name OUT type output style line
+symbol Oscillator:ASE_Fixture pin 4 unit 1 body 1 name VDD type power_in style line
+symbol Oscillator:ASE_Fixture units 1
+symbol Regulator_Linear:LDO description "Low dropout regulator"
+symbol Regulator_Linear:LDO field Description "Low dropout regulator"
+symbol Regulator_Linear:LDO field Reference U
+symbol Regulator_Linear:LDO field Value LDO
+symbol Regulator_Linear:LDO hash 689b53487341f293
+symbol Regulator_Linear:LDO pin 1 unit 1 body 1 name VI type power_in style line
+symbol Regulator_Linear:LDO pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO pin 3 unit 1 body 1 name VO type power_out style line
+symbol Regulator_Linear:LDO units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -1,0 +1,959 @@
+board rail-6_current_limit
+label / local ILIM_1 at 30.48,138.43 net /ILIM_1
+label / local ILIM_1 at 43.18,45.72 net /ILIM_1
+label / local ILIM_2 at 81.28,138.43 net /ILIM_2
+label / local ILIM_2 at 154.94,45.72 net /ILIM_2
+label / local ILIM_3 at 132.08,138.43 net /ILIM_3
+label / local ILIM_3 at 266.7,45.72 net /ILIM_3
+label / local ILIM_4 at 99.06,66.04 net /ILIM_4
+label / local ILIM_4 at 182.88,138.43 net /ILIM_4
+label / local ILIM_5 at 233.68,138.43 net /ILIM_5
+label / local ILIM_5 at 322.58,71.12 net /ILIM_5
+label / local ILIM_6 at 154.94,81.28 net /ILIM_6
+label / local ILIM_6 at 360.68,138.43 net /ILIM_6
+label / local ILIM_7 at 132.08,163.83 net /ILIM_7
+label / local ILIM_7 at 210.82,91.44 net /ILIM_7
+label / local ILIM_8 at 43.18,96.52 net /ILIM_8
+label / local ILIM_8 at 259.08,163.83 net /ILIM_8
+label / local ILIM_8 at 309.88,163.83 net /ILIM_8
+label / local ILIM_SEL at 309.88,176.53 net /ILIM_SEL
+label / local ILIM_SEL at 322.58,101.6 net /ILIM_SEL
+label / local POVP_5 at 284.48,138.43 net /POVP_5
+label / local POVP_5 at 322.58,58.42 net /POVP_5
+label / local POVP_6 at 55.88,163.83 net /POVP_6
+label / local POVP_6 at 154.94,68.58 net /POVP_6
+label / local POVP_7 at 182.88,163.83 net /POVP_7
+label / local POVP_7 at 210.82,78.74 net /POVP_7
+label / local SEL at 99.06,106.68 net /SEL
+label / local SEL at 322.58,96.52 net /SEL
+label / local SS_5 at 309.88,138.43 net /SS_5
+label / local SS_5 at 322.58,68.58 net /SS_5
+label / local SS_6 at 81.28,163.83 net /SS_6
+label / local SS_6 at 154.94,78.74 net /SS_6
+label / local SS_7 at 208.28,163.83 net /SS_7
+label / local SS_7 at 210.82,88.9 net /SS_7
+label / local VOUT_1 at 43.18,48.26 net /VOUT_1
+label / local VOUT_1 at 55.88,138.43 net /VOUT_1
+label / local VOUT_1 at 99.06,35.56 net /VOUT_1
+label / local VOUT_2 at 106.68,138.43 net /VOUT_2
+label / local VOUT_2 at 154.94,48.26 net /VOUT_2
+label / local VOUT_2 at 210.82,35.56 net /VOUT_2
+label / local VOUT_3 at 157.48,138.43 net /VOUT_3
+label / local VOUT_3 at 266.7,48.26 net /VOUT_3
+label / local VOUT_3 at 322.58,35.56 net /VOUT_3
+label / local VOUT_4 at 99.06,68.58 net /VOUT_4
+label / local VOUT_4 at 208.28,138.43 net /VOUT_4
+label / local VOUT_4 at 210.82,55.88 net /VOUT_4
+label / local VOUT_5 at 43.18,66.04 net /VOUT_5
+label / local VOUT_5 at 322.58,55.88 net /VOUT_5
+label / local VOUT_5 at 335.28,138.43 net /VOUT_5
+label / local VOUT_6 at 106.68,163.83 net /VOUT_6
+label / local VOUT_6 at 154.94,66.04 net /VOUT_6
+label / local VOUT_6 at 266.7,66.04 net /VOUT_6
+label / local VOUT_7 at 99.06,86.36 net /VOUT_7
+label / local VOUT_7 at 210.82,76.2 net /VOUT_7
+label / local VOUT_7 at 233.68,163.83 net /VOUT_7
+label / local VOUT_8 at 43.18,99.06 net /VOUT_8
+label / local VOUT_8 at 266.7,86.36 net /VOUT_8
+label / local VOUT_8 at 284.48,163.83 net /VOUT_8
+label / local VSNS_5 at 259.08,151.13 net /VSNS_5
+label / local VSNS_5 at 322.58,76.2 net /VSNS_5
+label / local VSNS_5 at 322.58,78.74 net /VSNS_5
+label / local VSNS_6 at 30.48,176.53 net /VSNS_6
+label / local VSNS_6 at 154.94,86.36 net /VSNS_6
+label / local VSNS_6 at 154.94,88.9 net /VSNS_6
+label / local VSNS_7 at 157.48,176.53 net /VSNS_7
+label / local VSNS_7 at 210.82,96.52 net /VSNS_7
+label / local VSNS_7 at 210.82,99.06 net /VSNS_7
+label / power +3V3 at 43.18,40.64 net +3V3
+label / power +3V3 at 43.18,91.44 net +3V3
+label / power +3V3 at 99.06,60.96 net +3V3
+label / power +3V3 at 99.06,114.3 net +3V3
+label / power +3V3 at 154.94,40.64 net +3V3
+label / power +3V3 at 154.94,73.66 net +3V3
+label / power +3V3 at 210.82,83.82 net +3V3
+label / power +3V3 at 266.7,40.64 net +3V3
+label / power +3V3 at 322.58,63.5 net +3V3
+label / power +5V at 43.18,35.56 net +5V
+label / power +5V at 43.18,86.36 net +5V
+label / power +5V at 99.06,55.88 net +5V
+label / power +5V at 99.06,109.22 net +5V
+label / power +5V at 154.94,35.56 net +5V
+label / power +5V at 266.7,35.56 net +5V
+label / power +12V at 30.48,163.83 net +12V
+label / power +12V at 99.06,111.76 net +12V
+label / power +12V at 154.94,83.82 net +12V
+label / power +12V at 157.48,163.83 net +12V
+label / power +12V at 210.82,93.98 net +12V
+label / power +12V at 259.08,138.43 net +12V
+label / power +12V at 322.58,73.66 net +12V
+label / power GND at 30.48,151.13 net GND
+label / power GND at 43.18,38.1 net GND
+label / power GND at 43.18,68.58 net GND
+label / power GND at 43.18,88.9 net GND
+label / power GND at 55.88,151.13 net GND
+label / power GND at 55.88,176.53 net GND
+label / power GND at 81.28,151.13 net GND
+label / power GND at 81.28,176.53 net GND
+label / power GND at 99.06,38.1 net GND
+label / power GND at 99.06,58.42 net GND
+label / power GND at 99.06,88.9 net GND
+label / power GND at 99.06,116.84 net GND
+label / power GND at 106.68,151.13 net GND
+label / power GND at 106.68,176.53 net GND
+label / power GND at 132.08,151.13 net GND
+label / power GND at 132.08,176.53 net GND
+label / power GND at 154.94,38.1 net GND
+label / power GND at 154.94,76.2 net GND
+label / power GND at 157.48,151.13 net GND
+label / power GND at 182.88,151.13 net GND
+label / power GND at 182.88,176.53 net GND
+label / power GND at 208.28,151.13 net GND
+label / power GND at 208.28,176.53 net GND
+label / power GND at 210.82,38.1 net GND
+label / power GND at 210.82,58.42 net GND
+label / power GND at 210.82,86.36 net GND
+label / power GND at 233.68,151.13 net GND
+label / power GND at 233.68,176.53 net GND
+label / power GND at 259.08,176.53 net GND
+label / power GND at 266.7,38.1 net GND
+label / power GND at 266.7,68.58 net GND
+label / power GND at 266.7,88.9 net GND
+label / power GND at 284.48,151.13 net GND
+label / power GND at 284.48,176.53 net GND
+label / power GND at 309.88,151.13 net GND
+label / power GND at 322.58,38.1 net GND
+label / power GND at 322.58,66.04 net GND
+label / power GND at 322.58,99.06 net GND
+label / power GND at 335.28,151.13 net GND
+label / power GND at 360.68,151.13 net GND
+nc / at 48.26,43.18 pin U1 4
+nc / at 48.26,93.98 pin U8 4
+nc / at 104.14,63.5 pin U4 4
+nc / at 160.02,43.18 pin U2 4
+nc / at 160.02,71.12 pin U6 4
+nc / at 215.9,81.28 pin U7 4
+nc / at 271.78,43.18 pin U3 4
+nc / at 327.66,60.96 pin U5 4
+net +3V3 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net +5V kind power
+net +12V class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net +12V kind power
+net /ILIM_1 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /ILIM_1 kind named
+net /ILIM_2 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /ILIM_2 kind named
+net /ILIM_3 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /ILIM_3 kind named
+net /ILIM_4 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /ILIM_4 kind named
+net /ILIM_5 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /ILIM_5 kind named
+net /ILIM_6 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /ILIM_6 kind named
+net /ILIM_7 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /ILIM_7 kind named
+net /ILIM_8 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /ILIM_8 kind named
+net /ILIM_SEL class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /ILIM_SEL kind named
+net /POVP_5 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /POVP_5 kind named
+net /POVP_6 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /POVP_6 kind named
+net /POVP_7 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /POVP_7 kind named
+net /SEL class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /SEL kind named
+net /SS_5 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /SS_5 kind named
+net /SS_6 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /SS_6 kind named
+net /SS_7 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /SS_7 kind named
+net /VOUT_1 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /VOUT_1 kind named
+net /VOUT_2 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /VOUT_2 kind named
+net /VOUT_3 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /VOUT_3 kind named
+net /VOUT_4 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /VOUT_4 kind named
+net /VOUT_5 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /VOUT_5 kind named
+net /VOUT_6 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /VOUT_6 kind named
+net /VOUT_7 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /VOUT_7 kind named
+net /VOUT_8 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /VOUT_8 kind named
+net /VSNS_5 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /VSNS_5 kind named
+net /VSNS_6 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /VSNS_6 kind named
+net /VSNS_7 class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net /VSNS_7 kind named
+net GND class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-FAULT-Pad4) class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net unconnected-(U1-FAULT-Pad4) kind unconnected
+net unconnected-(U2-FAULT-Pad4) class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net unconnected-(U2-FAULT-Pad4) kind unconnected
+net unconnected-(U3-FAULT-Pad4) class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net unconnected-(U3-FAULT-Pad4) kind unconnected
+net unconnected-(U4-FAULT-Pad4) class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net unconnected-(U4-FAULT-Pad4) kind unconnected
+net unconnected-(U5-FLTB-Pad4) class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net unconnected-(U5-FLTB-Pad4) kind unconnected
+net unconnected-(U6-FLTB-Pad4) class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net unconnected-(U6-FLTB-Pad4) kind unconnected
+net unconnected-(U7-FLTB-Pad4) class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net unconnected-(U7-FLTB-Pad4) kind unconnected
+net unconnected-(U8-FAULT-Pad4) class = Default @ sch rail-6_current_limit.kicad_sch note "effective net class"
+net unconnected-(U8-FAULT-Pad4) kind unconnected
+part C1 field Value = 10u @ sch rail-6_current_limit.kicad_sch
+part C1 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part C1 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part C1 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part C1 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid d6a6013d-0000-4000-8000-000000000000 line 834 at 55.88,144.78 rot 0
+part C1 value = text 10u @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part C2 field Value = 10u @ sch rail-6_current_limit.kicad_sch
+part C2 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part C2 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part C2 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part C2 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid d6a6014d-0000-4000-8000-000000000000 line 874 at 106.68,144.78 rot 0
+part C2 value = text 10u @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part C3 field Value = 10u @ sch rail-6_current_limit.kicad_sch
+part C3 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part C3 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part C3 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part C3 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid d6a6015d-0000-4000-8000-000000000000 line 914 at 157.48,144.78 rot 0
+part C3 value = text 10u @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part C4 field Value = 10u @ sch rail-6_current_limit.kicad_sch
+part C4 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part C4 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part C4 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part C4 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid d6a6016d-0000-4000-8000-000000000000 line 954 at 208.28,144.78 rot 0
+part C4 value = text 10u @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part C5 field Value = 1n @ sch rail-6_current_limit.kicad_sch
+part C5 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part C5 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part C5 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part C5 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid d6a6018d-0000-4000-8000-000000000000 line 1034 at 309.88,144.78 rot 0
+part C5 value = text 1n @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part C6 field Value = 1n @ sch rail-6_current_limit.kicad_sch
+part C6 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part C6 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part C6 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part C6 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid d6a601b5-0000-4000-8000-000000000000 line 1134 at 81.28,170.18 rot 0
+part C6 value = text 1n @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part C7 field Value = 1n @ sch rail-6_current_limit.kicad_sch
+part C7 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part C7 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part C7 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part C7 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part C7 lib Device:C sheet / symbol Device:C
+part C7 unit 1 sheet / uuid d6a601dd-0000-4000-8000-000000000000 line 1234 at 208.28,170.18 rot 0
+part C7 value = text 1n @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part C8 field Value = 10u @ sch rail-6_current_limit.kicad_sch
+part C8 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part C8 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part C8 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part C8 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part C8 lib Device:C sheet / symbol Device:C
+part C8 unit 1 sheet / uuid d6a601f5-0000-4000-8000-000000000000 line 1294 at 284.48,170.18 rot 0
+part C8 value = text 10u @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part C15 field Value = 10u @ sch rail-6_current_limit.kicad_sch
+part C15 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part C15 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part C15 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part C15 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part C15 lib Device:C sheet / symbol Device:C
+part C15 unit 1 sheet / uuid d6a60195-0000-4000-8000-000000000000 line 1054 at 335.28,144.78 rot 0
+part C15 value = text 10u @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part C16 field Value = 10u @ sch rail-6_current_limit.kicad_sch
+part C16 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part C16 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part C16 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part C16 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part C16 lib Device:C sheet / symbol Device:C
+part C16 unit 1 sheet / uuid d6a601bd-0000-4000-8000-000000000000 line 1154 at 106.68,170.18 rot 0
+part C16 value = text 10u @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part C17 field Value = 10u @ sch rail-6_current_limit.kicad_sch
+part C17 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part C17 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part C17 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part C17 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part C17 lib Device:C sheet / symbol Device:C
+part C17 unit 1 sheet / uuid d6a601e5-0000-4000-8000-000000000000 line 1254 at 233.68,170.18 rot 0
+part C17 value = text 10u @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part J1 field Value = Conn_01x02 @ sch rail-6_current_limit.kicad_sch
+part J1 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part J1 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part J1 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part J1 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid d6a60018-0000-4000-8000-000000000000 line 223 at 116.84,35.56 rot 0
+part J1 value = text Conn_01x02 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part J2 field Value = Conn_01x02 @ sch rail-6_current_limit.kicad_sch
+part J2 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part J2 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part J2 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part J2 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid d6a60036-0000-4000-8000-000000000000 line 289 at 228.6,35.56 rot 0
+part J2 value = text Conn_01x02 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part J3 field Value = Conn_01x02 @ sch rail-6_current_limit.kicad_sch
+part J3 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part J3 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part J3 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part J3 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid d6a60054-0000-4000-8000-000000000000 line 355 at 340.36,35.56 rot 0
+part J3 value = text Conn_01x02 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part J4 field Value = Conn_01x02 @ sch rail-6_current_limit.kicad_sch
+part J4 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part J4 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part J4 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part J4 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid d6a60072-0000-4000-8000-000000000000 line 421 at 228.6,55.88 rot 0
+part J4 value = text Conn_01x02 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part J5 field Value = Conn_01x02 @ sch rail-6_current_limit.kicad_sch
+part J5 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part J5 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part J5 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part J5 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J5 unit 1 sheet / uuid d6a6009c-0000-4000-8000-000000000000 line 499 at 60.96,66.04 rot 0
+part J5 value = text Conn_01x02 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part J6 field Value = Conn_01x02 @ sch rail-6_current_limit.kicad_sch
+part J6 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part J6 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part J6 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part J6 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part J6 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J6 unit 1 sheet / uuid d6a600c6-0000-4000-8000-000000000000 line 577 at 284.48,66.04 rot 0
+part J6 value = text Conn_01x02 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part J7 field Value = Conn_01x02 @ sch rail-6_current_limit.kicad_sch
+part J7 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part J7 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part J7 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part J7 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part J7 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J7 unit 1 sheet / uuid d6a600f0-0000-4000-8000-000000000000 line 655 at 116.84,86.36 rot 0
+part J7 value = text Conn_01x02 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part J8 field Value = Conn_01x02 @ sch rail-6_current_limit.kicad_sch
+part J8 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part J8 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part J8 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part J8 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part J8 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J8 unit 1 sheet / uuid d6a6010e-0000-4000-8000-000000000000 line 721 at 284.48,86.36 rot 0
+part J8 value = text Conn_01x02 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part J9 field Value = Conn_01x05 @ sch rail-6_current_limit.kicad_sch
+part J9 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part J9 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part J9 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part J9 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part J9 lib Connector_Generic:Conn_01x05 sheet / symbol Connector_Generic:Conn_01x05
+part J9 unit 1 sheet / uuid d6a60121-0000-4000-8000-000000000000 line 764 at 116.84,106.68 rot 0
+part J9 value = text Conn_01x05 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part Q1 field Value = Q_NMOS @ sch rail-6_current_limit.kicad_sch
+part Q1 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part Q1 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part Q1 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part Q1 lib Device:Q_NMOS_GSD sheet / symbol Device:Q_NMOS_GSD
+part Q1 unit 1 sheet / uuid d6a60116-0000-4000-8000-000000000000 line 741 at 340.36,96.52 rot 0
+part Q1 value = text Q_NMOS @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part R1 field Value = 33k2 @ sch rail-6_current_limit.kicad_sch
+part R1 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part R1 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part R1 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part R1 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d6a60135-0000-4000-8000-000000000000 line 814 at 30.48,144.78 rot 0
+part R1 value = text 33k2 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part R2 field Value = 49k9 @ sch rail-6_current_limit.kicad_sch
+part R2 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part R2 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part R2 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part R2 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d6a60145-0000-4000-8000-000000000000 line 854 at 81.28,144.78 rot 0
+part R2 value = text 49k9 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part R3 field Value = 8k2 @ sch rail-6_current_limit.kicad_sch
+part R3 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part R3 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part R3 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part R3 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid d6a60155-0000-4000-8000-000000000000 line 894 at 132.08,144.78 rot 0
+part R3 value = text 8k2 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part R4 field Value = 15k @ sch rail-6_current_limit.kicad_sch
+part R4 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part R4 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part R4 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part R4 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid d6a60165-0000-4000-8000-000000000000 line 934 at 182.88,144.78 rot 0
+part R4 value = text 15k @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part R5 field Value = 47k @ sch rail-6_current_limit.kicad_sch
+part R5 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part R5 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part R5 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part R5 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid d6a60175-0000-4000-8000-000000000000 line 974 at 233.68,144.78 rot 0
+part R5 value = text 47k @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part R6 field Value = 14k5 @ sch rail-6_current_limit.kicad_sch
+part R6 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part R6 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part R6 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part R6 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid d6a6019d-0000-4000-8000-000000000000 line 1074 at 360.68,144.78 rot 0
+part R6 value = text 14k5 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part R7 field Value = 47k @ sch rail-6_current_limit.kicad_sch
+part R7 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part R7 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part R7 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part R7 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid d6a601c5-0000-4000-8000-000000000000 line 1174 at 132.08,170.18 rot 0
+part R7 value = text 47k @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part R8 field Value = 49k9 @ sch rail-6_current_limit.kicad_sch
+part R8 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part R8 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part R8 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part R8 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid d6a601ed-0000-4000-8000-000000000000 line 1274 at 259.08,170.18 rot 0
+part R8 value = text 49k9 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part R9 field Value = 33k2 @ sch rail-6_current_limit.kicad_sch
+part R9 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part R9 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part R9 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part R9 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid d6a601fd-0000-4000-8000-000000000000 line 1314 at 309.88,170.18 rot 0
+part R9 value = text 33k2 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part R15 field Value = 10m @ sch rail-6_current_limit.kicad_sch
+part R15 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part R15 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part R15 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part R15 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part R15 lib Device:R sheet / symbol Device:R
+part R15 unit 1 sheet / uuid d6a6017d-0000-4000-8000-000000000000 line 994 at 259.08,144.78 rot 0
+part R15 value = text 10m @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part R16 field Value = 10m @ sch rail-6_current_limit.kicad_sch
+part R16 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part R16 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part R16 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part R16 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part R16 lib Device:R sheet / symbol Device:R
+part R16 unit 1 sheet / uuid d6a601a5-0000-4000-8000-000000000000 line 1094 at 30.48,170.18 rot 0
+part R16 value = text 10m @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part R17 field Value = 5m @ sch rail-6_current_limit.kicad_sch
+part R17 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part R17 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part R17 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part R17 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part R17 lib Device:R sheet / symbol Device:R
+part R17 unit 1 sheet / uuid d6a601cd-0000-4000-8000-000000000000 line 1194 at 157.48,170.18 rot 0
+part R17 value = text 5m @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part R25 field Value = 10k @ sch rail-6_current_limit.kicad_sch
+part R25 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part R25 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part R25 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part R25 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part R25 lib Device:R sheet / symbol Device:R
+part R25 unit 1 sheet / uuid d6a60185-0000-4000-8000-000000000000 line 1014 at 284.48,144.78 rot 0
+part R25 value = text 10k @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part R26 field Value = 10k @ sch rail-6_current_limit.kicad_sch
+part R26 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part R26 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part R26 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part R26 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part R26 lib Device:R sheet / symbol Device:R
+part R26 unit 1 sheet / uuid d6a601ad-0000-4000-8000-000000000000 line 1114 at 55.88,170.18 rot 0
+part R26 value = text 10k @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part R27 field Value = 10k @ sch rail-6_current_limit.kicad_sch
+part R27 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part R27 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part R27 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part R27 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part R27 lib Device:R sheet / symbol Device:R
+part R27 unit 1 sheet / uuid d6a601d5-0000-4000-8000-000000000000 line 1214 at 182.88,170.18 rot 0
+part R27 value = text 10k @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part U1 field Value = AP22653AW6-7 @ sch rail-6_current_limit.kicad_sch
+part U1 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part U1 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part U1 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part U1 lib Power_Management:AP22653 sheet / symbol Power_Management:AP22653
+part U1 unit 1 sheet / uuid d6a60002-0000-4000-8000-000000000000 line 177 at 60.96,35.56 rot 0
+part U1 value = text AP22653AW6-7 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part U2 field Value = AP22653AW6-7 @ sch rail-6_current_limit.kicad_sch
+part U2 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part U2 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part U2 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part U2 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part U2 lib Power_Management:AP22653 sheet / symbol Power_Management:AP22653
+part U2 unit 1 sheet / uuid d6a60020-0000-4000-8000-000000000000 line 243 at 172.72,35.56 rot 0
+part U2 value = text AP22653AW6-7 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part U3 field Value = AP22653AW6-7 @ sch rail-6_current_limit.kicad_sch
+part U3 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part U3 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part U3 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part U3 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part U3 lib Power_Management:AP22653 sheet / symbol Power_Management:AP22653
+part U3 unit 1 sheet / uuid d6a6003e-0000-4000-8000-000000000000 line 309 at 284.48,35.56 rot 0
+part U3 value = text AP22653AW6-7 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part U4 field Value = AP22653AW6-7 @ sch rail-6_current_limit.kicad_sch
+part U4 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part U4 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part U4 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part U4 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part U4 lib Power_Management:AP22653 sheet / symbol Power_Management:AP22653
+part U4 unit 1 sheet / uuid d6a6005c-0000-4000-8000-000000000000 line 375 at 116.84,55.88 rot 0
+part U4 value = text AP22653AW6-7 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part U5 field Value = AOZ1375DI-02 @ sch rail-6_current_limit.kicad_sch
+part U5 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part U5 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part U5 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part U5 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part U5 lib Power_Management:AOZ1375DI sheet / symbol Power_Management:AOZ1375DI
+part U5 unit 1 sheet / uuid d6a6007a-0000-4000-8000-000000000000 line 441 at 340.36,55.88 rot 0
+part U5 value = text AOZ1375DI-02 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part U6 field Value = AOZ1375DI-02 @ sch rail-6_current_limit.kicad_sch
+part U6 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part U6 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part U6 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part U6 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part U6 lib Power_Management:AOZ1375DI sheet / symbol Power_Management:AOZ1375DI
+part U6 unit 1 sheet / uuid d6a600a4-0000-4000-8000-000000000000 line 519 at 172.72,66.04 rot 0
+part U6 value = text AOZ1375DI-02 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part U7 field Value = AOZ1375DI-02 @ sch rail-6_current_limit.kicad_sch
+part U7 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part U7 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part U7 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part U7 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part U7 lib Power_Management:AOZ1375DI sheet / symbol Power_Management:AOZ1375DI
+part U7 unit 1 sheet / uuid d6a600ce-0000-4000-8000-000000000000 line 597 at 228.6,76.2 rot 0
+part U7 value = text AOZ1375DI-02 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+part U8 field Value = AP22653AW6-7 @ sch rail-6_current_limit.kicad_sch
+part U8 flag dnp = no @ sch rail-6_current_limit.kicad_sch
+part U8 flag exclude_from_sim = no @ sch rail-6_current_limit.kicad_sch
+part U8 flag in_bom = yes @ sch rail-6_current_limit.kicad_sch
+part U8 flag on_board = yes @ sch rail-6_current_limit.kicad_sch
+part U8 lib Power_Management:AP22653 sheet / symbol Power_Management:AP22653
+part U8 unit 1 sheet / uuid d6a600f8-0000-4000-8000-000000000000 line 675 at 60.96,86.36 rot 0
+part U8 value = text AP22653AW6-7 @ sch rail-6_current_limit.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /VOUT_1
+pin C1 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C2 1 name "" unit 1 net /VOUT_2
+pin C2 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C3 1 name "" unit 1 net /VOUT_3
+pin C3 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C4 1 name "" unit 1 net /VOUT_4
+pin C4 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C5 1 name "" unit 1 net /SS_5
+pin C5 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C6 1 name "" unit 1 net /SS_6
+pin C6 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C6 2 name "" unit 1 net GND
+pin C6 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C7 1 name "" unit 1 net /SS_7
+pin C7 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C7 2 name "" unit 1 net GND
+pin C7 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C8 1 name "" unit 1 net /VOUT_8
+pin C8 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C8 2 name "" unit 1 net GND
+pin C8 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C15 1 name "" unit 1 net /VOUT_5
+pin C15 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C15 2 name "" unit 1 net GND
+pin C15 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C16 1 name "" unit 1 net /VOUT_6
+pin C16 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C16 2 name "" unit 1 net GND
+pin C16 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C17 1 name "" unit 1 net /VOUT_7
+pin C17 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin C17 2 name "" unit 1 net GND
+pin C17 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /VOUT_1
+pin J1 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /VOUT_2
+pin J2 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /VOUT_3
+pin J3 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J3 2 name Pin_2 unit 1 net GND
+pin J3 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /VOUT_4
+pin J4 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J4 2 name Pin_2 unit 1 net GND
+pin J4 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /VOUT_5
+pin J5 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J5 2 name Pin_2 unit 1 net GND
+pin J5 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J6 1 name Pin_1 unit 1 net /VOUT_6
+pin J6 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J6 2 name Pin_2 unit 1 net GND
+pin J6 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J7 1 name Pin_1 unit 1 net /VOUT_7
+pin J7 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J7 2 name Pin_2 unit 1 net GND
+pin J7 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J8 1 name Pin_1 unit 1 net /VOUT_8
+pin J8 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J8 2 name Pin_2 unit 1 net GND
+pin J8 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J9 1 name Pin_1 unit 1 net /SEL
+pin J9 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J9 2 name Pin_2 unit 1 net +5V
+pin J9 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J9 3 name Pin_3 unit 1 net +12V
+pin J9 3 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J9 4 name Pin_4 unit 1 net +3V3
+pin J9 4 type = passive @ sch rail-6_current_limit.kicad_sch
+pin J9 5 name Pin_5 unit 1 net GND
+pin J9 5 type = passive @ sch rail-6_current_limit.kicad_sch
+pin Q1 1 name G unit 1 net /SEL
+pin Q1 1 type = input @ sch rail-6_current_limit.kicad_sch
+pin Q1 2 name S unit 1 net GND
+pin Q1 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin Q1 3 name D unit 1 net /ILIM_SEL
+pin Q1 3 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R1 1 name "" unit 1 net /ILIM_1
+pin R1 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R2 1 name "" unit 1 net /ILIM_2
+pin R2 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R3 1 name "" unit 1 net /ILIM_3
+pin R3 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R4 1 name "" unit 1 net /ILIM_4
+pin R4 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R5 1 name "" unit 1 net /ILIM_5
+pin R5 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R6 1 name "" unit 1 net /ILIM_6
+pin R6 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R6 2 name "" unit 1 net GND
+pin R6 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R7 1 name "" unit 1 net /ILIM_7
+pin R7 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R7 2 name "" unit 1 net GND
+pin R7 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R8 1 name "" unit 1 net /ILIM_8
+pin R8 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R8 2 name "" unit 1 net GND
+pin R8 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R9 1 name "" unit 1 net /ILIM_8
+pin R9 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R9 2 name "" unit 1 net /ILIM_SEL
+pin R9 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R15 1 name "" unit 1 net +12V
+pin R15 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R15 2 name "" unit 1 net /VSNS_5
+pin R15 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R16 1 name "" unit 1 net +12V
+pin R16 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R16 2 name "" unit 1 net /VSNS_6
+pin R16 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R17 1 name "" unit 1 net +12V
+pin R17 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R17 2 name "" unit 1 net /VSNS_7
+pin R17 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R25 1 name "" unit 1 net /POVP_5
+pin R25 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R25 2 name "" unit 1 net GND
+pin R25 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R26 1 name "" unit 1 net /POVP_6
+pin R26 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R26 2 name "" unit 1 net GND
+pin R26 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R27 1 name "" unit 1 net /POVP_7
+pin R27 1 type = passive @ sch rail-6_current_limit.kicad_sch
+pin R27 2 name "" unit 1 net GND
+pin R27 2 type = passive @ sch rail-6_current_limit.kicad_sch
+pin U1 1 name IN unit 1 net +5V
+pin U1 1 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U1 3 name EN unit 1 net +3V3
+pin U1 3 type = input @ sch rail-6_current_limit.kicad_sch
+pin U1 4 name FAULT unit 1 nc net unconnected-(U1-FAULT-Pad4)
+pin U1 4 type = open_collector @ sch rail-6_current_limit.kicad_sch
+pin U1 5 name ILIM unit 1 net /ILIM_1
+pin U1 5 type = passive @ sch rail-6_current_limit.kicad_sch
+pin U1 6 name OUT unit 1 net /VOUT_1
+pin U1 6 type = power_out @ sch rail-6_current_limit.kicad_sch
+pin U2 1 name IN unit 1 net +5V
+pin U2 1 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U2 3 name EN unit 1 net +3V3
+pin U2 3 type = input @ sch rail-6_current_limit.kicad_sch
+pin U2 4 name FAULT unit 1 nc net unconnected-(U2-FAULT-Pad4)
+pin U2 4 type = open_collector @ sch rail-6_current_limit.kicad_sch
+pin U2 5 name ILIM unit 1 net /ILIM_2
+pin U2 5 type = passive @ sch rail-6_current_limit.kicad_sch
+pin U2 6 name OUT unit 1 net /VOUT_2
+pin U2 6 type = power_out @ sch rail-6_current_limit.kicad_sch
+pin U3 1 name IN unit 1 net +5V
+pin U3 1 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U3 3 name EN unit 1 net +3V3
+pin U3 3 type = input @ sch rail-6_current_limit.kicad_sch
+pin U3 4 name FAULT unit 1 nc net unconnected-(U3-FAULT-Pad4)
+pin U3 4 type = open_collector @ sch rail-6_current_limit.kicad_sch
+pin U3 5 name ILIM unit 1 net /ILIM_3
+pin U3 5 type = passive @ sch rail-6_current_limit.kicad_sch
+pin U3 6 name OUT unit 1 net /VOUT_3
+pin U3 6 type = power_out @ sch rail-6_current_limit.kicad_sch
+pin U4 1 name IN unit 1 net +5V
+pin U4 1 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U4 3 name EN unit 1 net +3V3
+pin U4 3 type = input @ sch rail-6_current_limit.kicad_sch
+pin U4 4 name FAULT unit 1 nc net unconnected-(U4-FAULT-Pad4)
+pin U4 4 type = open_collector @ sch rail-6_current_limit.kicad_sch
+pin U4 5 name ILIM unit 1 net /ILIM_4
+pin U4 5 type = passive @ sch rail-6_current_limit.kicad_sch
+pin U4 6 name OUT unit 1 net /VOUT_4
+pin U4 6 type = power_out @ sch rail-6_current_limit.kicad_sch
+pin U5 1 name VBUS unit 1 net /VOUT_5
+pin U5 1 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U5 3 name POVP unit 1 net /POVP_5
+pin U5 3 type = input @ sch rail-6_current_limit.kicad_sch
+pin U5 4 name FLTB unit 1 nc net unconnected-(U5-FLTB-Pad4)
+pin U5 4 type = open_collector @ sch rail-6_current_limit.kicad_sch
+pin U5 5 name EN unit 1 net +3V3
+pin U5 5 type = input @ sch rail-6_current_limit.kicad_sch
+pin U5 6 name GND unit 1 net GND
+pin U5 6 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U5 7 name SS unit 1 net /SS_5
+pin U5 7 type = input @ sch rail-6_current_limit.kicad_sch
+pin U5 8 name ILIM unit 1 net /ILIM_5
+pin U5 8 type = input @ sch rail-6_current_limit.kicad_sch
+pin U5 9 name CSP unit 1 net +12V
+pin U5 9 type = input @ sch rail-6_current_limit.kicad_sch
+pin U5 10 name CSN unit 1 net /VSNS_5
+pin U5 10 type = input @ sch rail-6_current_limit.kicad_sch
+pin U5 11 name VINT unit 1 net /VSNS_5
+pin U5 11 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U6 1 name VBUS unit 1 net /VOUT_6
+pin U6 1 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U6 3 name POVP unit 1 net /POVP_6
+pin U6 3 type = input @ sch rail-6_current_limit.kicad_sch
+pin U6 4 name FLTB unit 1 nc net unconnected-(U6-FLTB-Pad4)
+pin U6 4 type = open_collector @ sch rail-6_current_limit.kicad_sch
+pin U6 5 name EN unit 1 net +3V3
+pin U6 5 type = input @ sch rail-6_current_limit.kicad_sch
+pin U6 6 name GND unit 1 net GND
+pin U6 6 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U6 7 name SS unit 1 net /SS_6
+pin U6 7 type = input @ sch rail-6_current_limit.kicad_sch
+pin U6 8 name ILIM unit 1 net /ILIM_6
+pin U6 8 type = input @ sch rail-6_current_limit.kicad_sch
+pin U6 9 name CSP unit 1 net +12V
+pin U6 9 type = input @ sch rail-6_current_limit.kicad_sch
+pin U6 10 name CSN unit 1 net /VSNS_6
+pin U6 10 type = input @ sch rail-6_current_limit.kicad_sch
+pin U6 11 name VINT unit 1 net /VSNS_6
+pin U6 11 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U7 1 name VBUS unit 1 net /VOUT_7
+pin U7 1 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U7 3 name POVP unit 1 net /POVP_7
+pin U7 3 type = input @ sch rail-6_current_limit.kicad_sch
+pin U7 4 name FLTB unit 1 nc net unconnected-(U7-FLTB-Pad4)
+pin U7 4 type = open_collector @ sch rail-6_current_limit.kicad_sch
+pin U7 5 name EN unit 1 net +3V3
+pin U7 5 type = input @ sch rail-6_current_limit.kicad_sch
+pin U7 6 name GND unit 1 net GND
+pin U7 6 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U7 7 name SS unit 1 net /SS_7
+pin U7 7 type = input @ sch rail-6_current_limit.kicad_sch
+pin U7 8 name ILIM unit 1 net /ILIM_7
+pin U7 8 type = input @ sch rail-6_current_limit.kicad_sch
+pin U7 9 name CSP unit 1 net +12V
+pin U7 9 type = input @ sch rail-6_current_limit.kicad_sch
+pin U7 10 name CSN unit 1 net /VSNS_7
+pin U7 10 type = input @ sch rail-6_current_limit.kicad_sch
+pin U7 11 name VINT unit 1 net /VSNS_7
+pin U7 11 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U8 1 name IN unit 1 net +5V
+pin U8 1 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch rail-6_current_limit.kicad_sch
+pin U8 3 name EN unit 1 net +3V3
+pin U8 3 type = input @ sch rail-6_current_limit.kicad_sch
+pin U8 4 name FAULT unit 1 nc net unconnected-(U8-FAULT-Pad4)
+pin U8 4 type = open_collector @ sch rail-6_current_limit.kicad_sch
+pin U8 5 name ILIM unit 1 net /ILIM_8
+pin U8 5 type = passive @ sch rail-6_current_limit.kicad_sch
+pin U8 6 name OUT unit 1 net /VOUT_8
+pin U8 6 type = power_out @ sch rail-6_current_limit.kicad_sch
+sheet / name "" file rail-6_current_limit.kicad_sch uuid /
+source file rail-6_current_limit.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash b4b76ca31c6631e3
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Connector_Generic:Conn_01x05 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x05 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x05 field Reference J
+symbol Connector_Generic:Conn_01x05 field Value Conn_01x05
+symbol Connector_Generic:Conn_01x05 hash 5f4325a0faab7048
+symbol Connector_Generic:Conn_01x05 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x05 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x05 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x05 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x05 pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_01x05 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:D_Schottky description "Schottky diode"
+symbol Device:D_Schottky field Description "Schottky diode"
+symbol Device:D_Schottky field Reference D
+symbol Device:D_Schottky field Value D_Schottky
+symbol Device:D_Schottky hash 6555ff281469d822
+symbol Device:D_Schottky pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D_Schottky pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D_Schottky units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:Q_NMOS_GSD description "N-MOSFET transistor, gate/source/drain"
+symbol Device:Q_NMOS_GSD field Description "N-MOSFET transistor, gate/source/drain"
+symbol Device:Q_NMOS_GSD field Reference Q
+symbol Device:Q_NMOS_GSD field Value Q_NMOS_GSD
+symbol Device:Q_NMOS_GSD hash 21a79c2103fae903
+symbol Device:Q_NMOS_GSD pin 1 unit 1 body 1 name G type input style line
+symbol Device:Q_NMOS_GSD pin 2 unit 1 body 1 name S type passive style line
+symbol Device:Q_NMOS_GSD pin 3 unit 1 body 1 name D type passive style line
+symbol Device:Q_NMOS_GSD units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Power_Management:AOZ1375DI description "Load switch with reverse blocking, latch-off"
+symbol Power_Management:AOZ1375DI field Description "Load switch with reverse blocking, latch-off"
+symbol Power_Management:AOZ1375DI field Reference U
+symbol Power_Management:AOZ1375DI field Value AOZ1375DI
+symbol Power_Management:AOZ1375DI hash 90d73be583b66a8b
+symbol Power_Management:AOZ1375DI pin 1 unit 1 body 1 name VBUS type power_in style line
+symbol Power_Management:AOZ1375DI pin 3 unit 1 body 1 name POVP type input style line
+symbol Power_Management:AOZ1375DI pin 4 unit 1 body 1 name FLTB type open_collector style line
+symbol Power_Management:AOZ1375DI pin 5 unit 1 body 1 name EN type input style line
+symbol Power_Management:AOZ1375DI pin 6 unit 1 body 1 name GND type power_in style line
+symbol Power_Management:AOZ1375DI pin 7 unit 1 body 1 name SS type input style line
+symbol Power_Management:AOZ1375DI pin 8 unit 1 body 1 name ILIM type input style line
+symbol Power_Management:AOZ1375DI pin 9 unit 1 body 1 name CSP type input style line
+symbol Power_Management:AOZ1375DI pin 10 unit 1 body 1 name CSN type input style line
+symbol Power_Management:AOZ1375DI pin 11 unit 1 body 1 name VINT type power_in style line
+symbol Power_Management:AOZ1375DI units 1
+symbol Power_Management:AP22653 description "Current-limited power switch, load switch"
+symbol Power_Management:AP22653 field Description "Current-limited power switch, load switch"
+symbol Power_Management:AP22653 field Reference U
+symbol Power_Management:AP22653 field Value AP22653
+symbol Power_Management:AP22653 hash 428d44146e2d955e
+symbol Power_Management:AP22653 pin 1 unit 1 body 1 name IN type power_in style line
+symbol Power_Management:AP22653 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Power_Management:AP22653 pin 3 unit 1 body 1 name EN type input style line
+symbol Power_Management:AP22653 pin 4 unit 1 body 1 name FAULT type open_collector style line
+symbol Power_Management:AP22653 pin 5 unit 1 body 1 name ILIM type passive style line
+symbol Power_Management:AP22653 pin 6 unit 1 body 1 name OUT type power_out style line
+symbol Power_Management:AP22653 units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -138,6 +138,14 @@ fn read(cx: &Ctx, pin: PinId, data: &PinData) -> Option<(StrapLevel, Held)> {
     Some((read, Held::Outside(parts)))
 }
 
+/// The straps of a part that waits for a controller to configure it, and the controllers on its bus. `None` for a
+/// part that runs by itself, or whose mode is not known.
+pub(super) fn waits_for(cx: &Ctx, part: PartId) -> Option<(Vec<PinId>, BTreeSet<PartId>)> {
+    let straps = host_configured(cx, part, cx.part_data().get(part)?)?;
+    let controllers = controllers(cx, part, &straps);
+    Some((straps.iter().map(|s| s.pin).collect(), controllers))
+}
+
 fn is_bus(cx: &Ctx, net: NetId) -> bool {
     cx.i2c().buses.iter().any(|b| b.scl == net || b.sda == net)
 }

@@ -122,6 +122,8 @@ So `63mW` states 62.5 mW (1/16 W, 0.8 % apart), while `62mW` and `0.1W` do not. 
 | `rated_voltage`, `power`, `saturation_current`, `rated_current` | ratings, in V, W, A, A |
 | `dcr` | the DC resistance of an inductor or a ferrite bead, in Ω |
 | `dielectric`, `technology`, `case_eia` | words: `X7R`, `thick_film`, `0402` |
+| `case` | the package as a distributor names it: `SOT-23-6`, `16-VFQFN Exposed Pad` |
+| `lifecycle` | whether the part is still made: `Active`, `Not For New Designs`, `Last Time Buy`, `Obsolete` |
 
 ### Commands
 

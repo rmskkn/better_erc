@@ -70,4 +70,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:917a2b2a57d9b0dc
 ```
 
+PAS-25 also fires on the test schematics of other checks: `ana-23_kelvin_lines`.
+
 <!-- berc:generated-end -->

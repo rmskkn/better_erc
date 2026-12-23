@@ -1,0 +1,102 @@
+# What better_erc finds on eth-8_pair_order.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board eth-8_pair_order"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J4"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J6"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J7"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J8"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U5"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U6"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U7"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U8"]
+
+[[finding]]
+check = "ETH-8"
+subjects = ["part U3", "pin U3.1", "pin U3.2"]
+
+[[finding]]
+check = "ETH-8"
+subjects = ["part U4", "pin U4.1", "pin U4.2", "pin U4.3", "pin U4.4"]
+
+[[finding]]
+check = "ETH-8"
+subjects = ["part U5", "pin U5.3", "pin U5.4"]
+confidence = "estimate"
+
+[[finding]]
+check = "ETH-8"
+subjects = ["part U7", "pin U7.1", "pin U7.2", "pin U7.3", "pin U7.4"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.4", "pin J1.5"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J2.4", "pin J2.5"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J3.4", "pin J3.5"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J4.4", "pin J4.5"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J5.5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

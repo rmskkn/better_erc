@@ -48,6 +48,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a signal or a spare pin between supply and ground, or a shrouded, keyed connector
 ```
 
-CONN-18 also fires on the test schematics of other checks: `bom-4_resistor_arrays`, `conn-15_debug_pinouts`, `conn-19_high_voltage_next_to_logic`, `i2c-6_coarse_connectors`.
+CONN-18 also fires on the test schematics of other checks: `bom-4_resistor_arrays`, `conn-15_debug_pinouts`, `conn-19_high_voltage_next_to_logic`, `conn-7_turned_plugs`, `i2c-6_coarse_connectors`.
 
 <!-- berc:generated-end -->

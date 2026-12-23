@@ -57,6 +57,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:f35e28abb1ec70d2
 ```
 
-BOOT-2 also fires on the test schematics of other checks: `boot-8_waiting_hubs`.
+BOOT-2 also fires on the test schematics of other checks: `boot-8_waiting_hubs`, `ser-21_modem_lines`.
 
 <!-- berc:generated-end -->

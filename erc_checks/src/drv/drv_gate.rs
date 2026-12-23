@@ -28,11 +28,11 @@ const DRIVERS_MAX: usize = 5;
 /// What a joint without resistance counts as in the network, ohms
 pub(crate) const JOINT_OHMS: f64 = 1e-3;
 /// Voltages closer than this are one level
-pub(super) const SAME_VOLTS: f64 = 0.01;
+pub(crate) const SAME_VOLTS: f64 = 0.01;
 
 /// The gate-source voltages of a MOSFET, positive in the direction that turns it on
 #[derive(Clone, Copy, Debug)]
-pub(super) struct Vgs {
+pub(crate) struct Vgs {
     /// The best its drivers do to turn it on, with the rails at their lowest
     pub on: f64,
     /// The best they do to turn it off, with the rails at their highest
@@ -42,7 +42,7 @@ pub(super) struct Vgs {
 }
 
 /// A fitted MOSFET, with the voltages its gate takes
-pub(super) struct GateDrive {
+pub(crate) struct GateDrive {
     pub part: PartId,
     pub channel: Channel,
     pub gate: NetId,
@@ -145,7 +145,7 @@ enum State {
 /// (the reverse-polarity switch at a power input, `PIN-17`'s), a gate whose network is too large or refers to
 /// grounds that are not joined, and one with a
 /// gate zener of unknown voltage or another diode between gate and source.
-pub(super) fn gate_drives(cx: &Ctx) -> Vec<GateDrive> {
+pub(crate) fn gate_drives(cx: &Ctx) -> Vec<GateDrive> {
     let mut seen = BTreeSet::new();
     cx.conduction()
         .edges

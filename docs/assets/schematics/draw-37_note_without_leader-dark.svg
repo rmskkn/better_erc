@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206.12mm" height="68.26mm" viewBox="3664 3480 20612 6826" stroke-linecap="round" stroke-linejoin="round" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="169">
+<style>.a{fill:#8E5CCD;stroke:none;fill-rule:evenodd}.b{fill:none;stroke:#F24C44;stroke-width:25.4}.c{fill:none;stroke:#E8C452;stroke-width:15.24}.d{fill:#ECECEC;text-anchor:middle}.e{fill:#D0D0D0;text-anchor:middle}.f{fill:none;stroke:#F24C44;stroke-width:15.24}.g{fill:#ECECEC}.h{fill:none;stroke:#9A9A9A;stroke-width:15.24}.i{fill:none;stroke:#6E6E6E;stroke-width:15.24;stroke-dasharray:167.64,60.96}.j{fill:#9A9A9A}.k{fill:none;stroke:#8E5CCD;stroke-width:15.24;stroke-dasharray:3.05,60.96}.l{fill:none;stroke:#8E5CCD;stroke-width:15.24}</style>
+<defs>
+<g id="a">
+<path class="f" d="M0 0v127h127l-127 127-127-127h127"/>
+</g>
+<g id="b">
+<g transform="scale(1.15 1)">
+<text x="0" y="445" class="e">GND</text>
+</g>
+</g>
+</defs>
+<path class="a" d="M9335 5271l57 121 64-64z"/>
+<path class="b" d="M9042 4826h203v508h-203zm4064 0h203v508h-203zm4064 0h203v508h-203zm-12192 0h203v508h-203zm16256 0h203v508h-203z"/>
+<path class="c" d="M9144 4826v-254m0 762v254m4064-762v-254m0 762v254m4064-762v-254m0 762v254M5080 4826v-254m0 762v254M21336 4826v-254m0 762v254"/>
+<path class="h" d="M21336 5588v508m0-2032v508M5080 4064v508M17272 5588v508m0-2032v508M13208 5588v508m0-2032v508M9144 5588v508m0-2032v508M5080 5588v508"/>
+<path class="i" d="M13843 4826h2794v508h-2794zm2413 4318h3556v762h-3556zm-8128 0h3556v508h-3556zm12192 0h3556v508h-3556zm-16256 0h3556v508h-3556z"/>
+<path class="k" d="M10160 9144v-3048l-825-825"/>
+<path class="l" d="M9335 5271l57 121 64-64z"/>
+<use href="#a" x="13208" y="6096"/>
+<use href="#b" x="13208" y="6096"/>
+<use href="#a" x="9144" y="6096"/>
+<use href="#b" x="9144" y="6096"/>
+<use href="#a" x="17272" y="6096"/>
+<use href="#b" x="17272" y="6096"/>
+<use href="#a" x="5080" y="6096"/>
+<use href="#b" x="5080" y="6096"/>
+<use href="#a" x="21336" y="6096"/>
+<g transform="scale(1.15 1)">
+<text x="8290" y="5017" class="d">R2</text>
+<text x="8331" y="5271" class="e">10k</text>
+<text x="11823" y="5017" class="d">R3</text>
+<text x="11865" y="5271" class="e">10k</text>
+<text x="15357" y="5017" class="d">R4</text>
+<text x="15399" y="5271" class="e">10k</text>
+<text x="4756" y="5017" class="d">R1</text>
+<text x="4797" y="5271" class="e">10k</text>
+<text x="18891" y="5017" class="d">R5</text>
+<text x="18933" y="5271" class="e">10k</text>
+<text x="18553" y="6541" class="e">GND</text>
+<text x="7951" y="4029" class="g">SIG_2</text>
+<text x="18553" y="4029" class="g">SIG_5</text>
+<text x="11485" y="4029" class="g">SIG_3</text>
+<text x="15019" y="4029" class="g">SIG_4</text>
+<text x="4417" y="4029" class="g">SIG_1</text>
+<text x="12120" y="5048" textLength="2258" lengthAdjust="spacingAndGlyphs" class="j">R3 stands beside its note.</text>
+<text x="14218" y="9366" textLength="2121" lengthAdjust="spacingAndGlyphs" class="j">* R4 pulls the line down</text>
+<text x="14218" y="9570" textLength="2131" lengthAdjust="spacingAndGlyphs" class="j">* The line is off at reset</text>
+<text x="7150" y="9366" textLength="2878" lengthAdjust="spacingAndGlyphs" class="j">R2 must stay an anti-surge part.</text>
+<text x="17752" y="9366" textLength="2521" lengthAdjust="spacingAndGlyphs" class="j">R4 and R5 share the current.</text>
+<text x="3617" y="9366" textLength="2878" lengthAdjust="spacingAndGlyphs" class="j">R1 must stay an anti-surge part.</text>
+</g>
+</svg>

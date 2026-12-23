@@ -49,7 +49,14 @@ fn facts_by_mpn() {
     let a = source(&fake).parts(&mpns, &keys::names()).unwrap();
     assert_eq!(
         a.unknown_keys,
-        ["dcr", "inductance", "rated_current", "saturation_current"]
+        [
+            "case",
+            "dcr",
+            "inductance",
+            "lifecycle",
+            "rated_current",
+            "saturation_current",
+        ]
     );
 
     let r = &a.parts[0];

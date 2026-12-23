@@ -98,3 +98,19 @@ kind = "capacitor"
 to = "ground"
 value = { typ = 10e-6, doc = "SNLS266E section 4.11 p. 10, with 0.1 µF in parallel" }
 doc = "SNLS266E section 4.11 p. 10"
+
+[[part.variant]]
+match = ["DP83848C*"]
+figures.ambient_range = { min = 0.0, max = 70.0, doc = "SNLS266E table 3-1 p. 4" }
+
+[[part.variant]]
+match = ["DP83848I*"]
+figures.ambient_range = { min = -40.0, max = 85.0, doc = "SNLS266E table 3-1 p. 4" }
+
+[[part.variant]]
+match = ["DP83848VYB*"]
+figures.ambient_range = { min = -40.0, max = 105.0, doc = "SNLS266E table 3-1 p. 4" }
+
+[[part.variant]]
+match = ["DP83848YB*"]
+figures.ambient_range = { min = -40.0, max = 125.0, doc = "SNLS266E table 3-1 p. 4" }

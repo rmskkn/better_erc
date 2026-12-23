@@ -1,0 +1,117 @@
+# What better_erc finds on pin-11_fuse_above_contacts.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board pin-11_fuse_above_contacts"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_IN"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VOUT2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VOUT3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VOUT4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VOUT5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VOUT6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VOUT7"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board pin-11_fuse_above_contacts"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V_IN", "pin J1.1"]
+
+[[finding]]
+check = "PIN-11"
+subjects = ["part F1", "part J2"]
+
+[[finding]]
+check = "PIN-11"
+subjects = ["part F2", "part J3"]
+
+[[finding]]
+check = "PIN-11"
+subjects = ["part F5", "part J1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V_IN", "pin J1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_IN"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VOUT2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VOUT3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VOUT4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VOUT5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VOUT6"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VOUT7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

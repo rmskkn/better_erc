@@ -103,6 +103,14 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/diodes/dpo2036.toml"),
     ),
     (
+        "diodes/pi6c557-03b.toml",
+        include_str!("../../parts/diodes/pi6c557-03b.toml"),
+    ),
+    (
+        "eaton/hcm0703.toml",
+        include_str!("../../parts/eaton/hcm0703.toml"),
+    ),
+    (
         "ecs/ecx-32.toml",
         include_str!("../../parts/ecs/ecx-32.toml"),
     ),
@@ -158,6 +166,14 @@ pub const FILES: &[(&str, &str)] = &[
     (
         "lattice/ice40.toml",
         include_str!("../../parts/lattice/ice40.toml"),
+    ),
+    (
+        "littelfuse/466.toml",
+        include_str!("../../parts/littelfuse/466.toml"),
+    ),
+    (
+        "littelfuse/468.toml",
+        include_str!("../../parts/littelfuse/468.toml"),
     ),
     (
         "littelfuse/smaj.toml",
@@ -316,6 +332,10 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/onsemi/rb751s40t1.toml"),
     ),
     (
+        "panasonic/eee-fk.toml",
+        include_str!("../../parts/panasonic/eee-fk.toml"),
+    ),
+    (
         "panjit/pjc138k.toml",
         include_str!("../../parts/panjit/pjc138k.toml"),
     ),
@@ -332,6 +352,10 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/raspberrypi/rp2350.toml"),
     ),
     (
+        "renesas/9fgl0x1.toml",
+        include_str!("../../parts/renesas/9fgl0x1.toml"),
+    ),
+    (
         "richtek/rt5760.toml",
         include_str!("../../parts/richtek/rt5760.toml"),
     ),
@@ -346,6 +370,10 @@ pub const FILES: &[(&str, &str)] = &[
     (
         "sitime/sit8008b.toml",
         include_str!("../../parts/sitime/sit8008b.toml"),
+    ),
+    (
+        "sitime/sit9121.toml",
+        include_str!("../../parts/sitime/sit9121.toml"),
     ),
     (
         "skyworks/sky13351.toml",
@@ -957,6 +985,7 @@ pub const FILES: &[(&str, &str)] = &[
         "vishay/vo617a.toml",
         include_str!("../../parts/vishay/vo617a.toml"),
     ),
+    ("wima/mks4.toml", include_str!("../../parts/wima/mks4.toml")),
     (
         "winbond/w25q128jv.toml",
         include_str!("../../parts/winbond/w25q128jv.toml"),

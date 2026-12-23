@@ -1,0 +1,242 @@
+# What better_erc finds on ser-23_bus_ground.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R2", "part R3", "part R4", "part R5", "part R6", "part R7", "part R8"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ser-23_bus_ground"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J4"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J7"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN1_RX", "pin U1.4", "pin U8.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN1_TX", "pin U1.1", "pin U8.3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN2_RX", "pin U2.4", "pin U8.6"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN2_TX", "pin U2.1", "pin U8.5"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN5_RX", "pin U5.3", "pin U8.8"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN5_TX", "pin U5.2", "pin U8.7"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN6_RX", "pin U6.3", "pin U8.10"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN6_TX", "pin U6.2", "pin U8.9"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN7_RX", "pin U7.3", "pin U8.12"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN7_TX", "pin U7.2", "pin U8.11"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_ISO1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_ISO2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_ISO3"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net +5V_ISO1"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net +5V_ISO2"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net +5V_ISO3"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U6"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U7"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U8"]
+
+[[finding]]
+check = "GND-7"
+subjects = ["net CHASSIS"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V", "part U1"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V", "part U2"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V_ISO1", "part U5"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V_ISO2", "part U6"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V_ISO3", "part U7"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RS3_DE", "pin U3.2"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RS4_DE", "pin U4.2"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V_ISO1"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V_ISO2"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V_ISO3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SER-11"
+subjects = ["net /RS3_DE", "part U3"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-11"
+subjects = ["net /RS4_DE", "part U4"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-23"
+subjects = ["part J1"]
+also = ["CONN-4"]
+
+[[finding]]
+check = "SER-23"
+subjects = ["part J3"]
+also = ["CONN-4"]
+
+[[finding]]
+check = "SER-23"
+subjects = ["part J5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_ISO1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_ISO2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_ISO3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net CHASSIS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND_ISO1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND_ISO2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND_ISO3"]

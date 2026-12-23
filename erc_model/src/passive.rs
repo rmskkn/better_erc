@@ -85,6 +85,7 @@ pub enum PassiveParam {
     InsulationRc,
     /// Largest equivalent series resistance
     Esr,
+    /// Rated ripple current, RMS, at 100 kHz and the highest temperature
     RippleCurrent,
     /// Rated life at the highest temperature
     Lifetime,
@@ -104,6 +105,24 @@ pub enum PassiveParam {
     WorkingVoltage,
     /// What pulses a resistor is made for
     Pulse,
+    /// The power a resistor takes in one rectangular pulse of 10 µs
+    #[serde(rename = "pulse_10us")]
+    Pulse10us,
+    /// The same for 100 µs
+    #[serde(rename = "pulse_100us")]
+    Pulse100us,
+    /// The same for 1 ms
+    #[serde(rename = "pulse_1ms")]
+    Pulse1ms,
+    /// The same for 10 ms
+    #[serde(rename = "pulse_10ms")]
+    Pulse10ms,
+    /// The same for 100 ms
+    #[serde(rename = "pulse_100ms")]
+    Pulse100ms,
+    /// The same for 1 s
+    #[serde(rename = "pulse_1s")]
+    Pulse1s,
     /// Resists sulfur
     AntiSulfur,
     /// Terminals of a shunt: 2, or 4 for Kelvin sensing
@@ -124,8 +143,10 @@ pub enum PassiveParam {
     Isat,
     /// The loss of inductance that the saturation current is given at, percent
     IsatDrop,
-    /// Current for a stated temperature rise
+    /// Current for the temperature rise that [`PassiveParam::IrmsRise`] states
     Irms,
+    /// The temperature rise that the current `irms` is given at, K
+    IrmsRise,
     /// DC resistance
     Dcr,
     /// Self-resonant frequency
@@ -136,6 +157,8 @@ pub enum PassiveParam {
     Impedance,
     /// The lowest ambient temperature a capacitor is specified for, °C
     TemperatureMin,
+    /// The highest temperature an inductor may have, its own heating included, °C
+    TemperatureMax,
     /// Impedance of an electrolytic capacitor at -25 °C over that at 20 °C, the most the maker allows
     ColdRatio25,
     /// The same at -40 °C
@@ -190,6 +213,12 @@ const SPECS: &[Spec] = {
         spec(P::Power, "power", Number("W")),
         spec(P::WorkingVoltage, "working_voltage", Number("V")),
         spec(P::Pulse, "pulse", Word(&["standard", "anti_surge"])),
+        spec(P::Pulse10us, "pulse_10us", Number("W")),
+        spec(P::Pulse100us, "pulse_100us", Number("W")),
+        spec(P::Pulse1ms, "pulse_1ms", Number("W")),
+        spec(P::Pulse10ms, "pulse_10ms", Number("W")),
+        spec(P::Pulse100ms, "pulse_100ms", Number("W")),
+        spec(P::Pulse1s, "pulse_1s", Number("W")),
         spec(P::AntiSulfur, "anti_sulfur", Flag),
         spec(P::Terminals, "terminals", Number("")),
         spec(P::NonInductive, "non_inductive", Flag),
@@ -220,11 +249,13 @@ const SPECS: &[Spec] = {
         spec(P::Isat, "isat", Number("A")),
         spec(P::IsatDrop, "isat_drop", Number("%")),
         spec(P::Irms, "irms", Number("A")),
+        spec(P::IrmsRise, "irms_rise", Number("K")),
         spec(P::Dcr, "dcr", Number("Ω")),
         spec(P::Srf, "srf", Number("Hz")),
         spec(P::RatedCurrent, "rated_current", Number("A")),
         spec(P::Impedance, "impedance", Number("Ω")),
         spec(P::TemperatureMin, "temperature_min", Number("°C")),
+        spec(P::TemperatureMax, "temperature_max", Number("°C")),
         spec(P::ColdRatio25, "cold_ratio_25", Number("")),
         spec(P::ColdRatio40, "cold_ratio_40", Number("")),
     ]

@@ -1,0 +1,142 @@
+# What better_erc finds on boot-6_blocked_bootloader.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board boot-6_blocked_bootloader"]
+
+[[finding]]
+check = "BOOT-6"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOOT-6"
+subjects = ["part U2"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /HUB1_RST", "pin U6.26"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /HUB3_RST", "pin U8.26"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /HUB4_RST", "pin U9.26"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /UART_RX", "pin J5.2", "pin U4.14"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /UART_TX", "pin J5.1", "pin U4.13"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "IO-13"
+subjects = ["net /HUB1_RST", "pin U6.26"]
+
+[[finding]]
+check = "IO-13"
+subjects = ["net /HUB4_RST", "pin U9.26"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /HUB1_RST", "part U6"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /HUB3_RST", "part U8"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /HUB4_RST", "part U9"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /HUB1_RST", "pin U6.26"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /HUB3_RST", "pin U8.26"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /HUB4_RST", "pin U9.26"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /SW_OFF", "pin U7.6"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net GND", "part U6", "pin U6.24"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net GND", "part U6", "pin U6.25"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net GND", "part U8", "pin U8.24"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net GND", "part U8", "pin U8.25"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net GND", "part U9", "pin U9.24"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net GND", "part U9", "pin U9.25"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /HUB1_RST"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /HUB3_RST"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /HUB4_RST"]

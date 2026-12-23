@@ -1,0 +1,456 @@
+board pas-31_core_loss
+label / local FBK1 at 88.9,55.88 net /FBK1
+label / local FBK1 at 233.68,54.61 net /FBK1
+label / local FBK1 at 279.4,46.99 net /FBK1
+label / local FBK2 at 43.18,93.98 net /FBK2
+label / local FBK2 at 187.96,92.71 net /FBK2
+label / local FBK2 at 233.68,85.09 net /FBK2
+label / local FBK3 at 142.24,130.81 net /FBK3
+label / local FBK3 at 187.96,123.19 net /FBK3
+label / local FBK3 at 363.22,93.98 net /FBK3
+label / local RT1 at 88.9,58.42 net /RT1
+label / local RT1 at 142.24,46.99 net /RT1
+label / local RT2 at 43.18,96.52 net /RT2
+label / local RT2 at 96.52,85.09 net /RT2
+label / local RT3 at 50.8,123.19 net /RT3
+label / local RT3 at 363.22,96.52 net /RT3
+label / local SW1 at 88.9,53.34 net /SW1
+label / local SW1 at 187.96,46.99 net /SW1
+label / local SW2 at 43.18,91.44 net /SW2
+label / local SW2 at 142.24,85.09 net /SW2
+label / local SW3 at 96.52,123.19 net /SW3
+label / local SW3 at 363.22,91.44 net /SW3
+label / power +3V3_A at 187.96,54.61 net +3V3_A
+label / power +3V3_A at 233.68,46.99 net +3V3_A
+label / power +3V3_A at 325.12,46.99 net +3V3_A
+label / power +3V3_A at 363.22,48.26 net +3V3_A
+label / power +3V3_B at 142.24,92.71 net +3V3_B
+label / power +3V3_B at 187.96,85.09 net +3V3_B
+label / power +3V3_B at 279.4,85.09 net +3V3_B
+label / power +3V3_B at 317.5,86.36 net +3V3_B
+label / power +3V3_C at 96.52,130.81 net +3V3_C
+label / power +3V3_C at 142.24,123.19 net +3V3_C
+label / power +3V3_C at 233.68,123.19 net +3V3_C
+label / power +3V3_C at 271.78,124.46 net +3V3_C
+label / power +12V at 43.18,86.36 net +12V
+label / power +12V at 50.8,46.99 net +12V
+label / power +12V at 88.9,48.26 net +12V
+label / power +12V at 363.22,86.36 net +12V
+label / power GND at 43.18,88.9 net GND
+label / power GND at 50.8,54.61 net GND
+label / power GND at 50.8,130.81 net GND
+label / power GND at 88.9,50.8 net GND
+label / power GND at 96.52,92.71 net GND
+label / power GND at 142.24,54.61 net GND
+label / power GND at 187.96,130.81 net GND
+label / power GND at 233.68,92.71 net GND
+label / power GND at 233.68,130.81 net GND
+label / power GND at 271.78,127 net GND
+label / power GND at 279.4,54.61 net GND
+label / power GND at 279.4,92.71 net GND
+label / power GND at 317.5,88.9 net GND
+label / power GND at 325.12,54.61 net GND
+label / power GND at 363.22,50.8 net GND
+label / power GND at 363.22,88.9 net GND
+net +3V3_A class = Default @ sch pas-31_core_loss.kicad_sch note "effective net class"
+net +3V3_A kind power
+net +3V3_B class = Default @ sch pas-31_core_loss.kicad_sch note "effective net class"
+net +3V3_B kind power
+net +3V3_C class = Default @ sch pas-31_core_loss.kicad_sch note "effective net class"
+net +3V3_C kind power
+net +12V class = Default @ sch pas-31_core_loss.kicad_sch note "effective net class"
+net +12V kind power
+net /FBK1 class = Default @ sch pas-31_core_loss.kicad_sch note "effective net class"
+net /FBK1 kind named
+net /FBK2 class = Default @ sch pas-31_core_loss.kicad_sch note "effective net class"
+net /FBK2 kind named
+net /FBK3 class = Default @ sch pas-31_core_loss.kicad_sch note "effective net class"
+net /FBK3 kind named
+net /RT1 class = Default @ sch pas-31_core_loss.kicad_sch note "effective net class"
+net /RT1 kind named
+net /RT2 class = Default @ sch pas-31_core_loss.kicad_sch note "effective net class"
+net /RT2 kind named
+net /RT3 class = Default @ sch pas-31_core_loss.kicad_sch note "effective net class"
+net /RT3 kind named
+net /SW1 class = Default @ sch pas-31_core_loss.kicad_sch note "effective net class"
+net /SW1 kind named
+net /SW2 class = Default @ sch pas-31_core_loss.kicad_sch note "effective net class"
+net /SW2 kind named
+net /SW3 class = Default @ sch pas-31_core_loss.kicad_sch note "effective net class"
+net /SW3 kind named
+net GND class = Default @ sch pas-31_core_loss.kicad_sch note "effective net class"
+net GND kind power
+part C19 field Value = 47uF @ sch pas-31_core_loss.kicad_sch
+part C19 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part C19 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part C19 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part C19 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part C19 lib Device:C sheet / symbol Device:C
+part C19 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000045 line 240 at 325.12,50.8 rot 0
+part C19 value = qty 0.000047 F @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part C29 field Value = 47uF @ sch pas-31_core_loss.kicad_sch
+part C29 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part C29 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part C29 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part C29 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part C29 lib Device:C sheet / symbol Device:C
+part C29 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000096 line 377 at 279.4,88.9 rot 0
+part C29 value = qty 0.000047 F @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part C39 field Value = 47uF @ sch pas-31_core_loss.kicad_sch
+part C39 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part C39 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part C39 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part C39 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part C39 lib Device:C sheet / symbol Device:C
+part C39 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000147 line 513 at 233.68,127 rot 0
+part C39 value = qty 0.000047 F @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch pas-31_core_loss.kicad_sch
+part J1 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part J1 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part J1 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part J1 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000001 line 125 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part L1 field Mpn1 = HCM0703-1R0-R @ sch pas-31_core_loss.kicad_sch
+part L1 field Value = 1uH @ sch pas-31_core_loss.kicad_sch
+part L1 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part L1 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part L1 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part L1 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part L1 lib Device:L sheet / symbol Device:L
+part L1 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000027 line 191 at 187.96,50.8 rot 0
+part L1 value = qty 0.000001 H @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part L2 field Mpn1 = HCM0703-4R7-R @ sch pas-31_core_loss.kicad_sch
+part L2 field Value = 4.7uH @ sch pas-31_core_loss.kicad_sch
+part L2 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part L2 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part L2 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part L2 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part L2 lib Device:L sheet / symbol Device:L
+part L2 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000078 line 328 at 142.24,88.9 rot 0
+part L2 value = qty 0.0000047 H @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part L3 field Value = 1uH @ sch pas-31_core_loss.kicad_sch
+part L3 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part L3 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part L3 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part L3 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part L3 lib Device:L sheet / symbol Device:L
+part L3 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000129 line 465 at 96.52,127 rot 0
+part L3 value = qty 0.000001 H @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part R11 field Value = 23.2k @ sch pas-31_core_loss.kicad_sch
+part R11 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part R11 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part R11 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part R11 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000033 line 208 at 233.68,50.8 rot 0
+part R11 value = text 23.2k @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part R12 field Value = 10k @ sch pas-31_core_loss.kicad_sch
+part R12 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part R12 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part R12 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part R12 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000039 line 224 at 279.4,50.8 rot 0
+part R12 value = text 10k @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part R13 field Value = 26.7k @ sch pas-31_core_loss.kicad_sch
+part R13 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part R13 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part R13 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part R13 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000021 line 175 at 142.24,50.8 rot 0
+part R13 value = text 26.7k @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part R21 field Value = 23.2k @ sch pas-31_core_loss.kicad_sch
+part R21 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part R21 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part R21 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part R21 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part R21 lib Device:R sheet / symbol Device:R
+part R21 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000084 line 345 at 187.96,88.9 rot 0
+part R21 value = text 23.2k @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part R22 field Value = 10k @ sch pas-31_core_loss.kicad_sch
+part R22 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part R22 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part R22 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part R22 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part R22 lib Device:R sheet / symbol Device:R
+part R22 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000090 line 361 at 233.68,88.9 rot 0
+part R22 value = text 10k @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part R23 field Value = 26.7k @ sch pas-31_core_loss.kicad_sch
+part R23 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part R23 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part R23 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part R23 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part R23 lib Device:R sheet / symbol Device:R
+part R23 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000072 line 312 at 96.52,88.9 rot 0
+part R23 value = text 26.7k @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part R31 field Value = 23.2k @ sch pas-31_core_loss.kicad_sch
+part R31 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part R31 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part R31 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part R31 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part R31 lib Device:R sheet / symbol Device:R
+part R31 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000135 line 481 at 142.24,127 rot 0
+part R31 value = text 23.2k @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part R32 field Value = 10k @ sch pas-31_core_loss.kicad_sch
+part R32 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part R32 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part R32 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part R32 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part R32 lib Device:R sheet / symbol Device:R
+part R32 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000141 line 497 at 187.96,127 rot 0
+part R32 value = text 10k @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part R33 field Value = 26.7k @ sch pas-31_core_loss.kicad_sch
+part R33 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part R33 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part R33 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part R33 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part R33 lib Device:R sheet / symbol Device:R
+part R33 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000123 line 449 at 50.8,127 rot 0
+part R33 value = text 26.7k @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part U1 field Value = LM61460AASQRJRRQ1 @ sch pas-31_core_loss.kicad_sch
+part U1 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part U1 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part U1 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part U1 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part U1 lib Regulator_Switching:Buck_RT_Test sheet / symbol Regulator_Switching:Buck_RT_Test
+part U1 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000008 line 147 at 96.52,50.8 rot 0
+part U1 value = text LM61460AASQRJRRQ1 @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part U2 field Value = LM61460AASQRJRRQ1 @ sch pas-31_core_loss.kicad_sch
+part U2 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part U2 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part U2 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part U2 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part U2 lib Regulator_Switching:Buck_RT_Test sheet / symbol Regulator_Switching:Buck_RT_Test
+part U2 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000059 line 284 at 50.8,88.9 rot 0
+part U2 value = text LM61460AASQRJRRQ1 @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part U3 field Value = LM61460AASQRJRRQ1 @ sch pas-31_core_loss.kicad_sch
+part U3 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part U3 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part U3 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part U3 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part U3 lib Regulator_Switching:Buck_RT_Test sheet / symbol Regulator_Switching:Buck_RT_Test
+part U3 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000110 line 421 at 370.84,88.9 rot 0
+part U3 value = text LM61460AASQRJRRQ1 @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part U11 field Value = LOAD @ sch pas-31_core_loss.kicad_sch
+part U11 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part U11 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part U11 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part U11 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part U11 lib Test:Load sheet / symbol Test:Load
+part U11 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000052 line 262 at 370.84,50.8 rot 0
+part U11 value = text LOAD @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part U12 field Value = LOAD @ sch pas-31_core_loss.kicad_sch
+part U12 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part U12 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part U12 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part U12 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part U12 lib Test:Load sheet / symbol Test:Load
+part U12 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000103 line 399 at 325.12,88.9 rot 0
+part U12 value = text LOAD @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+part U13 field Value = LOAD @ sch pas-31_core_loss.kicad_sch
+part U13 flag dnp = no @ sch pas-31_core_loss.kicad_sch
+part U13 flag exclude_from_sim = no @ sch pas-31_core_loss.kicad_sch
+part U13 flag in_bom = yes @ sch pas-31_core_loss.kicad_sch
+part U13 flag on_board = yes @ sch pas-31_core_loss.kicad_sch
+part U13 lib Test:Load sheet / symbol Test:Load
+part U13 unit 1 sheet / uuid 731a0000-0000-4000-8000-000000000154 line 535 at 279.4,127 rot 0
+part U13 value = text LOAD @ sch pas-31_core_loss.kicad_sch note "from the Value field"
+pin C19 1 name "" unit 1 net +3V3_A
+pin C19 1 type = passive @ sch pas-31_core_loss.kicad_sch
+pin C19 2 name "" unit 1 net GND
+pin C19 2 type = passive @ sch pas-31_core_loss.kicad_sch
+pin C29 1 name "" unit 1 net +3V3_B
+pin C29 1 type = passive @ sch pas-31_core_loss.kicad_sch
+pin C29 2 name "" unit 1 net GND
+pin C29 2 type = passive @ sch pas-31_core_loss.kicad_sch
+pin C39 1 name "" unit 1 net +3V3_C
+pin C39 1 type = passive @ sch pas-31_core_loss.kicad_sch
+pin C39 2 name "" unit 1 net GND
+pin C39 2 type = passive @ sch pas-31_core_loss.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +12V
+pin J1 1 type = passive @ sch pas-31_core_loss.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch pas-31_core_loss.kicad_sch
+pin L1 1 name "" unit 1 net /SW1
+pin L1 1 type = passive @ sch pas-31_core_loss.kicad_sch
+pin L1 2 name "" unit 1 net +3V3_A
+pin L1 2 type = passive @ sch pas-31_core_loss.kicad_sch
+pin L2 1 name "" unit 1 net /SW2
+pin L2 1 type = passive @ sch pas-31_core_loss.kicad_sch
+pin L2 2 name "" unit 1 net +3V3_B
+pin L2 2 type = passive @ sch pas-31_core_loss.kicad_sch
+pin L3 1 name "" unit 1 net /SW3
+pin L3 1 type = passive @ sch pas-31_core_loss.kicad_sch
+pin L3 2 name "" unit 1 net +3V3_C
+pin L3 2 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R11 1 name "" unit 1 net +3V3_A
+pin R11 1 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R11 2 name "" unit 1 net /FBK1
+pin R11 2 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R12 1 name "" unit 1 net /FBK1
+pin R12 1 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R12 2 name "" unit 1 net GND
+pin R12 2 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R13 1 name "" unit 1 net /RT1
+pin R13 1 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R13 2 name "" unit 1 net GND
+pin R13 2 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R21 1 name "" unit 1 net +3V3_B
+pin R21 1 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R21 2 name "" unit 1 net /FBK2
+pin R21 2 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R22 1 name "" unit 1 net /FBK2
+pin R22 1 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R22 2 name "" unit 1 net GND
+pin R22 2 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R23 1 name "" unit 1 net /RT2
+pin R23 1 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R23 2 name "" unit 1 net GND
+pin R23 2 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R31 1 name "" unit 1 net +3V3_C
+pin R31 1 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R31 2 name "" unit 1 net /FBK3
+pin R31 2 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R32 1 name "" unit 1 net /FBK3
+pin R32 1 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R32 2 name "" unit 1 net GND
+pin R32 2 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R33 1 name "" unit 1 net /RT3
+pin R33 1 type = passive @ sch pas-31_core_loss.kicad_sch
+pin R33 2 name "" unit 1 net GND
+pin R33 2 type = passive @ sch pas-31_core_loss.kicad_sch
+pin U1 1 name VIN unit 1 net +12V
+pin U1 1 type = power_in @ sch pas-31_core_loss.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch pas-31_core_loss.kicad_sch
+pin U1 3 name SW unit 1 net /SW1
+pin U1 3 type = output @ sch pas-31_core_loss.kicad_sch
+pin U1 4 name FB unit 1 net /FBK1
+pin U1 4 type = input @ sch pas-31_core_loss.kicad_sch
+pin U1 5 name RT unit 1 net /RT1
+pin U1 5 type = passive @ sch pas-31_core_loss.kicad_sch
+pin U2 1 name VIN unit 1 net +12V
+pin U2 1 type = power_in @ sch pas-31_core_loss.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch pas-31_core_loss.kicad_sch
+pin U2 3 name SW unit 1 net /SW2
+pin U2 3 type = output @ sch pas-31_core_loss.kicad_sch
+pin U2 4 name FB unit 1 net /FBK2
+pin U2 4 type = input @ sch pas-31_core_loss.kicad_sch
+pin U2 5 name RT unit 1 net /RT2
+pin U2 5 type = passive @ sch pas-31_core_loss.kicad_sch
+pin U3 1 name VIN unit 1 net +12V
+pin U3 1 type = power_in @ sch pas-31_core_loss.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch pas-31_core_loss.kicad_sch
+pin U3 3 name SW unit 1 net /SW3
+pin U3 3 type = output @ sch pas-31_core_loss.kicad_sch
+pin U3 4 name FB unit 1 net /FBK3
+pin U3 4 type = input @ sch pas-31_core_loss.kicad_sch
+pin U3 5 name RT unit 1 net /RT3
+pin U3 5 type = passive @ sch pas-31_core_loss.kicad_sch
+pin U11 1 name VDD unit 1 net +3V3_A
+pin U11 1 type = power_in @ sch pas-31_core_loss.kicad_sch
+pin U11 2 name GND unit 1 net GND
+pin U11 2 type = power_in @ sch pas-31_core_loss.kicad_sch
+pin U12 1 name VDD unit 1 net +3V3_B
+pin U12 1 type = power_in @ sch pas-31_core_loss.kicad_sch
+pin U12 2 name GND unit 1 net GND
+pin U12 2 type = power_in @ sch pas-31_core_loss.kicad_sch
+pin U13 1 name VDD unit 1 net +3V3_C
+pin U13 1 type = power_in @ sch pas-31_core_loss.kicad_sch
+pin U13 2 name GND unit 1 net GND
+pin U13 2 type = power_in @ sch pas-31_core_loss.kicad_sch
+sheet / name "" file pas-31_core_loss.kicad_sch uuid /
+source file pas-31_core_loss.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Regulator_Switching:Buck_RT_Test description "Step-down converter, test symbol"
+symbol Regulator_Switching:Buck_RT_Test field Description "Step-down converter, test symbol"
+symbol Regulator_Switching:Buck_RT_Test field Reference U
+symbol Regulator_Switching:Buck_RT_Test field Value Buck_RT_Test
+symbol Regulator_Switching:Buck_RT_Test hash d6333966eb0c8da8
+symbol Regulator_Switching:Buck_RT_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Buck_RT_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Buck_RT_Test pin 3 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Buck_RT_Test pin 4 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:Buck_RT_Test pin 5 unit 1 body 1 name RT type passive style line
+symbol Regulator_Switching:Buck_RT_Test units 1
+symbol Test:Load description "A load with a supply pin"
+symbol Test:Load field Description "A load with a supply pin"
+symbol Test:Load field Reference U
+symbol Test:Load field Value Load
+symbol Test:Load hash b34e5b682d74c582
+symbol Test:Load pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Test:Load pin 2 unit 1 body 1 name GND type power_in style line
+symbol Test:Load units 1
+symbol power:+3V3_A description "Power symbol +3V3_A"
+symbol power:+3V3_A field Description "Power symbol +3V3_A"
+symbol power:+3V3_A field Reference "#PWR"
+symbol power:+3V3_A field Value +3V3_A
+symbol power:+3V3_A hash cac8e9b52d0bdb07
+symbol power:+3V3_A pin 1 unit 1 body 1 name +3V3_A type power_in style line
+symbol power:+3V3_A units 1 power global
+symbol power:+3V3_B description "Power symbol +3V3_B"
+symbol power:+3V3_B field Description "Power symbol +3V3_B"
+symbol power:+3V3_B field Reference "#PWR"
+symbol power:+3V3_B field Value +3V3_B
+symbol power:+3V3_B hash 9c6019b51f184efc
+symbol power:+3V3_B pin 1 unit 1 body 1 name +3V3_B type power_in style line
+symbol power:+3V3_B units 1 power global
+symbol power:+3V3_C description "Power symbol +3V3_C"
+symbol power:+3V3_C field Description "Power symbol +3V3_C"
+symbol power:+3V3_C field Reference "#PWR"
+symbol power:+3V3_C field Value +3V3_C
+symbol power:+3V3_C hash 4b154a8e4eba071d
+symbol power:+3V3_C pin 1 unit 1 body 1 name +3V3_C type power_in style line
+symbol power:+3V3_C units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

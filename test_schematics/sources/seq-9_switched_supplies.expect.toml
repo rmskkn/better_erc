@@ -1,0 +1,272 @@
+# What better_erc finds on seq-9_switched_supplies.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board seq-9_switched_supplies"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /I2C1_SCL", "net /I2C1_SDA"]
+
+[[finding]]
+check = "DBG-20"
+subjects = ["net /I2C1_SCL", "net /I2C1_SDA", "part U3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VDD_CARD1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VDD_CARD3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VDD_CARD4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VDD_CARD5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VDD_EXP"]
+
+[[finding]]
+check = "DBG-5"
+subjects = ["part U5", "pin U5.4"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /CARD5_EN", "pin U5.3"]
+
+[[finding]]
+check = "DBG-9"
+subjects = ["part Q2"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U1"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U3"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U5"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net /VDD_EXP", "part U2"]
+
+[[finding]]
+check = "I2C-1"
+subjects = ["net /I2C1_SCL", "net /I2C1_SDA"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J1", "pin J1.1"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J1", "pin J1.2"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J1", "pin J1.3"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J1", "pin J1.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J1", "pin J1.8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J3", "pin J3.1"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J3", "pin J3.2"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J3", "pin J3.3"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J3", "pin J3.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J3", "pin J3.8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J4", "pin J4.1"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J4", "pin J4.2"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J4", "pin J4.3"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J4", "pin J4.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J4", "pin J4.8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J5", "pin J5.1"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J5", "pin J5.2"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J5", "pin J5.3"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J5", "pin J5.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["part J5", "pin J5.8"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part J1", "part J20", "part J3", "part J5"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U20", "part U3", "part U5"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J20.1"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net /VDD_CARD1", "pin J1.4"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net /VDD_CARD3", "pin J3.4"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net /VDD_CARD4", "pin J4.4"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J20.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J20.1"]
+
+[[finding]]
+check = "SEQ-6"
+subjects = ["net /VDD_CARD1", "part Q1"]
+confidence = "estimate"
+
+[[finding]]
+check = "SEQ-6"
+subjects = ["net /VDD_CARD3", "part Q3"]
+confidence = "estimate"
+
+[[finding]]
+check = "SEQ-6"
+subjects = ["net /VDD_CARD4", "part Q4"]
+confidence = "estimate"
+
+[[finding]]
+check = "SEQ-6"
+subjects = ["net /VDD_EXP", "part Q2"]
+confidence = "estimate"
+
+[[finding]]
+check = "SEQ-9"
+subjects = ["net /VDD_CARD1", "part Q1"]
+confidence = "candidate"
+
+[[finding]]
+check = "SEQ-9"
+subjects = ["net /VDD_CARD3", "part Q3"]
+confidence = "candidate"
+
+[[finding]]
+check = "SEQ-9"
+subjects = ["net /VDD_EXP", "part Q2"]
+confidence = "candidate"
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VDD_CARD1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VDD_CARD3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VDD_CARD4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VDD_CARD5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VDD_EXP"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /I2C1_SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /I2C1_SDA"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /CARD5_EN"]

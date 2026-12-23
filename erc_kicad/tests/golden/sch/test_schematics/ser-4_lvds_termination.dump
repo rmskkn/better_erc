@@ -406,7 +406,7 @@ pin U4 3 name IN+ unit 1 net /LV4_P
 pin U4 3 type = input @ sch ser-4_lvds_termination.kicad_sch
 pin U4 4 name IN- unit 1 net /LV4_N
 pin U4 4 type = input @ sch ser-4_lvds_termination.kicad_sch
-pin U4 5 name "TTL OUT" unit 1 net /RX4
+pin U4 5 name TTL_OUT unit 1 net /RX4
 pin U4 5 type = output @ sch ser-4_lvds_termination.kicad_sch
 pin U5 1 name B unit 1 net /LV5_N
 pin U5 1 type = input @ sch ser-4_lvds_termination.kicad_sch
@@ -522,7 +522,7 @@ symbol Interface:DS90LV012A pin 1 unit 1 body 1 name VDD type power_in style lin
 symbol Interface:DS90LV012A pin 2 unit 1 body 1 name GND type power_in style line
 symbol Interface:DS90LV012A pin 3 unit 1 body 1 name IN+ type input style line
 symbol Interface:DS90LV012A pin 4 unit 1 body 1 name IN- type input style line
-symbol Interface:DS90LV012A pin 5 unit 1 body 1 name "TTL OUT" type output style line
+symbol Interface:DS90LV012A pin 5 unit 1 body 1 name TTL_OUT type output style line
 symbol Interface:DS90LV012A units 1
 symbol Interface:SN65LVDS2D description "LVDS line receiver, SOIC-8"
 symbol Interface:SN65LVDS2D field Description "LVDS line receiver, SOIC-8"

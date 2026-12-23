@@ -54,9 +54,9 @@ References used throughout:
 | [`SER-18` SPI chip select shared by two slaves, or a slave whose MISO does not tri-state when deselected on a shared MISO](ser-18.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`SER-19` SPI slave CS without a pull-up (flash, sensor, any slave): floats during the host's reset, the slave sees commands in the noise and a second slave answers on a shared MISO](ser-19.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`SER-20` RS-232 levels (±12 V) straight into MCU pins, no transceiver](ser-20.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`SER-21` USB-UART bridge RTS / DTR wired to boot and reset for auto-programming, or deliberately not: say which](ser-21.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`SER-21` USB-UART bridge RTS / DTR wired to boot and reset for auto-programming, or deliberately not: say which](ser-21.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`SER-22` 1-Wire with parasitically powered devices and only a weak pull-up: suggest a strong pull-up switch](ser-22.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
-| [`SER-23` RS-485 or CAN node with no ground reference to the bus (no ground wire, no isolation), or its ground tied straight to the remote ground (loop): the standards want a resistor-separated ground or an isolated node](ser-23.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`SER-23` RS-485 or CAN node with no ground reference to the bus (no ground wire, no isolation), or its ground tied straight to the remote ground (loop): the standards want a resistor-separated ground or an isolated node ≈ CONN-4](ser-23.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`SER-24` RS-485 unit-load budget exceeded: nodes plus the bias network over 32 UL (256 with 1/8-UL transceivers)](ser-24.md) | warning | <span class="berc-dot berc-done">●</span> done |
 
 <!-- berc:checks-end -->

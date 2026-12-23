@@ -1,0 +1,13 @@
+[nets."+5V_A"]
+current = "3 A"
+[nets."+5V_B"]
+current = "1.5 A"
+[nets."/DRAIN3"]
+current = "4 A"
+[nets."/DRAIN4"]
+current = "2 A"
+[nets."/DRAIN6"]
+current = "4 A"
+
+[intent]
+ambient = { min = -20, max = 60 }

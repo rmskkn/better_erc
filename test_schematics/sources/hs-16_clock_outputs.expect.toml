@@ -1,0 +1,74 @@
+# What better_erc finds on hs-16_clock_outputs.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board hs-16_clock_outputs"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "HS-16"
+subjects = ["part U3", "pin U3.1", "pin U3.2"]
+
+[[finding]]
+check = "HS-16"
+subjects = ["part U5", "pin U5.1", "pin U5.2"]
+
+[[finding]]
+check = "HS-16"
+subjects = ["part U8", "pin U8.4", "pin U8.5"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /F_NC", "pin U11.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /F_PC", "pin U11.1"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /H_NC", "pin U12.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /H_PC", "pin U12.1"]
+
+[[finding]]
+check = "RAIL-19"
+subjects = ["net +3V3", "pin U4.5", "pin U5.5"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /A_N"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /A_P"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /B_N"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /B_P"]

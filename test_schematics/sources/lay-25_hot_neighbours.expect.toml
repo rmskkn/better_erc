@@ -1,0 +1,123 @@
+# What better_erc finds on lay-25_hot_neighbours.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lay-25_hot_neighbours"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL", "net /SDA"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3_A"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3_B"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "I2C-1"
+subjects = ["net /SCL", "net /SDA"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /SCL", "pin U2.4", "pin U4.4"]
+
+[[finding]]
+check = "LAY-21"
+subjects = ["board lay-25_hot_neighbours"]
+
+[[finding]]
+check = "LAY-25"
+subjects = ["part U1"]
+confidence = "estimate"
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part J1", "part U2", "part U4", "part Y1", "part Y2"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part U1", "part U3"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part J1", "part U2", "part U4", "part Y1", "part Y2"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part U1", "part U3"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net /+5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net /+5V", "pin J1.1"]
+
+[[finding]]
+check = "RATE-21"
+subjects = ["net /+3V3_A", "net /+5V", "part U1"]
+confidence = "estimate"
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /XIN_1", "pin Y1.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /XIN_2", "pin Y2.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /XOUT_1", "pin Y1.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /XOUT_2", "pin Y2.2"]

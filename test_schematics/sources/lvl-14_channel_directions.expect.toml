@@ -14,15 +14,7 @@ subjects = ["part J4"]
 
 [[finding]]
 check = "CONN-4"
-subjects = ["part J5"]
-
-[[finding]]
-check = "CONN-4"
 subjects = ["part J6"]
-
-[[finding]]
-check = "CONN-4"
-subjects = ["part J7"]
 
 [[finding]]
 check = "CONN-4"
@@ -118,6 +110,16 @@ subjects = ["net +3V3", "pin J1.1"]
 [[finding]]
 check = "PIN-4"
 subjects = ["net +5V_ISO", "pin J2.1"]
+
+[[finding]]
+check = "SER-23"
+subjects = ["part J5"]
+also = ["CONN-4"]
+
+[[finding]]
+check = "SER-23"
+subjects = ["part J7"]
+also = ["CONN-4"]
 
 [[finding]]
 check = "SER-7"

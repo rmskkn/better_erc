@@ -23,10 +23,10 @@ References used throughout:
 | [`RATE-2` Resistor power rating](rate-2.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RATE-3` Shunt power ratings](rate-3.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RATE-4` MOSFET Vds rating](rate-4.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`RATE-5` MOSFET power dissipation estimate](rate-5.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`RATE-6` LDO current rating, when power draw is known](rate-6.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`RATE-7` LED brightness estimate: warn if too bright](rate-7.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`RATE-8` Temperature ranges that make no sense, e.g. X7R caps but 85 °C ICs](rate-8.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RATE-5` MOSFET power dissipation estimate](rate-5.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
+| [`RATE-6` LDO current rating, when power draw is known](rate-6.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
+| [`RATE-7` LED brightness estimate: warn if too bright](rate-7.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
+| [`RATE-8` Temperature ranges that make no sense, e.g. X7R caps but 85 °C ICs](rate-8.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RATE-9` Resistor voltage rating (high voltage dividers, a single 0402 across 100 V)](rate-9.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RATE-10` LED current above its maximum forward current](rate-10.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RATE-11` Supply pin voltage outside the part's operating range or above its absolute maximum (a 3.3 V rail into a 1.8 V-only part)](rate-11.md) | error | <span class="berc-dot berc-done">●</span> done |
@@ -43,12 +43,12 @@ References used throughout:
 | [`RATE-22` Zener power at the maximum current its series resistor allows](rate-22.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RATE-23` Optocoupler LED current vs its CTR at the load: not enough drive, or over its maximum](rate-23.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RATE-24` LED reverse voltage exceeded (LEDs across AC or a reversed supply)](rate-24.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`RATE-25` Capacitor ripple current rating (at the frequency and temperature) below the RMS current it carries: converter input and output, PFC bulk, snubber](rate-25.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RATE-25` Capacitor ripple current rating (at the frequency and temperature) below the RMS current it carries: converter input and output, PFC bulk, snubber](rate-25.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RATE-26` Electrolytic (wet, polymer, hybrid) lifetime at the board's ambient plus ripple self-heating below the product's life](rate-26.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`RATE-27` Resistor pulse energy above its pulse rating (pre-charge, inrush limiter, capacitor discharge, gate, snubber, surge) ≈ PAS-19](rate-27.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`RATE-28` Inductor RMS current above its thermal (Irms) rating, or ambient plus temperature rise above its maximum part temperature ≈ RATE-15](rate-28.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RATE-27` Resistor pulse energy above its pulse rating (pre-charge, inrush limiter, capacitor discharge, gate, snubber, surge) ≈ PAS-19](rate-27.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
+| [`RATE-28` Inductor RMS current above its thermal (Irms) rating, or ambient plus temperature rise above its maximum part temperature ≈ RATE-15](rate-28.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RATE-29` Zero-ohm jumper or bridge carrying more than its current rating (0402: 1 A)](rate-29.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
-| [`RATE-30` Film capacitor dV/dt rating below the circuit's slew (snubber, resonant, pulse discharge) ≈ PAS-12](rate-30.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RATE-30` Film capacitor dV/dt rating below the circuit's slew (snubber, resonant, pulse discharge) ≈ PAS-12](rate-30.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RATE-31` Capacitors in series (supercapacitors, electrolytics) without voltage balancing: leakage mismatch puts most of the voltage on one](rate-31.md) | warning | <span class="berc-dot berc-done">●</span> done |
 
 <!-- berc:checks-end -->

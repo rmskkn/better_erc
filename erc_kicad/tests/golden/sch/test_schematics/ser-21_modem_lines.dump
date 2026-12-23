@@ -1,0 +1,854 @@
+board ser-21_modem_lines
+label / local BASE1 at 175.26,102.87 net /BASE1
+label / local BASE1 at 215.9,91.44 net /BASE1
+label / local BASE2 at 271.78,102.87 net /BASE2
+label / local BASE2 at 312.42,91.44 net /BASE2
+label / local BOOT2 at 71.12,40.64 net /BOOT2
+label / local BOOT2 at 119.38,30.48 net /BOOT2
+label / local BOOT6 at 71.12,99.06 net /BOOT6
+label / local BOOT6 at 312.42,96.52 net /BOOT6
+label / local DTR5 at 22.86,109.22 net /DTR5
+label / local DTR5 at 175.26,95.25 net /DTR5
+label / local DTR5 at 312.42,93.98 net /DTR5
+label / local DTR7 at 22.86,149.86 net /DTR7
+label / local DTR7 at 78.74,135.89 net /DTR7
+label / local EN2 at 71.12,38.1 net /EN2
+label / local EN2 at 119.38,27.94 net /EN2
+label / local EN2 at 175.26,34.29 net /EN2
+label / local EN6 at 71.12,96.52 net /EN6
+label / local EN6 at 127,102.87 net /EN6
+label / local EN6 at 215.9,96.52 net /EN6
+label / local RST8 at 78.74,143.51 net /RST8
+label / local RST8 at 119.38,137.16 net /RST8
+label / local RST8 at 175.26,143.51 net /RST8
+label / local RTS5 at 22.86,106.68 net /RTS5
+label / local RTS5 at 215.9,93.98 net /RTS5
+label / local RTS5 at 271.78,95.25 net /RTS5
+label / local RX2 at 71.12,33.02 net /RX2
+label / local RX2 at 119.38,35.56 net /RX2
+label / local RX4 at 264.16,33.02 net /RX4
+label / local RX4 at 312.42,58.42 net /RX4
+label / local RX6 at 22.86,101.6 net /RX6
+label / local RX6 at 71.12,104.14 net /RX6
+label / local RX8 at 22.86,142.24 net /RX8
+label / local RX8 at 119.38,147.32 net /RX8
+label / local RX10 at 264.16,142.24 net /RX10
+label / local RX10 at 312.42,144.78 net /RX10
+label / local TX2 at 71.12,35.56 net /TX2
+label / local TX2 at 119.38,33.02 net /TX2
+label / local TX4 at 264.16,35.56 net /TX4
+label / local TX4 at 312.42,55.88 net /TX4
+label / local TX6 at 22.86,104.14 net /TX6
+label / local TX6 at 71.12,101.6 net /TX6
+label / local TX8 at 22.86,144.78 net /TX8
+label / local TX8 at 119.38,144.78 net /TX8
+label / local TX10 at 264.16,144.78 net /TX10
+label / local TX10 at 312.42,154.94 net /TX10
+label / local USB1_N at 22.86,25.4 net /USB1_N
+label / local USB1_N at 71.12,30.48 net /USB1_N
+label / local USB1_P at 22.86,27.94 net /USB1_P
+label / local USB1_P at 71.12,27.94 net /USB1_P
+label / local USB3_N at 215.9,25.4 net /USB3_N
+label / local USB3_N at 264.16,30.48 net /USB3_N
+label / local USB3_P at 215.9,27.94 net /USB3_P
+label / local USB3_P at 264.16,27.94 net /USB3_P
+label / local USB5_N at 22.86,99.06 net /USB5_N
+label / local USB5_N at 360.68,25.4 net /USB5_N
+label / local USB5_P at 22.86,96.52 net /USB5_P
+label / local USB5_P at 360.68,27.94 net /USB5_P
+label / local USB7_N at 22.86,139.7 net /USB7_N
+label / local USB7_N at 360.68,93.98 net /USB7_N
+label / local USB7_P at 22.86,137.16 net /USB7_P
+label / local USB7_P at 360.68,96.52 net /USB7_P
+label / local USB9_N at 215.9,134.62 net /USB9_N
+label / local USB9_N at 264.16,139.7 net /USB9_N
+label / local USB9_P at 215.9,137.16 net /USB9_P
+label / local USB9_P at 264.16,137.16 net /USB9_P
+label / power +3V3 at 22.86,91.44 net +3V3
+label / power +3V3 at 22.86,132.08 net +3V3
+label / power +3V3 at 71.12,22.86 net +3V3
+label / power +3V3 at 71.12,91.44 net +3V3
+label / power +3V3 at 119.38,22.86 net +3V3
+label / power +3V3 at 119.38,132.08 net +3V3
+label / power +3V3 at 127,95.25 net +3V3
+label / power +3V3 at 175.26,26.67 net +3V3
+label / power +3V3 at 175.26,135.89 net +3V3
+label / power +3V3 at 264.16,22.86 net +3V3
+label / power +3V3 at 264.16,132.08 net +3V3
+label / power +3V3 at 312.42,22.86 net +3V3
+label / power +3V3 at 312.42,132.08 net +3V3
+label / power +5V at 22.86,22.86 net +5V
+label / power +5V at 215.9,22.86 net +5V
+label / power +5V at 215.9,132.08 net +5V
+label / power +5V at 360.68,22.86 net +5V
+label / power +5V at 360.68,91.44 net +5V
+label / power GND at 22.86,30.48 net GND
+label / power GND at 22.86,93.98 net GND
+label / power GND at 22.86,134.62 net GND
+label / power GND at 71.12,25.4 net GND
+label / power GND at 71.12,93.98 net GND
+label / power GND at 119.38,25.4 net GND
+label / power GND at 119.38,134.62 net GND
+label / power GND at 215.9,30.48 net GND
+label / power GND at 215.9,139.7 net GND
+label / power GND at 264.16,25.4 net GND
+label / power GND at 264.16,134.62 net GND
+label / power GND at 312.42,25.4 net GND
+label / power GND at 312.42,134.62 net GND
+label / power GND at 360.68,30.48 net GND
+label / power GND at 360.68,99.06 net GND
+nc / at 22.86,147.32 pin U7 7
+nc / at 119.38,139.7 pin U8 4
+nc / at 119.38,142.24 pin U8 5
+nc / at 264.16,38.1 pin U3 7
+nc / at 264.16,40.64 pin U3 8
+nc / at 264.16,147.32 pin U9 7
+nc / at 264.16,149.86 pin U9 8
+nc / at 312.42,27.94 pin U4 1
+nc / at 312.42,30.48 pin U4 13
+nc / at 312.42,33.02 pin U4 14
+nc / at 312.42,35.56 pin U4 15
+nc / at 312.42,38.1 pin U4 16
+nc / at 312.42,40.64 pin U4 17
+nc / at 312.42,43.18 pin U4 18
+nc / at 312.42,45.72 pin U4 24
+nc / at 312.42,48.26 pin U4 25
+nc / at 312.42,50.8 pin U4 26
+nc / at 312.42,53.34 pin U4 27
+nc / at 312.42,60.96 pin U4 33
+nc / at 312.42,63.5 pin U4 34
+nc / at 312.42,66.04 pin U4 38
+nc / at 312.42,68.58 pin U4 39
+nc / at 312.42,137.16 pin U10 1
+nc / at 312.42,139.7 pin U10 13
+nc / at 312.42,142.24 pin U10 14
+nc / at 312.42,147.32 pin U10 16
+nc / at 312.42,149.86 pin U10 17
+nc / at 312.42,152.4 pin U10 18
+nc / at 312.42,157.48 pin U10 25
+nc / at 312.42,160.02 pin U10 26
+nc / at 312.42,162.56 pin U10 27
+nc / at 312.42,165.1 pin U10 29
+nc / at 312.42,167.64 pin U10 32
+nc / at 312.42,170.18 pin U10 33
+nc / at 312.42,172.72 pin U10 34
+nc / at 312.42,175.26 pin U10 38
+nc / at 312.42,177.8 pin U10 39
+net +3V3 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net +5V kind power
+net /BASE1 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /BASE1 kind named
+net /BASE2 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /BASE2 kind named
+net /BOOT2 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /BOOT2 kind named
+net /BOOT6 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /BOOT6 kind named
+net /DTR5 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /DTR5 kind named
+net /DTR7 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /DTR7 kind named
+net /EN2 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /EN2 kind named
+net /EN6 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /EN6 kind named
+net /RST8 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /RST8 kind named
+net /RTS5 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /RTS5 kind named
+net /RX2 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /RX2 kind named
+net /RX4 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /RX4 kind named
+net /RX6 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /RX6 kind named
+net /RX8 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /RX8 kind named
+net /RX10 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /RX10 kind named
+net /TX2 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /TX2 kind named
+net /TX4 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /TX4 kind named
+net /TX6 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /TX6 kind named
+net /TX8 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /TX8 kind named
+net /TX10 class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /TX10 kind named
+net /USB1_N class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /USB1_N kind named
+net /USB1_P class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /USB1_P kind named
+net /USB3_N class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /USB3_N kind named
+net /USB3_P class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /USB3_P kind named
+net /USB5_N class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /USB5_N kind named
+net /USB5_P class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /USB5_P kind named
+net /USB7_N class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /USB7_N kind named
+net /USB7_P class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /USB7_P kind named
+net /USB9_N class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /USB9_N kind named
+net /USB9_P class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net /USB9_P kind named
+net GND class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U3-~{DTR}-Pad8) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U3-~{DTR}-Pad8) kind unconnected
+net unconnected-(U3-~{RTS}-Pad7) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U3-~{RTS}-Pad7) kind unconnected
+net unconnected-(U4-PA2-Pad13) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U4-PA2-Pad13) kind unconnected
+net unconnected-(U4-PA3-Pad14) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U4-PA3-Pad14) kind unconnected
+net unconnected-(U4-PA4-Pad15) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U4-PA4-Pad15) kind unconnected
+net unconnected-(U4-PA5-Pad16) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U4-PA5-Pad16) kind unconnected
+net unconnected-(U4-PA6-Pad17) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U4-PA6-Pad17) kind unconnected
+net unconnected-(U4-PA7-Pad18) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U4-PA7-Pad18) kind unconnected
+net unconnected-(U4-PA11_[PA9]-Pad33) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U4-PA11_[PA9]-Pad33) kind unconnected
+net unconnected-(U4-PA12_[PA10]-Pad34) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U4-PA12_[PA10]-Pad34) kind unconnected
+net unconnected-(U4-PB12-Pad24) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U4-PB12-Pad24) kind unconnected
+net unconnected-(U4-PB13-Pad25) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U4-PB13-Pad25) kind unconnected
+net unconnected-(U4-PB14-Pad26) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U4-PB14-Pad26) kind unconnected
+net unconnected-(U4-PB15-Pad27) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U4-PB15-Pad27) kind unconnected
+net unconnected-(U4-PC13-Pad1) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U4-PC13-Pad1) kind unconnected
+net unconnected-(U4-PD0-Pad38) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U4-PD0-Pad38) kind unconnected
+net unconnected-(U4-PD1-Pad39) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U4-PD1-Pad39) kind unconnected
+net unconnected-(U7-~{RTS}-Pad7) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U7-~{RTS}-Pad7) kind unconnected
+net unconnected-(U8-SWCLK-Pad5) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U8-SWCLK-Pad5) kind unconnected
+net unconnected-(U8-SWDIO-Pad4) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U8-SWDIO-Pad4) kind unconnected
+net unconnected-(U9-~{DTR}-Pad8) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U9-~{DTR}-Pad8) kind unconnected
+net unconnected-(U9-~{RTS}-Pad7) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U9-~{RTS}-Pad7) kind unconnected
+net unconnected-(U10-PA2-Pad13) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U10-PA2-Pad13) kind unconnected
+net unconnected-(U10-PA3-Pad14) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U10-PA3-Pad14) kind unconnected
+net unconnected-(U10-PA5-Pad16) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U10-PA5-Pad16) kind unconnected
+net unconnected-(U10-PA6-Pad17) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U10-PA6-Pad17) kind unconnected
+net unconnected-(U10-PA7-Pad18) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U10-PA7-Pad18) kind unconnected
+net unconnected-(U10-PA9-Pad29) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U10-PA9-Pad29) kind unconnected
+net unconnected-(U10-PA10-Pad32) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U10-PA10-Pad32) kind unconnected
+net unconnected-(U10-PA11_[PA9]-Pad33) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U10-PA11_[PA9]-Pad33) kind unconnected
+net unconnected-(U10-PA12_[PA10]-Pad34) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U10-PA12_[PA10]-Pad34) kind unconnected
+net unconnected-(U10-PB13-Pad25) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U10-PB13-Pad25) kind unconnected
+net unconnected-(U10-PB14-Pad26) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U10-PB14-Pad26) kind unconnected
+net unconnected-(U10-PB15-Pad27) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U10-PB15-Pad27) kind unconnected
+net unconnected-(U10-PC13-Pad1) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U10-PC13-Pad1) kind unconnected
+net unconnected-(U10-PD0-Pad38) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U10-PD0-Pad38) kind unconnected
+net unconnected-(U10-PD1-Pad39) class = Default @ sch ser-21_modem_lines.kicad_sch note "effective net class"
+net unconnected-(U10-PD1-Pad39) kind unconnected
+part C1 field Value = 100n @ sch ser-21_modem_lines.kicad_sch
+part C1 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part C1 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part C1 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part C1 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000228 line 591 at 78.74,139.7 rot 0
+part C1 value = text 100n @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part J1 field Value = Conn_01x04 @ sch ser-21_modem_lines.kicad_sch
+part J1 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part J1 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part J1 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part J1 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part J1 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J1 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000001 line 159 at 30.48,30.48 rot 0
+part J1 value = text Conn_01x04 @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part J2 field Value = Conn_01x04 @ sch ser-21_modem_lines.kicad_sch
+part J2 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part J2 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part J2 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part J2 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part J2 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J2 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000052 line 265 at 223.52,30.48 rot 0
+part J2 value = text Conn_01x04 @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part J3 field Value = Conn_01x04 @ sch ser-21_modem_lines.kicad_sch
+part J3 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part J3 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part J3 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part J3 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part J3 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J3 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000123 line 381 at 368.3,30.48 rot 0
+part J3 value = text Conn_01x04 @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part J4 field Value = Conn_01x04 @ sch ser-21_modem_lines.kicad_sch
+part J4 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part J4 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part J4 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part J4 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part J4 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J4 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000198 line 531 at 368.3,99.06 rot 0
+part J4 value = text Conn_01x04 @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part J5 field Value = Conn_01x04 @ sch ser-21_modem_lines.kicad_sch
+part J5 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part J5 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part J5 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part J5 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part J5 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J5 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000256 line 649 at 223.52,139.7 rot 0
+part J5 value = text Conn_01x04 @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part Q1 field Value = Q_NPN_BEC @ sch ser-21_modem_lines.kicad_sch
+part Q1 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part Q1 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part Q1 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part Q1 lib Transistor_BJT:Q_NPN_BEC sheet / symbol Transistor_BJT:Q_NPN_BEC
+part Q1 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000179 line 497 at 223.52,99.06 rot 0
+part Q1 value = text Q_NPN_BEC @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part Q2 field Value = Q_NPN_BEC @ sch ser-21_modem_lines.kicad_sch
+part Q2 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part Q2 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part Q2 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part Q2 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part Q2 lib Transistor_BJT:Q_NPN_BEC sheet / symbol Transistor_BJT:Q_NPN_BEC
+part Q2 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000191 line 519 at 320.04,99.06 rot 0
+part Q2 value = text Q_NPN_BEC @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch ser-21_modem_lines.kicad_sch
+part R1 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part R1 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part R1 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part R1 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000046 line 249 at 175.26,30.48 rot 0
+part R1 value = text 10k @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch ser-21_modem_lines.kicad_sch
+part R2 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part R2 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part R2 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part R2 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000168 line 471 at 127,99.06 rot 0
+part R2 value = text 10k @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch ser-21_modem_lines.kicad_sch
+part R3 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part R3 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part R3 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part R3 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000174 line 487 at 175.26,99.06 rot 0
+part R3 value = text 10k @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch ser-21_modem_lines.kicad_sch
+part R4 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part R4 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part R4 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part R4 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000186 line 509 at 271.78,99.06 rot 0
+part R4 value = text 10k @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch ser-21_modem_lines.kicad_sch
+part R5 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part R5 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part R5 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part R5 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000250 line 633 at 175.26,139.7 rot 0
+part R5 value = text 10k @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part U1 field Value = USB_UART_Fixture @ sch ser-21_modem_lines.kicad_sch
+part U1 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part U1 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part U1 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part U1 lib Interface_USB:USB_UART_Fixture sheet / symbol Interface_USB:USB_UART_Fixture
+part U1 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000012 line 185 at 78.74,30.48 rot 0
+part U1 value = text USB_UART_Fixture @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part U2 field Value = ESP32-WROOM-32E-N4 @ sch ser-21_modem_lines.kicad_sch
+part U2 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part U2 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part U2 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part U2 lib RF_Module:ESP32-WROOM-32E sheet / symbol RF_Module:ESP32-WROOM-32E
+part U2 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000031 line 219 at 127,30.48 rot 0
+part U2 value = text ESP32-WROOM-32E-N4 @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part U3 field Value = USB_UART_Fixture @ sch ser-21_modem_lines.kicad_sch
+part U3 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part U3 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part U3 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part U3 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part U3 lib Interface_USB:USB_UART_Fixture sheet / symbol Interface_USB:USB_UART_Fixture
+part U3 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000063 line 291 at 271.78,30.48 rot 0
+part U3 value = text USB_UART_Fixture @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part U4 field Value = STM32G0B1CBT6 @ sch ser-21_modem_lines.kicad_sch
+part U4 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part U4 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part U4 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part U4 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part U4 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U4 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000082 line 325 at 320.04,30.48 rot 0
+part U4 value = text STM32G0B1CBT6 @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part U5 field Value = USB_UART_Fixture @ sch ser-21_modem_lines.kicad_sch
+part U5 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part U5 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part U5 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part U5 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part U5 lib Interface_USB:USB_UART_Fixture sheet / symbol Interface_USB:USB_UART_Fixture
+part U5 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000134 line 407 at 30.48,99.06 rot 0
+part U5 value = text USB_UART_Fixture @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part U6 field Value = ESP32-WROOM-32E-N4 @ sch ser-21_modem_lines.kicad_sch
+part U6 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part U6 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part U6 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part U6 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part U6 lib RF_Module:ESP32-WROOM-32E sheet / symbol RF_Module:ESP32-WROOM-32E
+part U6 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000153 line 441 at 78.74,99.06 rot 0
+part U6 value = text ESP32-WROOM-32E-N4 @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part U7 field Value = USB_UART_Fixture @ sch ser-21_modem_lines.kicad_sch
+part U7 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part U7 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part U7 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part U7 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part U7 lib Interface_USB:USB_UART_Fixture sheet / symbol Interface_USB:USB_UART_Fixture
+part U7 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000209 line 557 at 30.48,139.7 rot 0
+part U7 value = text USB_UART_Fixture @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part U8 field Value = MCU_RST @ sch ser-21_modem_lines.kicad_sch
+part U8 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part U8 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part U8 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part U8 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part U8 lib MCU_Fixture:MCU_RST sheet / symbol MCU_Fixture:MCU_RST
+part U8 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000233 line 601 at 127,139.7 rot 0
+part U8 value = text MCU_RST @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part U9 field Value = USB_UART_Fixture @ sch ser-21_modem_lines.kicad_sch
+part U9 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part U9 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part U9 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part U9 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part U9 lib Interface_USB:USB_UART_Fixture sheet / symbol Interface_USB:USB_UART_Fixture
+part U9 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000267 line 675 at 271.78,139.7 rot 0
+part U9 value = text USB_UART_Fixture @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+part U10 field Value = STM32G0B1CBT6 @ sch ser-21_modem_lines.kicad_sch
+part U10 flag dnp = no @ sch ser-21_modem_lines.kicad_sch
+part U10 flag exclude_from_sim = no @ sch ser-21_modem_lines.kicad_sch
+part U10 flag in_bom = yes @ sch ser-21_modem_lines.kicad_sch
+part U10 flag on_board = yes @ sch ser-21_modem_lines.kicad_sch
+part U10 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U10 unit 1 sheet / uuid 11ebb1cf-0000-4000-8000-000000000286 line 709 at 320.04,139.7 rot 0
+part U10 value = text STM32G0B1CBT6 @ sch ser-21_modem_lines.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /DTR7
+pin C1 1 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin C1 2 name "" unit 1 net /RST8
+pin C1 2 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +5V
+pin J1 1 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /USB1_N
+pin J1 2 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /USB1_P
+pin J1 3 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J1 4 name Pin_4 unit 1 net GND
+pin J1 4 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +5V
+pin J2 1 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /USB3_N
+pin J2 2 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J2 3 name Pin_3 unit 1 net /USB3_P
+pin J2 3 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J2 4 name Pin_4 unit 1 net GND
+pin J2 4 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J3 1 name Pin_1 unit 1 net +5V
+pin J3 1 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /USB5_N
+pin J3 2 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J3 3 name Pin_3 unit 1 net /USB5_P
+pin J3 3 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J3 4 name Pin_4 unit 1 net GND
+pin J3 4 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J4 1 name Pin_1 unit 1 net +5V
+pin J4 1 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J4 2 name Pin_2 unit 1 net /USB7_N
+pin J4 2 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J4 3 name Pin_3 unit 1 net /USB7_P
+pin J4 3 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J4 4 name Pin_4 unit 1 net GND
+pin J4 4 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J5 1 name Pin_1 unit 1 net +5V
+pin J5 1 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J5 2 name Pin_2 unit 1 net /USB9_N
+pin J5 2 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J5 3 name Pin_3 unit 1 net /USB9_P
+pin J5 3 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin J5 4 name Pin_4 unit 1 net GND
+pin J5 4 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin Q1 1 name B unit 1 net /BASE1
+pin Q1 1 type = input @ sch ser-21_modem_lines.kicad_sch
+pin Q1 2 name E unit 1 net /RTS5
+pin Q1 2 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin Q1 3 name C unit 1 net /EN6
+pin Q1 3 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin Q2 1 name B unit 1 net /BASE2
+pin Q2 1 type = input @ sch ser-21_modem_lines.kicad_sch
+pin Q2 2 name E unit 1 net /DTR5
+pin Q2 2 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin Q2 3 name C unit 1 net /BOOT6
+pin Q2 3 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin R1 2 name "" unit 1 net /EN2
+pin R1 2 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin R2 2 name "" unit 1 net /EN6
+pin R2 2 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin R3 1 name "" unit 1 net /DTR5
+pin R3 1 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin R3 2 name "" unit 1 net /BASE1
+pin R3 2 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin R4 1 name "" unit 1 net /RTS5
+pin R4 1 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin R4 2 name "" unit 1 net /BASE2
+pin R4 2 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin R5 2 name "" unit 1 net /RST8
+pin R5 2 type = passive @ sch ser-21_modem_lines.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U1 3 name D+ unit 1 net /USB1_P
+pin U1 3 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U1 4 name D- unit 1 net /USB1_N
+pin U1 4 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U1 5 name TXD unit 1 net /RX2
+pin U1 5 type = output @ sch ser-21_modem_lines.kicad_sch
+pin U1 6 name RXD unit 1 net /TX2
+pin U1 6 type = input @ sch ser-21_modem_lines.kicad_sch
+pin U1 7 name ~{RTS} unit 1 net /EN2
+pin U1 7 type = output @ sch ser-21_modem_lines.kicad_sch
+pin U1 8 name ~{DTR} unit 1 net /BOOT2
+pin U1 8 type = output @ sch ser-21_modem_lines.kicad_sch
+pin U2 1 name GND unit 1 net GND
+pin U2 1 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U2 2 name VDD unit 1 net +3V3
+pin U2 2 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U2 3 name EN unit 1 net /EN2
+pin U2 3 type = input @ sch ser-21_modem_lines.kicad_sch
+pin U2 25 name IO0 unit 1 net /BOOT2
+pin U2 25 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U2 34 name RXD0/IO3 unit 1 net /RX2
+pin U2 34 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U2 35 name TXD0/IO1 unit 1 net /TX2
+pin U2 35 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U3 3 name D+ unit 1 net /USB3_P
+pin U3 3 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U3 4 name D- unit 1 net /USB3_N
+pin U3 4 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U3 5 name TXD unit 1 net /RX4
+pin U3 5 type = output @ sch ser-21_modem_lines.kicad_sch
+pin U3 6 name RXD unit 1 net /TX4
+pin U3 6 type = input @ sch ser-21_modem_lines.kicad_sch
+pin U3 7 name ~{RTS} unit 1 nc net unconnected-(U3-~{RTS}-Pad7)
+pin U3 7 type = output @ sch ser-21_modem_lines.kicad_sch
+pin U3 8 name ~{DTR} unit 1 nc net unconnected-(U3-~{DTR}-Pad8)
+pin U3 8 type = output @ sch ser-21_modem_lines.kicad_sch
+pin U4 1 name PC13 unit 1 nc net unconnected-(U4-PC13-Pad1)
+pin U4 1 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U4 6 name VDD unit 1 net +3V3
+pin U4 6 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U4 7 name VSS unit 1 net GND
+pin U4 7 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U4 13 name PA2 unit 1 nc net unconnected-(U4-PA2-Pad13)
+pin U4 13 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U4 14 name PA3 unit 1 nc net unconnected-(U4-PA3-Pad14)
+pin U4 14 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U4 15 name PA4 unit 1 nc net unconnected-(U4-PA4-Pad15)
+pin U4 15 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U4 16 name PA5 unit 1 nc net unconnected-(U4-PA5-Pad16)
+pin U4 16 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U4 17 name PA6 unit 1 nc net unconnected-(U4-PA6-Pad17)
+pin U4 17 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U4 18 name PA7 unit 1 nc net unconnected-(U4-PA7-Pad18)
+pin U4 18 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U4 24 name PB12 unit 1 nc net unconnected-(U4-PB12-Pad24)
+pin U4 24 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U4 25 name PB13 unit 1 nc net unconnected-(U4-PB13-Pad25)
+pin U4 25 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U4 26 name PB14 unit 1 nc net unconnected-(U4-PB14-Pad26)
+pin U4 26 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U4 27 name PB15 unit 1 nc net unconnected-(U4-PB15-Pad27)
+pin U4 27 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U4 29 name PA9 unit 1 net /TX4
+pin U4 29 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U4 32 name PA10 unit 1 net /RX4
+pin U4 32 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U4 33 name PA11_[PA9] unit 1 nc net unconnected-(U4-PA11_[PA9]-Pad33)
+pin U4 33 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U4 34 name PA12_[PA10] unit 1 nc net unconnected-(U4-PA12_[PA10]-Pad34)
+pin U4 34 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U4 38 name PD0 unit 1 nc net unconnected-(U4-PD0-Pad38)
+pin U4 38 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U4 39 name PD1 unit 1 nc net unconnected-(U4-PD1-Pad39)
+pin U4 39 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U5 1 name VDD unit 1 net +3V3
+pin U5 1 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U5 3 name D+ unit 1 net /USB5_P
+pin U5 3 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U5 4 name D- unit 1 net /USB5_N
+pin U5 4 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U5 5 name TXD unit 1 net /RX6
+pin U5 5 type = output @ sch ser-21_modem_lines.kicad_sch
+pin U5 6 name RXD unit 1 net /TX6
+pin U5 6 type = input @ sch ser-21_modem_lines.kicad_sch
+pin U5 7 name ~{RTS} unit 1 net /RTS5
+pin U5 7 type = output @ sch ser-21_modem_lines.kicad_sch
+pin U5 8 name ~{DTR} unit 1 net /DTR5
+pin U5 8 type = output @ sch ser-21_modem_lines.kicad_sch
+pin U6 1 name GND unit 1 net GND
+pin U6 1 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U6 2 name VDD unit 1 net +3V3
+pin U6 2 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U6 3 name EN unit 1 net /EN6
+pin U6 3 type = input @ sch ser-21_modem_lines.kicad_sch
+pin U6 25 name IO0 unit 1 net /BOOT6
+pin U6 25 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U6 34 name RXD0/IO3 unit 1 net /RX6
+pin U6 34 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U6 35 name TXD0/IO1 unit 1 net /TX6
+pin U6 35 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U7 1 name VDD unit 1 net +3V3
+pin U7 1 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U7 3 name D+ unit 1 net /USB7_P
+pin U7 3 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U7 4 name D- unit 1 net /USB7_N
+pin U7 4 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U7 5 name TXD unit 1 net /RX8
+pin U7 5 type = output @ sch ser-21_modem_lines.kicad_sch
+pin U7 6 name RXD unit 1 net /TX8
+pin U7 6 type = input @ sch ser-21_modem_lines.kicad_sch
+pin U7 7 name ~{RTS} unit 1 nc net unconnected-(U7-~{RTS}-Pad7)
+pin U7 7 type = output @ sch ser-21_modem_lines.kicad_sch
+pin U7 8 name ~{DTR} unit 1 net /DTR7
+pin U7 8 type = output @ sch ser-21_modem_lines.kicad_sch
+pin U8 1 name VDD unit 1 net +3V3
+pin U8 1 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U8 2 name VSS unit 1 net GND
+pin U8 2 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U8 3 name ~{RESET} unit 1 net /RST8
+pin U8 3 type = input @ sch ser-21_modem_lines.kicad_sch
+pin U8 4 name SWDIO unit 1 nc net unconnected-(U8-SWDIO-Pad4)
+pin U8 4 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U8 5 name SWCLK unit 1 nc net unconnected-(U8-SWCLK-Pad5)
+pin U8 5 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U8 6 name PA0 unit 1 net /TX8
+pin U8 6 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U8 7 name PA1 unit 1 net /RX8
+pin U8 7 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U9 1 name VDD unit 1 net +3V3
+pin U9 1 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U9 2 name GND unit 1 net GND
+pin U9 2 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U9 3 name D+ unit 1 net /USB9_P
+pin U9 3 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U9 4 name D- unit 1 net /USB9_N
+pin U9 4 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U9 5 name TXD unit 1 net /RX10
+pin U9 5 type = output @ sch ser-21_modem_lines.kicad_sch
+pin U9 6 name RXD unit 1 net /TX10
+pin U9 6 type = input @ sch ser-21_modem_lines.kicad_sch
+pin U9 7 name ~{RTS} unit 1 nc net unconnected-(U9-~{RTS}-Pad7)
+pin U9 7 type = output @ sch ser-21_modem_lines.kicad_sch
+pin U9 8 name ~{DTR} unit 1 nc net unconnected-(U9-~{DTR}-Pad8)
+pin U9 8 type = output @ sch ser-21_modem_lines.kicad_sch
+pin U10 1 name PC13 unit 1 nc net unconnected-(U10-PC13-Pad1)
+pin U10 1 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U10 6 name VDD unit 1 net +3V3
+pin U10 6 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U10 7 name VSS unit 1 net GND
+pin U10 7 type = power_in @ sch ser-21_modem_lines.kicad_sch
+pin U10 13 name PA2 unit 1 nc net unconnected-(U10-PA2-Pad13)
+pin U10 13 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U10 14 name PA3 unit 1 nc net unconnected-(U10-PA3-Pad14)
+pin U10 14 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U10 15 name PA4 unit 1 net /RX10
+pin U10 15 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U10 16 name PA5 unit 1 nc net unconnected-(U10-PA5-Pad16)
+pin U10 16 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U10 17 name PA6 unit 1 nc net unconnected-(U10-PA6-Pad17)
+pin U10 17 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U10 18 name PA7 unit 1 nc net unconnected-(U10-PA7-Pad18)
+pin U10 18 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U10 24 name PB12 unit 1 net /TX10
+pin U10 24 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U10 25 name PB13 unit 1 nc net unconnected-(U10-PB13-Pad25)
+pin U10 25 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U10 26 name PB14 unit 1 nc net unconnected-(U10-PB14-Pad26)
+pin U10 26 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U10 27 name PB15 unit 1 nc net unconnected-(U10-PB15-Pad27)
+pin U10 27 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U10 29 name PA9 unit 1 nc net unconnected-(U10-PA9-Pad29)
+pin U10 29 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U10 32 name PA10 unit 1 nc net unconnected-(U10-PA10-Pad32)
+pin U10 32 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U10 33 name PA11_[PA9] unit 1 nc net unconnected-(U10-PA11_[PA9]-Pad33)
+pin U10 33 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U10 34 name PA12_[PA10] unit 1 nc net unconnected-(U10-PA12_[PA10]-Pad34)
+pin U10 34 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U10 38 name PD0 unit 1 nc net unconnected-(U10-PD0-Pad38)
+pin U10 38 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+pin U10 39 name PD1 unit 1 nc net unconnected-(U10-PD1-Pad39)
+pin U10 39 type = bidirectional @ sch ser-21_modem_lines.kicad_sch
+sheet / name "" file ser-21_modem_lines.kicad_sch uuid /
+source file ser-21_modem_lines.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x04 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash 21d40971f7ca9c14
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_USB:USB_UART_Fixture description "USB to UART bridge"
+symbol Interface_USB:USB_UART_Fixture field Description "USB to UART bridge"
+symbol Interface_USB:USB_UART_Fixture field Reference U
+symbol Interface_USB:USB_UART_Fixture field Value USB_UART_Fixture
+symbol Interface_USB:USB_UART_Fixture hash dd1bcc19afd94655
+symbol Interface_USB:USB_UART_Fixture pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Interface_USB:USB_UART_Fixture pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_USB:USB_UART_Fixture pin 3 unit 1 body 1 name D+ type bidirectional style line
+symbol Interface_USB:USB_UART_Fixture pin 4 unit 1 body 1 name D- type bidirectional style line
+symbol Interface_USB:USB_UART_Fixture pin 5 unit 1 body 1 name TXD type output style line
+symbol Interface_USB:USB_UART_Fixture pin 6 unit 1 body 1 name RXD type input style line
+symbol Interface_USB:USB_UART_Fixture pin 7 unit 1 body 1 name ~{RTS} type output style line
+symbol Interface_USB:USB_UART_Fixture pin 8 unit 1 body 1 name ~{DTR} type output style line
+symbol Interface_USB:USB_UART_Fixture units 1
+symbol MCU_Fixture:G0 description "Fixture microcontroller, part of its ports"
+symbol MCU_Fixture:G0 field Description "Fixture microcontroller, part of its ports"
+symbol MCU_Fixture:G0 field Reference U
+symbol MCU_Fixture:G0 field Value G0
+symbol MCU_Fixture:G0 hash db802d6e8eb03580
+symbol MCU_Fixture:G0 pin 1 unit 1 body 1 name PC13 type bidirectional style line
+symbol MCU_Fixture:G0 pin 6 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G0 pin 7 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G0 pin 13 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:G0 pin 14 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:G0 pin 15 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:G0 pin 16 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_Fixture:G0 pin 17 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_Fixture:G0 pin 18 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_Fixture:G0 pin 24 unit 1 body 1 name PB12 type bidirectional style line
+symbol MCU_Fixture:G0 pin 25 unit 1 body 1 name PB13 type bidirectional style line
+symbol MCU_Fixture:G0 pin 26 unit 1 body 1 name PB14 type bidirectional style line
+symbol MCU_Fixture:G0 pin 27 unit 1 body 1 name PB15 type bidirectional style line
+symbol MCU_Fixture:G0 pin 29 unit 1 body 1 name PA9 type bidirectional style line
+symbol MCU_Fixture:G0 pin 32 unit 1 body 1 name PA10 type bidirectional style line
+symbol MCU_Fixture:G0 pin 33 unit 1 body 1 name PA11_[PA9] type bidirectional style line
+symbol MCU_Fixture:G0 pin 34 unit 1 body 1 name PA12_[PA10] type bidirectional style line
+symbol MCU_Fixture:G0 pin 38 unit 1 body 1 name PD0 type bidirectional style line
+symbol MCU_Fixture:G0 pin 39 unit 1 body 1 name PD1 type bidirectional style line
+symbol MCU_Fixture:G0 units 1
+symbol MCU_Fixture:MCU_RST description "Fixture microcontroller with reset and debug pins"
+symbol MCU_Fixture:MCU_RST field Description "Fixture microcontroller with reset and debug pins"
+symbol MCU_Fixture:MCU_RST field Reference U
+symbol MCU_Fixture:MCU_RST field Value MCU_RST
+symbol MCU_Fixture:MCU_RST hash 51ac615e61629212
+symbol MCU_Fixture:MCU_RST pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_RST pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_RST pin 3 unit 1 body 1 name ~{RESET} type input style line
+symbol MCU_Fixture:MCU_RST pin 4 unit 1 body 1 name SWDIO type bidirectional style line
+symbol MCU_Fixture:MCU_RST pin 5 unit 1 body 1 name SWCLK type bidirectional style line
+symbol MCU_Fixture:MCU_RST pin 6 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_RST pin 7 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_RST units 1
+symbol RF_Module:ESP32-WROOM-32E description "RF Module, ESP32-D0WD-V3 SoC, part of its ports"
+symbol RF_Module:ESP32-WROOM-32E field Description "RF Module, ESP32-D0WD-V3 SoC, part of its ports"
+symbol RF_Module:ESP32-WROOM-32E field Reference U
+symbol RF_Module:ESP32-WROOM-32E field Value ESP32-WROOM-32E
+symbol RF_Module:ESP32-WROOM-32E hash e0e66e2039f7ffc1
+symbol RF_Module:ESP32-WROOM-32E pin 1 unit 1 body 1 name GND type power_in style line
+symbol RF_Module:ESP32-WROOM-32E pin 2 unit 1 body 1 name VDD type power_in style line
+symbol RF_Module:ESP32-WROOM-32E pin 3 unit 1 body 1 name EN type input style line
+symbol RF_Module:ESP32-WROOM-32E pin 25 unit 1 body 1 name IO0 type bidirectional style line
+symbol RF_Module:ESP32-WROOM-32E pin 34 unit 1 body 1 name RXD0/IO3 type bidirectional style line
+symbol RF_Module:ESP32-WROOM-32E pin 35 unit 1 body 1 name TXD0/IO1 type bidirectional style line
+symbol RF_Module:ESP32-WROOM-32E units 1
+symbol Transistor_BJT:Q_NPN_BEC description "NPN transistor"
+symbol Transistor_BJT:Q_NPN_BEC field Description "NPN transistor"
+symbol Transistor_BJT:Q_NPN_BEC field Reference Q
+symbol Transistor_BJT:Q_NPN_BEC field Value Q_NPN_BEC
+symbol Transistor_BJT:Q_NPN_BEC hash 87cb8149e9d3b080
+symbol Transistor_BJT:Q_NPN_BEC pin 1 unit 1 body 1 name B type input style line
+symbol Transistor_BJT:Q_NPN_BEC pin 2 unit 1 body 1 name E type passive style line
+symbol Transistor_BJT:Q_NPN_BEC pin 3 unit 1 body 1 name C type passive style line
+symbol Transistor_BJT:Q_NPN_BEC units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

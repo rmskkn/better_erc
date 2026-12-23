@@ -38,11 +38,11 @@ static META: CheckMeta = CheckMeta {
 const RATED_CURRENT: &str = "rated_current";
 
 /// What a fuse is rated for
-struct Rated {
-    amperes: f64,
+pub(super) struct Rated {
+    pub amperes: f64,
     /// `F1 value`, `0451001 rated current`
-    name: String,
-    source: Provenance,
+    pub name: String,
+    pub source: Provenance,
 }
 
 impl Check for Pin7 {
@@ -65,7 +65,7 @@ impl Check for Pin7 {
 }
 
 /// The lowest rated current of the fuse's MPNs in the parts snapshot, else the one its value states
-fn rated(cx: &Ctx, part: PartId) -> Option<Rated> {
+pub(super) fn rated(cx: &Ctx, part: PartId) -> Option<Rated> {
     let mpns = candidates(cx, part);
     let lowest = mpns
         .iter()

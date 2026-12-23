@@ -10,6 +10,8 @@ match = ["150060RS75000*"]
 forward_voltage = { typ = 2.0, max = 2.4, doc = "150060RS75000 electrical and optical properties p. 2, at 20 mA" }
 forward_current_max = { max = 0.03, doc = "150060RS75000 absolute maximum ratings p. 1, continuous" }
 reverse_voltage_max = { max = 5.0, doc = "150060RS75000 absolute maximum ratings p. 1" }
+luminous_intensity = { min = 0.12, typ = 0.25, doc = "150060RS75000 electrical and optical properties p. 2" }
+luminous_current = { typ = 0.02, doc = "150060RS75000 electrical and optical properties p. 2" }
 
 [[part]]
 name = "150060VS75000"
@@ -19,3 +21,5 @@ match = ["150060VS75000*"]
 forward_voltage = { typ = 2.0, max = 2.4, doc = "150060VS75000 electrical and optical properties p. 2, at 20 mA" }
 forward_current_max = { max = 0.03, doc = "150060VS75000 absolute maximum ratings p. 1, continuous" }
 reverse_voltage_max = { max = 5.0, doc = "150060VS75000 absolute maximum ratings p. 1" }
+luminous_intensity = { min = 0.012, typ = 0.04, doc = "150060VS75000 electrical and optical properties p. 2" }
+luminous_current = { typ = 0.02, doc = "150060VS75000 electrical and optical properties p. 2" }

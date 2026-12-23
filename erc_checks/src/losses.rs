@@ -9,6 +9,7 @@ use crate::Ctx;
 use crate::finding::FindingBuilder;
 use crate::meta::CheckMeta;
 use crate::project_file::nets::toml_key;
+use erc_analysis::conduction::Element;
 use erc_analysis::feed::{Link, LinkKind, MAX_FEED_OHMS, SourceKind};
 use erc_analysis::graph::net_pins;
 use erc_analysis::value::format_si;
@@ -153,7 +154,34 @@ pub(crate) fn series_current(cx: &Ctx, part: PartId) -> Option<SeriesCurrent> {
         return None;
     };
     let channels = cx.conduction().edges.iter().filter(|e| e.part == part);
-    if channels.count() != 1 || !carries(cx, link) {
+    if channels.count() != 1 {
+        return None;
+    }
+    current_through(cx, link)
+}
+
+/// The current through a transistor that switches a supply, as [`series_current`] has it for a two-terminal part.
+/// `None` for a package with several transistors too.
+pub(crate) fn switched_current(cx: &Ctx, part: PartId) -> Option<SeriesCurrent> {
+    let mut links = cx.feeds().links.iter().filter(|l| l.part == part);
+    let (Some(link), None) = (links.next(), links.next()) else {
+        return None;
+    };
+    let transistors = cx
+        .conduction()
+        .edges
+        .iter()
+        .filter(|e| e.part == part && matches!(e.element, Element::Transistor { .. }));
+    if link.kind != LinkKind::Transistor || transistors.count() != 1 {
+        return None;
+    }
+    current_through(cx, link)
+}
+
+/// The stated current through a link that is the only way between its two rails
+fn current_through(cx: &Ctx, link: &Link) -> Option<SeriesCurrent> {
+    let part = link.part;
+    if !carries(cx, link) {
         return None;
     }
     let around = cx

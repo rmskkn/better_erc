@@ -23,6 +23,14 @@ enum Code {
     },
 }
 
+/// The temperatures a class 2 or 3 code is specified over, °C; `None` for a class 1 code, which names none
+pub(crate) fn temperatures(code: &str) -> Option<(f64, f64)> {
+    match read(code)? {
+        Code::Class2 { low_c, high_c, .. } => Some((f64::from(low_c), f64::from(high_c))),
+        Code::Class1 { .. } => None,
+    }
+}
+
 /// Reads a code, upper or lower case; `NP0` and `NPO` are `C0G`, `COG` is `C0G`
 fn read(code: &str) -> Option<Code> {
     let c = code.trim().to_ascii_uppercase();

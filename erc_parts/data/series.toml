@@ -45,6 +45,7 @@ SC = "Johanson Dielectrics: AC safety capacitors (UL and TUV certified), pp. 16-
 SRN = "Bourns data sheet: SRN5040 series, semi-shielded power inductors"
 SRN6045 = "Bourns data sheet: SRN6045TA series, semi-shielded power inductors"
 SRP = "Bourns data sheet: SRP1265CC series, shielded power inductors"
+SRP7050TA = "Bourns data sheet: SRP7050TA series, shielded power inductors"
 T491 = "KEMET data sheet: Tantalum surface mount capacitors, standard tantalum, T491 industrial grade MnO2, T2005 (8 Jul 2026)"
 T495 = "KEMET data sheet: Tantalum surface mount capacitors, low ESR, T495 surge robust MnO2, T2009 (8 Jul 2026)"
 T52X = "KEMET data sheet: KO-CAP T52X/T530 polymer electrolytic capacitors, T2076 (3 Dec 2026)"
@@ -495,6 +496,14 @@ doc = "SRP p. 1"
 facts = { core = "powder_iron", shielding = "full" }
 
 [[series]]
+scheme = "bourns.srp"
+when = { model = ["SRP7050TA"] }
+doc = "SRP7050TA p. 1"
+facts = { irms_rise = 40, temperature_max = 150 }
+[series.by.inductance]
+irms = { "R33" = 25, "R40" = 23, "R47" = 22, "R56" = 20, "R60" = 19, "R68" = 18, "R82" = 16.5, "1R0" = 15, "1R2" = 14, "1R5" = 12, "1R8" = 12, "2R2" = 10, "3R3" = 8, "4R7" = 6.5, "5R6" = 6, "6R8" = 5.5, "8R2" = 5, "100" = 4, "150" = 3.5, "220" = 2.5, "330" = 2, "470" = 1.9, "560" = 1.6, "680" = 1.2 }
+
+[[series]]
 scheme = "taiyo-yuden.lsxn"
 doc = "LSXN p. 1"
 facts = { core = "ferrite", construction = "wound" }
@@ -683,3 +692,14 @@ facts = { anti_sulfur = false }
 scheme = "vishay.crcw"
 doc = "CRCW p. 1"
 facts = { pulse = "standard" }
+
+[[series]]
+scheme = "vishay.crcw"
+doc = "CRCW p. 5, single pulse, read from the graph"
+[series.by.size]
+pulse_10us = { "0402" = 9, "0603" = 20, "0805" = 30, "1206" = 58, "1210" = 90, "1218" = 165, "2010" = 150, "2512" = 230 }
+pulse_100us = { "0402" = 3.5, "0603" = 8.8, "0805" = 12, "1206" = 22, "1210" = 37, "1218" = 60, "2010" = 50, "2512" = 85 }
+pulse_1ms = { "0402" = 1.25, "0603" = 2.6, "0805" = 4, "1206" = 7.5, "1210" = 14, "1218" = 24, "2010" = 20, "2512" = 30 }
+pulse_10ms = { "0402" = 0.45, "0603" = 0.9, "0805" = 1.5, "1206" = 2.8, "1210" = 4, "1218" = 8.5, "2010" = 6.5, "2512" = 10 }
+pulse_100ms = { "0402" = 0.18, "0603" = 0.34, "0805" = 0.5, "1206" = 0.9, "1210" = 1.8, "1218" = 3.5, "2010" = 2.8, "2512" = 3.7 }
+pulse_1s = { "0402" = 0.09, "0603" = 0.17, "0805" = 0.25, "1206" = 0.4, "1210" = 0.75, "1218" = 1.7, "2010" = 1.35, "2512" = 1.8 }

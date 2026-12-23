@@ -53,6 +53,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a sense net of its own (ISENSE_N) joined to the power net by a net tie at the shunt pad, routed as a pair
 ```
 
-ANA-4 also fires on the test schematics of other checks: `ana-14_common_mode`, `ana-15_shunt_range`, `pas-38_dcr_sensing`.
+ANA-4 also fires on the test schematics of other checks: `ana-14_common_mode`, `ana-15_shunt_range`, `pas-38_dcr_sensing`, `rail-6_current_limit`.
 
 <!-- berc:generated-end -->

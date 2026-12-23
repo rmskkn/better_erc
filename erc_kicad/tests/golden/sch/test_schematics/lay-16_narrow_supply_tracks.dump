@@ -1,0 +1,381 @@
+board lay-16_narrow_supply_tracks
+fp C1 lib Fixture:Pads value 100nF side front at 110,114 rot 0 mount smd
+fp C1 text F.Fab 100nF at 110,116.5 size 1
+fp C1 text F.SilkS C1 at 110,111.5 size 1
+fp J1 lib Fixture:Pads value Supply side front at 100,100 rot 0 mount smd
+fp J1 text F.Fab Supply at 100,102.5 size 1
+fp J1 text F.SilkS J1 at 100,97.5 size 1
+fp J2 lib Fixture:Pads value Supply side front at 100,110 rot 0 mount smd
+fp J2 text F.Fab Supply at 100,112.5 size 1
+fp J2 text F.SilkS J2 at 100,107.5 size 1
+fp J3 lib Fixture:Pads value Supply side front at 100,120 rot 0 mount smd
+fp J3 text F.Fab Supply at 100,122.5 size 1
+fp J3 text F.SilkS J3 at 100,117.5 size 1
+fp J4 lib Fixture:Pads value Supply side front at 100,130 rot 0 mount smd
+fp J4 text F.Fab Supply at 100,132.5 size 1
+fp J4 text F.SilkS J4 at 100,127.5 size 1
+fp J5 lib Fixture:Pads value Supply side front at 100,140 rot 0 mount smd
+fp J5 text F.Fab Supply at 100,142.5 size 1
+fp J5 text F.SilkS J5 at 100,137.5 size 1
+fp J6 lib Fixture:Pads value Supply side front at 100,150 rot 0 mount smd
+fp J6 text F.Fab Supply at 100,152.5 size 1
+fp J6 text F.SilkS J6 at 100,147.5 size 1
+fp J7 lib Fixture:Pads value Supply side front at 100,160 rot 0 mount smd
+fp J7 text F.Fab Supply at 100,162.5 size 1
+fp J7 text F.SilkS J7 at 100,157.5 size 1
+fp U1 lib Fixture:Pads value Load side front at 120,100 rot 0 mount smd
+fp U1 text F.Fab Load at 120,102.5 size 1
+fp U1 text F.SilkS U1 at 120,97.5 size 1
+fp U2 lib Fixture:Pads value Load side front at 120,110 rot 0 mount smd
+fp U2 text F.Fab Load at 120,112.5 size 1
+fp U2 text F.SilkS U2 at 120,107.5 size 1
+fp U3 lib Fixture:Pads value Load side front at 120,120 rot 0 mount smd
+fp U3 text F.Fab Load at 120,122.5 size 1
+fp U3 text F.SilkS U3 at 120,117.5 size 1
+fp U4 lib Fixture:Pads value Load side front at 120,130 rot 0 mount smd
+fp U4 text F.Fab Load at 120,132.5 size 1
+fp U4 text F.SilkS U4 at 120,127.5 size 1
+fp U5 lib Fixture:Pads value Load side front at 120,140 rot 0 mount smd
+fp U5 text F.Fab Load at 120,142.5 size 1
+fp U5 text F.SilkS U5 at 120,137.5 size 1
+fp U6 lib Fixture:Pads value Load side front at 120,150 rot 0 mount smd
+fp U6 text F.Fab Load at 120,152.5 size 1
+fp U6 text F.SilkS U6 at 120,147.5 size 1
+fp U7 lib Fixture:Pads value Load side front at 120,160 rot 0 mount smd
+fp U7 text F.Fab Load at 120,162.5 size 1
+fp U7 text F.SilkS U7 at 120,157.5 size 1
+gfx Edge.Cuts width 0.1 rect 90,90 130,170
+label / local +5V_A at 25.4,34.29 net /+5V_A
+label / local +5V_A at 55.88,35.56 net /+5V_A
+label / local +5V_B at 101.6,34.29 net /+5V_B
+label / local +5V_B at 132.08,35.56 net /+5V_B
+label / local +5V_B at 177.8,34.29 net /+5V_B
+label / local +5V_C at 215.9,34.29 net /+5V_C
+label / local +5V_C at 246.38,35.56 net /+5V_C
+label / local +5V_D at 292.1,34.29 net /+5V_D
+label / local +5V_D at 322.58,35.56 net /+5V_D
+label / local +5V_E at 25.4,72.39 net /+5V_E
+label / local +5V_E at 55.88,73.66 net /+5V_E
+label / local +5V_F at 101.6,72.39 net /+5V_F
+label / local +5V_F at 132.08,73.66 net /+5V_F
+label / local +5V_G at 177.8,72.39 net /+5V_G
+label / local +5V_G at 208.28,73.66 net /+5V_G
+label / local GND at 25.4,41.91 net /GND
+label / local GND at 25.4,80.01 net /GND
+label / local GND at 55.88,38.1 net /GND
+label / local GND at 55.88,76.2 net /GND
+label / local GND at 101.6,41.91 net /GND
+label / local GND at 101.6,80.01 net /GND
+label / local GND at 132.08,38.1 net /GND
+label / local GND at 132.08,76.2 net /GND
+label / local GND at 177.8,41.91 net /GND
+label / local GND at 177.8,80.01 net /GND
+label / local GND at 208.28,76.2 net /GND
+label / local GND at 215.9,41.91 net /GND
+label / local GND at 246.38,38.1 net /GND
+label / local GND at 292.1,41.91 net /GND
+label / local GND at 322.58,38.1 net /GND
+layer 0 F.Cu signal
+layer 31 B.Cu signal
+layer 36 B.SilkS user user B.Silkscreen
+layer 37 F.SilkS user user F.Silkscreen
+layer 38 B.Mask user
+layer 39 F.Mask user
+layer 44 Edge.Cuts user
+layer 49 F.Fab user
+layout file lay-16_narrow_supply_tracks.kicad_pcb
+net /+5V_A class = Default @ sch lay-16_narrow_supply_tracks.kicad_sch note "effective net class"
+net /+5V_A kind named
+net /+5V_B class = Default @ sch lay-16_narrow_supply_tracks.kicad_sch note "effective net class"
+net /+5V_B kind named
+net /+5V_C class = Default @ sch lay-16_narrow_supply_tracks.kicad_sch note "effective net class"
+net /+5V_C kind named
+net /+5V_D class = Default @ sch lay-16_narrow_supply_tracks.kicad_sch note "effective net class"
+net /+5V_D kind named
+net /+5V_E class = Default @ sch lay-16_narrow_supply_tracks.kicad_sch note "effective net class"
+net /+5V_E kind named
+net /+5V_F class = Default @ sch lay-16_narrow_supply_tracks.kicad_sch note "effective net class"
+net /+5V_F kind named
+net /+5V_G class = Default @ sch lay-16_narrow_supply_tracks.kicad_sch note "effective net class"
+net /+5V_G kind named
+net /GND class = Default @ sch lay-16_narrow_supply_tracks.kicad_sch note "effective net class"
+net /GND kind named
+pad C1 1 kind smd shape rect at 110,114 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /+5V_B
+pad C1 2 kind smd shape rect at 111.6,114 rot 0 size 0.8,0.8 layers F.Cu,F.Paste,F.Mask net /GND
+pad J1 1 kind smd shape rect at 100,100 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /+5V_A
+pad J1 2 kind smd shape rect at 100,103 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad J2 1 kind smd shape rect at 100,110 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /+5V_B
+pad J2 2 kind smd shape rect at 100,113 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad J3 1 kind smd shape rect at 100,120 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /+5V_C
+pad J3 2 kind smd shape rect at 100,123 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad J4 1 kind smd shape rect at 100,130 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /+5V_D
+pad J4 2 kind smd shape rect at 100,133 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad J5 1 kind smd shape rect at 100,140 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /+5V_E
+pad J5 2 kind smd shape rect at 100,143 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad J6 1 kind smd shape rect at 100,150 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /+5V_F
+pad J6 2 kind smd shape rect at 100,153 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad J7 1 kind smd shape rect at 100,160 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /+5V_G
+pad J7 2 kind smd shape rect at 100,163 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad U1 1 kind smd shape rect at 120,100 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /+5V_A
+pad U1 2 kind smd shape rect at 120,103 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad U2 1 kind smd shape rect at 120,110 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /+5V_B
+pad U2 2 kind smd shape rect at 120,113 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad U3 1 kind smd shape rect at 120,120 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /+5V_C
+pad U3 2 kind smd shape rect at 120,123 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad U4 1 kind smd shape rect at 120,130 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /+5V_D
+pad U4 2 kind smd shape rect at 120,133 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad U5 1 kind smd shape rect at 120,140 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /+5V_E
+pad U5 2 kind smd shape rect at 120,143 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad U6 1 kind smd shape rect at 120,150 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /+5V_F
+pad U6 2 kind smd shape rect at 120,153 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+pad U7 1 kind smd shape rect at 120,160 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /+5V_G
+pad U7 2 kind smd shape rect at 120,163 rot 0 size 2,2 layers F.Cu,F.Paste,F.Mask net /GND
+part C1 field Footprint = Fixture:Pads @ sch lay-16_narrow_supply_tracks.kicad_sch
+part C1 field Value = 100nF @ sch lay-16_narrow_supply_tracks.kicad_sch
+part C1 flag dnp = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part C1 flag exclude_from_sim = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part C1 flag in_bom = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part C1 flag on_board = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 1a160000-0000-4000-8000-000000000045 line 86 at 177.8,38.1 rot 0
+part C1 value = qty 0.0000001 F @ sch lay-16_narrow_supply_tracks.kicad_sch note "from the Value field"
+part J1 field Footprint = Fixture:Pads @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J1 field Value = Supply @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J1 flag dnp = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J1 flag exclude_from_sim = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J1 flag in_bom = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J1 flag on_board = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 1a160000-0000-4000-8000-000000000002 line 50 at 25.4,38.1 rot 0
+part J1 value = text Supply @ sch lay-16_narrow_supply_tracks.kicad_sch note "from the Value field"
+part J2 field Footprint = Fixture:Pads @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J2 field Value = Supply @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J2 flag dnp = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J2 flag exclude_from_sim = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J2 flag in_bom = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J2 flag on_board = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 1a160000-0000-4000-8000-000000000023 line 68 at 101.6,38.1 rot 0
+part J2 value = text Supply @ sch lay-16_narrow_supply_tracks.kicad_sch note "from the Value field"
+part J3 field Footprint = Fixture:Pads @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J3 field Value = Supply @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J3 flag dnp = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J3 flag exclude_from_sim = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J3 flag in_bom = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J3 flag on_board = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 1a160000-0000-4000-8000-000000000055 line 95 at 215.9,38.1 rot 0
+part J3 value = text Supply @ sch lay-16_narrow_supply_tracks.kicad_sch note "from the Value field"
+part J4 field Footprint = Fixture:Pads @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J4 field Value = Supply @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J4 flag dnp = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J4 flag exclude_from_sim = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J4 flag in_bom = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J4 flag on_board = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid 1a160000-0000-4000-8000-000000000076 line 113 at 292.1,38.1 rot 0
+part J4 value = text Supply @ sch lay-16_narrow_supply_tracks.kicad_sch note "from the Value field"
+part J5 field Footprint = Fixture:Pads @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J5 field Value = Supply @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J5 flag dnp = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J5 flag exclude_from_sim = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J5 flag in_bom = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J5 flag on_board = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J5 unit 1 sheet / uuid 1a160000-0000-4000-8000-000000000098 line 131 at 25.4,76.2 rot 0
+part J5 value = text Supply @ sch lay-16_narrow_supply_tracks.kicad_sch note "from the Value field"
+part J6 field Footprint = Fixture:Pads @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J6 field Value = Supply @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J6 flag dnp = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J6 flag exclude_from_sim = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J6 flag in_bom = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J6 flag on_board = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J6 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J6 unit 1 sheet / uuid 1a160000-0000-4000-8000-000000000118 line 149 at 101.6,76.2 rot 0
+part J6 value = text Supply @ sch lay-16_narrow_supply_tracks.kicad_sch note "from the Value field"
+part J7 field Footprint = Fixture:Pads @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J7 field Value = Supply @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J7 flag dnp = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J7 flag exclude_from_sim = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J7 flag in_bom = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J7 flag on_board = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part J7 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J7 unit 1 sheet / uuid 1a160000-0000-4000-8000-000000000140 line 167 at 177.8,76.2 rot 0
+part J7 value = text Supply @ sch lay-16_narrow_supply_tracks.kicad_sch note "from the Value field"
+part U1 field Footprint = Fixture:Pads @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U1 field Value = Load @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U1 flag dnp = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U1 flag exclude_from_sim = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U1 flag in_bom = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U1 flag on_board = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U1 lib Fixture:Load sheet / symbol Fixture:Load
+part U1 unit 1 sheet / uuid 1a160000-0000-4000-8000-000000000012 line 59 at 63.5,38.1 rot 0
+part U1 value = text Load @ sch lay-16_narrow_supply_tracks.kicad_sch note "from the Value field"
+part U2 field Footprint = Fixture:Pads @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U2 field Value = Load @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U2 flag dnp = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U2 flag exclude_from_sim = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U2 flag in_bom = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U2 flag on_board = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U2 lib Fixture:Load sheet / symbol Fixture:Load
+part U2 unit 1 sheet / uuid 1a160000-0000-4000-8000-000000000033 line 77 at 139.7,38.1 rot 0
+part U2 value = text Load @ sch lay-16_narrow_supply_tracks.kicad_sch note "from the Value field"
+part U3 field Footprint = Fixture:Pads @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U3 field Value = Load @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U3 flag dnp = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U3 flag exclude_from_sim = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U3 flag in_bom = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U3 flag on_board = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U3 lib Fixture:Load sheet / symbol Fixture:Load
+part U3 unit 1 sheet / uuid 1a160000-0000-4000-8000-000000000065 line 104 at 254,38.1 rot 0
+part U3 value = text Load @ sch lay-16_narrow_supply_tracks.kicad_sch note "from the Value field"
+part U4 field Footprint = Fixture:Pads @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U4 field Value = Load @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U4 flag dnp = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U4 flag exclude_from_sim = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U4 flag in_bom = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U4 flag on_board = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U4 lib Fixture:Load sheet / symbol Fixture:Load
+part U4 unit 1 sheet / uuid 1a160000-0000-4000-8000-000000000086 line 122 at 330.2,38.1 rot 0
+part U4 value = text Load @ sch lay-16_narrow_supply_tracks.kicad_sch note "from the Value field"
+part U5 field Footprint = Fixture:Pads @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U5 field Value = Load @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U5 flag dnp = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U5 flag exclude_from_sim = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U5 flag in_bom = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U5 flag on_board = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U5 lib Fixture:Load sheet / symbol Fixture:Load
+part U5 unit 1 sheet / uuid 1a160000-0000-4000-8000-000000000108 line 140 at 63.5,76.2 rot 0
+part U5 value = text Load @ sch lay-16_narrow_supply_tracks.kicad_sch note "from the Value field"
+part U6 field Footprint = Fixture:Pads @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U6 field Value = Load @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U6 flag dnp = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U6 flag exclude_from_sim = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U6 flag in_bom = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U6 flag on_board = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U6 lib Fixture:Load sheet / symbol Fixture:Load
+part U6 unit 1 sheet / uuid 1a160000-0000-4000-8000-000000000128 line 158 at 139.7,76.2 rot 0
+part U6 value = text Load @ sch lay-16_narrow_supply_tracks.kicad_sch note "from the Value field"
+part U7 field Footprint = Fixture:Pads @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U7 field Value = Load @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U7 flag dnp = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U7 flag exclude_from_sim = no @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U7 flag in_bom = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U7 flag on_board = yes @ sch lay-16_narrow_supply_tracks.kicad_sch
+part U7 lib Fixture:Load sheet / symbol Fixture:Load
+part U7 unit 1 sheet / uuid 1a160000-0000-4000-8000-000000000150 line 176 at 215.9,76.2 rot 0
+part U7 value = text Load @ sch lay-16_narrow_supply_tracks.kicad_sch note "from the Value field"
+pcbnet /+5V_A
+pcbnet /+5V_B
+pcbnet /+5V_C
+pcbnet /+5V_D
+pcbnet /+5V_E
+pcbnet /+5V_F
+pcbnet /+5V_G
+pcbnet /GND
+pin C1 1 name "" unit 1 net /+5V_B
+pin C1 1 type = passive @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin C1 2 name "" unit 1 net /GND
+pin C1 2 type = passive @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /+5V_A
+pin J1 1 type = passive @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /GND
+pin J1 2 type = passive @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /+5V_B
+pin J2 1 type = passive @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /GND
+pin J2 2 type = passive @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /+5V_C
+pin J3 1 type = passive @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /GND
+pin J3 2 type = passive @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /+5V_D
+pin J4 1 type = passive @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin J4 2 name Pin_2 unit 1 net /GND
+pin J4 2 type = passive @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /+5V_E
+pin J5 1 type = passive @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin J5 2 name Pin_2 unit 1 net /GND
+pin J5 2 type = passive @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin J6 1 name Pin_1 unit 1 net /+5V_F
+pin J6 1 type = passive @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin J6 2 name Pin_2 unit 1 net /GND
+pin J6 2 type = passive @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin J7 1 name Pin_1 unit 1 net /+5V_G
+pin J7 1 type = passive @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin J7 2 name Pin_2 unit 1 net /GND
+pin J7 2 type = passive @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin U1 1 name VDD unit 1 net /+5V_A
+pin U1 1 type = power_in @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin U1 2 name GND unit 1 net /GND
+pin U1 2 type = power_in @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin U2 1 name VDD unit 1 net /+5V_B
+pin U2 1 type = power_in @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin U2 2 name GND unit 1 net /GND
+pin U2 2 type = power_in @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin U3 1 name VDD unit 1 net /+5V_C
+pin U3 1 type = power_in @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin U3 2 name GND unit 1 net /GND
+pin U3 2 type = power_in @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin U4 1 name VDD unit 1 net /+5V_D
+pin U4 1 type = power_in @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin U4 2 name GND unit 1 net /GND
+pin U4 2 type = power_in @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin U5 1 name VDD unit 1 net /+5V_E
+pin U5 1 type = power_in @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin U5 2 name GND unit 1 net /GND
+pin U5 2 type = power_in @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin U6 1 name VDD unit 1 net /+5V_F
+pin U6 1 type = power_in @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin U6 2 name GND unit 1 net /GND
+pin U6 2 type = power_in @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin U7 1 name VDD unit 1 net /+5V_G
+pin U7 1 type = power_in @ sch lay-16_narrow_supply_tracks.kicad_sch
+pin U7 2 name GND unit 1 net /GND
+pin U7 2 type = power_in @ sch lay-16_narrow_supply_tracks.kicad_sch
+sheet / name "" file lay-16_narrow_supply_tracks.kicad_sch uuid /
+source file lay-16_narrow_supply_tracks.kicad_pcb
+source file lay-16_narrow_supply_tracks.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Fixture:Load description "Integrated circuit"
+symbol Fixture:Load field Description "Integrated circuit"
+symbol Fixture:Load field Reference U
+symbol Fixture:Load field Value Load
+symbol Fixture:Load hash 684d81deaf5b489d
+symbol Fixture:Load pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:Load pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:Load units 1
+track F.Cu 100,100 120,100 width 0.25 net /+5V_A
+track F.Cu 100,110 120,110 width 1.5 net /+5V_B
+track F.Cu 100,130 117.9,130 width 1.5 net /+5V_D
+track F.Cu 100,149.6 120,149.6 width 0.15 net /+5V_F
+track F.Cu 100,150.4 120,150.4 width 0.15 net /+5V_F
+track F.Cu 100,160 120,160 width 0.25 net /+5V_G
+track F.Cu 110,110 110,114 width 0.2 net /+5V_B
+track F.Cu 117.5,130 120,130 width 0.25 net /+5V_D
+zone net /+5V_C layers F.Cu priority 0 connect solid clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled fill F.Cu 4 98.1,118.4 121.9,118.4 121.9,121.3 98.1,121.3 outline 98,118.3 122,118.3 122,121.4 98,121.4

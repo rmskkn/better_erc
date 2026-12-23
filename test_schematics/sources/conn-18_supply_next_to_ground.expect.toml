@@ -61,6 +61,14 @@ check = "CONN-2"
 subjects = ["net /SWO", "pin J8.6", "pin U1.6"]
 
 [[finding]]
+check = "CONN-7"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-7"
+subjects = ["part J4"]
+
+[[finding]]
 check = "DBG-2"
 subjects = ["part J8", "part U1", "pin U1.3", "pin U1.4"]
 
@@ -124,6 +132,10 @@ subjects = ["part J7", "pin J7.8"]
 [[finding]]
 check = "MEM-1"
 subjects = ["part J7", "pin J7.9"]
+
+[[finding]]
+check = "MEM-12"
+subjects = ["pin J7.4"]
 
 [[finding]]
 check = "PIN-4"

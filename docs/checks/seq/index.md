@@ -22,11 +22,11 @@ References used throughout:
 | [`SEQ-1` Power sequencing: intermittent problems on power on or off](seq-1.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`SEQ-2` Feedback or bootstrap loops, e.g. EN set by a divider powered by the device's own output, never starts](seq-2.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SEQ-3` SD card insertion inrush: no power switch or resistor; decoupling after that switch or resistor ≈ SEQ-6](seq-3.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`SEQ-4` Soft start circuits with a MOSFET or resistor as load; if load is specified, report performance](seq-4.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`SEQ-4` Soft start circuits with a MOSFET or resistor as load; if load is specified, report performance](seq-4.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`SEQ-5` High voltage net without self-discharge resistors](seq-5.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`SEQ-6` Power switch turning hard on into a capacitive load (a downstream board, a hot-plug port): the inrush dips the source and resets the board's own parts. Slow turn-on, fast turn-off (gate RC with a diode, or a load switch with soft start)](seq-6.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`SEQ-6` Power switch turning hard on into a capacitive load (a downstream board, a hot-plug port): the inrush dips the source and resets the board's own parts. Slow turn-on, fast turn-off (gate RC with a diode, or a load switch with soft start)](seq-6.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`SEQ-7` Multi-rail part (SoC, FPGA, DDR) whose datasheet orders its supplies, with nothing on the board enforcing the order](seq-7.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`SEQ-8` Reset of a multi-rail part released by an RC alone, not gated by its rails being valid: no supervisor or PGOOD chain](seq-8.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`SEQ-9` Output capacitors not discharged at power-off for a part that needs a full power-on reset: a quick off-on leaves it half powered](seq-9.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`SEQ-9` Output capacitors not discharged at power-off for a part that needs a full power-on reset: a quick off-on leaves it half powered](seq-9.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 
 <!-- berc:checks-end -->

@@ -690,6 +690,61 @@ pub struct FuelGauge {
     pub doc: String,
 }
 
+/// A current that falls with a resistor: `amps_at_1k` × (1000 Ω / R)^`power`
+#[derive(Clone, Copy, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct ResistorCurrent {
+    pub amps_at_1k: f64,
+    #[serde(default = "proportional")]
+    pub power: f64,
+}
+
+fn proportional() -> f64 {
+    1.0
+}
+
+impl ResistorCurrent {
+    /// The current that `ohms` sets, amperes
+    pub fn amps(&self, ohms: f64) -> f64 {
+        self.amps_at_1k * (1000.0 / ohms).powf(self.power)
+    }
+}
+
+/// The sense resistor that a current limit is measured across
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct LimitSense {
+    /// The two sense inputs, by name
+    pub pins: [String; 2],
+    /// The resistance that the datasheet gives the formula for
+    pub ohms: f64,
+}
+
+/// The current limit that a resistor to ground sets
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct CurrentLimit {
+    /// The pin of the resistor (ILIM), by name
+    pub pin: String,
+    /// The pin that the limited current leaves by, by name
+    pub output: String,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub min: Option<ResistorCurrent>,
+    pub typ: ResistorCurrent,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub max: Option<ResistorCurrent>,
+    /// Left out for a part that measures the current inside
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub sense: Option<LimitSense>,
+    /// The limits that the datasheet allows to be set, amperes, with the sense resistor of the formula
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub range: Option<Figure>,
+    /// The resistors that it allows
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub resistor: Option<Figure>,
+    pub doc: String,
+}
+
 /// A coil of a relay, by the pad numbers of its ends: symbols seldom name them
 #[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -742,7 +797,8 @@ pub enum CentreTaps {
 #[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct EthernetPhy {
-    /// The pins of the twisted pairs, by name
+    /// The pins of the twisted pairs, by name: each pair's positive line, then its negative one, in the order of the
+    /// jack's pairs 1/2, 3/6, 4/5, 7/8
     pub lines: Vec<String>,
     pub centre_taps: CentreTaps,
     /// The outputs to the MAC that the datasheet wants a series resistor at, by name
@@ -767,6 +823,41 @@ pub struct Magnetics {
     pub cable_taps: Vec<String>,
     /// The datasheet rates it for the current of power over Ethernet
     pub poe: bool,
+    /// Which pads or contacts each pair of the PHY's side goes to
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub windings: Vec<Winding>,
+    pub doc: String,
+}
+
+/// One pair of an Ethernet transformer, by pad numbers, the positive line first
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Winding {
+    pub phy: [String; 2],
+    /// The pads on the side of the cable, or the contacts of the jack (`1` to `8`) for a jack with the transformer
+    /// inside
+    pub cable: [String; 2],
+}
+
+/// The output standard of a differential clock driver
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum ClockStandard {
+    /// A current source to a resistor to ground on each line (HCSL)
+    Hcsl,
+    /// A push-pull driver with the levels of HCSL that needs no resistor to ground
+    LowPowerHcsl,
+    /// Emitter followers that need a resistor to a lower voltage on each line
+    Lvpecl,
+}
+
+/// The differential clock outputs of a clock generator, buffer or oscillator
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct ClockOutputs {
+    /// The output pins, by name
+    pub pins: Vec<String>,
+    pub standard: ClockStandard,
     pub doc: String,
 }
 
@@ -832,6 +923,20 @@ pub struct UsbHub {
     pub straps_when_low: String,
     /// The number of ports with soldered devices, port 1 first, as a binary number, its lowest bit first
     pub non_removable: Vec<String>,
+    pub doc: String,
+}
+
+/// An interface that the ROM bootloader of an MCU sets up and listens on, with no firmware running
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct RomInterface {
+    /// `USART1`, `USB`; twice for a peripheral that listens on two sets of pins
+    pub name: String,
+    /// The lines a host needs, by GPIO; without the chip select of an SPI, which may be tied
+    pub pins: Vec<String>,
+    /// Those of `pins` that the ROM drives high while it still looks for a host
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub drives_high: Vec<String>,
     pub doc: String,
 }
 
@@ -934,6 +1039,11 @@ pub struct PartData {
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub fuel_gauge: Option<FuelGauge>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub current_limit: Option<CurrentLimit>,
+    /// What a MOSFET stands in a single pulse
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub pulse_power: Option<PulsePower>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
     pub card_detect: Option<CardDetect>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub radio: Option<RadioData>,
@@ -941,6 +1051,8 @@ pub struct PartData {
     pub ethernet_phy: Option<EthernetPhy>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub magnetics: Option<Magnetics>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub clock_outputs: Option<ClockOutputs>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub powered_device: Option<PoweredDevice>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
@@ -964,6 +1076,13 @@ pub struct PartData {
     pub config_pins: Vec<ConfigPins>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub usb_hub: Option<UsbHub>,
+    /// The interfaces that the ROM bootloader of an MCU listens on
+    #[serde(
+        default,
+        rename = "rom_interface",
+        skip_serializing_if = "Vec::is_empty"
+    )]
+    pub rom_interfaces: Vec<RomInterface>,
 }
 
 /// What a capacitor keeps of its capacitance at a DC voltage, by its maker's curve
@@ -973,6 +1092,33 @@ pub struct BiasCurve {
     /// Points of the curve, from 0 V up: volts, and the fraction of the nominal capacitance left
     pub left: Vec<[f64; 2]>,
     pub doc: String,
+}
+
+/// The power that a transistor stands in a single pulse, by its maker's curve
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct PulsePower {
+    /// Points of the curve, shortest pulse first: seconds, and watts at 25 °C ambient
+    pub watts: Vec<[f64; 2]>,
+    pub doc: String,
+}
+
+impl PulsePower {
+    /// The power of a pulse of `seconds`, straight between two points on logarithmic scales. `None` for a pulse
+    /// shorter than the first point; past the last one its power stands.
+    pub fn at(&self, seconds: f64) -> Option<f64> {
+        let first = self.watts.first()?;
+        if seconds < first[0] {
+            return None;
+        }
+        for (a, b) in self.watts.iter().zip(self.watts.iter().skip(1)) {
+            if seconds <= b[0] {
+                let share = (seconds / a[0]).ln() / (b[0] / a[0]).ln();
+                return Some(a[1] * (b[1] / a[1]).powf(share));
+            }
+        }
+        self.watts.last().map(|p| p[1])
+    }
 }
 
 /// The value of one parameter of a passive, with where the document says so

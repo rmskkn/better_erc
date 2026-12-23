@@ -1,0 +1,153 @@
+# What better_erc finds on eth-12_reset_before_clock.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board eth-12_reset_before_clock"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /PHY1_RST", "pin U1.15"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /PHY3_RST", "pin U3.15"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /PHY4_RST", "pin U4.15"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /PHY5_RST", "pin U5.15"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U9"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin X2.1"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /OSC_EN", "pin X1.1"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "ETH-12"
+subjects = ["pin U1.15"]
+
+[[finding]]
+check = "ETH-12"
+subjects = ["pin U2.15"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /PHY1_RST", "part U1"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /PHY3_RST", "part U3"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /PHY4_RST", "part U4"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /PHY5_RST", "part U5"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /PHY1_RST", "pin U1.15"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /PHY3_RST", "pin U3.15"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /PHY4_RST", "pin U4.15"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /PHY5_RST", "pin U5.15"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R11", "part R5"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U20", "part U5", "part U9"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J20.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J20.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J20.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /OSC_EN"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /PHY1_RST"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /PHY3_RST"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /PHY4_RST"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /PHY5_RST"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /X1_OUT"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /X2_OUT"]

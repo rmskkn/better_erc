@@ -1,0 +1,81 @@
+# The core loss is a power law fitted to the graph for 100 kHz to 1 MHz and 23 mT to 160 mT; it is within 14 % of it.
+[docs]
+HCM0703 = "Eaton HCM0703 High current power inductors, Technical Data 4085, March 2016"
+
+[[part]]
+name = "HCM0703"
+match = ["HCM0703-*"]
+
+[part.passive]
+core = { is = "powder_iron", doc = "HCM0703 p. 1" }
+shielding = { is = "full", doc = "HCM0703 p. 1, magnetically shielded" }
+
+[part.figures]
+core_loss = { typ = 0.311, doc = "HCM0703 core loss graph p. 4, fitted" }
+core_loss_b_exp = { typ = 2.38, doc = "HCM0703 core loss graph p. 4, fitted" }
+core_loss_f_exp = { typ = 1.026, doc = "HCM0703 core loss graph p. 4, fitted" }
+loss_rise_40k = { typ = 0.87, doc = "HCM0703 temperature rise graph p. 3" }
+
+[[part.variant]]
+match = ["HCM0703-R15*"]
+figures.core_flux_per_amp = { typ = 0.01566, doc = "HCM0703 product specifications p. 2, K-factor 1044 times 0.15 µH" }
+
+[[part.variant]]
+match = ["HCM0703-R22*"]
+figures.core_flux_per_amp = { typ = 0.02169, doc = "HCM0703 product specifications p. 2, K-factor 986 times 0.22 µH" }
+
+[[part.variant]]
+match = ["HCM0703-R47*"]
+figures.core_flux_per_amp = { typ = 0.02726, doc = "HCM0703 product specifications p. 2, K-factor 580 times 0.47 µH" }
+
+[[part.variant]]
+match = ["HCM0703-R68*"]
+figures.core_flux_per_amp = { typ = 0.03094, doc = "HCM0703 product specifications p. 2, K-factor 455 times 0.68 µH" }
+
+[[part.variant]]
+match = ["HCM0703-R82*"]
+figures.core_flux_per_amp = { typ = 0.036, doc = "HCM0703 product specifications p. 2, K-factor 439 times 0.82 µH" }
+
+[[part.variant]]
+match = ["HCM0703-1R0*"]
+figures.core_flux_per_amp = { typ = 0.0374, doc = "HCM0703 product specifications p. 2, K-factor 374 times 1 µH" }
+
+[[part.variant]]
+match = ["HCM0703-1R5*"]
+figures.core_flux_per_amp = { typ = 0.0549, doc = "HCM0703 product specifications p. 2, K-factor 366 times 1.5 µH" }
+
+[[part.variant]]
+match = ["HCM0703-2R2*"]
+figures.core_flux_per_amp = { typ = 0.06182, doc = "HCM0703 product specifications p. 2, K-factor 281 times 2.2 µH" }
+
+[[part.variant]]
+match = ["HCM0703-3R3*"]
+figures.core_flux_per_amp = { typ = 0.08316, doc = "HCM0703 product specifications p. 2, K-factor 252 times 3.3 µH" }
+
+[[part.variant]]
+match = ["HCM0703-4R7*"]
+figures.core_flux_per_amp = { typ = 0.0987, doc = "HCM0703 product specifications p. 2, K-factor 210 times 4.7 µH" }
+
+[[part.variant]]
+match = ["HCM0703-6R8*"]
+figures.core_flux_per_amp = { typ = 0.1027, doc = "HCM0703 product specifications p. 2, K-factor 151 times 6.8 µH" }
+
+[[part.variant]]
+match = ["HCM0703-8R2*"]
+figures.core_flux_per_amp = { typ = 0.1164, doc = "HCM0703 product specifications p. 2, K-factor 142 times 8.2 µH" }
+
+[[part.variant]]
+match = ["HCM0703-100*"]
+figures.core_flux_per_amp = { typ = 0.132, doc = "HCM0703 product specifications p. 2, K-factor 132 times 10 µH" }
+
+[[part.variant]]
+match = ["HCM0703-150*"]
+figures.core_flux_per_amp = { typ = 0.1565, doc = "HCM0703 product specifications p. 2, K-factor 105 times 14.9 µH" }
+
+[[part.variant]]
+match = ["HCM0703-220*"]
+figures.core_flux_per_amp = { typ = 0.1826, doc = "HCM0703 product specifications p. 2, K-factor 83 times 22 µH" }
+
+[[part.variant]]
+match = ["HCM0703-330*"]
+figures.core_flux_per_amp = { typ = 0.2508, doc = "HCM0703 product specifications p. 2, K-factor 76 times 33 µH" }

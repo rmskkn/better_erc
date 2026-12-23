@@ -1,0 +1,216 @@
+# What better_erc finds on ser-21_modem_lines.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ser-21_modem_lines"]
+
+[[finding]]
+check = "BOOT-2"
+subjects = ["pin U2.25"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /RST8", "pin U8.3"]
+
+[[finding]]
+check = "DBG-1"
+subjects = ["part U8", "pin U8.4", "pin U8.5"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /EN2", "pin U1.7", "pin U2.3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /RTS5", "pin Q1.2", "pin U5.7"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /RX10", "pin U10.15", "pin U9.5"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /RX2", "pin U1.5", "pin U2.34"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /RX4", "pin U3.5", "pin U4.32"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /RX6", "pin U5.5", "pin U6.34"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /RX8", "pin U7.5", "pin U8.7"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /TX10", "pin U10.24", "pin U9.6"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /TX2", "pin U1.6", "pin U2.35"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /TX4", "pin U3.6", "pin U4.29"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /TX6", "pin U5.6", "pin U6.35"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /TX8", "pin U7.6", "pin U8.6"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U10", "part U2", "part U4", "part U6", "part U8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN2", "pin U2.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN6", "pin U6.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /EN2", "part U1", "part U2"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /RST8", "part U8"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /BOOT2", "pin U1.8"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /DTR5", "pin U5.8"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /DTR7", "pin U7.8"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /EN2", "pin U1.7"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RST8", "pin U8.3"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RTS5", "pin U5.7"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /RX10", "pin U9.5"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /RX2", "pin U1.5", "pin U2.34"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /RX4", "pin U3.5"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /RX6", "pin U5.5", "pin U6.34"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /RX8", "pin U7.5"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /TX10", "pin U9.6"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /TX2", "pin U1.6", "pin U2.35"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /TX4", "pin U3.6"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /TX6", "pin U5.6", "pin U6.35"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /TX8", "pin U7.6"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SER-1"
+subjects = ["net /RX10", "part U10", "part U9"]
+
+[[finding]]
+check = "SER-21"
+subjects = ["part U1", "part U2"]
+confidence = "candidate"
+
+[[finding]]
+check = "SER-21"
+subjects = ["part U3", "part U4"]
+confidence = "candidate"
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net unconnected-(U8-SWCLK-Pad5)"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net unconnected-(U8-SWDIO-Pad4)"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /EN2"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /EN6"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /RST8"]

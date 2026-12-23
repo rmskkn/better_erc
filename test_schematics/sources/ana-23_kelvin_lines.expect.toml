@@ -1,0 +1,175 @@
+# What better_erc finds on ana-23_kelvin_lines.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "ANA-23"
+subjects = ["part R1"]
+confidence = "estimate"
+
+[[finding]]
+check = "ANA-23"
+subjects = ["part R2"]
+confidence = "estimate"
+
+[[finding]]
+check = "ANA-23"
+subjects = ["part R3"]
+confidence = "estimate"
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R1", "part U1"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R2", "part U2"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R4", "part U4"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R5", "part U5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ana-23_kelvin_lines"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R1", "part R2", "part R4", "part R5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /AFTER_3", "pin U3.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN_1", "pin U1.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN_2", "pin U2.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN_3", "pin U3.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN_4", "pin U4.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN_5", "pin U5.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /OUT_1", "pin U1.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /OUT_2", "pin U2.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /OUT_4", "pin U4.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /OUT_5", "pin U5.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "LAY-21"
+subjects = ["board ana-23_kelvin_lines"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part FB1", "part J1", "part J10", "part J2", "part J3", "part J4", "part J5", "part J6", "part J7", "part J8", "part J9", "part R1", "part R2", "part R3", "part R4", "part R5", "part U1", "part U2", "part U3", "part U4", "part U5"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part FB1", "part J1", "part J10", "part J2", "part J3", "part J4", "part J5", "part J6", "part J7", "part J8", "part J9", "part R1", "part R2", "part R3", "part R4", "part R5", "part U1", "part U2", "part U3", "part U4", "part U5"]
+
+[[finding]]
+check = "PAS-25"
+subjects = ["part R1"]
+
+[[finding]]
+check = "PAS-25"
+subjects = ["part R2"]
+
+[[finding]]
+check = "PAS-25"
+subjects = ["part R4"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U5", "pin U5.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /READING_1", "pin U1.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /READING_2", "pin U2.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /READING_3", "pin U3.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /READING_4", "pin U4.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /READING_5", "pin U5.1"]

@@ -215,13 +215,15 @@ fn merging_keeps_counts_exit_code_and_machine_formats() {
         "more parts than findings are counted: {rests:?}"
     );
     let shown = text.lines().filter(|l| is_finding_line(l)).count();
-    assert_eq!(shown + folded, findings.len());
+    // The text shows the candidates too, in a list of their own
+    let listed = findings.len() + v["candidates"].as_array().unwrap().len();
+    assert_eq!(shown + folded, listed);
     let shown_full = stdout(&full).lines().filter(|l| is_finding_line(l)).count();
-    assert_eq!(shown_full, findings.len());
+    assert_eq!(shown_full, listed);
     let sarif = json(&berc(&[&args[..], &["--format", "sarif"]].concat()));
     assert_eq!(
         sarif["runs"][0]["results"].as_array().unwrap().len(),
-        findings.len()
+        listed
     );
     let md = stdout(&berc(&[&args[..], &["--format", "md"]].concat()));
     assert!(md.contains(" more of the same | "), "{md}");
@@ -805,7 +807,7 @@ fn explain_text_and_markdown() {
     assert!(md.starts_with("# `I2C-3` "), "{md}");
     assert!(md.contains("**Fix.**"));
     // A planned check has its page too
-    let planned = stdout(&berc(&["explain", "PIN-2"]));
+    let planned = stdout(&berc(&["explain", "LEAK-6"]));
     assert!(
         planned.contains("planned: better_erc does not run this check yet"),
         "{planned}"

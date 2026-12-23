@@ -1,0 +1,78 @@
+# What better_erc finds on mem-2_byte_lanes.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board mem-2_byte_lanes"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +1V35"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U3", "part U5", "part U7"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V35"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net +1V35"]
+
+[[finding]]
+check = "MEM-2"
+subjects = ["part U4", "pin U4.12", "pin U4.4"]
+
+[[finding]]
+check = "MEM-2"
+subjects = ["part U6", "pin U6.17", "pin U6.18"]
+
+[[finding]]
+check = "MEM-2"
+subjects = ["part U8", "pin U8.23", "pin U8.24"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /M1_DQS0N", "pin U2.20"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /M1_DQS1N", "pin U2.18"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /M2_DQS0N", "pin U4.18"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /M2_DQS1N", "pin U4.20"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /M3_DQS0P", "pin U6.18"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /M3_DQS1N", "pin U6.20"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /M4_DQS0N", "pin U8.18"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /M4_DQS1N", "pin U8.20"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +1V35"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V35"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

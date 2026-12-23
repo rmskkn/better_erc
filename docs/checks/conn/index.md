@@ -32,7 +32,7 @@ References used throughout:
 | [`CONN-4` Connector without a ground pin](conn-4.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`CONN-5` High speed on a connector: a ground for each pair](conn-5.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`CONN-6` Connectors with spare pins: suggest spreading power over more pins; use pin rating and currents if known](conn-6.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
-| [`CONN-7` Reverse/flip insertion: with many similar signals, suggest a pinout that avoids power shorts](conn-7.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`CONN-7` Reverse/flip insertion: with many similar signals, suggest a pinout that avoids power shorts](conn-7.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`CONN-8` MicroHDMI wired with the full size HDMI pinout](conn-8.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`CONN-9` Bipolar protector on a unipolar signal: clamps a diode drop later than a unipolar one would](conn-9.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`CONN-10` Many pins and few grounds on a connector: suggest more](conn-10.md) | warning | <span class="berc-dot berc-done">●</span> done |
@@ -45,6 +45,6 @@ References used throughout:
 | [`CONN-17` Two identical connectors on one board with incompatible pinouts: a cable fits the wrong one](conn-17.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`CONN-18` Power and ground on adjacent pins where a tilted insertion shorts them; prefer a signal or a gap between](conn-18.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`CONN-19` High voltage and logic on adjacent pins of one connector: creepage and a wrong-pin fault reach the logic](conn-19.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`CONN-20` Exposed metal a user can touch (connector shells, button frames, card housings, pot shafts) with no ESD path to chassis or ground](conn-20.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`CONN-20` Exposed metal a user can touch (connector shells, button frames, card housings, pot shafts) with no ESD path to chassis or ground](conn-20.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 
 <!-- berc:checks-end -->

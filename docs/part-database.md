@@ -69,6 +69,7 @@ A value that the datasheet does not state is left out. A check that needs it the
 | `adc_in_max` | V | `max` | The absolute maximum of an MCU pin that its ADC reads, which can be lower than that of the digital input |
 | `adc_sample_cap` | F | | The sampling capacitance of an MCU's ADC |
 | `adc_source_ohms` | Ω | `max` | The highest source resistance that an MCU's ADC converts at 12 bits, with its longest sampling time. Where silicon revisions differ, the lowest, with the revision in `doc` |
+| `ambient_range` | °C | | The ambient temperatures that a part is specified for, as `min` and `max`. Leave it out if the datasheet limits only the junction |
 | `bus_short_current` | A | `max` | The highest steady current that a CAN or RS-485 transceiver drives into a bus line shorted to a supply (IOS), as a magnitude. For CAN, the figure of the dominant state |
 | `cap_load` | F | | A crystal's specified load capacitance |
 | `cap_load_max` | F | `max` | The load capacitance that an amplifier's output is stable with |
@@ -80,6 +81,10 @@ A value that the datasheet does not state is left out. A check that needs it the
 | `clock_error_max` | | `max` | The largest frequency error of the clock that a part may be given, with tolerance, drift over temperature and ageing together, as a fraction: 40e-6 for ±40 ppm |
 | `clock_error_usb` | | `max` | The same for USB. Left out for an MCU that trims an internal clock by the USB frames, unless its datasheet states the trimmed error |
 | `clock_tolerance_max` | | `max` | The same for the crystal at 25 °C alone, for a datasheet that limits only that |
+| `core_flux_per_amp` | T/A | | The flux swing in the core of a power inductor for each ampere of ripple, both from peak to peak. A data sheet that gives a K-factor in gauss has it as K · L · 10⁻⁴ |
+| `core_loss` | W | | The core loss of a power inductor at 1 MHz and a flux swing of 0.1 T from peak to peak |
+| `core_loss_b_exp` | | | The power of the flux swing that the core loss grows with: the slope of the lines in a graph of loss over flux |
+| `core_loss_f_exp` | | | The power of the frequency that the core loss grows with |
 | `ctr` | | `min` | An optocoupler's current transfer ratio, output current over LED current: 0.5 for 50 %. `doc` names the LED current it is given at |
 | `dac_load_cap` | F | `max` | The capacitance that a DAC's output is stable with while its output buffer is on |
 | `dac_load_ohms` | Ω | `min` | The lowest load resistance that a DAC's output drives with its output buffer on. If the limits to ground and to the supply differ, the lower one |
@@ -111,16 +116,22 @@ A value that the datasheet does not state is left out. A check that needs it the
 | `in_headroom` | V | `max` | How far below its positive supply the input common-mode range of an op-amp ends, over temperature: 2.0 for VCC - 2 V, -0.1 for a range that ends 100 mV above the supply |
 | `inductance` | H | | The recommended inductor of a converter |
 | `input_cap_effective` | F | | The capacitance that a converter needs at its supply input after DC bias, tolerance and temperature have taken their share, if the datasheet asks for an effective value |
+| `io_sink_total` | A | `max` | The absolute maximum of the current that all pins of an MCU sink together |
+| `io_source_total` | A | `max` | The absolute maximum of the current that all pins of an MCU source together |
 | `iout_max` | A | `max` | The rated output current of a regulator or a switch |
 | `isolation_dc` | V | `max` | The DC voltage that the isolation barrier of a part withstands for one minute, if the datasheet gives no RMS voltage |
 | `isolation_rms` | V | `max` | The RMS voltage that the isolation barrier of a part withstands for one minute (VISO). Do not use the higher voltage of a one-second production test |
-| `junction_max` | °C | `max` | A regulator's highest junction temperature |
+| `junction_max` | °C | `max` | A regulator's or MOSFET's highest junction temperature |
 | `led_trigger_current` | A | `max` | The LED current that certainly turns on the output of a photorelay, or of an optocoupler with a logic output |
 | `line_capacitance` | F | `max` | The capacitance that a TVS or an ESD array puts on one line, to ground |
 | `load_min` | | `max` | The least load that a converter without feedback from its output needs to hold its voltage, as a fraction of its full output: 0.1 for 10 %. Left out for a converter that regulates without a load |
+| `loss_rise_40k` | W | | The total loss, of the core and the winding, that heats a power inductor by 40 K |
 | `low_speed_cap_load` | F | `max` | The highest load capacitance of a 32.768 kHz crystal that an MCU's low-speed oscillator drives |
 | `low_speed_esr` | Ω | `max` | The highest series resistance of a 32.768 kHz crystal that an MCU's low-speed oscillator drives |
 | `low_speed_gm_crit` | S | `max` | The highest critical gain, in A/V, of a 32.768 kHz crystal that an MCU's low-speed oscillator drives. With several drive levels, `min` is the figure of the lowest and `max` that of the highest |
+| `luminous_current` | A | | The forward current that `luminous_intensity` is given at, as `typ` |
+| `luminous_intensity` | cd | | The luminous intensity of an LED on its axis: 0.25 for 250 mcd |
+| `melting_i2t` | A²s | | The melting integral (I²t) of a one-time fuse, for a pulse so short that no heat leaves the element. The nominal value is `typ` |
 | `on_time_min` | s | | The shortest on-time of a converter's switch |
 | `osc_gm` | S | `min` | The lowest transconductance, in A/V, of the main crystal oscillator of an MCU, for a datasheet that does not give `osc_gm_crit` |
 | `osc_gm_crit` | S | `max` | The highest critical gain, in A/V, of a crystal that the main oscillator of an MCU starts (Gm_crit_max; some datasheets call it Gm, "maximum critical crystal transconductance") |
@@ -129,9 +140,14 @@ A value that the datasheet does not state is left out. A check that needs it the
 | `out_headroom` | V | `max` | How far below its positive supply an amplifier's output stops |
 | `output_cap` | F | | The output capacitance that a regulator is stable with |
 | `output_cap_effective` | F | | The capacitance that a regulator needs at its output after DC bias, tolerance and temperature have taken their share, if the datasheet asks for an effective value. `output_cap` is the nominal one |
+| `output_discharge` | Ω | | The resistance that a load switch or a regulator puts from its output to ground while it is off. Leave it out for a part without a discharge |
 | `output_esr` | Ω | | The equivalent series resistance (ESR) that the output capacitor of a regulator needs (`min`) or allows (`max`) |
 | `phy_address_reserved` | | | The MDIO address, as `typ`, that an Ethernet PHY gives a special meaning when strapped to it: broadcast, or isolation from the MAC |
 | `power_max` | W | `max` | The power that a zener is rated to dissipate at 25 °C |
+| `power_off_volts` | V | `max` | The voltage that the supply of a part has to fall below, so that the next power-on resets the part for certain. If the datasheet asks for a margin below the power-on reset threshold, subtract it from the lowest threshold |
+| `rds_on` | Ω | `max` | The highest on-resistance of a MOSFET at 25 °C and at the gate voltage `rds_on_vgs` |
+| `rds_on_10v` | Ω | `max` | The same at a gate voltage of 10 V |
+| `rds_on_4v5` | Ω | `max` | The same at a gate voltage of 4.5 V. Leave it out if `rds_on_vgs` is 4.5 V |
 | `rds_on_vgs` | V | `min` | The lowest gate voltage at which the on-resistance is specified |
 | `receiver_threshold` | V | `max` | The differential input voltage above which a bus receiver certainly reads high: below 0 V for an RS-485 receiver that is fail-safe on an idle bus |
 | `ref_ohms` | Ω | | The resistance between an amplifier's reference pin and each of its inputs |
@@ -145,7 +161,7 @@ A value that the datasheet does not state is left out. A check that needs it the
 | `stray_inductance` | H | | The stray (leakage) inductance of a common-mode choke, which is in series with the differential signal |
 | `switch_current_max` | A | `max` | The continuous drain or collector current that a transistor is rated for, as a magnitude: the highest steady-state figure at 25 °C if the datasheet gives several, with its condition in `doc` |
 | `switch_limit` | A | | The current at which a converter turns its own switch off in each cycle, at 25 °C or over temperature as the datasheet gives it. Leave it out for a controller, whose sense resistor sets the limit |
-| `theta_ja` | °C/W | `max` | The thermal resistance from junction to ambient of a regulator in its package, usually a figure of a variant. `doc` names the package and the board it was measured on |
+| `theta_ja` | °C/W | `max` | The thermal resistance from junction to ambient of a regulator or MOSFET in its package, usually a figure of a variant. `doc` names the package and the board it was measured on |
 | `tripped_ohms` | Ω | `max` | The highest resistance of a resettable fuse after it has tripped once and cooled down (R1max) |
 | `ts_resistor` | Ω | | The fixed resistor to ground that replaces the thermistor on a charger's temperature input (TS), as `typ` |
 | `unit_load` | | `max` | The load that an RS-485 transceiver puts on the bus, in unit loads: 0.125 for a 1/8 UL part |
@@ -295,7 +311,7 @@ doc = "DS4567 figure 7 p. 31"
 
 | Key | Meaning |
 |---|---|
-| `lines` | The names of the pins of the twisted pairs |
+| `lines` | The names of the pins of the twisted pairs: the positive line of each pair, then its negative one. The pairs are in the order of the jack's contacts 1/2, 3/6, 4/5 and 7/8 |
 | `centre_taps` | Where the datasheet connects the transformer's centre taps on the PHY's side: `"supply"` for a PHY whose line drivers get their bias from the analog supply, `"capacitors"` for one that wants each tap on a capacitor of its own to ground |
 | `series_outputs`, `series_resistor` | The outputs to the MAC that the datasheet recommends a series resistor at, and its value. Give both or neither |
 
@@ -308,6 +324,7 @@ doc = "DS4567 figure 7 p. 31"
 phy_taps = ["2", "7"]
 cable_taps = ["15", "10"]
 poe = false
+windings = [{ phy = ["1", "3"], cable = ["16", "14"] }, { phy = ["6", "8"], cable = ["11", "9"] }]
 doc = "DS5678 schematic p. 1"
 ```
 
@@ -316,6 +333,23 @@ doc = "DS5678 schematic p. 1"
 | `phy_taps` | The centre taps on the PHY's side |
 | `cable_taps` | The centre taps on the cable's side. Leave it out if they have no pads |
 | `poe` | `true` if the datasheet rates the part for power over Ethernet |
+| `windings` | One entry for each pair. `phy` holds its two pads on the PHY's side, the positive line first, and `cable` the pads that these lines lead to. For a jack with the transformer inside, `cable` holds the contacts of the jack, `"1"` to `"8"` |
+
+## Differential clock outputs
+
+`[part.clock_outputs]` names the differential outputs of a clock generator, buffer or oscillator and the network that they need.
+
+```toml
+[part.clock_outputs]
+pins = ["CLK0", "CLK0#"]
+standard = "hcsl"
+doc = "DS6780 output termination p. 3"
+```
+
+| Key | Meaning |
+|---|---|
+| `pins` | The names of the output pins, both lines of each pair |
+| `standard` | `"hcsl"` for current sources that need a resistor to ground on each line, `"low_power_hcsl"` for push-pull drivers with the same levels that need none, `"lvpecl"` for emitter followers that need a resistor to a lower voltage on each line |
 
 ## PoE powered devices
 
@@ -375,6 +409,24 @@ Each `[[part.config_pins]]` table gives what the configuration guide of an FPGA 
 | `mode` | The pins that select where the configuration comes from. They have no pull inside |
 | `straps_when_low` | The pin of `mode` that makes the hub read its straps when it is low |
 | `non_removable` | The pins that give the number of ports with soldered devices, counted from port 1, as a binary number with its lowest bit first |
+
+## ROM bootloader interfaces
+
+Each `[[part.rom_interface]]` table describes one interface that the bootloader in a controller's ROM listens on. `BOOT-6`, `IO-9` and `SER-21` read it.
+
+```toml
+[[part.rom_interface]]
+name = "USART1"
+pins = ["PA9", "PA10"]
+drives_high = ["PA9"]
+doc = "AN1234 table 5 p. 20"
+```
+
+| Key | Meaning |
+|---|---|
+| `name` | The interface as the document names it |
+| `pins` | Its pins. A pin matches if its name has this word in it, such as `PA9/UCPD1_DBCC1` for `PA9`. For a UART give the two data lines only |
+| `drives_high` | Those of `pins` that the bootloader drives high while it still looks for a host. Leave out a pin that it only sets up once a host has been found |
 
 ## Errata
 
@@ -453,6 +505,43 @@ doc = "DS2345 section 6 p. 4"
 | `battery_pin` | The sense input at the battery's end of the resistor |
 | `load_pin` | The sense input at the other end |
 | `leg` | `"high_side"` for a resistor between the battery's positive terminal and the load, `"low_side"` for one between the negative terminal and the ground of the board |
+
+## Current limits set by a resistor
+
+`[part.current_limit]` gives the formula of the current limit that a resistor to ground sets on a load switch, an eFuse or a hot-swap controller.
+
+```toml
+[part.current_limit]
+pin = "ILIM"
+output = "OUT"
+min = { amps_at_1k = 28.0, power = 1.08 }
+typ = { amps_at_1k = 30.0, power = 1.06 }
+sense = { pins = ["CSP", "CSN"], ohms = 0.01 }
+range = { min = 1.0, max = 6.0, doc = "DS1234 section 8.2 p. 12" }
+resistor = { min = 10e3, max = 210e3, doc = "DS1234 table 6.3 p. 4" }
+doc = "DS1234 section 8.2 p. 12"
+```
+
+| Key | Meaning |
+|---|---|
+| `pin` | The pin that the resistor is on |
+| `output` | The pin that the limited current leaves by |
+| `min`, `typ`, `max` | The formulas of the lowest, the typical and the highest limit: `amps_at_1k` is the limit with 1 kΩ, and it falls with the resistance to the `power`, 1 if left out. Only `typ` is required |
+| `sense` | The two sense inputs of a part that measures the current in a resistor on the board, and the resistance that the formula holds for. A smaller resistor raises the limit in proportion |
+| `range` | The limits that the datasheet allows, with the sense resistor of the formula |
+| `resistor` | The resistors that it allows on the pin |
+
+## Single pulses
+
+`[part.pulse_power]` holds the power that a MOSFET stands in a single pulse, from the graph "Single Pulse Power Rating" of its datasheet.
+
+```toml
+[part.pulse_power]
+watts = [[1e-3, 27.0], [1e-2, 13.0], [0.1, 4.0], [1.0, 1.8]]
+doc = "DS4567 figure 10 p. 4, read from the graph, TA = 25 °C"
+```
+
+`watts` lists points of the curve, the shortest pulse first: the length of the pulse in seconds, and the power. Between two points the value is taken from a straight line on logarithmic scales. A longer pulse than the last point gets its power, and a shorter one than the first point is not judged.
 
 ## 1-Wire devices
 
