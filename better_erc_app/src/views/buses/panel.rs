@@ -150,7 +150,7 @@ fn show(ui: &mut Ui, page: Filtered<'_, BusesFilter>, groups: &Groups, out: &mut
             icon: ph::FLOW_ARROW.into(),
             filter: BusesFilter::Interface(kind),
             count: GroupCount::Known(count),
-            help: "The interfaces of this kind, as the names of nets and pins tell them",
+            help: "The interfaces of this kind with their nets and parts",
         };
         page.row(ui, group, out);
     }
