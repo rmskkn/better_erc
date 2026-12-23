@@ -40,10 +40,10 @@ static META: CheckMeta = CheckMeta {
 };
 
 /// A multiplexer or switch with the buses it connects, each as an index in [`Addressed::joined`]
-struct Mux {
+pub(super) struct Mux {
     part: PartId,
-    upstream: usize,
-    channels: BTreeSet<usize>,
+    pub upstream: usize,
+    pub channels: BTreeSet<usize>,
     /// Several channels can be on at the same time
     together: bool,
     /// Where the datasheet says so
@@ -52,7 +52,7 @@ struct Mux {
 }
 
 /// The multiplexers whose own bus and at least one channel are I2C buses of the board
-fn muxes(cx: &Ctx, addressed: &Addressed) -> Vec<Mux> {
+pub(super) fn muxes(cx: &Ctx, addressed: &Addressed) -> Vec<Mux> {
     let inputs = inputs(cx);
     addressed
         .devices
