@@ -120,17 +120,24 @@ fn the_order_code_that_keeps_the_least_counts() {
         part("BENCH-STRONG", 0.8),
         part("BENCH-WEAK", 0.4)
     );
-    let bench = Bench::new()
-        .capacitor("C1", "10u", ["+5V", "GND"])
-        .field("C1", "MPN", "BENCH-STRONG")
-        .field("C1", "MPN2", "BENCH-WEAK")
-        .field("C1", "MPN3", "BENCH-OTHER")
-        .part_file("bench.toml", &file);
-    let entry = bench.build().entry("decoupling", &[]);
-    // Half way from 1.0 to 0.4
-    close([found(&entry, LEFT)[1]], [7e-6]);
-    assert!(says(&entry.notes, &["C1", "BENCH-OTHER"]));
-    assert!(!says(&entry.notes, &["BENCH-STRONG"]));
+    let run = |codes: [&str; 2]| {
+        let bench = Bench::new()
+            .capacitor("C1", "10u", ["+5V", "GND"])
+            .field("C1", "MPN", codes[0])
+            .field("C1", "MPN2", codes[1])
+            .part_file("bench.toml", &file);
+        bench.build().entry("decoupling", &[])
+    };
+    // At 5 V: half way from 1.0 to 0.4, and at most half way from 1.0 to 0.8
+    let both = run(["BENCH-STRONG", "BENCH-WEAK"]);
+    close([found(&both, LEFT)[1]], [7e-6]);
+    close([found(&both, AT_MOST)[1]], [9e-6]);
+    // One without a curve may keep all of it
+    let one = run(["BENCH-WEAK", "BENCH-OTHER"]);
+    close([found(&one, LEFT)[1]], [7e-6]);
+    close([found(&one, AT_MOST)[1]], [10e-6]);
+    assert!(says(&one.notes, &["C1", "BENCH-OTHER"]));
+    assert!(!says(&one.notes, &["BENCH-WEAK"]));
 }
 
 #[test]
