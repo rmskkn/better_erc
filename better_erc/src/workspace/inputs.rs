@@ -3,7 +3,7 @@
 
 use erc_model::{DirFiles, Files};
 use sha2::{Digest, Sha256};
-use std::collections::{BTreeMap, BTreeSet};
+use std::collections::BTreeMap;
 use std::io::Read;
 use std::path::{Path, PathBuf};
 
@@ -96,7 +96,8 @@ impl Inputs {
     }
 
     /// The directories whose changes concern these
-    pub(super) fn dirs(&self) -> BTreeSet<PathBuf> {
+    #[cfg(not(target_arch = "wasm32"))]
+    pub(super) fn dirs(&self) -> std::collections::BTreeSet<PathBuf> {
         let parents = self.files.keys().filter_map(|p| p.parent());
         parents
             .map(Path::to_path_buf)

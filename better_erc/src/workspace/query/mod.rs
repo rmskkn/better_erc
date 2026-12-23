@@ -20,6 +20,7 @@ mod links;
 mod nets;
 mod parts;
 mod power;
+mod supply;
 
 pub use findings::{FindingFilter, FindingGroup, FindingRow, GroupBy, Waived};
 pub use i2c::{I2cBusRow, I2cDeviceRow, I2cNode, I2cNodeKind, I2cPullUp};
@@ -30,8 +31,9 @@ pub use power::{
     ConverterRow, FeedControl, FeedRow, PowerGraph, PowerSourceRow, PowerStateRow, RailRow,
 };
 
+pub use supply::{Supply, SwitchOff};
+
 use super::{Circuit, ItemRef, ProjectName, Snapshot};
-use erc_analysis::power_states::{Control, Level};
 use erc_checks::CheckError;
 use erc_model::{BoardId, NetId, PartClass, PartId, PinId, Subject};
 use serde::{Deserialize, Serialize};
@@ -66,6 +68,7 @@ impl Scope {
 /// The boards of a [`Scope`] as they were when it was asked for: its queries all answer from the same snapshots
 #[derive(Clone, Debug, Default)]
 pub struct Selection {
+    pub scope: Scope,
     pub projects: Vec<Selected>,
 }
 
@@ -78,24 +81,21 @@ pub struct Selected {
     pub power_state: Option<String>,
 }
 
+/// Tells whether a view's rows are still right without a query; from [`Selection::key`]
+#[derive(Clone, Debug, PartialEq, Eq, Hash)]
+pub struct SelectionKey {
+    scope: Scope,
+    /// The generation of each snapshot, one of its kind in a workspace, with the power state chosen
+    projects: Vec<(u64, Option<String>)>,
+}
+
 /// An item with the name to show for it
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 pub struct Named {
     pub item: ItemRef,
-    /// `U1`, `U1.3`, or a net's name with all its members (`+3V3 = sensor/+3V3`)
+    /// `U1`, `U1.3`, a linked board's with the board (`sensor/U1`), or a net's name with all its members
+    /// (`+3V3 = sensor/+3V3`)
     pub name: String,
-}
-
-/// Whether a net has its supply in the chosen power state
-#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
-#[serde(rename_all = "snake_case", tag = "is")]
-pub enum Supply {
-    On,
-    Off,
-    Unknown {
-        /// Why berc cannot tell (`what switches U3 is not known: ...`)
-        reason: String,
-    },
 }
 
 impl Selection {
@@ -116,7 +116,19 @@ impl Selection {
             })
         });
         Selection {
+            scope: scope.clone(),
             projects: projects.collect(),
+        }
+    }
+
+    /// What the answers rest on: while it is equal, every query gives the same rows
+    pub fn key(&self) -> SelectionKey {
+        let projects = self.projects.iter();
+        SelectionKey {
+            scope: self.scope.clone(),
+            projects: projects
+                .map(|s| (s.snapshot.generation, s.power_state.clone()))
+                .collect(),
         }
     }
 
@@ -190,15 +202,9 @@ impl On<'_> {
         Named { item, name }
     }
 
-    /// The designator on the part's own board
+    /// The designator in the circuit: that of a linked board's part has the board in front
     fn designator(&self, part: PartId) -> &str {
-        match self.circuit.origin(Subject::Part(self.circuit.board, part)) {
-            Subject::Part(b, p) => {
-                let board = self.selected.snapshot.design.board(b);
-                &board.part(p).designator
-            }
-            _ => unreachable!("a part comes from a part"),
-        }
+        &self.circuit.on().part(part).designator
     }
 
     fn pin(&self, pin: PinId) -> Named {
@@ -214,52 +220,6 @@ impl On<'_> {
             item: self.item(Subject::Net(self.circuit.board, net)),
             name: self.circuit.on().net(net).name.clone(),
         }
-    }
-
-    /// The level of a net in the chosen state; `None` for a net that is no rail and no power is known to reach
-    fn level(&self, net: NetId) -> Option<Level> {
-        let rail = self.circuit.analyses.power.is_rail(net);
-        self.circuit
-            .state(self.selected.power_state.as_deref())
-            .and_then(|state| state.level(net))
-            .or_else(|| rail.then_some(Level::Unknown))
-    }
-
-    /// [`On::level`] with the reason for an unknown one
-    fn supply(&self, net: NetId) -> Option<Supply> {
-        Some(match self.level(net)? {
-            Level::On => Supply::On,
-            Level::Off => Supply::Off,
-            Level::Unknown => Supply::Unknown {
-                reason: self.why_unknown(net),
-            },
-        })
-    }
-
-    /// Why it is not known whether a net is on: the first feed to it that may be on and is not known to be
-    fn why_unknown(&self, net: NetId) -> String {
-        let name = |net: NetId| &self.circuit.on().net(net).name;
-        let unknown = |net: &NetId| self.level(*net) == Some(Level::Unknown);
-        let feeds = self.circuit.analyses.power_states.feeds.iter();
-        let live = feeds.filter(|f| f.to == net && self.level(f.from) != Some(Level::Off));
-        for feed in live {
-            let part = self.designator(feed.part);
-            if unknown(&feed.from) {
-                return format!("{part} feeds it from {}, itself unknown", name(feed.from));
-            }
-            match &feed.control.value {
-                Control::Unknown => {
-                    return format!("what switches {part} is not known: {}", feed.control.source);
-                }
-                Control::Rails { rails, .. } => {
-                    if let Some(rail) = rails.iter().find(|r| unknown(r)) {
-                        return format!("{} switches {part}, itself unknown", name(*rail));
-                    }
-                }
-                Control::Always | Control::Never | Control::Driven { .. } => {}
-            }
-        }
-        "no source is known to feed it".to_owned()
     }
 
     /// The class of a part in words; `None` when nothing tells it

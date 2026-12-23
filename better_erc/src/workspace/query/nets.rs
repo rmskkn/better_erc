@@ -18,7 +18,7 @@ pub struct NetRow {
     /// The net class in the board tool
     pub class: Option<String>,
     pub power: NetPower,
-    /// What states its voltage (`net-name`, `project`)
+    /// What states its voltage (`sch`: its name; `project`, `derived`)
     pub volts_from: Option<String>,
     /// Whether it has its supply in the chosen power state; `None` for ground and for a signal no power reaches
     pub supply: Option<Supply>,

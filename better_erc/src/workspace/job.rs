@@ -6,7 +6,9 @@ use super::inputs::{Inputs, plain};
 use super::load::{Loaded, load};
 use super::snapshot::Snapshot;
 use super::{LoadError, LoadState, OpenSpec, ProjectInfo, ProjectName, WorkspaceOptions};
-use std::collections::{BTreeSet, VecDeque};
+#[cfg(not(target_arch = "wasm32"))]
+use std::collections::BTreeSet;
+use std::collections::VecDeque;
 use std::path::{Path, PathBuf};
 use std::sync::{Arc, Condvar, Mutex, MutexGuard};
 use std::time::{Duration, Instant};
@@ -273,17 +275,20 @@ impl Shared {
     }
 
     /// Looks at the projects with files in `dirs`, or at every project
+    #[cfg(not(target_arch = "wasm32"))]
     pub(super) fn dirs_changed(&self, dirs: Option<&BTreeSet<PathBuf>>) {
         self.queue_touched(|inputs| dirs.is_none_or(|dirs| !inputs.dirs().is_disjoint(dirs)));
     }
 
     /// The directories of every project's files
+    #[cfg(not(target_arch = "wasm32"))]
     pub(super) fn dirs(&self) -> BTreeSet<PathBuf> {
         let state = self.lock();
         let inputs = state.projects.iter().filter_map(|e| e.inputs.as_ref());
         inputs.flat_map(|i| i.dirs()).collect()
     }
 
+    #[cfg(not(target_arch = "wasm32"))]
     pub(super) fn stopped(&self) -> bool {
         self.lock().stop
     }
@@ -338,13 +343,17 @@ impl Shared {
     fn run(&self, job: &Job) {
         let same = job.reason == Reason::Changed
             && job.inputs.as_ref().is_some_and(|i| i.read_again() == **i);
-        if same {
-            if let Some(entry) = self.lock().by_id(job.id) {
-                entry.running = false;
-            }
-            self.changed.notify_all();
-            return;
+        if !same {
+            self.load(job);
         }
+        // Idle only once its events are out
+        if let Some(entry) = self.lock().by_id(job.id) {
+            entry.running = false;
+        }
+        self.changed.notify_all();
+    }
+
+    fn load(&self, job: &Job) {
         if let Some(entry) = self.lock().by_id(job.id) {
             entry.loading = Some(LoadState::Loading);
         }
@@ -377,7 +386,6 @@ impl Shared {
         let mut state = self.lock();
         let generation = state.generation + 1;
         if let Some(entry) = state.by_id(job.id) {
-            entry.running = false;
             entry.loading = None;
             entry.inputs = Some(Arc::new(inputs.clone()));
             match result {
@@ -410,7 +418,6 @@ impl Shared {
         }
         drop(state);
         drop(replaced);
-        self.changed.notify_all();
         self.look();
         for event in events {
             self.send(event);

@@ -1,10 +1,10 @@
 //! The power view: what brings each rail up, what it supplies, and which rails are off in a power state.
 
-use super::{Named, On, Selection, Supply};
+use super::{Named, On, Selection, Supply, SwitchOff};
 use crate::workspace::ProjectName;
 use erc_analysis::feed::SourceKind;
 use erc_analysis::power_states::{Cause, Control, Feed, PowerState};
-use erc_analysis::power_tree::{Converter, ConverterKind};
+use erc_analysis::power_tree::{Converter, ConverterKind, Span};
 use erc_model::NetId;
 use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, BTreeSet};
@@ -23,9 +23,10 @@ pub struct PowerGraph {
     pub sources: Vec<PowerSourceRow>,
     /// The parts that make one rail from another
     pub converters: Vec<ConverterRow>,
-    /// What brings a net up from another one: converters, switches, diodes and passive links
+    /// What brings a net up from another one: converters, switches, diodes and passive links. Those between nets that
+    /// power never reaches are left out.
     pub feeds: Vec<FeedRow>,
-    /// Every rail and every other net at an end of a feed
+    /// Every rail and every other net that power reaches in some state
     pub rails: Vec<RailRow>,
 }
 
@@ -105,10 +106,14 @@ pub struct RailRow {
     pub boards: Vec<String>,
     /// Its nominal voltage
     pub volts: Option<f64>,
-    /// What states the voltage (`net-name`, `project`)
+    /// Its lowest and highest voltage with the nominal one
+    pub span: Option<Span>,
+    /// What states the voltage (`sch`: its name; `project`, `derived`)
     pub volts_from: Option<String>,
     /// Whether it is on in the state
     pub supply: Supply,
+    /// The power states that switch it off, or why none does
+    pub switch_off: SwitchOff,
     /// The parts it supplies
     pub loads: Vec<Named>,
 }
@@ -127,13 +132,8 @@ impl On<'_> {
         let states = &analyses.power_states;
         let chosen = self.circuit.state(self.selected.power_state.as_deref());
         let feed_ends = states.feeds.iter().flat_map(|f| [f.from, f.to]);
-        let nets: BTreeSet<NetId> = analyses
-            .power
-            .rails
-            .keys()
-            .copied()
-            .chain(feed_ends)
-            .collect();
+        let mut nets: BTreeSet<NetId> = analyses.power.rails.keys().copied().collect();
+        nets.extend(feed_ends.filter(|n| self.level(*n).is_some()));
         PowerGraph {
             project: self.selected.snapshot.project.clone(),
             name: self.circuit.on().name.clone(),
@@ -159,12 +159,17 @@ impl On<'_> {
                 .iter()
                 .map(|c| self.converter(c))
                 .collect(),
-            feeds: states.feeds.iter().map(|f| self.feed(f)).collect(),
+            feeds: states
+                .feeds
+                .iter()
+                .filter(|f| nets.contains(&f.from) && nets.contains(&f.to))
+                .map(|f| self.feed(f))
+                .collect(),
             rails: nets.into_iter().map(|n| self.rail(n)).collect(),
         }
     }
 
-    fn nets(&self, nets: &BTreeSet<NetId>) -> Vec<Named> {
+    pub(super) fn nets(&self, nets: &BTreeSet<NetId>) -> Vec<Named> {
         nets.iter().map(|n| self.net(*n)).collect()
     }
 
@@ -248,10 +253,13 @@ impl On<'_> {
                 .map(|b| design.board(b).name.clone())
                 .collect(),
             volts: voltage.map(|v| v.value.0.nominal),
+            span: voltage.map(|v| v.value.0),
             volts_from: voltage.map(|v| v.source.kind().to_owned()),
             supply: self.supply(net).unwrap_or_else(|| Supply::Unknown {
-                reason: self.why_unknown(net),
+                reason: "no power state is known".to_owned(),
+                causes: Vec::new(),
             }),
+            switch_off: self.switch_off(net),
             loads: loads.into_values().collect(),
         }
     }

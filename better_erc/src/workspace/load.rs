@@ -140,3 +140,54 @@ fn text(path: &Path) -> Option<String> {
         .ok()?;
     (text.len() as u64 <= FILE_SIZE_BYTES_MAX).then_some(text)
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// A schematic in a fresh directory
+    fn board(test: &str) -> PathBuf {
+        let dir = std::env::temp_dir().join(format!("berc-load-{}-{test}", std::process::id()));
+        std::fs::create_dir_all(&dir).unwrap();
+        let from = Path::new(env!("CARGO_MANIFEST_DIR"))
+            .join("../test_schematics/sources/rail-1_unpowered_pins.kicad_sch");
+        let to = dir.join("board.kicad_sch");
+        std::fs::copy(from, &to).unwrap();
+        to
+    }
+
+    /// Loads `path` with a write to it while the checks run, in the first `changes` tries
+    fn load_changing(path: &Path, changes: usize) -> (Loaded, usize) {
+        let name = ProjectName::new("board").unwrap();
+        let cache = Arc::new(BoardCache::new(4));
+        let mut tries = 0;
+        let loaded = load(&OpenSpec::new(path), &name, &cache, 3, &mut |stage| {
+            if stage == Stage::Checking {
+                tries += 1;
+                if tries <= changes {
+                    let mut text = std::fs::read_to_string(path).unwrap();
+                    text.push('\n');
+                    std::fs::write(path, text).unwrap();
+                }
+            }
+        });
+        (loaded, tries)
+    }
+
+    #[test]
+    fn files_that_change_under_a_load_start_it_over() {
+        let path = board("once");
+        let (loaded, tries) = load_changing(&path, 1);
+        assert!(loaded.result.is_ok());
+        assert_eq!(tries, 2);
+        assert_eq!(loaded.inputs.read_again(), loaded.inputs);
+
+        let (loaded, tries) = load_changing(&path, usize::MAX);
+        assert!(matches!(
+            loaded.result,
+            Err(LoadError::Changing { tries: 3 })
+        ));
+        assert_eq!(tries, 3);
+        std::fs::remove_dir_all(path.parent().unwrap()).unwrap();
+    }
+}

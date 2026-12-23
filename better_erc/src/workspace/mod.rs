@@ -44,7 +44,7 @@ mod watch;
 
 pub use event::{Event, Events, Stage};
 pub use item::{Item, ItemRef, ItemRefError, Nth};
-pub use query::{FindingFilter, GroupBy, Scope, Selection};
+pub use query::{FindingFilter, GroupBy, Scope, Selection, SelectionKey};
 pub use snapshot::{Analyses, Circuit, Snapshot};
 
 use erc_checks::{CheckError, CheckOptions, OpenOptions};
