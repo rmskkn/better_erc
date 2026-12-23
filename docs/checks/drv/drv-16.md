@@ -10,7 +10,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** Gate drivers with a high side, the parts between the bootstrap pin (HB, VB, or BOOT) and the switch pin (HS, VS, or PHASE), and whether the bootstrap diode is internal (part data).
+**Looks at.** Gate drivers with a high side, the parts between the bootstrap pin (HB, VB, BST, BOOT, or VBOOT) and the switch pin (HS, VS, SW, PHASE, OUT, or BRIDGE), and whether the bootstrap diode is internal (part data).
 
 **What it catches.** A half-bridge or high-side gate driver whose bootstrap capacitor (between its bootstrap pin and the switch node) is missing, or whose bootstrap diode (from the driver supply to the bootstrap pin) is missing on a part without an internal one.
 
@@ -22,7 +22,7 @@
 
 **Fix.** Add both; size the capacitor for the high-side gate charge and the longest on time (SLUA887).
 
-**References.** SLUA887 §2 "Basic Operation of Bootstrap Circuit", §3.1 "Bootstrap Capacitor", §3.3 "External Bootstrap Diode"; SLUA618 §5.2.2 "Bootstrap Gate-Drive Technique"; Toshiba gate drive §3.2 "Bootstrap circuit".
+**References.** SLUA887 §2 "Basic Operation of Bootstrap Circuit", §3.1 "Bootstrap Capacitor", §3.3 "External Bootstrap Diode"; SLUA618 §5.2.2 "Bootstrap Gate-Drive Technique"; Toshiba gate drive §3.2 "Bootstrap circuit"; pin names from the LTC7065, L6498 (DocID030318), L6387E (DocID13990) and NCP5106 datasheets.
 
 <!-- berc:generated (written by `just book`) -->
 
