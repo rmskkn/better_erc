@@ -1,7 +1,9 @@
 //! The boards of a system and how they plug into each other. `query.rs` asks and says why two pins clash,
-//! `diagram.rs` draws the boards, `pins.rs` the pins of the link that is open.
+//! `diagram.rs` draws the boards, `pins.rs` the pins of the link that is open, `panel.rs` lists the boards and `link.rs`
+//! links another open project.
 
 mod diagram;
+mod link;
 pub(crate) mod panel;
 mod pins;
 mod query;
@@ -26,7 +28,8 @@ const PINS_HEIGHT_MIN: f32 = 120.0;
 /// What the pins leave of the view to the diagram
 const DIAGRAM_HEIGHT_MIN: f32 = 140.0;
 const HOW_TO_LINK: &str = "In berc.toml, [internals.sensor] with schematic = \"sensor.kicad_sch\" adds a board, and \
-                           [parts.J1] with internals = \"sensor:J2\" plugs J1 into its J2.";
+                           [parts.J1] with internals = \"sensor:J2\" plugs J1 into its J2. The \
+                           page's panel writes both for a design that is open too.";
 
 /// The boards of the scope, their links and the pins of one link
 #[derive(Default, Serialize, Deserialize)]
