@@ -24,7 +24,7 @@
 
 **Fix.** A fuse or protection IC right at the source, and everything else after it. A capacitor that has to stay ahead of the fuse can be two in series, so that one shorted part does not short the source.
 
-**References.** SLVA139 (protection right at the battery); catalogue `PIN-4` (no overcurrent protection on an input).
+**References.** Catalogue `PIN-4` (no overcurrent protection on an input).
 
 <!-- berc:generated (written by `just book`) -->
 
