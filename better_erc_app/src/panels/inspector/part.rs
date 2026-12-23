@@ -32,6 +32,7 @@ pub(super) fn show(
     let from = |field: &str| more.fields.iter().find(|f| f.name == field);
     facts(ui, |f| {
         f.row("Class", |ui| {
+            draw::part_type(ui, row.kind);
             let why = "berc does not know what it is";
             text_from(ui, row.class.as_deref(), why, more.class_from.as_ref());
         });

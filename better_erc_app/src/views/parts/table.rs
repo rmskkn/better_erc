@@ -23,7 +23,7 @@ const COLUMNS: [(By, &str, &str, f32); 9] = [
         By::Part,
         "Part",
         "The designator; a part of a linked board has the link's name before it",
-        90.0,
+        112.0,
     ),
     (
         By::Findings,
@@ -176,6 +176,7 @@ fn part_row(row: &mut TableRow<'_, '_>, focus: &Focus, part: &PartRow, out: &mut
     row.set_selected(selects(focus, part));
     row.set_hovered(focus.hovers(std::slice::from_ref(&part.part.item)));
     row.col(|ui| {
+        draw::part_type(ui, part.kind);
         draw::name(ui, focus, &part.part, &[], out);
     });
     row.col(|ui| {
