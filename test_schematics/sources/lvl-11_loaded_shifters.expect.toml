@@ -68,6 +68,7 @@ also = ["I2C-1"]
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U11-RXD-Pad4)", "pin U11.4"]
+cause = "SER-5"
 
 [[finding]]
 check = "LVL-11"
@@ -133,10 +134,12 @@ subjects = ["net GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL_3V3"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA_3V3"]
+cause = "DBG-18"
 
 [[finding]]
 check = "WIRE-8"

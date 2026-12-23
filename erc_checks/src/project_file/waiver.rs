@@ -5,7 +5,6 @@
 
 use crate::catalogue::catalogue;
 use crate::finding::Finding;
-use crate::meta::Severity;
 use crate::report::{Report, Status};
 use crate::short_id;
 use erc_model::Time;
@@ -138,7 +137,8 @@ impl FindingWaiver {
 }
 
 /// Applies the waivers to the report's findings and candidates, on `today`: marks each finding a waiver matches,
-/// takes the waived ones out of the severity counts into `summary.waived`, and lists every waiver with what it met
+/// takes the waived ones out of the severity counts into `summary.waived`, folds the rest again (a waived finding is
+/// no [cause](crate::cause)), and lists every waiver with what it met
 pub fn apply(report: &mut Report, waivers: &[Waiver], today: Time) {
     let mut outcomes: Vec<WaiverOutcome> = waivers
         .iter()
@@ -148,7 +148,6 @@ pub fn apply(report: &mut Report, waivers: &[Waiver], today: Time) {
             findings: 0,
         })
         .collect();
-    let mut waived = Vec::new();
     for f in report
         .findings
         .iter_mut()
@@ -175,11 +174,6 @@ pub fn apply(report: &mut Report, waivers: &[Waiver], today: Time) {
         }
         if let Some((i, status)) = chosen {
             let w = &waivers[i];
-            if status == WaiverStatus::Applied
-                && f.confidence != crate::finding::Confidence::Candidate
-            {
-                waived.push(f.severity);
-            }
             f.waiver = Some(FindingWaiver {
                 status,
                 who: w.who.clone(),
@@ -189,17 +183,7 @@ pub fn apply(report: &mut Report, waivers: &[Waiver], today: Time) {
             });
         }
     }
-    let s = &mut report.summary;
-    for sev in waived {
-        let n = match sev {
-            Severity::Error => &mut s.errors,
-            Severity::Warning => &mut s.warnings,
-            Severity::Suggestion => &mut s.suggestions,
-            Severity::Info => &mut s.infos,
-        };
-        *n = n.saturating_sub(1);
-        s.waived += 1;
-    }
+    crate::engine::settle(report);
     report.waivers = outcomes;
 }
 

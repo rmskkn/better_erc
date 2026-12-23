@@ -27,10 +27,12 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /NRST_FIX", "pin U2.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /NRST_G0", "pin U1.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "LIB-1"

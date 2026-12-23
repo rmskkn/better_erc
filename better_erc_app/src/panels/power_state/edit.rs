@@ -116,7 +116,8 @@ impl Draft {
             let cancel = ActionButton::new("Cancel", "Leaves the project file as it is");
             answers.button(cancel, Answer::Cancel);
             let save = ActionButton::new("Save", "Writes the state to the project file");
-            let save = save.primary().disabled_because(self.problem(known));
+            // Not primary: Enter sets a field, and would save with it, also without a voltage it just refused
+            let save = save.disabled_because(self.problem(known));
             answers.button(save, Answer::Save);
         });
         let state = match asked {

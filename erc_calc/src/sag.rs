@@ -7,12 +7,13 @@
 
 use crate::circuit::Circuit;
 use crate::divider::Chain;
-use crate::entry::{Axis, Cell, Curve, Entry, Figure, Table, Value};
+use crate::entry::{Axis, Cell, Curve, Entry, Figure, Input, Table, Value};
 use crate::input::{InputKind, InputSpec, Inputs};
 use crate::reading::{Known, Missing, Reading, Spread, compute};
 use crate::registry::{Answer, Calculation};
 use crate::unit::Unit;
 use erc_analysis::divider::Divider;
+use erc_analysis::feed::SourceKind;
 use erc_analysis::pins::PinUse;
 use erc_analysis::power_states::{Control, Feed, Level, PowerSource};
 use erc_analysis::power_tree::{Converter, ConverterKind};
@@ -117,6 +118,16 @@ pub(crate) struct Stretch {
     pub drop: Reading,
 }
 
+/// What brings power into a group of nets
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub(crate) struct Feeder {
+    pub part: PartId,
+    /// The group it takes the power from; `None` for a connector or battery
+    pub from: Option<usize>,
+    /// `None` for a diode, transistor or switch, and for a connector or battery
+    pub kind: Option<ConverterKind>,
+}
+
 /// The nets of a board by the supply they belong to, in the power state looked at
 pub(crate) struct Supplies<'a> {
     cx: Circuit<'a>,
@@ -184,20 +195,10 @@ impl<'a> Supplies<'a> {
             return None;
         }
         let mut found: Option<Up> = None;
-        let into = |f: &&Feed| nets.contains(&f.to) && !nets.contains(&f.from);
-        for feed in cx.states.feeds.iter().filter(into) {
-            let is_live = cx.power.is_rail(feed.from) || cx.states.has_origin(feed.from);
-            let is_off = cx.level(feed.from) == Some(Level::Off);
-            if !is_live || is_off || feed.control.value == Control::Never {
-                continue;
-            }
+        for feed in self.feeds_into(group) {
             let class = cx.classes.get(feed.part);
-            let mut converters = cx.tree.of_part(feed.part);
-            let is_switch = converters.any(|c| c.kind == ConverterKind::LoadSwitch);
-            let passes =
-                is_switch || class.is_transistor() || class.is_diode() || class.is_switch();
             let from = self.of[&feed.from];
-            if !passes || found.is_some_and(|up| up.group != from) {
+            if !self.passes(feed) || found.is_some_and(|up| up.group != from) {
                 return None;
             }
             // A transistor beside a diode carries the current without the diode's drop
@@ -210,6 +211,148 @@ impl<'a> Supplies<'a> {
             }
         }
         found
+    }
+
+    /// The feeds that may bring power into a group from another one
+    fn feeds_into(&self, group: usize) -> impl Iterator<Item = &'a Feed> {
+        let cx = self.cx;
+        let nets = &self.groups[group];
+        cx.states.feeds.iter().filter(move |feed| {
+            let is_live = cx.power.is_rail(feed.from) || cx.states.has_origin(feed.from);
+            let is_off = cx.level(feed.from) == Some(Level::Off);
+            let is_into = nets.contains(&feed.to) && !nets.contains(&feed.from);
+            is_into && is_live && !is_off && feed.control.value != Control::Never
+        })
+    }
+
+    /// Whether a feed is a diode, a transistor or a switch, which pass their load on
+    fn passes(&self, feed: &Feed) -> bool {
+        let class = self.cx.classes.get(feed.part);
+        let mut converters = self.cx.tree.of_part(feed.part);
+        converters.any(|c| c.kind == ConverterKind::LoadSwitch)
+            || class.is_transistor()
+            || class.is_diode()
+            || class.is_switch()
+    }
+
+    /// Everything that brings power into a group. With more than one feeder, nothing says how they share the load,
+    /// unless they are converters of one kind on one input.
+    pub(crate) fn feeders(&self, group: usize) -> Vec<Feeder> {
+        let cx = &self.cx;
+        let nets = &self.groups[group];
+        let mut out: Vec<Feeder> = Vec::new();
+        let made = cx.tree.converters.iter().filter(|c| {
+            !matches!(c.kind, ConverterKind::LoadSwitch | ConverterKind::Charger)
+                && c.output.is_some_and(|n| nets.contains(&n))
+        });
+        for c in made {
+            let from = c.power_input.and_then(|n| self.group(n));
+            if from.is_none_or(|g| !self.is_off(g)) {
+                out.push(Feeder {
+                    part: c.part,
+                    from,
+                    kind: Some(c.kind),
+                });
+            }
+        }
+        for feed in self.feeds_into(group) {
+            let from = self.of[&feed.from];
+            if self.passes(feed) && !self.is_backwards(feed) && !self.is_behind(from, group) {
+                out.push(Feeder {
+                    part: feed.part,
+                    from: Some(from),
+                    kind: None,
+                });
+            }
+        }
+        let sources = cx.states.sources.iter();
+        let here = sources.filter(|s| !s.nets.is_disjoint(nets));
+        let is_present = !self.is_off(group);
+        out.extend(here.filter(|_| is_present).map(|s| Feeder {
+            part: s.part,
+            from: None,
+            kind: None,
+        }));
+        let mut seen = BTreeSet::new();
+        out.retain(|f| seen.insert((f.part, f.from)));
+        out
+    }
+
+    /// Whether a feed is part of a converter, or a diode with no more voltage at its anode than at its cathode
+    fn is_backwards(&self, feed: &Feed) -> bool {
+        let cx = &self.cx;
+        let volts = |net| cx.volts(net).ok().map(|k| k.spread.nominal);
+        let is_blocked = cx.classes.get(feed.part).is_diode()
+            && volts(feed.from)
+                .zip(volts(feed.to))
+                .is_some_and(|(from, to)| from <= to);
+        is_blocked || cx.power.switching_nodes.contains(&feed.from)
+    }
+
+    /// Whether a group takes its power from another one, over any number of parts
+    fn is_behind(&self, group: usize, of: usize) -> bool {
+        let mut seen = BTreeSet::from([group]);
+        let mut open = vec![group];
+        while let Some(at) = open.pop() {
+            if at == of {
+                return true;
+            }
+            let makes = |c: &&Converter| c.output.is_some_and(|n| self.groups[at].contains(&n));
+            let made = self.cx.tree.converters.iter().filter(makes);
+            let from = made.filter_map(|c| self.group(c.power_input?));
+            let up = self.ups[at].map(|up| up.group);
+            open.extend(from.chain(up).filter(|g| seen.insert(*g)));
+        }
+        false
+    }
+
+    /// The groups that a diode, transistor or switch from a group feeds beside another feeder, with that part
+    pub(crate) fn shared(&self, group: usize) -> Vec<(PartId, usize)> {
+        let mut out = Vec::new();
+        for (next, up) in self.ups.iter().enumerate() {
+            if up.is_none() && next != group && !self.is_off(next) {
+                let mut feeders = self.feeders(next).into_iter();
+                let own = feeders.find(|f| f.from == Some(group) && f.kind.is_none());
+                out.extend(own.map(|f| (f.part, next)));
+            }
+        }
+        out
+    }
+
+    /// The supplies to look at: those that are on, that something feeds, and that an IC or module takes its supply
+    /// from. The second list names those that nothing on the board feeds.
+    pub(crate) fn rails(&self) -> (Vec<usize>, Vec<usize>) {
+        let takes = |stretch: Stretch| {
+            let mut nets = stretch.nets.into_iter();
+            nets.any(|n| self.cx.tree.loads.contains_key(&n))
+        };
+        let roots = self.roots().into_iter();
+        roots
+            .filter(|root| self.stretches(*root).into_iter().any(takes))
+            .partition(|root| self.is_fed(*root))
+    }
+
+    /// Whether a converter, a connector, a battery or a power output is in front of a group
+    fn is_fed(&self, group: usize) -> bool {
+        let cx = &self.cx;
+        self.groups[group].iter().any(|net| {
+            cx.states.has_origin(*net) || cx.tree.made_by(*net).is_some() || self.has_output(*net)
+        })
+    }
+
+    /// Whether a part gives power out on a net. A connector pin does not tell: it may carry a signal.
+    fn has_output(&self, net: NetId) -> bool {
+        let mut sources = self.cx.feeds.sources_on(net).iter();
+        sources.any(|s| s.kind != SourceKind::Connector)
+    }
+
+    /// The names of supplies by their nets
+    pub(crate) fn names(&self, groups: &[usize]) -> String {
+        let names: Vec<&str> = groups
+            .iter()
+            .map(|g| self.cx.net_name(self.name(*g)))
+            .collect();
+        names.join(", ")
     }
 
     /// Makes one group of each loop a supply of its own
@@ -240,16 +383,19 @@ impl<'a> Supplies<'a> {
     }
 
     /// Whether a part takes its supply from a group, or something makes or passes on a supply there. A net that only a
-    /// small resistor joins to a rail, such as that of an LED, is none.
+    /// small resistor joins to a rail, such as that of an LED, is none, nor is a signal at a connector.
     pub(crate) fn is_supply(&self, group: usize) -> bool {
         let cx = &self.cx;
         let is_fed = |net: &NetId| {
             cx.power.is_rail(*net)
                 || cx.tree.loads.contains_key(net)
                 || cx.tree.made_by(*net).is_some()
-                || !cx.feeds.sources_on(*net).is_empty()
+                || self.has_output(*net)
         };
-        self.ups[group].is_some() || self.groups[group].iter().any(is_fed)
+        let mut ups = self.ups.iter().flatten();
+        self.ups[group].is_some()
+            || ups.any(|up| up.group == group)
+            || self.groups[group].iter().any(is_fed)
     }
 
     pub(crate) fn is_off(&self, group: usize) -> bool {
@@ -430,24 +576,53 @@ struct Limit {
 fn run(cx: &Circuit, inputs: &Inputs) -> Answer {
     let supplies = Supplies::of(cx);
     let wanted = inputs.net("rail");
-    let entries = supplies.roots().into_iter().filter_map(|root| {
-        let stretches = supplies.stretches(root);
-        let holds = |net: NetId| stretches.iter().any(|s| s.nets.contains(&net));
-        if wanted.is_some_and(|net| !holds(net)) {
-            return None;
+    let is_wanted = |root: &usize| {
+        let stretches = supplies.stretches(*root);
+        wanted.is_none_or(|net| stretches.iter().any(|s| s.nets.contains(&net)))
+    };
+    let (mut fed, mut unfed) = supplies.rails();
+    fed.retain(is_wanted);
+    unfed.retain(is_wanted);
+    let mut entries = Vec::new();
+    let mut unknown = Vec::new();
+    for root in fed {
+        let fall = Fall::of(cx, &supplies, root, inputs).filter(|f| !f.limits.is_empty());
+        let Some(fall) = fall else { continue };
+        if fall.limits.iter().any(|l| l.local.is_ok()) {
+            entries.push(fall.entry());
+        } else {
+            unknown.push(root);
         }
-        Fall::of(cx, &supplies, root, inputs)?.entry()
-    });
+    }
     let none = match wanted {
         Some(net) => format!(
-            "{} is no positive supply that is on with a part or converter on it.",
+            "{} has no figures: it is no positive supply that is on, or nothing is known of the parts on it.",
             cx.net_name(net)
         ),
         None => {
-            "The board has no positive supply that is on with a part or converter on it.".to_owned()
+            "The board has no positive supply that is on with a part of known lowest voltage on it."
+                .to_owned()
         }
     };
-    Answer::of(entries.collect(), none)
+    let mut answer = Answer::of(entries, none);
+    if !unknown.is_empty() {
+        answer.notes.push(format!(
+            "No source states a lowest voltage for any part on these supplies: {}.",
+            supplies.names(&unknown)
+        ));
+    }
+    answer.notes.extend(unfed_note(&supplies, &unfed));
+    answer
+}
+
+/// Names the nets that a part takes a supply from and that nothing feeds, such as the output of a regulator inside it
+pub(crate) fn unfed_note(supplies: &Supplies, unfed: &[usize]) -> Option<String> {
+    (!unfed.is_empty()).then(|| {
+        format!(
+            "Nothing on the board and no connector is seen to feed these nets, so they have no entry: {}.",
+            supplies.names(unfed)
+        )
+    })
 }
 
 /// A supply that falls, with everything behind it
@@ -730,11 +905,7 @@ impl<'a> Fall<'a> {
         Some(compute(Unit::Volt, &from, |v| v[0] / chain.ratio(&v[1..])))
     }
 
-    /// `None` when no part hangs on the supply
-    fn entry(mut self) -> Option<Entry> {
-        if self.limits.is_empty() {
-            return None;
-        }
+    fn entry(mut self) -> Entry {
         // The first to stop first, what is not known last
         let volts = |l: &Limit| {
             l.at.as_ref()
@@ -766,7 +937,7 @@ impl<'a> Fall<'a> {
             entry.curves.extend(self.curve(&first));
         }
         entry.notes = self.all_notes(&first);
-        Some(entry)
+        entry
     }
 
     fn figures(&self, first: &Reading) -> Vec<Figure> {
@@ -947,10 +1118,13 @@ impl<'a> Fall<'a> {
         if let (Ok(level), Ok(first)) = (&self.level, first)
             && level.spread.nominal < first.spread.high
         {
-            notes.push(format!(
-                "At {}, a part is out of the range it works in.",
-                Unit::Volt.show(level.spread.nominal)
-            ));
+            let at = Unit::Volt.show(level.spread.nominal);
+            notes.push(match level.spread.nominal < first.spread.low {
+                true => format!("At {at}, a part is out of the range it works in."),
+                false => format!(
+                    "At {at}, a part may be out of the range it works in: that depends on the tolerances."
+                ),
+            });
         }
         let unknown = self.limits.iter().filter(|l| l.at.is_err());
         let unknown: BTreeSet<&str> = unknown.map(|l| cx.part_name(l.part)).collect();
@@ -1021,12 +1195,14 @@ fn enable_threshold(cx: &Circuit, pin: PinId) -> Reading {
         )));
     };
     let spread = Spread::new(low, f64::midpoint(low, high), high);
-    Ok(Known::input(
-        format!("{name} threshold"),
-        spread,
-        Unit::Volt,
-        source,
-    ))
+    let mut known = Known::input(format!("{name} threshold"), spread, Unit::Volt, source);
+    let rule = "halfway between the levels that are low and high for certain".to_owned();
+    known.inputs.push(Input::new(
+        format!("{name} usual threshold"),
+        Value::number(Spread::exact(spread.nominal), Unit::Volt),
+        Provenance::Assumed { rule },
+    ));
+    Ok(known)
 }
 
 /// Whether a part works at the voltage that the supply falls to

@@ -64,7 +64,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 📋 [NET-25 Chains](features/net/NET-25-chains.md): Chains: the stages a quantity passes through, for the grade checks (`ANA-24`, `ANA-25`).
 - ✅ [NET-26 Drawing geometry](features/net/NET-26-drawing-geometry.md): Drawing geometry: sheets, wires, fields, text, symbol bodies and pin sides; read by the `DRAW` checks.
 - ✅ [NET-27 Signal-level database](features/net/NET-27-signal-level-database.md): Signal-level database: logic families, buses and differential standards, each value with its source.
-- 📋 [NET-28 Interface recogniser](features/net/NET-28-interface-recogniser.md): Interfaces such as SPI, UART, CAN and USB recognised from pin functions and the circuit, not only from the names of nets.
+- 🚧 [NET-28 Interface recogniser](features/net/NET-28-interface-recogniser.md): Interfaces such as SPI, UART, CAN and USB recognised from pin functions and the circuit, not only from the names of nets.
 
 ## Checks and diagnostics (`DIAG`)
 
@@ -814,7 +814,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 - 🚧 [CFG-1 Thresholds](features/cfg/CFG-1-thresholds.md): Thresholds: each check declares its own with a default, overridden per project.
 - 🚧 [CFG-2 Project file](features/cfg/CFG-2-project-file.md): Project file `<name>.berc.toml` or `berc.toml`: net voltages, derating, check settings, drawing settings ([docs/project-file.md](docs/project-file.md)).
-- 🚧 [CFG-3 Waivers](features/cfg/CFG-3-waivers.md): Waivers by fingerprint with reason and expiry, stale ones reported; `berc waive`.
+- 🚧 [CFG-3 Waivers](features/cfg/CFG-3-waivers.md): Waivers by fingerprint with reason and expiry, stale ones reported; `berc waive`, and a form on the app's open finding.
 - 📋 [CFG-4 Open config format](features/cfg/CFG-4-open-config-format.md): File-based config format for open source.
 - 🚧 [CFG-5 Custom part rules](features/cfg/CFG-5-custom-part-rules.md): Part database: datasheet figures, pin limits and required networks as TOML entries, with entries of a project over the embedded ones ([docs/part-database.md](docs/part-database.md)).
 - 📋 [CFG-6 Selection constraints](features/cfg/CFG-6-selection-constraints.md): Selection constraints in the part database: typed passive parameters, conditions on project intent, pin profiles.
@@ -827,39 +827,40 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 ## Reports and calculators (`RPT`)
 
-- 📋 [RPT-1 Decoupling per net](features/rpt/RPT-1-decoupling-per-net.md): Decoupling capacitance per net, derated at working voltage.
-- 📋 [RPT-2 Consumption](features/rpt/RPT-2-consumption.md): Quiescent or consumption current for a chosen power state.
-- 📋 [RPT-3 DC-DC report](features/rpt/RPT-3-dc-dc-report.md): DC-DC: input and output caps, inductor value, saturation current.
-- 📋 [RPT-4 MOSFET losses](features/rpt/RPT-4-mosfet-losses.md): DC-DC power MOSFET losses.
-- 📋 [RPT-5 Rail sensitivity](features/rpt/RPT-5-rail-sensitivity.md): Rail sensitivity, such as a battery on 3V3 going down to 3 V or lower.
+- ✅ [RPT-1 Decoupling per net](features/rpt/RPT-1-decoupling-per-net.md): Decoupling capacitance per net, derated at working voltage.
+- 🚧 [RPT-2 Consumption](features/rpt/RPT-2-consumption.md): Quiescent or consumption current for a chosen power state.
+- ✅ [RPT-3 DC-DC report](features/rpt/RPT-3-dc-dc-report.md): DC-DC: input and output caps, inductor value, saturation current.
+- ✅ [RPT-4 MOSFET losses](features/rpt/RPT-4-mosfet-losses.md): DC-DC power MOSFET losses.
+- ✅ [RPT-5 Rail sensitivity](features/rpt/RPT-5-rail-sensitivity.md): Rail sensitivity, such as a battery on 3V3 going down to 3 V or lower.
 - ✅ [RPT-6 Voltage dividers](features/rpt/RPT-6-voltage-dividers.md): Voltage dividers: ratio, coefficient, tap voltage, and the highest voltage a chain of resistors takes.
-- 📋 [RPT-7 Divider bandwidth](features/rpt/RPT-7-divider-bandwidth.md): Divider with a cap: bandwidth.
-- 📋 [RPT-8 Zener across a divider](features/rpt/RPT-8-zener-across-a-divider.md): Zener in parallel with a voltage divider: offset graph.
-- 📋 [RPT-9 Filter characteristics](features/rpt/RPT-9-filter-characteristics.md): Filter characteristics.
-- 📋 [RPT-10 Op-amp report](features/rpt/RPT-10-op-amp-report.md): Op-amp: gain, mode, rail-to-rail, leakage, offset, transfer function.
-- 📋 [RPT-11 Shunt ranges](features/rpt/RPT-11-shunt-ranges.md): Shunt voltages with optional amplifier: resulting values and current ranges.
-- 📋 [RPT-12 Resistance between nets](features/rpt/RPT-12-resistance-between-nets.md): Resistance between two nets through connectors, resistors, FETs, switches, zeners.
+- ✅ [RPT-7 Divider bandwidth](features/rpt/RPT-7-divider-bandwidth.md): Divider with a capacitor: corner frequency, pass-band gain, gain and phase over frequency.
+- ✅ [RPT-8 Zener across a divider](features/rpt/RPT-8-zener-across-a-divider.md): Zener in parallel with a voltage divider: offset graph.
+- ✅ [RPT-9 Filter characteristics](features/rpt/RPT-9-filter-characteristics.md): RC and LC filters: corner frequencies, pass-band gain, resonance and its peak, gain and phase over frequency.
+- ✅ [RPT-10 Op-amp report](features/rpt/RPT-10-op-amp-report.md): Op-amp: gain, mode, rail-to-rail, leakage, offset, transfer function.
+- ✅ [RPT-11 Shunt ranges](features/rpt/RPT-11-shunt-ranges.md): Shunt voltages with optional amplifier: resulting values and current ranges.
+- 🚧 [RPT-12 Resistance between nets](features/rpt/RPT-12-resistance-between-nets.md): Resistance between two nets through connectors, resistors, FETs, switches, zeners.
 - 🚧 [RPT-13 Programmer report](features/rpt/RPT-13-programmer-report.md): Programmer report: a controller's pins, conflicts, free pins, I2C addresses, limits and alternate functions as Markdown.
-- 📋 [RPT-14 Logic truth tables](features/rpt/RPT-14-logic-truth-tables.md): Logic ICs: truth tables across several ICs.
+- 🚧 [RPT-14 Logic truth tables](features/rpt/RPT-14-logic-truth-tables.md): Logic ICs: truth tables across several ICs.
 - 📋 [RPT-15 Test point coverage](features/rpt/RPT-15-test-point-coverage.md): Test points vs nets: power nets and buses without a test point.
 - 🚧 [RPT-16 Netlist change report](features/rpt/RPT-16-netlist-change-report.md): Netlist change report: `berc diff --nets A B` between two files.
 - 📋 [RPT-17 BOM change report](features/rpt/RPT-17-bom-change-report.md): BOM change report.
 - 📋 [RPT-18 Revision page](features/rpt/RPT-18-revision-page.md): Revision page: group net changes, add descriptions.
-- 📋 [RPT-19 Revision resistors](features/rpt/RPT-19-revision-resistors.md): Revision resistor calculator (table to alpha or numeric value).
+- ✅ [RPT-19 Revision resistors](features/rpt/RPT-19-revision-resistors.md): Revision resistor calculator (table to alpha or numeric value).
 - 🚧 [RPT-20 Batch mode](features/rpt/RPT-20-batch-mode.md): Batch mode: `berc check PROJECT` with formats, baseline and exit codes.
 - 📋 [RPT-21 Origin of a finding](features/rpt/RPT-21-origin-of-a-finding.md): Mark findings as found by hand-written rules or by AI.
 - ✅ [RPT-22 Run report](features/rpt/RPT-22-run-report.md): Report of a run: JSON with a versioned schema and a text rendering.
 - ✅ [RPT-23 Baseline delta](features/rpt/RPT-23-baseline-delta.md): Baseline delta: each finding new or unchanged against a previous report, fixed ones listed.
 - ✅ [RPT-24 SARIF output](features/rpt/RPT-24-sarif-output.md): SARIF 2.1.0 output for GitHub code scanning.
 - ✅ [RPT-25 Markdown report](features/rpt/RPT-25-markdown-report.md): Markdown report for a pull request comment.
-- 📋 [RPT-26 Passive calculators](features/rpt/RPT-26-passive-calculators.md): Passive calculators: leakage, electrolytic life, resistor drift, NTC self-heating, pulse energy; shared by the PAS and RATE checks.
+- ✅ [RPT-26 Passive calculators](features/rpt/RPT-26-passive-calculators.md): Passive calculators: leakage, electrolytic life, resistor drift, NTC self-heating, pulse energy; shared by the PAS and RATE checks.
 - ✅ [RPT-27 Short finding ids](features/rpt/RPT-27-short-finding-ids.md): Short finding ids (`BOM-14 #2s5`), unique in a run and stable while the finding stays.
-- ✅ [RPT-28 Merged repeats](features/rpt/RPT-28-merged-repeats.md): Repeats merged in text and Markdown: three findings per check and severity, the rest on one line.
+- 🚧 [RPT-28 Similar findings as one block](features/rpt/RPT-28-merged-repeats.md): Findings of one check that say the same are one block in text, Markdown and the workspace query, every one named.
+- 🚧 [RPT-29 Consequences under their cause](features/rpt/RPT-29-consequences-under-their-cause.md): A finding that follows from another check's finding is shown under it, and raises its severity.
 
 ## Views (`VIEW`)
 
 - 🚧 [VIEW-1 Nets view](features/view/VIEW-1-nets-tab.md): Nets view: every net with its voltage, supply, pins and class, filtered by text or to the power nets.
-- 📋 [VIEW-5 One-pin and unnamed nets](features/view/VIEW-5-one-pin-and-unnamed.md): Panel of the Nets page: the nets by class, the rails, the one-pin nets and the unnamed ones, click to see where they go.
+- ✅ [VIEW-5 One-pin and unnamed nets](features/view/VIEW-5-one-pin-and-unnamed.md): Panel of the Nets page: the nets by class, the rails, the one-pin nets and the unnamed ones, click to see where they go.
 - 🚧 [VIEW-6 Signal tracing](features/view/VIEW-6-signal-tracing.md): Signal trace: the selected net or pin followed through series parts, switches, translators and connectors to its ends, across linked boards.
 - 🚧 [VIEW-7 Power diagram](features/view/VIEW-7-power-diagram.md): Power diagram: sources, converters, switches, rails and loads across linked boards, with backfeed paths and SVG export.
 - 🚧 [VIEW-8 I2C device map](features/view/VIEW-8-i2c-device-map.md): Buses view, I2C page: a diagram of one bus tree and a table of all buses, with addresses, pull-ups, multiplexers and linked boards.
@@ -898,12 +899,12 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 🚧 [VIEW-42 MCU pins view](features/view/VIEW-42-mcu-pins.md): MCU pins view: each controller's pins with function, levels before firmware, pulls and far ends, conflicts first.
 - ✅ [VIEW-43 Parts view](features/view/VIEW-43-parts-view.md): Parts view: every part with its findings, class, value, order code, footprint, sheet, supply and whether it is fitted, filtered and in any order.
 - ✅ [VIEW-44 Page panels and filters](features/view/VIEW-44-page-panels.md): The left panel is a rail of page icons with the groups of the page beside it; a click on a group filters every view of the page.
-- 📋 [VIEW-45 Findings panel](features/view/VIEW-45-findings-panel.md): Panel of the Findings page: the findings by severity, check and sheet.
-- 📋 [VIEW-46 Power panel](features/view/VIEW-46-power-panel.md): Panel of the Power page: the rails with voltage and state; a click selects one and scrolls to it.
-- 📋 [VIEW-47 Boards panel](features/view/VIEW-47-boards-panel.md): Panel of the Boards page: the boards with the number of their links; a click shows the links of one.
-- 📋 [VIEW-48 Buses panel](features/view/VIEW-48-buses-panel.md): Panel of the Buses page: the I2C buses by name and the other interfaces by kind.
-- 📋 [VIEW-49 MCU pins panel](features/view/VIEW-49-mcu-panel.md): Panel of the MCU pins page: the controllers with the number of their conflicts.
-- 📋 [VIEW-50 Compare page](features/view/VIEW-50-compare-page.md): Two revisions of a design compared: the changed nets, parts and BOM lines, grouped.
+- ✅ [VIEW-45 Findings panel](features/view/VIEW-45-findings-panel.md): Panel of the Findings page: the findings by severity, check and sheet.
+- ✅ [VIEW-46 Power panel](features/view/VIEW-46-power-panel.md): Panel of the Power page: the rails with voltage and state; a click selects one and scrolls to it.
+- ✅ [VIEW-47 Boards panel](features/view/VIEW-47-boards-panel.md): Panel of the Boards page: the boards with the number of their links; a click shows the links of one.
+- ✅ [VIEW-48 Buses panel](features/view/VIEW-48-buses-panel.md): Panel of the Buses page: the I2C buses by name and the other interfaces by kind.
+- ✅ [VIEW-49 MCU pins panel](features/view/VIEW-49-mcu-panel.md): Panel of the MCU pins page: the controllers with the number of their conflicts.
+- ✅ [VIEW-50 Compare page](features/view/VIEW-50-compare-page.md): Two revisions of a design compared: the changed nets, parts and BOM lines, grouped.
 - ✅ [VIEW-52 Calculations view](features/view/VIEW-52-calculations.md): Calculations page: the circuits that each calculation finds, with their figures, tables, curves, notes and inputs ([docs/calculations.md](docs/calculations.md)).
 
 ## App (`APP`)
@@ -917,7 +918,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [APP-7 Brand strip](features/app/APP-7-brand-strip.md): Brand strip at the start of the top bar, with the app menu.
 - 🚧 [APP-8 Shared selection and hover](features/app/APP-8-shared-selection.md): One selection and one hover for all views: a name lights the same item everywhere, and a click selects it.
 - ✅ [APP-9 Power state picker](features/app/APP-9-power-state-picker.md): The power state of each project, picked in the top bar, applies to every view.
-- 🚧 [APP-10 Edits from the app](features/app/APP-10-edits-from-the-app.md): The project file changed from the app: the voltage of a net in the inspector.
+- ✅ [APP-10 Edits from the app](features/app/APP-10-edits-from-the-app.md): The project file changed from the app: net voltages, waivers, power states and links between open projects.
 
 ## Tools (`TOOL`)
 

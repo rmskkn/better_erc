@@ -47,18 +47,22 @@ subjects = ["net GND = camera/GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL = camera/SDA"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA = camera/SCL"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net camera/SCL_S"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net camera/SDA_S"]
+cause = "DBG-18"
 
 [[finding]]
 check = "WIRE-1"

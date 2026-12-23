@@ -107,26 +107,32 @@ subjects = ["net /+3V3"]
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U1-NRST-Pad14)", "pin U1.14"]
+cause = "CLK-5"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U10-NRST-Pad14)", "pin U10.14"]
+cause = "CLK-5"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U2-RUN-Pad26)", "pin U2.26"]
+cause = "CLK-5"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U3-NRST-Pad14)", "pin U3.14"]
+cause = "CLK-5"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U5-RUN-Pad26)", "pin U5.26"]
+cause = "CLK-5"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U6-NRST-Pad14)", "pin U6.14"]
+cause = "CLK-5"
 
 [[finding]]
 check = "IO-1"

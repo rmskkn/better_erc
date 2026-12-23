@@ -51,14 +51,17 @@ subjects = ["net /VMID", "part R6", "part R7"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R1", "part R2"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R3", "part R4"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R6", "part R7"]
+cause = "IO-16"
 
 [[finding]]
 check = "SHORT-2"

@@ -59,6 +59,7 @@ subjects = ["net /+3V3"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /CAN_TX", "pin U10.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-13"
@@ -67,6 +68,7 @@ subjects = ["net /HUB2_RESET", "pin U12.26"]
 [[finding]]
 check = "IO-13"
 subjects = ["net /HUB_RESET", "pin U8.26"]
+cause = "MUX-4"
 
 [[finding]]
 check = "IO-8"
@@ -119,14 +121,17 @@ subjects = ["net /STATUS", "pin U3.10"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /FLASH_CS", "pin U9.1"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /HUB2_RESET", "pin U12.26"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /HUB_RESET", "pin U8.26"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "RAIL-5"

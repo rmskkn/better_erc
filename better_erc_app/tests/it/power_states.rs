@@ -139,6 +139,8 @@ fn a_text_that_is_no_voltage_is_refused_in_the_dialog() {
     let (mut h, file) = open_copy("states-wrong", "");
     open_picker(&mut h, "Everything on");
     click(&mut h, "New state…");
+    enter(&mut h, NAME_FIELD, "sleep");
+    click(&mut h, "+3V3_SENS is off");
     enter(&mut h, "Voltage of +3V3", "three");
     h.get_by_label_contains("\"three\" is not a number of volts");
     enter(&mut h, "Another net for the power state", "NO_SUCH_NET");

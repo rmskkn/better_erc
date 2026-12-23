@@ -31,10 +31,12 @@ subjects = ["net GND", "net GNDA"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /AIN0", "pin U1.5"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /AIN2", "pin U3.5"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "PIN-4"

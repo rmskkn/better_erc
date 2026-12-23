@@ -129,22 +129,37 @@ fn text_lists_the_related_subjects() {
     assert_eq!(stdout(&again).matches("related:").count(), 1);
 }
 
-/// The logic-3 test schematic: five IO-1 warnings, one per floating input
+/// The logic-3 test schematic: five IO-1 warnings, one per floating input, and an IO-12 for one of the inputs
 fn logic3() -> PathBuf {
     sources().join("logic-3_fan_out.kicad_sch")
 }
 
-/// Text merges repeats: the first three IO-1 warnings in full, the other two as one line naming their pins
+/// The ids of all findings and candidates in the JSON report
+fn all_ids(report: &Value) -> Vec<String> {
+    let lists = ["findings", "candidates"].map(|k| report[k].as_array().unwrap());
+    let all = lists.into_iter().flatten();
+    all.map(|f| format!("#{}", f["short_id"].as_str().unwrap()))
+        .collect()
+}
+
+/// Whether `id` is a word of the text: ids can start alike (`#qc6`, `#qc6v`)
+fn names(text: &str, id: &str) -> bool {
+    text.split(|c: char| c.is_whitespace() || ":`".contains(c))
+        .any(|w| w == id)
+}
+
+/// Five warnings that say the same are one block: the message once, and each finding by its id and its pin
 #[test]
-fn text_merges_repeats() {
+fn similar_findings_are_one_block() {
     let out = berc(&["check", logic3().to_str().unwrap(), "--only", "IO-1"]);
     assert_eq!(code(&out), 0, "{}", stderr(&out));
     matches_snapshot(&stdout(&out), "check_logic-3_merged.txt");
-    assert!(
-        stdout(&out).contains("\n  warning    IO-1           2 more of the same: U9.3, U9.5\n"),
-        "{}",
-        stdout(&out)
-    );
+    let text = stdout(&out);
+    assert!(text.contains("  warning    IO-1 (5) "), "{text}");
+    assert_eq!(text.matches("the input floats").count(), 1, "{text}");
+    for pin in ["U6.3", "U7.3", "U8.3", "U9.3", "U9.5"] {
+        assert!(text.contains(pin), "{pin}: {text}");
+    }
 }
 
 /// `--no-merge` shows every finding in full, as JSON has them; the last flag of `--merge` and `--no-merge` wins
@@ -155,86 +170,219 @@ fn no_merge_shows_every_finding() {
     let out = berc(&[&args[..], &["--no-merge"]].concat());
     assert_eq!(code(&out), 0, "{}", stderr(&out));
     matches_snapshot(&stdout(&out), "check_logic-3_no_merge.txt");
-    assert!(!stdout(&out).contains("more of the same"));
-    let ids: Vec<String> = json(&berc(&[&args[..], &["--format", "json"]].concat()))["findings"]
-        .as_array()
-        .unwrap()
-        .iter()
-        .map(|f| format!("#{} ", f["short_id"].as_str().unwrap()))
-        .collect();
+    let ids = all_ids(&json(&berc(&[&args[..], &["--format", "json"]].concat())));
     assert_eq!(ids.len(), 5);
-    for id in &ids {
-        assert!(stdout(&out).contains(id.as_str()), "{id}");
-    }
+    let lines = stdout(&out);
+    assert_eq!(lines.lines().filter(|l| is_finding_line(l)).count(), 5);
     let again = berc(&[&args[..], &["--no-merge", "--merge"]].concat());
-    assert!(stdout(&again).contains("2 more of the same"));
+    assert!(stdout(&again).contains("IO-1 (5)"));
 }
 
-/// Merging changes only what text and Markdown show: the exit code, the counts, JSON and SARIF keep every finding
+/// Nothing hides behind a count: text and Markdown name every finding, in blocks or not, and the exit code, the
+/// counts, JSON and SARIF are the same
 #[test]
-fn merging_keeps_counts_exit_code_and_machine_formats() {
+fn every_format_names_every_finding() {
     let p = sources().join("test_schematics.kicad_sch");
     let args = ["check", p.to_str().unwrap(), "--fail-on", "suggestion"];
-    let merged = berc(&args);
-    let full = berc(&[&args[..], &["--no-merge"]].concat());
-    assert_eq!(code(&merged), code(&full));
+    let run = |more: &[&str]| berc(&[&args[..], more].concat());
+    let blocks = run(&[]);
+    let full = run(&["--no-merge"]);
+    assert_eq!(code(&blocks), code(&full));
     let summary = |o: &Output| {
         let text = stdout(o);
         let line = text.lines().last().unwrap().to_owned();
         line.split(" · ").next().unwrap().to_owned()
     };
-    assert_eq!(summary(&merged), summary(&full));
-    let text = stdout(&merged);
-    let line = text.lines().last().unwrap();
-    let v = json(&berc(&[&args[..], &["--format", "json"]].concat()));
-    let findings = v["findings"].as_array().unwrap();
-    let rests: Vec<&str> = text
-        .lines()
-        .filter(|l| l.contains(" more of the same"))
-        .collect();
-    let folded: usize = rests
-        .iter()
-        .map(|l| {
-            let head = &l[..l.find(" more of the same").unwrap()];
-            head.rsplit(' ').next().unwrap().parse::<usize>().unwrap()
-        })
-        .sum();
-    assert!(folded > 0, "{text}");
+    assert_eq!(summary(&blocks), summary(&full));
+    let v = json(&run(&["--format", "json"]));
+    let ids = all_ids(&v);
+    let folded = v["summary"]["folded"].as_u64().unwrap();
+    assert!(folded > 0);
     assert!(
-        line.contains(&format!(" · {folded} merged (--no-merge shows all) · ")),
-        "{line}"
+        summary(&blocks).ends_with(&format!(", {folded} under their cause")),
+        "{}",
+        summary(&blocks)
     );
-    assert!(
-        rests.iter().any(|l| l.contains(" others")),
-        "a long subject list is cut: {rests:?}"
-    );
-    assert!(
-        rests
-            .iter()
-            .any(|l| l.contains(" more of the same (17 parts): R301, R302")),
-        "more parts than findings are counted: {rests:?}"
-    );
-    let shown = text.lines().filter(|l| is_finding_line(l)).count();
-    // The text shows the candidates too, in a list of their own
-    let listed = findings.len() + v["candidates"].as_array().unwrap().len();
-    assert_eq!(shown + folded, listed);
-    let shown_full = stdout(&full).lines().filter(|l| is_finding_line(l)).count();
-    assert_eq!(shown_full, listed);
-    let sarif = json(&berc(&[&args[..], &["--format", "sarif"]].concat()));
+    let md = stdout(&run(&["--format", "md"]));
+    let md_full = stdout(&run(&["--format", "md", "--no-merge"]));
+    for text in [&stdout(&blocks), &stdout(&full), &md, &md_full] {
+        for id in &ids {
+            assert!(names(text, id), "{id} is missing: {text}");
+        }
+        assert_eq!(text.matches("eads to ").count() as u64, folded);
+    }
+    assert!(stdout(&blocks).lines().count() < stdout(&full).lines().count());
+    let sarif = json(&run(&["--format", "sarif"]));
     assert_eq!(
         sarif["runs"][0]["results"].as_array().unwrap().len(),
-        listed
+        ids.len()
     );
-    let md = stdout(&berc(&[&args[..], &["--format", "md"]].concat()));
-    assert!(md.contains(" more of the same | "), "{md}");
+}
+
+/// A copy of a test schematic, with its project file, where each text of `edits` is replaced by the other
+fn edited(name: &str, schematic: &str, edits: &[(&str, &str)]) -> String {
+    let dir = scratch(name);
+    let source = sources().join(format!("{schematic}.kicad_sch"));
+    let mut text = std::fs::read_to_string(source).unwrap();
+    for (from, to) in edits {
+        assert!(text.contains(from), "{from} is not in {schematic}");
+        text = text.replace(from, to);
+    }
+    let project = sources().join(format!("{schematic}.berc.toml"));
+    if project.is_file() {
+        std::fs::copy(project, dir.join("board.berc.toml")).unwrap();
+    }
+    let path = dir.join("board.kicad_sch");
+    std::fs::write(&path, text).unwrap();
+    path.to_str().unwrap().to_owned()
+}
+
+/// The finding of `check` about `subject`
+fn finding<'v>(report: &'v Value, check: &str, subject: &str) -> &'v Value {
+    let all = report["findings"].as_array().unwrap();
+    let is_it = |f: &&Value| {
+        let mut subjects = f["subjects"].as_array().unwrap().iter();
+        f["check"] == check && subjects.any(|s| s["name"] == subject)
+    };
+    all.iter()
+        .find(is_it)
+        .unwrap_or_else(|| panic!("no {check} on {subject}: {all:#?}"))
+}
+
+/// A 3.3 V regulator on a rail named for 3.6 V, fed from 3.5 V (RAIL-3, a warning, and RAIL-9, an error): one finding,
+/// as severe as the worse, until its cause is waived or not checked. The exit code never depends on it.
+#[test]
+fn a_wrong_regulator_is_one_finding() {
+    let p = edited(
+        "wrong-regulator",
+        "rail-9_no_headroom",
+        &[("+3V3_B", "+3V6_B")],
+    );
+    let check = |more: &[&str]| berc(&[&["check", &p][..], more].concat());
+    let both = ["--only", "RAIL-3,RAIL-9"];
+    let report = |more: &[&str]| json(&check(&[more, &["--format", "json"]].concat()));
+
+    let v = report(&both);
+    let cause = finding(&v, "RAIL-3", "U2");
+    let folded = finding(&v, "RAIL-9", "U2");
+    assert_eq!(cause["severity"], "error");
+    assert_eq!(cause["own_severity"], "warning");
+    assert_eq!(folded["folded_into"]["fingerprint"], cause["fingerprint"]);
+    assert_eq!(folded["folded_into"]["short_id"], cause["short_id"]);
+    assert_eq!(v["summary"]["errors"], 3, "with U1 and U3");
+    assert_eq!(v["summary"]["warnings"], 0);
+    assert_eq!(v["summary"]["folded"], 1);
+    let id = |f: &Value| format!("#{}", f["short_id"].as_str().unwrap());
+    let text = stdout(&check(&both));
+    let leads = format!("leads to error RAIL-9 {}: U2 makes", id(folded));
+    assert!(text.contains(&leads), "{text}");
+    assert!(text.contains("(warning by itself)"), "{text}");
+    let sarif = json(&check(&[&both[..], &["--format", "sarif"]].concat()));
+    let results = sarif["runs"][0]["results"].as_array().unwrap();
+    assert_eq!(results.len(), 4);
+    let marked = results
+        .iter()
+        .filter(|r| r["properties"]["folded_into"]["fingerprint"] == cause["fingerprint"]);
+    assert_eq!(marked.count(), 1);
+
+    // By its id the cause brings its consequence, the consequence comes alone
+    let v = report(&["--only", &id(cause)]);
+    assert_eq!(v["findings"].as_array().unwrap().len(), 2);
+    let v = report(&["--only", &id(folded)]);
+    assert_eq!(v["findings"].as_array().unwrap().len(), 1);
+    assert!(v["findings"][0]["folded_into"].is_null());
+
+    // Without its cause it stands on its own
+    let v = report(&["--only", "RAIL-9"]);
+    assert!(finding(&v, "RAIL-9", "U2")["folded_into"].is_null());
+    assert_eq!(v["summary"]["errors"], 3);
+
+    // A baseline knows both, and fails nothing
+    let baseline = Path::new(&p).with_file_name("baseline.json");
+    std::fs::write(&baseline, report(&both).to_string()).unwrap();
+    let against = check(&[&both[..], &["--baseline", baseline.to_str().unwrap()]].concat());
+    assert_eq!(code(&against), 0, "{}", stdout(&against));
+    assert!(stdout(&against).contains("0 new, 4 unchanged, 0 fixed"));
+
+    // A waived cause is no cause
+    let waive = |finding: &str| {
+        let who = ["--who", "Jane Doe", "--reason", "accepted"];
+        let out = berc(&[&["waive", &p, finding][..], &who].concat());
+        assert_eq!(code(&out), 0, "{}", stderr(&out));
+    };
+    waive(&id(cause));
+    let v = report(&both);
+    assert_eq!(finding(&v, "RAIL-3", "U2")["severity"], "warning");
+    assert!(finding(&v, "RAIL-9", "U2")["folded_into"].is_null());
+    assert_eq!(v["summary"]["errors"], 3);
+    assert_eq!(v["summary"]["waived"], 1);
+    waive(&id(folded));
+    let v = report(&both);
+    assert_eq!(v["summary"]["errors"], 2);
+    assert_eq!(v["summary"]["waived"], 2);
+}
+
+/// A waiver of a consequence keeps working while it is folded: its error no longer raises the cause
+#[test]
+fn a_waived_consequence_raises_nothing() {
+    let p = edited(
+        "waived-consequence",
+        "rail-9_no_headroom",
+        &[("+3V3_B", "+3V6_B")],
+    );
+    let out = berc(&[
+        "waive",
+        &p,
+        "RAIL-9:net +3V5|net +3V6_B|part U2",
+        "--who",
+        "Jane Doe",
+        "--reason",
+        "accepted",
+    ]);
+    assert_eq!(code(&out), 0, "{}", stderr(&out));
+    let args = ["check", &p, "--only", "RAIL-3,RAIL-9", "--format", "json"];
+    let v = json(&berc(&args));
+    assert_eq!(finding(&v, "RAIL-3", "U2")["severity"], "warning");
+    let folded = finding(&v, "RAIL-9", "U2");
+    assert_eq!(folded["folded_into"]["check"], "RAIL-3");
+    assert_eq!(folded["waiver"]["status"], "applied");
+    let s = &v["summary"];
+    assert_eq!((&s["errors"], &s["warnings"]), (&2.into(), &1.into()));
+    assert_eq!((&s["waived"], &s["folded"]), (&1.into(), &0.into()));
+}
+
+/// The reset of a USB hub on a pin that is the controller's own reset (MUX-4): the hub stays in reset (IO-13), and
+/// so no host reaches the bootloader (BOOT-6)
+#[test]
+fn a_reset_pin_as_gpio_is_the_root_of_its_consequences() {
+    let p = edited(
+        "reset-as-gpio",
+        "boot-6_blocked_bootloader",
+        &[
+            (
+                r#"(name "PC13" (effects (font (size 1.27 1.27)))) (number "1""#,
+                r#"(name "PF2" (effects (font (size 1.27 1.27)))) (number "10""#,
+            ),
+            (r#"(pin "1" (uuid"#, r#"(pin "10" (uuid"#),
+        ],
+    );
+    let v = json(&berc(&[
+        "check",
+        &p,
+        "--only",
+        "MUX-4,BOOT-6,IO-13",
+        "--format",
+        "json",
+    ]));
+    let root = &finding(&v, "MUX-4", "U1.10")["fingerprint"];
+    for (check, subject) in [("BOOT-6", "U1"), ("IO-13", "U6.26")] {
+        let f = finding(&v, check, subject);
+        assert_eq!(&f["folded_into"]["fingerprint"], root, "{check}");
+    }
     assert!(
-        md.contains(&format!(" · {folded} merged (`--no-merge` shows all) · ")),
-        "{md}"
+        finding(&v, "BOOT-6", "U2")["folded_into"].is_null(),
+        "behind a switch, for another reason"
     );
-    let md_full = stdout(&berc(
-        &[&args[..], &["--format", "md", "--no-merge"]].concat(),
-    ));
-    assert!(!md_full.contains("more of the same"));
 }
 
 /// The style checks' findings come after all others under their own heading, folded in Markdown; JSON keeps one list
@@ -282,7 +430,7 @@ fn style_findings_are_a_group_of_their_own() {
 fn project_defaults_to_the_current_directory() {
     let dir = scratch("check_bare");
     std::fs::copy(i2c1(), dir.join("i2c-1_no_pull_ups.kicad_sch")).unwrap();
-    let out = berc_in(&dir, &["check", "--only", "I2C"]);
+    let out = berc_in(&dir, &["check", "--only", "I2C", "--no-merge"]);
     assert_eq!(code(&out), 1, "{}", stderr(&out));
     let text = stdout(&out);
     assert!(text.starts_with("i2c-1_no_pull_ups (kicad: "), "{text}");

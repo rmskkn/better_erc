@@ -112,7 +112,9 @@ The exit code is then 3. `--require` takes need names, repeated or comma-separat
 
 In SARIF, each catalogue check is one rule, and each finding is a result located at the schematic file and the line of its symbol, or at the file alone where no line is known. Severities map as error to `error`, warning to `warning` and suggestion to `note`.
 
-Text and Markdown merge repeats: of each check and severity, the first three findings appear in full and the rest share one `more of the same` line or table row. JSON and SARIF always list every finding, since scripts, baselines and code scanning read them. The exit code counts every finding either way.
+Text and Markdown show findings of one check that say the same as one block or table row, with every finding named in it, and a finding that [follows from another](start.md#when-one-mistake-causes-several-findings) under its cause. JSON and SARIF list every finding by itself, since scripts, baselines and code scanning read them. There a consequence carries `folded_into`, the check, fingerprint and id of its cause, and a finding raised by a consequence carries `own_severity`, what its own check gave it. The counts in `summary` leave the consequences out; `folded` says how many there are.
+
+The exit code judges every finding by its own severity, under a cause or not, and a baseline compares every finding.
 
 The Markdown summary starts with the counts and a table of the findings, and folds the notes into a `<details>` block:
 
@@ -147,7 +149,7 @@ berc check [PROJECT] [--variant V] [--only CAT,ID] [--format text|json|sarif|md]
 |---|---|
 | `PROJECT` | the current directory by default; else a directory with one design in it (its `.kicad_pro`), or a design file: `.kicad_pro`, `.kicad_sch`, a KiCad netlist, Altium EDIF, OrCAD pstxnet, a PnP file |
 | `--variant V` | check this variant, with its DNP flags and field overrides, instead of the base design |
-| `--only CAT,ID` | only these categories and check IDs (`I2C,BOM-5`); a finding id (`#k3f`) keeps only that finding |
+| `--only CAT,ID` | only these categories and check IDs (`I2C,BOM-5`); a finding id (`#k3f`) keeps only that finding and what follows from it |
 | `--format` | `text`, `json`, `sarif` or `md` |
 | `--baseline FILE` | a previous JSON report: only new findings fail |
 | `--fail-on` | the severity that fails the run: `error` (default), `warning` or `suggestion` |
@@ -156,7 +158,7 @@ berc check [PROJECT] [--variant V] [--only CAT,ID] [--format text|json|sarif|md]
 | `--theme FILE` | a KiCad colour theme ([DRAW-42](checks/draw/draw-42.md) judges colours on it), repeatable |
 | `--units` | positions and lengths in messages in `mm` (default), `mil` or `in`; over the project file's `[report] units` |
 | `--no-related` | leave out the parts and nets a message names besides its subjects (the `related:` line); JSON always has them |
-| `--no-merge` | show every finding in full in text and Markdown; by default the findings of one check and severity past the first three share one `more of the same` line |
+| `--no-merge` | show every finding in full in text and Markdown; by default the findings of one check that say the same are one block |
 
 `--state` is reserved for a named power state and refused until the project file can name one.
 
