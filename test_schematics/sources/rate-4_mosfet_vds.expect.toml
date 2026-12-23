@@ -35,18 +35,22 @@ subjects = ["net /CTRL", "pin Q1.1", "pin Q2.1", "pin Q3.1", "pin Q4.1", "pin Q5
 [[finding]]
 check = "IO-1"
 subjects = ["net /HI7", "pin Q7.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /HI9", "pin Q9.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /LO7", "pin Q8.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /LO9", "pin Q10.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-11"
@@ -95,6 +99,7 @@ subjects = ["net /DIV5", "part R3", "part R4"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +24V", "part R3", "part R4"]
+cause = "IO-16"
 
 [[finding]]
 check = "NAME-7"

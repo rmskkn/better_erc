@@ -35,6 +35,7 @@ subjects = ["part J9"]
 [[finding]]
 check = "CONN-16"
 subjects = ["part J9", "pin J9.6"]
+cause = "USB-4"
 
 [[finding]]
 check = "CONN-2"
@@ -331,14 +332,17 @@ subjects = ["net /VBUS_7", "pin J7.1"]
 [[finding]]
 check = "RAIL-1"
 subjects = ["net /12V_3", "part U3"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "RAIL-1"
 subjects = ["net /12V_6", "part U6"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "RAIL-1"
 subjects = ["net /12V_8", "part U8"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "TEST-1"

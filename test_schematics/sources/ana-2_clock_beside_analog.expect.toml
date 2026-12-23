@@ -58,6 +58,7 @@ subjects = ["net /SENSE_E", "part R10", "part R9"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R10", "part R9"]
+cause = "IO-16"
 
 [[finding]]
 check = "LIB-5"
@@ -70,6 +71,7 @@ subjects = ["net /FLASH_CS", "part U2"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /FLASH_CS", "pin U2.1"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "RAIL-19"

@@ -51,6 +51,7 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /OE7", "pin X7.1"]
+cause = "IO-12"
 
 [[finding]]
 check = "IO-1"
@@ -71,6 +72,7 @@ subjects = ["net /STBY2", "part X2"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /STBY2", "pin X2.1"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "RAIL-5"

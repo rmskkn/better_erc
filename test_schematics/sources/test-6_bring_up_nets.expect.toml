@@ -79,10 +79,12 @@ subjects = ["net /RESET_B", "part U5"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /RESET_A", "pin U2.3"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /RESET_B", "pin U5.3"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "RAIL-5"

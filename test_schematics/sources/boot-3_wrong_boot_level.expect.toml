@@ -135,14 +135,17 @@ subjects = ["net /+3V3"]
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U2-NRST-Pad14)", "pin U2.14"]
+cause = "CLK-5"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U4-RUN-Pad26)", "pin U4.26"]
+cause = "CLK-5"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U8-RUN-Pad26)", "pin U8.26"]
+cause = "CLK-5"
 
 [[finding]]
 check = "IO-16"
@@ -159,18 +162,22 @@ subjects = ["net /STRAP", "part R3", "part R4"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net /+3V3", "part R11", "part R12"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net /+3V3", "part R13", "part R15"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net /+3V3", "part R14", "part R15"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net /+3V3", "part R3", "part R4"]
+cause = "IO-16"
 
 [[finding]]
 check = "LIB-7"
@@ -211,10 +218,12 @@ subjects = ["net /GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"

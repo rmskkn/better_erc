@@ -60,26 +60,32 @@ subjects = ["net GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL_A"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL_B"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL_C"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA_A"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA_B"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA_C"]
+cause = "DBG-18"
 
 [[not_run]]
 check = "BAT-5"

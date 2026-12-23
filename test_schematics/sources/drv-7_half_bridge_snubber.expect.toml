@@ -43,18 +43,22 @@ subjects = ["net /SW1", "part U1"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /HG_A", "pin Q1.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /HG_B", "pin Q3.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /LG_A", "pin Q2.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /LG_B", "pin Q4.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-11"

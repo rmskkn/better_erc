@@ -55,6 +55,7 @@ subjects = ["net +5V"]
 [[finding]]
 check = "DEC-10"
 subjects = ["net +3V3"]
+cause = "RAIL-5"
 
 [[finding]]
 check = "DEC-7"
@@ -124,34 +125,42 @@ subjects = ["net GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /DDC1_SCL"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /DDC1_SDA"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /DDC2_SCL"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /DDC2_SDA"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /DDC3_SCL"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /DDC3_SDA"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /DDC4_SCL"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /DDC4_SDA"]
+cause = "DBG-18"
 
 [[finding]]
 check = "WIRE-14"

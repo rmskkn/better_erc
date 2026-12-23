@@ -15,10 +15,12 @@ subjects = ["net +5V"]
 [[finding]]
 check = "DEC-10"
 subjects = ["net +3V3"]
+cause = "RAIL-5"
 
 [[finding]]
 check = "DEC-10"
 subjects = ["net +5V"]
+cause = "RAIL-5"
 
 [[finding]]
 check = "DEC-7"
@@ -31,10 +33,12 @@ subjects = ["net +5V", "part U2"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /CAN1_TX", "pin U1.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /CAN2_TX", "pin U2.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "LVL-7"

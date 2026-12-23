@@ -23,14 +23,17 @@ subjects = ["net VDIV_MID", "part R104", "part R105"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R102", "part R103"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R104", "part R105"]
+cause = "IO-16"
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R202", "part R203"]
+cause = "IO-16"
 
 [[finding]]
 check = "NAME-6"

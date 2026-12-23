@@ -43,6 +43,7 @@ subjects = ["net +5V0_USBIN"]
 [[finding]]
 check = "DEC-10"
 subjects = ["net +5V0_FLT"]
+cause = "RAIL-5"
 
 [[finding]]
 check = "DEC-4"
@@ -60,6 +61,7 @@ subjects = ["net +5V0_USBIN", "part FB1"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /EN_SW", "pin Q1.1"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-11"
