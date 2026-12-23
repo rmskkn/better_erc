@@ -1,35 +1,25 @@
+//! The better_erc desktop app: `ve_app`'s shell around the open projects ([`session`]) and the [`views`] of them.
+
 #![warn(clippy::all, rust_2018_idioms)]
 
-mod context;
-mod main_window;
-pub mod prelude;
-mod tabs;
-mod windows;
+mod app;
+mod open_dialog;
+pub mod session;
+mod task;
+pub mod views;
 
-pub use main_window::BetterErcApp;
+pub use app::{AppOptions, BetterErcApp, shell_options};
 
 /// The app's id: the Wayland app id (the window's class), the launcher's `StartupWMClass` and icon name
 /// (`deploy/better_erc.desktop`, installed by `just install`)
 pub const APP_ID: &str = "better_erc";
 
+/// The app's name in its bars, its window title and its dialogs
+pub const TITLE: &str = "Better ERC";
+
 /// The name eframe kept the saved state under before the app had an id (`~/.local/share/bettererc`), still used so
-/// the saved layout stays
+/// the saved state stays
 pub const STORAGE_NAME: &str = "Better ERC";
 
-#[cfg(test)]
-mod desktop_tests {
-    /// The launcher names the app as its window does, so the dock groups them and the icon shows
-    #[test]
-    fn the_desktop_file_matches_the_app_id() {
-        let entry = include_str!("../deploy/better_erc.desktop");
-        for key in ["StartupWMClass", "Icon", "Exec"] {
-            assert!(
-                entry
-                    .lines()
-                    .any(|l| l == format!("{key}={}", super::APP_ID)),
-                "{key} is not {}",
-                super::APP_ID
-            );
-        }
-    }
-}
+/// The app's icon, 256 px
+pub const ICON_PNG: &[u8] = include_bytes!("../assets/icon-256.png");

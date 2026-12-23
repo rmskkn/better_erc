@@ -35,7 +35,7 @@ members = [
 ]
 
 [profile.release]
-opt-level = 2 # fast and small wasm
+opt-level = 2 # fast and small
 
 # just install: release, but incremental so a rebuild after a small change is quick
 [profile.deploy]

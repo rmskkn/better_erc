@@ -2,7 +2,12 @@
 id: APP-1
 title: App window
 status: done
-summary: Egui app with tiles, tabs, menu bar and debug window, on the vhrd_egui stack.
+summary: "Desktop app on the `ve_app` shell of vhrd_egui: bars, side panels, tiles of views, settings, about and debug windows."
 code:
-  - better_erc_app/src
+  - better_erc_app/src/app.rs
 ---
+
+`better_erc PATH...` opens designs. The open projects, with their names and power states, open again at the next
+start. *File* opens files, a folder, or one design from several netlist files, reloads and closes. The state of a start
+that died before its first frame is moved aside. The app draws without vsync on Wayland, so a window on a hidden
+workspace never blocks.
