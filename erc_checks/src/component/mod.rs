@@ -12,6 +12,7 @@ pub(crate) mod dielectric;
 use crate::Ctx;
 use crate::finding::Finding;
 use crate::meta::{CheckMeta, Param, Severity};
+use erc_analysis::power::{GroundKind, Power};
 use erc_analysis::value::format_si;
 use erc_model::{PartId, natural_cmp};
 use erc_model::{Provenance, Subject, Unit, Value, Written};
@@ -246,9 +247,24 @@ pub(crate) struct Working {
     pub nets: Vec<erc_model::NetId>,
 }
 
+/// Whether two grounds are the sides of an isolation barrier
+fn across_grounds(power: &Power, a: erc_model::NetId, b: erc_model::NetId) -> bool {
+    let isolated = |n| {
+        power
+            .grounds
+            .get(&n)
+            .is_some_and(|g| g.kind == GroundKind::Isolated)
+    };
+    let group = |n| power.ground_group(n).map(|g| &g.grounds);
+    power.is_ground(a)
+        && power.is_ground(b)
+        && (isolated(a) || isolated(b))
+        && (group(a) != group(b) || group(a).is_none())
+}
+
 /// The working voltage of a two-terminal part: its `Vworking` field, else the larger difference between the
 /// voltages of its two nets (a rail's range when the project states one, 0 V for a ground). `None` when neither
-/// is known.
+/// is known, and between two grounds that nothing joins, one of them isolated: the barrier takes what no net states.
 pub(crate) fn working_voltage(cx: &Ctx, p: PartId) -> Option<Working> {
     let reference = &cx.board().part(p).designator;
     if let Some(f) = field(cx, p, "Vworking") {
@@ -274,6 +290,9 @@ pub(crate) fn working_voltage(cx: &Ctx, p: PartId) -> Option<Working> {
         return None;
     };
     let power = cx.power();
+    if across_grounds(power, a, b) {
+        return None;
+    }
     let range = |n: erc_model::NetId| -> Option<((f64, f64), Provenance)> {
         if power.is_ground(n) {
             return Some((
