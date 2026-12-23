@@ -35,7 +35,9 @@ const ARM_RESISTORS_MAX: usize = 3;
 const ONE_WAY_SHARE: f64 = 0.1;
 /// The pins an MCU's ADC takes its reference from, the first that the part has
 const MCU_REFERENCES: [&str; 3] = ["VREF+", "ADC_AVDD", "VDDA"];
-/// The current and the sense pins of KiCad's four-terminal `Device:R_Shunt`, each sense pin beside its current pin
+/// KiCad's symbols of a resistor with four terminals, without the library
+const FOUR_TERMINAL_SYMBOLS: [&str; 2] = ["R_Shunt", "R_Shunt_US"];
+/// The current and the sense pins of those symbols, each sense pin beside its current pin
 const FOUR_TERMINALS: [(&str, &str); 2] = [("1", "2"), ("4", "3")];
 /// The points of a line of the curve
 const CURVE_POINTS: usize = 101;
@@ -336,8 +338,9 @@ fn shunts(cx: &Circuit) -> Vec<Shunt> {
 /// The current and the sense nets of a small resistor with four terminals, which the conduction graph has no edge for
 fn four_terminals(cx: &Circuit, part: PartId) -> Option<([NetId; 2], [NetId; 2])> {
     let inst = cx.board().part(part);
+    let is_symbol = |name: &&str| inst.lib_id.ends_with(*name);
     let is_shunt = cx.classes.get(part).is_resistor()
-        && inst.lib_id.ends_with("R_Shunt")
+        && FOUR_TERMINAL_SYMBOLS.iter().any(is_symbol)
         && is_small(cx.values.get(part).value);
     if !is_shunt {
         return None;

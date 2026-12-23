@@ -485,15 +485,17 @@ fn a_shunt_with_four_terminals() {
         Pin::passive("3", "~", "/S-"),
         Pin::passive("4", "~", "/LOAD"),
     ];
-    let bench = Bench::new()
-        .part("R1", "Device:R_Shunt", "10m", &pins)
-        .field("R1", "Tolerance", "0%")
-        .current("/LOAD", 5.0);
-    let bench = ina(bench, "U1", "INA181A1", ["/S+", "/S-", "GND", "/OUT"]);
-    let entry = entry(load(bench, "/LOAD", "GND"));
-    assert_eq!(entry.title, "R1 with U1");
-    close(found(&entry, "Shunt voltage"), [50e-3; 3]);
-    close(found(&entry, "Output at the current"), [1.0; 3]);
+    for symbol in ["Device:R_Shunt", "Device:R_Shunt_US"] {
+        let bench = Bench::new()
+            .part("R1", symbol, "10m", &pins)
+            .field("R1", "Tolerance", "0%")
+            .current("/LOAD", 5.0);
+        let bench = ina(bench, "U1", "INA181A1", ["/S+", "/S-", "GND", "/OUT"]);
+        let entry = entry(load(bench, "/LOAD", "GND"));
+        assert_eq!(entry.title, "R1 with U1", "{symbol}");
+        close(found(&entry, "Shunt voltage"), [50e-3; 3]);
+        close(found(&entry, "Output at the current"), [1.0; 3]);
+    }
 }
 
 #[test]
