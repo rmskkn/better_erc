@@ -108,15 +108,17 @@ fn draw_row(
     out: &mut Vec<Request>,
 ) -> bool {
     row.set_hovered(focus.hovers(&item.members));
-    // The name puts its own request: with Ctrl it adds to the selection and opens nothing
+    // With Ctrl the name adds to the selection and opens nothing
+    let mut is_name_clicked = false;
     row.col(|ui| {
-        draw::name(ui, focus, &item.item, &item.members, out);
+        let name = draw::name(ui, focus, &item.item, &item.members, out);
+        is_name_clicked = name.clicked() && !ui.input(|i| i.modifiers.command);
     });
     row.col(|ui| standing(ui, &item.standing));
     row.col(|ui| interfaces(ui, &item.interfaces));
     row.col(|ui| findings(ui, item.findings.as_ref()));
     row.col(|ui| comment(ui, &item.standing));
-    row.response().clicked()
+    is_name_clicked || row.response().clicked()
 }
 
 /// The verdict in a word with its sign

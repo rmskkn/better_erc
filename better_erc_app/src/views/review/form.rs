@@ -32,6 +32,8 @@ pub(super) struct Form<'a> {
     pub(super) place: Option<usize>,
     /// How many rows the list has
     pub(super) shown: usize,
+    /// A verdict on the project is being written
+    pub(super) is_writing: bool,
 }
 
 impl Draft {
@@ -169,9 +171,16 @@ impl Form<'_> {
         let standing = &self.row.standing;
         let is_unknown = matches!(standing, Standing::Unknown(_));
         let unusable = "The review file cannot be used: the reason is above. Mend the file and reload the project";
+        let writing = "The review file is being written: wait until the project is read again";
+        // What keeps every button off, whatever it does
+        let why_none = match (is_unknown, self.is_writing) {
+            (true, _) => Some(unusable),
+            (_, true) => Some(writing),
+            _ => None,
+        };
         let why_off = |verdict: Verdict| {
-            if is_unknown {
-                return Some(unusable.to_owned());
+            if let Some(why) = why_none {
+                return Some(why.to_owned());
             }
             if verdict == Verdict::Comment && draft.comment().is_none() {
                 return Some("Write a comment first".to_owned());
@@ -214,10 +223,10 @@ impl Form<'_> {
                     act = Some(Act::Give(verdict));
                 }
             }
-            let why = match (is_unknown, review(standing)) {
-                (true, _) => Some(unusable.to_owned()),
-                (false, None) => Some(format!("This {one} has no verdict to take back")),
-                (false, Some(_)) => None,
+            let why = match (why_none, review(standing)) {
+                (Some(why), _) => Some(why.to_owned()),
+                (None, None) => Some(format!("This {one} has no verdict to take back")),
+                (None, Some(_)) => None,
             };
             let help = format!("Takes the verdict and its text out of the review file: the {one} is to review again");
             let back = ActionButton::new("Take back", help).disabled_because(why);

@@ -310,6 +310,69 @@ fn a_double_click_gives_one_verdict() {
     assert_eq!(given.iter().filter(|r| is_given(r)).count(), 1);
 }
 
+/// Two writes at once would leave either verdict
+#[test]
+fn a_reject_right_after_an_approve_does_not_race_it() {
+    let mut h = open("review-writing");
+    for (turn, name) in ["/A_SCL", "/A_SDA", "/B_SCL", "/B_SDA", "GND", "+3V3"]
+        .into_iter()
+        .enumerate()
+    {
+        open_item(&mut h, name);
+        h.get_by_label("Approve").click();
+        h.run_steps(2);
+        // Off until the write ends; by then the next item is open, and this rejects that one
+        h.get_by_label("Reject").click();
+        h.run_steps(2);
+        settle_until(&mut h, "the verdict", |h| {
+            row(h, Reviewed::Nets, name).standing != Standing::Open
+        });
+        // A verdict on a part shows that what was asked for before it is written
+        let parts = rows(&h, Reviewed::Parts);
+        let part = parts[turn].item.item.clone();
+        let give = ReviewEdit::Give {
+            item: part.clone(),
+            verdict: Verdict::Approved,
+            comment: None,
+            audience: None,
+        };
+        let session = h.state().session().clone();
+        session.apply([Request::Review(part.project, vec![give])]);
+        settle_until(&mut h, "the part's verdict", |h| {
+            ReviewFilter::Approved.shows(&rows(h, Reviewed::Parts)[turn])
+        });
+        let net = row(&h, Reviewed::Nets, name);
+        assert!(ReviewFilter::Approved.shows(&net), "{name}: {net:?}");
+    }
+}
+
+#[test]
+fn a_ctrl_click_on_a_name_opens_nothing() {
+    let mut h = open("review-ctrl");
+    open_item(&mut h, "/B_SCL");
+    type_comment(&mut h, "Of /B_SCL");
+    let name = h.get_all_by_label("/A_SCL").next().unwrap();
+    name.click_modifiers(egui::Modifiers::COMMAND);
+    settle(&mut h);
+    let [a, b] = ["/A_SCL", "/B_SCL"].map(|name| row(&h, Reviewed::Nets, name));
+    assert!(is_selected(&h, &a) && is_selected(&h, &b));
+    assert_eq!(comment(&h), "Of /B_SCL", "/B_SCL stays open");
+}
+
+#[test]
+fn a_text_that_was_deleted_again_hides_no_comment_of_the_file() {
+    let path = copy(DESIGN, "review-emptied", "");
+    let mut h = open_path(path.clone());
+    open_item(&mut h, "/A_SCL");
+    type_comment(&mut h, "x");
+    h.key_press(egui::Key::Backspace);
+    settle(&mut h);
+    assert_eq!(comment(&h), "");
+    write_some(&mut h, &path);
+    settle(&mut h);
+    assert_eq!(comment(&h), "Keep it away from the converter");
+}
+
 #[test]
 fn a_comment_needs_a_text_and_stays_on_the_item() {
     let mut h = open("review-comment");
@@ -380,6 +443,29 @@ fn a_reviewed_kind_leads_to_the_other() {
     h.get_by_label("Review the parts").click();
     settle(&mut h);
     h.get_by_label("12 of 12");
+}
+
+#[test]
+fn a_changed_net_is_not_said_to_have_a_verdict() {
+    let path = copy(DESIGN, "review-changed", "");
+    let mut h = open_path(path.clone());
+    let entries = rows(&h, Reviewed::Nets).into_iter().map(|row| Entry {
+        is_changed: row.item.name == "/A_SCL",
+        row,
+        verdict: "approved",
+        text: "",
+    });
+    let entries: Vec<Entry> = entries.collect();
+    write(&mut h, &path, &entries);
+    let session = h.state().session().clone();
+    let scope = session.focus().scope;
+    session.apply([Request::Filter(scope, ReviewFilter::Open.into())]);
+    settle(&mut h);
+    h.get_by_label("1 net changed since its verdict");
+    assert!(h.query_by_label("Every net has a verdict").is_none());
+    h.get_by_label("Review what changed").click();
+    settle(&mut h);
+    h.get_by_label("1 of 16");
 }
 
 #[test]
