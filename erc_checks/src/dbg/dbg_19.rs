@@ -37,6 +37,13 @@ static META: CheckMeta = CheckMeta {
     overlaps: &[],
     params: &[
         Param {
+            name: "series_resistor_min",
+            default: 100.0,
+            unit: "Ω",
+            doc: "a resistor in series with VTref up to this value is accepted: the probe's sense current drops next to nothing over it",
+            choices: &[],
+        },
+        Param {
             name: "series_resistor_max",
             default: 4700.0,
             unit: "Ω",
@@ -62,6 +69,8 @@ struct Header<'c, 'a> {
     supplies: BTreeSet<NetId>,
     /// The header's pins that are neither ground nor on a debug line, with their nets
     others: Vec<(PinId, NetId)>,
+    /// The same pins, one behind a small resistor from a rail with that rail in place of its net
+    reached: Vec<(PinId, NetId)>,
 }
 
 /// What the header has for VTref
@@ -87,9 +96,10 @@ impl Check for Dbg19 {
         &META
     }
 
-    /// Each connector that carries SWDIO and SWCLK, or TMS and TCK, of an MCU, SoC or FPGA. It needs a pin wired
-    /// straight to a supply of that part: a resistor in between, a rail of another voltage and no supply pin at all
-    /// are findings. So is a pin straight on another rail that the board makes itself, on a header for debug alone.
+    /// Each connector that carries SWDIO and SWCLK, or TMS and TCK, of an MCU, SoC or FPGA. It needs a pin on a
+    /// supply of that part, straight or behind a small resistor: a larger resistor in between, a rail of another
+    /// voltage and no supply pin at all are findings. So is a pin straight on another rail that the board makes itself,
+    /// on a header for debug alone.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let mut out = Vec::new();
         for target in programmable(cx) {
@@ -147,22 +157,34 @@ impl<'c, 'a> Header<'c, 'a> {
             .filter_map(|pin| Some((*pin, b.pin(*pin).net?)))
             .filter(|(_, net)| !cx.power().is_ground(*net))
             .collect();
-        Header {
+        let mut header = Header {
             cx,
             target,
             header,
             supplies: joined(cx, supply_nets),
             others,
-        }
+            reached: Vec::new(),
+        };
+        let accepted = cx.param(&META, "series_resistor_min");
+        header.reached = header
+            .others
+            .iter()
+            .map(|(pin, net)| match header.behind_resistor(*net) {
+                Some((_, ohms, rail)) if ohms <= accepted => (*pin, rail),
+                _ => (*pin, *net),
+            })
+            .collect();
+        header
     }
 
     fn vtref(&self) -> Vtref {
         let cx = self.cx;
-        if self.supplies.is_empty() || self.others.iter().any(|(_, n)| self.supplies.contains(n)) {
+        let on_supply = |(_, net): &(PinId, NetId)| self.supplies.contains(net);
+        if self.supplies.is_empty() || self.reached.iter().any(on_supply) {
             return Vtref::Good;
         }
-        let behind = self.others.iter().find_map(|(pin, net)| {
-            let (resistor, rail) = self.behind_resistor(*net)?;
+        let behind = self.reached.iter().find_map(|(pin, net)| {
+            let (resistor, _, rail) = self.behind_resistor(*net)?;
             Some(Vtref::Behind {
                 pin: *pin,
                 resistor,
@@ -170,7 +192,7 @@ impl<'c, 'a> Header<'c, 'a> {
             })
         });
         let direct: Vec<(PinId, NetId)> = self
-            .others
+            .reached
             .iter()
             .copied()
             .filter(|(_, net)| cx.power().is_rail(*net) && self.behind_resistor(*net).is_none())
@@ -191,9 +213,9 @@ impl<'c, 'a> Header<'c, 'a> {
         }
     }
 
-    /// The resistor that alone feeds a header pin's net from a rail, and that rail. The net must have no other use:
-    /// a reset or boot line with a pull-up has the target on it.
-    fn behind_resistor(&self, net: NetId) -> Option<(PartId, NetId)> {
+    /// The resistor that alone feeds a header pin's net from a rail, its ohms, and that rail. The net must have no
+    /// other use: a reset or boot line with a pull-up has the target on it.
+    fn behind_resistor(&self, net: NetId) -> Option<(PartId, f64, NetId)> {
         let (cx, b) = (self.cx, self.cx.board());
         if !functions(self.short_name(net)).is_empty() {
             return None;
@@ -218,7 +240,7 @@ impl<'c, 'a> Header<'c, 'a> {
                 Element::Resistor(Some(ohms))
                     if ohms > 0.0 && ohms <= ohms_max && cx.power().is_rail(rail) =>
                 {
-                    Some((edge.part, rail))
+                    Some((edge.part, ohms, rail))
                 }
                 _ => None,
             }
@@ -246,7 +268,7 @@ impl<'c, 'a> Header<'c, 'a> {
 
     /// Whether the header carries the debug port and power, and nothing else
     fn debug_only(&self) -> bool {
-        self.others
+        self.reached
             .iter()
             .all(|(_, net)| self.cx.power().is_rail(*net) || self.is_open_or_control(*net))
     }
@@ -304,7 +326,10 @@ impl<'c, 'a> Header<'c, 'a> {
                         b.part(*resistor).designator,
                         ohms.unwrap_or_default()
                     ))
-                    .fix("VTref straight on the target's supply; no resistor belongs in it")
+                    .fix(format!(
+                        "VTref straight on the target's supply, or through {} at most",
+                        format_si(cx.param(&META, "series_resistor_min"), Unit::Ohm)
+                    ))
             }
             Vtref::OtherRail { pin, rail } => {
                 let mut f = f
@@ -415,8 +440,9 @@ inventory::submit!(Registered(&Dbg19));
 mod tests {
     #[test]
     fn target_voltage_pins() {
-        // J1: VTref behind R1. J2: VTref on +3V3, the target on +1V8. J3: no supply pin. J4: right, but pin 6 is on +5V. Right:
-        // J5 (VTref behind a ferrite), J6 (10k is a pull-up beside a good VTref), J7 (an expansion header)
+        // J1: VTref behind 1k. J2: VTref on +3V3, the target on +1V8. J3: no supply pin. J4: right, but pin 6 is on +5V. Right:
+        // J5 (VTref behind a ferrite), J6 (10k is a pull-up beside a good VTref), J7 (an expansion header), J8 (VTref
+        // behind 100 Ω)
         let found = crate::testing::fingerprints(&super::Dbg19, "dbg-19_target_voltage");
         assert_eq!(
             found,
@@ -426,6 +452,21 @@ mod tests {
                 "DBG-19:part J3|part U3",
                 "DBG-19:part J4|pin J4.6",
             ],
+            "{found:?}"
+        );
+    }
+
+    /// 100 Ω is over a limit of 47 Ω, and its rail counts as VTref only up to the limit
+    #[test]
+    fn accepted_resistor_is_a_setting() {
+        let mut opts = crate::RunOptions::default();
+        opts.config
+            .params
+            .insert("DBG-19.series_resistor_min".into(), 47.0);
+        let found =
+            crate::testing::fingerprints_with(&super::Dbg19, "dbg-19_target_voltage", &opts);
+        assert!(
+            found.contains(&"DBG-19:part J8|part U8|pin J8.1".to_owned()),
             "{found:?}"
         );
     }

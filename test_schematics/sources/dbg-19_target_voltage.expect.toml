@@ -33,6 +33,10 @@ check = "CLK-7"
 subjects = ["net /NRST7", "pin U7.10"]
 
 [[finding]]
+check = "CLK-7"
+subjects = ["net /NRST8", "pin U8.10"]
+
+[[finding]]
 check = "CONN-2"
 subjects = ["net /NRST1", "pin J1.5", "pin U1.10"]
 
@@ -59,6 +63,10 @@ subjects = ["net /NRST6", "pin J6.5", "pin U6.10"]
 [[finding]]
 check = "CONN-2"
 subjects = ["net /NRST7", "pin J7.5", "pin U7.10"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /NRST8", "pin J8.5", "pin U8.10"]
 
 [[finding]]
 check = "CONN-2"
@@ -98,6 +106,10 @@ subjects = ["net /SWCLK7", "pin J7.3", "pin U7.36"]
 
 [[finding]]
 check = "CONN-2"
+subjects = ["net /SWCLK8", "pin J8.3", "pin U8.36"]
+
+[[finding]]
+check = "CONN-2"
 subjects = ["net /SWDIO1", "pin J1.2", "pin U1.35"]
 
 [[finding]]
@@ -125,6 +137,10 @@ check = "CONN-2"
 subjects = ["net /SWDIO7", "pin J7.2", "pin U7.35"]
 
 [[finding]]
+check = "CONN-2"
+subjects = ["net /SWDIO8", "pin J8.2", "pin U8.35"]
+
+[[finding]]
 check = "DBG-10"
 subjects = ["net /+3V3"]
 
@@ -146,7 +162,7 @@ subjects = ["part J4", "pin J4.6"]
 
 [[finding]]
 check = "DBG-3"
-subjects = ["part U1", "part U2", "part U3", "part U4", "part U5", "part U6", "part U7"]
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U5", "part U6", "part U7", "part U8"]
 
 [[finding]]
 check = "DBG-4"
@@ -170,7 +186,7 @@ subjects = ["net /+3V3"]
 
 [[finding]]
 check = "NAME-5"
-subjects = ["part J10", "part J7"]
+subjects = ["part J10", "part J8"]
 
 [[finding]]
 check = "PIN-4"

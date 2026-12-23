@@ -18,6 +18,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 ### Changed
 
 - `DRAW-13`: One finding per sheet lists all its symbols and pins. Waivers of the old findings must be renewed.
+- `DBG-19`: A series resistor of up to 100 Ω in VTref is accepted (`series_resistor_min`).
 
 ## [0.19.0] - 2026-12-23
 
