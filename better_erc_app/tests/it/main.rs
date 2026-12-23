@@ -4,5 +4,6 @@ mod draw;
 mod launcher;
 mod nets;
 mod panels;
+mod power;
 mod projects;
 mod support;
