@@ -217,7 +217,11 @@ fn each_input_counts() {
 #[test]
 fn what_no_source_states_is_unknown_with_the_reason() {
     let bench = Bench::new().resistor("R1", "10m", ["+12V", "/LOAD"]);
-    let bench = ina(bench, "U1", "BENCH-AMP", ["+12V", "/LOAD", "GND", "/OUT"]);
+    let bench = ina(bench, "U1", "BENCH-AMP", ["+12V", "/LOAD", "GND", "/OUT"]).field(
+        "U1",
+        "MPN",
+        "BENCH-AMP",
+    );
     let entry = entry(load(bench, "/LOAD", "GND"));
     let reason = |name: &str| reason(&figure(&entry, name).value).to_owned();
     for name in ["Current", "Shunt voltage", "Power", "Output at the current"] {
@@ -250,7 +254,11 @@ gain = { min = 9.0, typ = 10.0, max = 11.0, doc = "TEST p. 1" }
 out_headroom = { max = 0.3, doc = "TEST p. 1" }
 "#;
     let bench = exact(Bench::new(), "R1", "100m", ["+12V", "/LOAD"]).current("/LOAD", 1.0);
-    let bench = ina(bench, "U1", "BENCH-AMP", ["+12V", "/LOAD", "GND", "/OUT"]);
+    let bench = ina(bench, "U1", "BENCH-AMP", ["+12V", "/LOAD", "GND", "/OUT"]).field(
+        "U1",
+        "MPN",
+        "BENCH-AMP",
+    );
     let entry = entry(load(bench, "/LOAD", "GND").part_file("bench.toml", data));
     // 0.1 V times 9, 10 and 11; 3.0 V over 1.1, 1.0 and 0.9 V for each ampere
     close(found(&entry, "Output at the current"), [0.9, 1.0, 1.1]);
