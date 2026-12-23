@@ -241,7 +241,12 @@ fn an_open_input_is_unknown_where_it_matters() {
 #[test]
 fn a_series_resistor_passes_the_signal() {
     let bench = Bench::new()
-        .part("J1", "Connector:Conn_01x01", "Conn", &[Pin::passive("1", "Pin_1", "/IN")])
+        .part(
+            "J1",
+            "Connector:Conn_01x01",
+            "Conn",
+            &[Pin::passive("1", "Pin_1", "/IN")],
+        )
         .resistor("R1", "33", ["/IN", "/IN_R"]);
     let bench = gate1(bench, "U1", "74LVC1G04", ["/IN_R", "/Y"]).build();
     let entry = bench.entry("logic", &[]);
@@ -273,7 +278,10 @@ fn outputs_against_each_other_have_no_level() {
     let bench = gate1(Bench::new(), "U1", "74LVC1G34", ["/A", "/Y"]);
     let bench = gate1(bench, "U2", "74LVC1G34", ["/B", "/Y"]);
     let entry = bench.build().entry("logic", &[]);
-    assert_eq!(rows(&entry), ["0 0 0", "0 1 unknown", "1 0 unknown", "1 1 1"]);
+    assert_eq!(
+        rows(&entry),
+        ["0 0 0", "0 1 unknown", "1 0 unknown", "1 1 1"]
+    );
     let Cell::Value { value } = &table(&entry, "Truth table").rows[1][2] else {
         panic!("a level is a value");
     };
@@ -362,17 +370,26 @@ fn other_parts_with_like_names_are_no_gates() {
         ("74xx:74HC595", "74HC595", "8-bit shift register"),
         ("74xx:74HC74", "74HC74", "Dual D flip-flop"),
         ("74xGxx:74LVC1T45", "74LVC1T45", "Single-bit transceiver"),
-        ("Power_Management:LM74700", "LM74700", "Ideal diode controller"),
+        (
+            "Power_Management:LM74700",
+            "LM74700",
+            "Ideal diode controller",
+        ),
         ("Driver_FET:TC4420", "TC4420", "MOSFET driver"),
         ("Driver_FET:X1", "X1", "2-input high-side and gate driver"),
-        ("Power_Management:X2", "X2", "Switch with drain and gate clamp"),
+        (
+            "Power_Management:X2",
+            "X2",
+            "Switch with drain and gate clamp",
+        ),
         ("Interface:X3", "X3", "Inverting line driver"),
     ];
     for (symbol, value, description) in cases {
         let pins = [Pin::input("1", "A", "/A"), Pin::output("2", "Y", "/Y")];
-        let bench = Bench::new()
-            .part("U1", symbol, value, &pins)
-            .field("U1", "Description", description);
+        let bench =
+            Bench::new()
+                .part("U1", symbol, value, &pins)
+                .field("U1", "Description", description);
         assert_eq!(titles(&bench.build()), Vec::<String>::new(), "{value}");
     }
 }

@@ -1165,20 +1165,33 @@ impl<'a> Wiring<'a> {
         let name = cx.net_name(tied.root());
         let first = *tied.power.first()?;
         let rail = cx.net_name(first);
-        let grounds = tied.power.iter().filter(|n| cx.power.is_ground(**n)).count();
+        let grounds = tied
+            .power
+            .iter()
+            .filter(|n| cx.power.is_ground(**n))
+            .count();
         let (level, why) = if grounds > 0 && grounds < tied.power.len() {
             let why = format!("{name} is tied to a rail and to a ground.");
             (Level::Unknown, why)
         } else if grounds > 0 {
-            (Level::Low, format!("{name} is always 0: it is on the ground {rail}."))
+            (
+                Level::Low,
+                format!("{name} is always 0: it is on the ground {rail}."),
+            )
         } else if is_driven {
             // A gate may feed what counts as a rail
             return None;
         } else if let Some(state) = cx.state.filter(|state| state.is_off(first)) {
             let state = &state.name;
-            (Level::Unknown, format!("{rail} has no supply in the power state `{state}`."))
+            (
+                Level::Unknown,
+                format!("{rail} has no supply in the power state `{state}`."),
+            )
         } else {
-            (Level::High, format!("{name} is always 1: it is on the rail {rail}."))
+            (
+                Level::High,
+                format!("{name} is always 1: it is on the rail {rail}."),
+            )
         };
         Some(Source::Fixed(level, why))
     }
@@ -1601,10 +1614,7 @@ impl<'a> Group<'a> {
             .iter()
             .map(|pin| self.level(*pin, levels))
             .collect();
-        (
-            function.output(&inputs),
-            function.stage == Stage::OpenDrain,
-        )
+        (function.output(&inputs), function.stage == Stage::OpenDrain)
     }
 
     /// Why the level of a driven net is not known
@@ -1921,7 +1931,10 @@ impl<'a> Group<'a> {
     fn gate_table(&self) -> Table {
         let columns = [
             ("Part", "The IC that the gate is in."),
-            ("Output pin", "The pin that tells the gate from others of the IC."),
+            (
+                "Output pin",
+                "The pin that tells the gate from others of the IC.",
+            ),
             ("Gate", "What the gate does with its inputs."),
             ("Inputs", "The nets that it reads; an enable comes last."),
             ("Output", "The net that it drives."),
