@@ -27,15 +27,24 @@ pub(super) enum Use {
     Audio {
         sck: bool,
     },
-    /// A part with chip select, clock and data
-    SpiDevice,
+    /// A part with chip select, clock and data; `ce` when it has no other select than `CE`
+    SpiDevice {
+        ce: bool,
+    },
+    /// A part whose pins `DP` and `DM` are those of USB
+    UsbPort,
+    /// An array of protection diodes, which a line only passes
+    Protection,
 }
 
 impl Use {
     /// Whether the part's own pins say more than the name of a net: the logic side of a CAN transceiver is no UART,
     /// whatever its net is called. A card may as well be wired for SPI.
     pub(super) fn overrides_net(self) -> bool {
-        !matches!(self, Use::Card | Use::Audio { .. } | Use::SpiDevice)
+        !matches!(
+            self,
+            Use::Card | Use::Audio { .. } | Use::SpiDevice { .. } | Use::UsbPort | Use::Protection
+        )
     }
 
     /// Whether the part turns the interface into another one
@@ -115,6 +124,16 @@ pub(super) fn uses(view: View<'_>, classes: &PartClasses, part: PartId) -> Vec<U
         };
     let bck = names.iter().any(|n| is_bit_clock(n));
     let audio = Use::Audio { sck: !bck };
+    let ce = Use::SpiDevice { ce: true };
+    let select = Use::SpiDevice { ce: false };
+    let spi = if has(select, "CS") { select } else { ce };
+    // The straps of a PHY and the pins it shares with other functions leave these four
+    let phy = |signal: &str| has(Use::EthernetPhy, signal);
+    let has_management = ["MDC", "MDIO"].iter().all(|pin| {
+        let mut functions = names.iter().flat_map(|n| n.split('/'));
+        functions.any(|f| f == *pin)
+    });
+    let is_phy = has_management && phy("TXD0") && phy("RXD0");
     let known = [
         (
             Use::CanTransceiver,
@@ -123,14 +142,22 @@ pub(super) fn uses(view: View<'_>, classes: &PartClasses, part: PartId) -> Vec<U
         (Use::Rs485Transceiver, is_rs485),
         (Use::Rs232Transceiver, kind == Some(TransceiverKind::Rs232)),
         (Use::LinTransceiver, kind == Some(TransceiverKind::Lin)),
-        (Use::EthernetPhy, kind == Some(TransceiverKind::EthPhy)),
+        (
+            Use::EthernetPhy,
+            is_phy || kind == Some(TransceiverKind::EthPhy),
+        ),
         (Use::Dram, is_dram),
         (
             Use::OneWire,
             says(view, part, &["1-wire", "1wire", "onewire"]),
         ),
         (audio, has(audio, "BCLK") && has(audio, "LRCLK")),
-        (Use::SpiDevice, !is_dram && is_spi_device(&names)),
+        (spi, !is_dram && is_spi_device(spi, &names)),
+        (
+            Use::UsbPort,
+            has(Use::UsbPort, "D+") && has(Use::UsbPort, "D-"),
+        ),
+        (Use::Protection, is_protection(view, part, &names)),
     ];
     out.extend(known.iter().filter(|(_, is)| *is).map(|(use_, _)| *use_));
     out
@@ -141,11 +168,23 @@ fn is_bit_clock(name: &str) -> bool {
     words.any(|w| look_up(&w, AUDIO) == Some("BCLK"))
 }
 
+/// Whether a part has nothing but lines to protect and rails
+fn is_protection(view: View<'_>, part: PartId, names: &[&str]) -> bool {
+    const PINS: [&str; 14] = [
+        "IO", "CH", "D", "GND", "VSS", "VN", "VP", "VCC", "VDD", "VBUS", "NC", "K", "A", "",
+    ];
+    let is_plain = |name: &&str| {
+        let name = name.replace(['/', '+', '-'], "").to_uppercase();
+        PINS.contains(&stem(&name).0)
+    };
+    names.iter().all(is_plain) && says(view, part, &["esd", "tvs"])
+}
+
 /// A chip select, a clock and a data pin; a memory with a data bus of eight lines or more is none
-fn is_spi_device(names: &[&str]) -> bool {
+fn is_spi_device(use_: Use, names: &[&str]) -> bool {
     let signals: Vec<String> = names
         .iter()
-        .filter_map(|n| read_as(Use::SpiDevice, n))
+        .filter_map(|n| read_as(use_, n))
         .map(|w| w.signal)
         .collect();
     let has = |signal: &str| signals.iter().any(|s| s == signal);
@@ -171,7 +210,7 @@ pub(super) fn read_as(use_: Use, name: &str) -> Option<Word> {
             Some(Word::of(InterfaceKind::Sd, signal))
         }
         // Either interface of a part with both, as its strap pins say
-        Use::SpiDevice if is_i2c(name) => None,
+        Use::SpiDevice { .. } if is_i2c(name) => None,
         _ => name.split('/').find_map(|one| function(use_, one)),
     }
 }
@@ -200,9 +239,23 @@ fn function(use_: Use, name: &str) -> Option<Word> {
             let signal = words
                 .iter()
                 .find_map(|w| look_up(w, AUDIO).or_else(|| clock(w)))?;
+            // `~{SD}` and `~{SD_MODE}` shut the part down
+            let is_low = name.contains("~{") || active_low(name).is_some();
+            if signal == "SD" && (is_low || words.iter().any(|w| w == "MODE")) {
+                return None;
+            }
             Some(Word::of(InterfaceKind::I2s, signal))
         }
-        Use::SpiDevice => words.iter().find_map(|w| spi(w)),
+        Use::SpiDevice { ce } => words.iter().find_map(|w| spi(w, ce)),
+        Use::UsbPort => {
+            let signal = match only(&words)? {
+                "DP" | "D+" => "D+",
+                "DM" | "DN" | "D-" => "D-",
+                _ => return None,
+            };
+            Some(Word::of(InterfaceKind::Usb, signal))
+        }
+        Use::Protection => None,
     }
 }
 
@@ -299,8 +352,8 @@ fn dram(name: &str, words: &[String]) -> Option<Word> {
     Some(Word::of(InterfaceKind::Ddr, format!("{word}{mark}")))
 }
 
-/// A device names its data from its own side: its input is what the controller sends
-fn spi(word: &str) -> Option<Word> {
+/// A device names its data from its own side: its input is what the controller sends. `CE` is a select with `ce` only.
+fn spi(word: &str, ce: bool) -> Option<Word> {
     const LINES: &[(&str, &str)] = &[
         ("SCK", "SCK"),
         ("SCLK", "SCK"),
@@ -329,6 +382,7 @@ fn spi(word: &str) -> Option<Word> {
     ];
     let signal = match data_line(word, &["IO", "SIO", "SD"]) {
         Some(number) => format!("IO{number}"),
+        None if !ce && matches!(stem(word).0, "CE" | "NCE") => return None,
         None => look_up(word, LINES)?.to_owned(),
     };
     Some(Word::of(InterfaceKind::Spi, signal))
@@ -340,6 +394,7 @@ mod tests {
 
     #[test]
     fn pins_mean_what_the_part_makes_of_them() {
+        const SPI: Use = Use::SpiDevice { ce: false };
         use InterfaceKind::{Can, Ddr, I2s, Lin, OneWire, Rmii, Rs485, Spi, Uart};
         for (use_, name, kind, signal) in [
             (Use::CanTransceiver, "D", Can, "TX"),
@@ -356,15 +411,18 @@ mod tests {
             (Use::OneWire, "DQ", OneWire, "DQ"),
             (Use::Audio { sck: true }, "SCK", I2s, "BCLK"),
             (Use::Audio { sck: false }, "DIN", I2s, "SD"),
-            (Use::SpiDevice, "SO/IO_{1}", Spi, "MISO"),
-            (Use::SpiDevice, "~{WP}/IO_{2}", Spi, "IO2"),
-            (Use::SpiDevice, "DI(IO0)", Spi, "MOSI"),
+            (Use::SpiDevice { ce: true }, "~{CE}", Spi, "CS"),
+            (SPI, "SO/IO_{1}", Spi, "MISO"),
+            (SPI, "~{WP}/IO_{2}", Spi, "IO2"),
+            (SPI, "DI(IO0)", Spi, "MOSI"),
         ] {
             let word = read_as(use_, name).map(|w| (w.kind, w.signal));
             assert_eq!(word, Some((kind, signal.to_owned())), "{name}");
         }
         assert_eq!(read_as(Use::Dram, "ZQ"), None);
         assert_eq!(read_as(Use::Audio { sck: false }, "SCK"), None);
-        assert_eq!(read_as(Use::SpiDevice, "SDA/SDI"), None);
+        assert_eq!(read_as(Use::Audio { sck: false }, "~{SD_MODE}"), None);
+        assert_eq!(read_as(SPI, "SDA/SDI"), None);
+        assert_eq!(read_as(SPI, "CE"), None);
     }
 }

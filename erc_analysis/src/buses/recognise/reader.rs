@@ -49,10 +49,19 @@ struct Reading {
     overrides_net: bool,
 }
 
+/// A way from one net to the next
+struct Passage {
+    part: PartId,
+    far: NetId,
+    ohms: f64,
+}
+
 /// Reads the nets of the fitted parts
 pub(super) struct Reader<'a> {
     pub(super) inputs: Inputs<'a>,
     uses: BTreeMap<PartId, Vec<Use>>,
+    /// The nets that a protection array joins, as a line passes it from one pin to the other of the same name
+    passed: BTreeMap<NetId, BTreeSet<(PartId, NetId)>>,
 }
 
 /// The kinds whose lines are of one interface: a flash has the lines of SPI and of QSPI
@@ -67,9 +76,12 @@ impl<'a> Reader<'a> {
     pub(super) fn new(inputs: Inputs<'a>) -> Self {
         let parts = inputs.view.fitted_components();
         let known = parts.map(|p| (p, uses(inputs.view, inputs.classes, p)));
+        let uses: BTreeMap<PartId, Vec<Use>> = known.filter(|(_, u)| !u.is_empty()).collect();
+        let passed = passed(inputs, &uses);
         Reader {
             inputs,
-            uses: known.filter(|(_, uses)| !uses.is_empty()).collect(),
+            uses,
+            passed,
         }
     }
 
@@ -91,6 +103,10 @@ impl<'a> Reader<'a> {
     /// A part that sends or receives, leads off the board or lets a probe on it; not one a line only passes
     pub(super) fn is_member(&self, part: PartId) -> bool {
         let class = self.class(part);
+        // An amplifier only listens to a line, and an array of diodes protects it
+        if class == PartClass::Opamp || self.uses(part).contains(&Use::Protection) {
+            return false;
+        }
         class.is_ic()
             || class.is_connector()
             || matches!(
@@ -100,7 +116,7 @@ impl<'a> Reader<'a> {
     }
 
     /// The members on a net
-    fn members(&self, net: NetId) -> BTreeSet<PartId> {
+    pub(super) fn members(&self, net: NetId) -> BTreeSet<PartId> {
         let board = self.inputs.view.board;
         let parts = self.pins(net).map(|p| board.pin(p).part);
         parts.filter(|p| self.is_member(*p)).collect()
@@ -111,17 +127,38 @@ impl<'a> Reader<'a> {
         let mut nets = BTreeSet::from([net]);
         let mut open = vec![net];
         while let Some(net) = open.pop() {
-            for edge in self.inputs.conduction.edges_at(net) {
-                let far = edge.far(net);
-                if passes(edge.element, SERIES_OHMS_MAX).is_some()
-                    && !self.inputs.power.is_power_net(far)
-                    && nets.insert(far)
-                {
-                    open.push(far);
+            for passage in self.passages(net, SERIES_OHMS_MAX, false) {
+                if nets.insert(passage.far) {
+                    open.push(passage.far);
                 }
             }
         }
         nets.into_iter().flat_map(|n| self.members(n)).collect()
+    }
+
+    /// The ways from a net on to others: resistors up to `ohms_max`, what has no resistance, the coupling capacitors of a
+    /// lane with `is_coupled`
+    fn passages(&self, net: NetId, ohms_max: f64, is_coupled: bool) -> Vec<Passage> {
+        let edges = self.inputs.conduction.edges_at(net).filter_map(|edge| {
+            let ohms = match edge.element {
+                Element::Capacitor(_) if is_coupled => 0.0,
+                element => passes(element, ohms_max)?,
+            };
+            Some(Passage {
+                part: edge.part,
+                far: edge.far(net),
+                ohms,
+            })
+        });
+        let arrays = self.passed.get(&net).into_iter().flatten();
+        let arrays = arrays.map(|(part, far)| Passage {
+            part: *part,
+            far: *far,
+            ohms: 0.0,
+        });
+        let all = edges.chain(arrays);
+        all.filter(|p| !self.inputs.power.is_power_net(p.far))
+            .collect()
     }
 
     /// Every line of the board
@@ -148,15 +185,42 @@ impl<'a> Reader<'a> {
         Some((words::read(own)?, sheet.to_owned()))
     }
 
+    /// Whether a net ends at an Ethernet PHY alone: a strap, or a line that its mode leaves unused
+    fn is_strap(&self, net: NetId) -> bool {
+        let is_phy = |part: &PartId| self.uses(*part).contains(&Use::EthernetPhy);
+        let is_probe = |part: &PartId| self.class(*part) == PartClass::TestPoint;
+        let ends = self.ends(net);
+        ends.iter().any(is_phy) && ends.iter().all(|p| is_phy(p) || is_probe(p))
+    }
+
+    /// Whether the name of a net says that it is no line
+    fn is_named_otherwise(&self, net: NetId) -> bool {
+        let n = self.inputs.view.board.net(net);
+        n.kind == NetKind::Named && words::is_no_line(base(primary_name(&n.name)))
+    }
+
     /// What a net's name or its pins say it is
     fn line(&self, net: NetId) -> Option<Found> {
         // The variant may fit none of its parts
         self.pins(net).next()?;
+        if self.is_strap(net) {
+            return None;
+        }
         let mut readings: Vec<Reading> = self.pins(net).filter_map(|p| self.pin(net, p)).collect();
-        // A part with one use for its pin says more than a controller's
-        readings.sort_by_key(|r| (self.class(r.part).is_programmable(), r.part, r.pin));
+        // A part with one use for its pin says more than a controller's. `Y` and `Z` on the net of `A` and `B` are of a
+        // full-duplex transceiver on a bus of two wires.
+        readings.sort_by_key(|r| {
+            let is_output =
+                r.word.kind == InterfaceKind::Rs485 && matches!(&*r.word.signal, "Y" | "Z");
+            let is_programmable = self.class(r.part).is_programmable();
+            (is_programmable, is_output, r.part, r.pin)
+        });
         let named = self.named(net);
         let sure = readings.iter().find(|r| r.overrides_net);
+        if sure.is_none() && self.is_named_otherwise(net) {
+            return None;
+        }
+        let is_sure = sure.is_some();
         let (mut word, mut told) = match (sure, &named) {
             (Some(sure), Some((name, _))) if name.kind == sure.word.kind => {
                 (name.clone(), Told::NetName)
@@ -169,6 +233,9 @@ impl<'a> Reader<'a> {
         readings.retain(|r| family(r.word.kind) == kind);
         if kind == InterfaceKind::Spi && (word.signal == DATA || told != Told::NetName) {
             self.settle_direction(&readings, &mut word, &mut told);
+        }
+        if kind == InterfaceKind::Uart && told == Told::NetName && !is_sure {
+            self.settle_side(net, &readings, &mut word, &mut told);
         }
         let mut ties = BTreeSet::from([Tie::Net(net)]);
         if let Some((name, sheet)) = named.filter(|(name, _)| family(name.kind) == kind) {
@@ -209,9 +276,64 @@ impl<'a> Reader<'a> {
         }
     }
 
+    /// The signal of a UART line from the controller's side where the net is named from the other: the pins on it have
+    /// to agree
+    fn settle_side(&self, net: NetId, readings: &[Reading], word: &mut Word, told: &mut Told) {
+        let pair = match &*word.signal {
+            "TX" | "RX" => ["TX", "RX"],
+            "RTS" | "CTS" => ["RTS", "CTS"],
+            _ => return,
+        };
+        if !self
+            .ends(net)
+            .iter()
+            .any(|p| self.class(*p).is_programmable())
+        {
+            return;
+        }
+        // The pins of a connector may be named from either side
+        let sided = readings
+            .iter()
+            .filter(|r| self.class(r.part).is_ic() && pair.contains(&&*r.word.signal));
+        let sided: Vec<&Reading> = sided.collect();
+        let Some(first) = sided.first() else {
+            return;
+        };
+        let agree = sided.iter().all(|r| r.word.signal == first.word.signal);
+        if agree && first.word.signal != word.signal {
+            word.signal.clone_from(&first.word.signal);
+            *told = first.told;
+        }
+    }
+
+    /// Whether a net can carry the third or the fourth data line of a flash: not one named `WP` or `HOLD`, and not one on
+    /// a controller whose vendor data has no such port there
+    fn has_data_line(&self, net: NetId) -> bool {
+        let board = self.inputs.view.board;
+        let n = board.net(net);
+        let words = words::split(base(primary_name(&n.name)));
+        let is_data = |w: &String| words::data_line(w, &["IO", "SIO", "SD", "DQ", "D"]).is_some();
+        if n.kind == NetKind::Named && words.iter().any(is_data) {
+            return true;
+        }
+        let is_control = |w: &String| matches!(words::stem(w).0, "WP" | "NWP" | "HOLD" | "NHOLD");
+        if n.kind == NetKind::Named && words.iter().any(is_control) {
+            return false;
+        }
+        let quad = |name: &str| {
+            ["QUADSPI", "QSPI", "OCTOSPI", "XSPI"]
+                .iter()
+                .any(|q| name.contains(q))
+        };
+        let mut known = self.pins(net).filter_map(|p| self.inputs.mcu.pins.get(&p));
+        let is_able = known.all(|p| p.signals.iter().any(|s| quad(&s.peripheral)));
+        is_able && self.ends(net).iter().any(|p| self.drives(*p))
+    }
+
     /// The one interface signal of a pin; `None` when it has several, as a pin of a controller mostly
     fn pin(&self, net: NetId, pin: PinId) -> Option<Reading> {
-        let p = self.inputs.view.board.pin(pin);
+        let board = self.inputs.view.board;
+        let p = board.pin(pin);
         let part = p.part;
         let class = self.class(part);
         // A soft-start pin is called `SS` too
@@ -222,6 +344,8 @@ impl<'a> Reader<'a> {
                 | PartClass::Opamp
                 | PartClass::Comparator
                 | PartClass::TestPoint
+                // Its pins are named for what it is sold for
+                | PartClass::AnalogSwitch
         );
         if is_other || !self.is_member(part) {
             return None;
@@ -248,7 +372,7 @@ impl<'a> Reader<'a> {
             };
             // `WP` and `HOLD` of a flash are data lines only where a controller has them
             let is_optional = matches!(&*word.signal, "IO2" | "IO3");
-            if is_optional && !self.ends(net).iter().any(|p| self.drives(*p)) {
+            if is_optional && !self.has_data_line(net) {
                 return None;
             }
             return Some(reading(word, told, use_.overrides_net()));
@@ -261,8 +385,17 @@ impl<'a> Reader<'a> {
         if self.uses(part).contains(&Use::EthernetPhy) && word.kind == InterfaceKind::Uart {
             return None;
         }
-        // A controller's pin named after a function may be a plain output: `PA13/SWDIO` on an LED
-        if class.is_programmable() && self.ends(net).iter().all(|p| *p == part) {
+        // A pin named after a function may be a plain output: `PA13/SWDIO` on an LED, `PIO20/UART_TX` of a hub
+        let is_shared = class.is_programmable() || name.contains('/');
+        if is_shared && self.ends(net).iter().all(|p| *p == part) {
+            return None;
+        }
+        // Contacts of a USB-C connector on ordinary ports of a microcontroller
+        let mut others = self.pins(net).map(|p| board.pin(p).part);
+        if word.kind == InterfaceKind::HighSpeed
+            && class.is_connector()
+            && others.any(|p| self.class(p) == PartClass::Mcu)
+        {
             return None;
         }
         let word = self.named_by_controller(net, part, word);
@@ -350,18 +483,7 @@ impl<'a> Reader<'a> {
             let ohms_max = series_ohms_max(&from.word);
             // The coupling capacitor of a lane
             let is_coupled = from.word.kind == InterfaceKind::HighSpeed;
-            for edge in self.inputs.conduction.edges_at(from.net) {
-                let far = edge.far(from.net);
-                let ohms = match edge.element {
-                    Element::Capacitor(_) if is_coupled => Some(0.0),
-                    element => passes(element, ohms_max),
-                };
-                let Some(ohms) = ohms else {
-                    continue;
-                };
-                if self.inputs.power.is_power_net(far) {
-                    continue;
-                }
+            for Passage { part, far, ohms } in self.passages(from.net, ohms_max, is_coupled) {
                 if let Some(&other) = at.get(&far) {
                     if family(found[other].word.kind) == family(from.word.kind) {
                         // All of them, as the net between two series parts goes below
@@ -379,7 +501,7 @@ impl<'a> Reader<'a> {
                 found.push(Found {
                     net: far,
                     word: from.word.clone(),
-                    told: Told::Series(edge.part),
+                    told: Told::Series(part),
                     ties,
                     series_ohms,
                 });
@@ -389,6 +511,32 @@ impl<'a> Reader<'a> {
         // The middle of a divider, or the gate behind a resistor
         found.retain(|f| !matches!(f.told, Told::Series(_)) || !self.members(f.net).is_empty());
     }
+}
+
+/// The nets that the pins of one name on a protection array join
+fn passed(
+    inputs: Inputs<'_>,
+    uses: &BTreeMap<PartId, Vec<Use>>,
+) -> BTreeMap<NetId, BTreeSet<(PartId, NetId)>> {
+    let board = inputs.view.board;
+    let arrays = uses.iter().filter(|(_, u)| u.contains(&Use::Protection));
+    let mut out: BTreeMap<NetId, BTreeSet<(PartId, NetId)>> = BTreeMap::new();
+    for part in arrays.map(|(part, _)| *part) {
+        let pins = &board.part(part).pins;
+        let named = |p: &PinId| {
+            let pin = board.pin(*p);
+            let is_line = pin.name.ends_with(|c: char| c.is_ascii_digit());
+            is_line.then_some((&*pin.name, pin.net?))
+        };
+        for (name, net) in pins.iter().filter_map(named) {
+            let same = pins.iter().filter_map(named);
+            let far = same.filter(|(other, far)| *other == name && *far != net);
+            for (_, far) in far {
+                out.entry(net).or_default().insert((part, far));
+            }
+        }
+    }
+    out
 }
 
 /// The most resistance in series with a line, ohms. The logic side of a CAN transceiver is no bus.

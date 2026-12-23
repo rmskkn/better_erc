@@ -19,7 +19,7 @@ use reader::Reader;
 pub(super) fn interfaces(inputs: Inputs<'_>) -> Interfaces {
     let reader = Reader::new(inputs);
     let mut found = Interfaces::default();
-    for lines in group::together(reader.lines()) {
+    for lines in group::together(&reader, reader.lines()) {
         match group::interface(&reader, lines) {
             Ok(Some(interface)) => found.interfaces.push(interface),
             Ok(None) => {}

@@ -55,7 +55,10 @@ pub(super) fn termination(
         let of_signal = lines.iter().filter(|l| l.signal == signal);
         of_signal.map(|l| l.net).collect()
     };
-    let mut bridges: Vec<Bridge> = Vec::new();
+    let mut switched: Vec<Bridge> = Vec::new();
+    let mut fixed: Vec<Bridge> = Vec::new();
+    // Whether the pair a receiver listens to, the first, has no end of its own
+    let mut is_receiver_open = false;
     let mut lacking: Vec<&str> = Vec::new();
     let mut is_whole = true;
     for (i, pair) in pairs.iter().enumerate() {
@@ -78,11 +81,24 @@ pub(super) fn termination(
             search.go(*net, &mut Vec::new(), &mut vec![*net]);
         }
         is_whole &= search.steps < STEPS_MAX;
-        bridges.append(&mut search.bridges);
+        let mut bridges = search.bridges;
+        bridges.retain(|b| b.ohms.is_none_or(|ohms| ohms <= TERMINATION_OHMS_MAX));
+        is_receiver_open |= i == 0 && bridges.is_empty() && !from.is_empty() && !to.is_empty();
+        for bridge in bridges {
+            let to = if bridge.switches.is_empty() {
+                &mut fixed
+            } else {
+                &mut switched
+            };
+            to.push(bridge);
+        }
     }
-    bridges.retain(|b| b.ohms.is_none_or(|ohms| ohms <= TERMINATION_OHMS_MAX));
-    let (switched, fixed): (Vec<Bridge>, Vec<Bridge>) =
-        bridges.into_iter().partition(|b| !b.switches.is_empty());
+    if is_receiver_open && !(fixed.is_empty() && switched.is_empty()) {
+        let all = fixed.iter().chain(&switched);
+        let parts: BTreeSet<PartId> = all.flat_map(|b| b.resistors.iter().copied()).collect();
+        let parts = designators(reader, &parts);
+        return Termination::Unknown(format!("{parts} between Y and Z, nothing between A and B"));
+    }
     if !fixed.is_empty() {
         return Termination::Fitted(terminators(fixed));
     }
