@@ -1,0 +1,94 @@
+# What better_erc finds on lay-14_barrier_distance.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lay-14_barrier_distance"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VDD_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VDD_B"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /VDD_A"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /VDD_B"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /SIG_A", "pin U1.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "LAY-14"
+subjects = ["net /GND", "net /GND_ISO"]
+
+[[finding]]
+check = "LAY-14"
+subjects = ["part C1"]
+
+[[finding]]
+check = "LAY-21"
+subjects = ["board lay-14_barrier_distance"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part C1", "part C2"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part J1", "part J2"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part C1", "part C2"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part J1", "part J2"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net /VDD_A", "net /VDD_B", "part U1"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board lay-14_barrier_distance"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /VDD_A", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /VDD_B", "pin J2.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND_ISO"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VDD_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VDD_B"]

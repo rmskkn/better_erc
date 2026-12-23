@@ -1,0 +1,454 @@
+board pas-7_signal_capacitors
+label / local AUD_IN1 at 88.9,46.99 net /AUD_IN1
+label / local AUD_IN1 at 114.3,46.99 net /AUD_IN1
+label / local AUD_IN2 at 88.9,110.49 net /AUD_IN2
+label / local AUD_IN2 at 114.3,110.49 net /AUD_IN2
+label / local AUD_IN3 at 88.9,173.99 net /AUD_IN3
+label / local AUD_IN3 at 114.3,173.99 net /AUD_IN3
+label / local MID at 43.18,48.26 net /MID
+label / local MID at 43.18,111.76 net /MID
+label / local MID at 43.18,175.26 net /MID
+label / local MID at 254,54.61 net /MID
+label / local MID at 274.32,46.99 net /MID
+label / local MID at 294.64,46.99 net /MID
+label / local N1 at 43.18,50.8 net /N1
+label / local N1 at 139.7,54.61 net /N1
+label / local N1 at 165.1,46.99 net /N1
+label / local N1 at 190.5,46.99 net /N1
+label / local N2 at 43.18,114.3 net /N2
+label / local N2 at 139.7,118.11 net /N2
+label / local N2 at 165.1,110.49 net /N2
+label / local N2 at 190.5,110.49 net /N2
+label / local N3 at 43.18,177.8 net /N3
+label / local N3 at 139.7,181.61 net /N3
+label / local N3 at 165.1,173.99 net /N3
+label / local N3 at 190.5,173.99 net /N3
+label / local OUT1 at 43.18,43.18 net /OUT1
+label / local OUT1 at 165.1,54.61 net /OUT1
+label / local OUT1 at 190.5,54.61 net /OUT1
+label / local OUT1 at 215.9,46.99 net /OUT1
+label / local OUT2 at 43.18,106.68 net /OUT2
+label / local OUT2 at 165.1,118.11 net /OUT2
+label / local OUT2 at 190.5,118.11 net /OUT2
+label / local OUT2 at 215.9,110.49 net /OUT2
+label / local OUT3 at 43.18,170.18 net /OUT3
+label / local OUT3 at 165.1,181.61 net /OUT3
+label / local OUT3 at 190.5,181.61 net /OUT3
+label / local OUT3 at 215.9,173.99 net /OUT3
+label / local X1 at 114.3,54.61 net /X1
+label / local X1 at 139.7,46.99 net /X1
+label / local X2 at 114.3,118.11 net /X2
+label / local X2 at 139.7,110.49 net /X2
+label / local X3 at 114.3,181.61 net /X3
+label / local X3 at 139.7,173.99 net /X3
+label / power +5V at 43.18,53.34 net +5V
+label / power +5V at 43.18,116.84 net +5V
+label / power +5V at 43.18,180.34 net +5V
+label / power +5V at 254,46.99 net +5V
+label / power GND at 43.18,45.72 net GND
+label / power GND at 43.18,109.22 net GND
+label / power GND at 43.18,172.72 net GND
+label / power GND at 88.9,54.61 net GND
+label / power GND at 88.9,118.11 net GND
+label / power GND at 88.9,181.61 net GND
+label / power GND at 215.9,54.61 net GND
+label / power GND at 215.9,118.11 net GND
+label / power GND at 215.9,181.61 net GND
+label / power GND at 274.32,54.61 net GND
+label / power GND at 294.64,54.61 net GND
+net +5V class = Default @ sch pas-7_signal_capacitors.kicad_sch note "effective net class"
+net +5V kind power
+net /AUD_IN1 class = Default @ sch pas-7_signal_capacitors.kicad_sch note "effective net class"
+net /AUD_IN1 kind named
+net /AUD_IN2 class = Default @ sch pas-7_signal_capacitors.kicad_sch note "effective net class"
+net /AUD_IN2 kind named
+net /AUD_IN3 class = Default @ sch pas-7_signal_capacitors.kicad_sch note "effective net class"
+net /AUD_IN3 kind named
+net /MID class = Default @ sch pas-7_signal_capacitors.kicad_sch note "effective net class"
+net /MID kind named
+net /N1 class = Default @ sch pas-7_signal_capacitors.kicad_sch note "effective net class"
+net /N1 kind named
+net /N2 class = Default @ sch pas-7_signal_capacitors.kicad_sch note "effective net class"
+net /N2 kind named
+net /N3 class = Default @ sch pas-7_signal_capacitors.kicad_sch note "effective net class"
+net /N3 kind named
+net /OUT1 class = Default @ sch pas-7_signal_capacitors.kicad_sch note "effective net class"
+net /OUT1 kind named
+net /OUT2 class = Default @ sch pas-7_signal_capacitors.kicad_sch note "effective net class"
+net /OUT2 kind named
+net /OUT3 class = Default @ sch pas-7_signal_capacitors.kicad_sch note "effective net class"
+net /OUT3 kind named
+net /X1 class = Default @ sch pas-7_signal_capacitors.kicad_sch note "effective net class"
+net /X1 kind named
+net /X2 class = Default @ sch pas-7_signal_capacitors.kicad_sch note "effective net class"
+net /X2 kind named
+net /X3 class = Default @ sch pas-7_signal_capacitors.kicad_sch note "effective net class"
+net /X3 kind named
+net GND class = Default @ sch pas-7_signal_capacitors.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Dielectric = X7R @ sch pas-7_signal_capacitors.kicad_sch
+part C1 field Value = 1u @ sch pas-7_signal_capacitors.kicad_sch
+part C1 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part C1 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part C1 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part C1 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000020 line 117 at 114.3,50.8 rot 0
+part C1 value = text 1u @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part C2 field Dielectric = X7R @ sch pas-7_signal_capacitors.kicad_sch
+part C2 field Value = 100p @ sch pas-7_signal_capacitors.kicad_sch
+part C2 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part C2 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part C2 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part C2 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000035 line 148 at 190.5,50.8 rot 0
+part C2 value = text 100p @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part C3 field Dielectric = X5R @ sch pas-7_signal_capacitors.kicad_sch
+part C3 field Value = 22u @ sch pas-7_signal_capacitors.kicad_sch
+part C3 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part C3 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part C3 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part C3 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000065 line 219 at 114.3,114.3 rot 0
+part C3 value = text 22u @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part C4 field Dielectric = C0G @ sch pas-7_signal_capacitors.kicad_sch
+part C4 field Value = 100p @ sch pas-7_signal_capacitors.kicad_sch
+part C4 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part C4 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part C4 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part C4 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000080 line 250 at 190.5,114.3 rot 0
+part C4 value = text 100p @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part C5 field Dielectric = X7R @ sch pas-7_signal_capacitors.kicad_sch
+part C5 field Value = 1u @ sch pas-7_signal_capacitors.kicad_sch
+part C5 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part C5 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part C5 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part C5 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000110 line 321 at 114.3,177.8 rot 0
+part C5 value = text 1u @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part C6 field Dielectric = X7R @ sch pas-7_signal_capacitors.kicad_sch
+part C6 field Value = 100p @ sch pas-7_signal_capacitors.kicad_sch
+part C6 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part C6 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part C6 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part C6 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000125 line 352 at 190.5,177.8 rot 0
+part C6 value = text 100p @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part C7 field Dielectric = X5R @ sch pas-7_signal_capacitors.kicad_sch
+part C7 field Value = 1u @ sch pas-7_signal_capacitors.kicad_sch
+part C7 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part C7 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part C7 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part C7 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part C7 lib Device:C sheet / symbol Device:C
+part C7 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000148 line 411 at 294.64,50.8 rot 0
+part C7 value = text 1u @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part J1 field Value = INPUT @ sch pas-7_signal_capacitors.kicad_sch
+part J1 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part J1 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part J1 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part J1 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000014 line 101 at 88.9,50.8 rot 0
+part J1 value = text INPUT @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part J2 field Value = OUTPUT @ sch pas-7_signal_capacitors.kicad_sch
+part J2 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part J2 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part J2 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part J2 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000040 line 159 at 215.9,50.8 rot 0
+part J2 value = text OUTPUT @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part J3 field Value = INPUT @ sch pas-7_signal_capacitors.kicad_sch
+part J3 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part J3 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part J3 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part J3 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000059 line 203 at 88.9,114.3 rot 0
+part J3 value = text INPUT @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part J4 field Value = OUTPUT @ sch pas-7_signal_capacitors.kicad_sch
+part J4 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part J4 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part J4 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part J4 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000085 line 261 at 215.9,114.3 rot 0
+part J4 value = text OUTPUT @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part J5 field Value = INPUT @ sch pas-7_signal_capacitors.kicad_sch
+part J5 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part J5 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part J5 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part J5 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J5 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000104 line 305 at 88.9,177.8 rot 0
+part J5 value = text INPUT @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part J6 field Value = OUTPUT @ sch pas-7_signal_capacitors.kicad_sch
+part J6 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part J6 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part J6 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part J6 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part J6 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J6 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000130 line 363 at 215.9,177.8 rot 0
+part J6 value = text OUTPUT @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch pas-7_signal_capacitors.kicad_sch
+part R1 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part R1 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part R1 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part R1 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000025 line 128 at 139.7,50.8 rot 0
+part R1 value = text 10k @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch pas-7_signal_capacitors.kicad_sch
+part R2 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part R2 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part R2 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part R2 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000030 line 138 at 165.1,50.8 rot 0
+part R2 value = text 10k @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch pas-7_signal_capacitors.kicad_sch
+part R3 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part R3 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part R3 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part R3 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000070 line 230 at 139.7,114.3 rot 0
+part R3 value = text 10k @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch pas-7_signal_capacitors.kicad_sch
+part R4 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part R4 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part R4 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part R4 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000075 line 240 at 165.1,114.3 rot 0
+part R4 value = text 10k @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch pas-7_signal_capacitors.kicad_sch
+part R5 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part R5 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part R5 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part R5 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000115 line 332 at 139.7,177.8 rot 0
+part R5 value = text 10k @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch pas-7_signal_capacitors.kicad_sch
+part R6 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part R6 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part R6 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part R6 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000120 line 342 at 165.1,177.8 rot 0
+part R6 value = text 10k @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part R7 field Value = 10k @ sch pas-7_signal_capacitors.kicad_sch
+part R7 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part R7 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part R7 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part R7 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000136 line 379 at 254,50.8 rot 0
+part R7 value = text 10k @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part R8 field Value = 10k @ sch pas-7_signal_capacitors.kicad_sch
+part R8 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part R8 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part R8 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part R8 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000142 line 395 at 274.32,50.8 rot 0
+part R8 value = text 10k @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part U1 field Value = OPA340NA @ sch pas-7_signal_capacitors.kicad_sch
+part U1 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part U1 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part U1 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part U1 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part U1 lib Amplifier_Operational:OPA340NA sheet / symbol Amplifier_Operational:OPA340NA
+part U1 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000001 line 73 at 50.8,50.8 rot 0
+part U1 value = text OPA340NA @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part U2 field Value = OPA340NA @ sch pas-7_signal_capacitors.kicad_sch
+part U2 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part U2 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part U2 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part U2 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part U2 lib Amplifier_Operational:OPA340NA sheet / symbol Amplifier_Operational:OPA340NA
+part U2 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000046 line 175 at 50.8,114.3 rot 0
+part U2 value = text OPA340NA @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+part U3 field Value = OPA340NA @ sch pas-7_signal_capacitors.kicad_sch
+part U3 flag dnp = no @ sch pas-7_signal_capacitors.kicad_sch
+part U3 flag exclude_from_sim = no @ sch pas-7_signal_capacitors.kicad_sch
+part U3 flag in_bom = yes @ sch pas-7_signal_capacitors.kicad_sch
+part U3 flag on_board = yes @ sch pas-7_signal_capacitors.kicad_sch
+part U3 lib Amplifier_Operational:OPA340NA sheet / symbol Amplifier_Operational:OPA340NA
+part U3 unit 1 sheet / uuid 9a070001-0000-4000-8000-000000000091 line 277 at 50.8,177.8 rot 0
+part U3 value = text OPA340NA @ sch pas-7_signal_capacitors.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /AUD_IN1
+pin C1 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin C1 2 name "" unit 1 net /X1
+pin C1 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin C2 1 name "" unit 1 net /N1
+pin C2 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin C2 2 name "" unit 1 net /OUT1
+pin C2 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin C3 1 name "" unit 1 net /AUD_IN2
+pin C3 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin C3 2 name "" unit 1 net /X2
+pin C3 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin C4 1 name "" unit 1 net /N2
+pin C4 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin C4 2 name "" unit 1 net /OUT2
+pin C4 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin C5 1 name "" unit 1 net /AUD_IN3
+pin C5 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin C5 2 name "" unit 1 net /X3
+pin C5 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin C6 1 name "" unit 1 net /N3
+pin C6 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin C6 2 name "" unit 1 net /OUT3
+pin C6 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin C7 1 name "" unit 1 net /MID
+pin C7 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin C7 2 name "" unit 1 net GND
+pin C7 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /AUD_IN1
+pin J1 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /OUT1
+pin J2 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /AUD_IN2
+pin J3 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin J3 2 name Pin_2 unit 1 net GND
+pin J3 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /OUT2
+pin J4 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin J4 2 name Pin_2 unit 1 net GND
+pin J4 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /AUD_IN3
+pin J5 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin J5 2 name Pin_2 unit 1 net GND
+pin J5 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin J6 1 name Pin_1 unit 1 net /OUT3
+pin J6 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin J6 2 name Pin_2 unit 1 net GND
+pin J6 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin R1 1 name "" unit 1 net /X1
+pin R1 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin R1 2 name "" unit 1 net /N1
+pin R1 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin R2 1 name "" unit 1 net /N1
+pin R2 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin R2 2 name "" unit 1 net /OUT1
+pin R2 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin R3 1 name "" unit 1 net /X2
+pin R3 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin R3 2 name "" unit 1 net /N2
+pin R3 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin R4 1 name "" unit 1 net /N2
+pin R4 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin R4 2 name "" unit 1 net /OUT2
+pin R4 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin R5 1 name "" unit 1 net /X3
+pin R5 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin R5 2 name "" unit 1 net /N3
+pin R5 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin R6 1 name "" unit 1 net /N3
+pin R6 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin R6 2 name "" unit 1 net /OUT3
+pin R6 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin R7 1 name "" unit 1 net +5V
+pin R7 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin R7 2 name "" unit 1 net /MID
+pin R7 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin R8 1 name "" unit 1 net /MID
+pin R8 1 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin R8 2 name "" unit 1 net GND
+pin R8 2 type = passive @ sch pas-7_signal_capacitors.kicad_sch
+pin U1 1 name "" unit 1 net /OUT1
+pin U1 1 type = output @ sch pas-7_signal_capacitors.kicad_sch
+pin U1 2 name V- unit 1 net GND
+pin U1 2 type = power_in @ sch pas-7_signal_capacitors.kicad_sch
+pin U1 3 name + unit 1 net /MID
+pin U1 3 type = input @ sch pas-7_signal_capacitors.kicad_sch
+pin U1 4 name - unit 1 net /N1
+pin U1 4 type = input @ sch pas-7_signal_capacitors.kicad_sch
+pin U1 5 name V+ unit 1 net +5V
+pin U1 5 type = power_in @ sch pas-7_signal_capacitors.kicad_sch
+pin U2 1 name "" unit 1 net /OUT2
+pin U2 1 type = output @ sch pas-7_signal_capacitors.kicad_sch
+pin U2 2 name V- unit 1 net GND
+pin U2 2 type = power_in @ sch pas-7_signal_capacitors.kicad_sch
+pin U2 3 name + unit 1 net /MID
+pin U2 3 type = input @ sch pas-7_signal_capacitors.kicad_sch
+pin U2 4 name - unit 1 net /N2
+pin U2 4 type = input @ sch pas-7_signal_capacitors.kicad_sch
+pin U2 5 name V+ unit 1 net +5V
+pin U2 5 type = power_in @ sch pas-7_signal_capacitors.kicad_sch
+pin U3 1 name "" unit 1 net /OUT3
+pin U3 1 type = output @ sch pas-7_signal_capacitors.kicad_sch
+pin U3 2 name V- unit 1 net GND
+pin U3 2 type = power_in @ sch pas-7_signal_capacitors.kicad_sch
+pin U3 3 name + unit 1 net /MID
+pin U3 3 type = input @ sch pas-7_signal_capacitors.kicad_sch
+pin U3 4 name - unit 1 net /N3
+pin U3 4 type = input @ sch pas-7_signal_capacitors.kicad_sch
+pin U3 5 name V+ unit 1 net +5V
+pin U3 5 type = power_in @ sch pas-7_signal_capacitors.kicad_sch
+sheet / name "" file pas-7_signal_capacitors.kicad_sch uuid /
+source file pas-7_signal_capacitors.kicad_sch
+source tool kicad
+source version 8.0
+symbol Amplifier_Operational:OPA340NA description "Single supply operational amplifier, test symbol"
+symbol Amplifier_Operational:OPA340NA field Description "Single supply operational amplifier, test symbol"
+symbol Amplifier_Operational:OPA340NA field Reference U
+symbol Amplifier_Operational:OPA340NA field Value OPA340NA
+symbol Amplifier_Operational:OPA340NA hash 24a315c55bbb928d
+symbol Amplifier_Operational:OPA340NA pin 1 unit 1 body 1 name "" type output style line
+symbol Amplifier_Operational:OPA340NA pin 2 unit 1 body 1 name V- type power_in style line
+symbol Amplifier_Operational:OPA340NA pin 3 unit 1 body 1 name + type input style line
+symbol Amplifier_Operational:OPA340NA pin 4 unit 1 body 1 name - type input style line
+symbol Amplifier_Operational:OPA340NA pin 5 unit 1 body 1 name V+ type power_in style line
+symbol Amplifier_Operational:OPA340NA units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 0711e142aa29a066
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

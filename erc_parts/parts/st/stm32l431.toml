@@ -7,8 +7,12 @@ name = "STM32L431"
 match = ["STM32L431*"]
 
 [part.figures]
+dac_load_cap = { max = 50e-12, doc = "DS11453 table 72 p. 151, buffer on" }
+dac_load_ohms = { min = 5e3, doc = "DS11453 table 72 p. 151, buffer on, to ground; 25 kΩ to the supply" }
+dac_out_ohms = { min = 9.6e3, typ = 11.7e3, max = 13.8e3, doc = "DS11453 table 72 p. 151, buffer off" }
 frequency_in = { min = 4e6, max = 48e6, doc = "AN2867 table 6 p. 29" }
 low_speed_gm_crit = { min = 0.5e-6, max = 2.7e-6, doc = "AN2867 table 5 p. 25, low to high drive" }
+osc_gm_crit = { max = 1.5e-3, doc = "DS11453 table 46 p. 116, at startup" }
 
 [[part.pin]]
 names = [

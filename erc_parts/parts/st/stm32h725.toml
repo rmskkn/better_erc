@@ -1,6 +1,7 @@
 [docs]
 DS13311 = "STMicroelectronics STM32H725, DS13311 Rev. 5"
 RM0468 = "STMicroelectronics STM32H723/733, STM32H725/735 and STM32H730 reference manual, RM0468 Rev 3, December 2021"
+ES0491 = "STMicroelectronics STM32H72xx/73xx device errata, ES0491 Rev 9, June 2024"
 
 [[part]]
 name = "STM32H725"
@@ -8,8 +9,12 @@ match = ["STM32H725*"]
 
 [part.figures]
 clock_error_can = { max = 0.02, doc = "DS13311 table 40 p. 149, drift over temperature" }
+dac_load_cap = { max = 50e-12, doc = "DS13311 table 90 p. 210, buffer on, condition of the settling time" }
+dac_load_ohms = { min = 5e3, doc = "DS13311 table 90 p. 210, buffer on, to ground; 25 kΩ to the supply" }
+dac_out_ohms = { min = 10.3e3, typ = 13e3, max = 16e3, doc = "DS13311 table 90 p. 210, buffer off" }
 frequency_in = { min = 4e6, max = 50e6, doc = "DS13311 table 37 p. 146" }
 low_speed_gm_crit = { min = 0.5e-6, max = 2.7e-6, doc = "DS13311 table 38 p. 147, low to high drive" }
+osc_gm_crit = { max = 1.5e-3, doc = "DS13311 table 37 p. 146, at startup" }
 usb_pull_up = { typ = 0.0, doc = "DS13311 table 118 p. 243, embedded" }
 usb_series_resistor = { typ = 0.0, doc = "DS13311 table 118 note 2 p. 243, matching impedance embedded" }
 vin = { min = 1.62, max = 3.6, doc = "DS13311 table 13 p. 116" }
@@ -98,3 +103,11 @@ kind = "capacitor"
 to = "ground"
 value = { min = 100e-9, typ = 2.2e-6, doc = "DS13311 table 15 p. 119, 100 nF where the regulator is bypassed" }
 doc = "DS13311 table 15 p. 119, 100 nF where the regulator is bypassed"
+
+[[part.erratum]]
+id = "2.2.6"
+match = ["STM32H725??T*"]
+when = { beside_crystal = { crystal = ["PC14", "PC15"], signal = ["PC13"] } }
+effect = "each edge on it disturbs the 32 kHz oscillator, and the clock runs wrong"
+fix = "a signal on it that keeps its level while the crystal runs, or another pin for the signal"
+doc = "ES0491 section 2.2.6 p. 10"

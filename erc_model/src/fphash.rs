@@ -374,6 +374,7 @@ fn zone(z: &Zone) -> Zone {
         thermal_bridge_width: z.thermal_bridge_width.map(q),
         keepout,
         filled: false,
+        fills: Vec::new(),
     }
 }
 

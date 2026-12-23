@@ -1,0 +1,391 @@
+board clk-9_heavy_crystal
+label / local X1_IN at 22.86,27.94 net /X1_IN
+label / local X1_IN at 78.74,26.67 net /X1_IN
+label / local X1_OUT at 22.86,30.48 net /X1_OUT
+label / local X1_OUT at 78.74,34.29 net /X1_OUT
+label / local X2_IN at 119.38,27.94 net /X2_IN
+label / local X2_IN at 175.26,26.67 net /X2_IN
+label / local X2_OUT at 119.38,30.48 net /X2_OUT
+label / local X2_OUT at 175.26,34.29 net /X2_OUT
+label / local X3_DRV at 271.78,34.29 net /X3_DRV
+label / local X3_DRV at 320.04,26.67 net /X3_DRV
+label / local X3_IN at 215.9,27.94 net /X3_IN
+label / local X3_IN at 271.78,26.67 net /X3_IN
+label / local X3_OUT at 215.9,30.48 net /X3_OUT
+label / local X3_OUT at 320.04,34.29 net /X3_OUT
+label / local X4_DRV at 78.74,74.93 net /X4_DRV
+label / local X4_DRV at 127,67.31 net /X4_DRV
+label / local X4_IN at 22.86,68.58 net /X4_IN
+label / local X4_IN at 78.74,67.31 net /X4_IN
+label / local X4_OUT at 22.86,71.12 net /X4_OUT
+label / local X4_OUT at 127,74.93 net /X4_OUT
+label / local X5_IN at 167.64,68.58 net /X5_IN
+label / local X5_IN at 223.52,67.31 net /X5_IN
+label / local X5_OUT at 167.64,71.12 net /X5_OUT
+label / local X5_OUT at 223.52,74.93 net /X5_OUT
+label / local X6_DRV at 30.48,107.95 net /X6_DRV
+label / local X6_DRV at 320.04,74.93 net /X6_DRV
+label / local X6_IN at 264.16,68.58 net /X6_IN
+label / local X6_IN at 320.04,67.31 net /X6_IN
+label / local X6_OUT at 30.48,115.57 net /X6_OUT
+label / local X6_OUT at 264.16,71.12 net /X6_OUT
+label / local X7_IN at 71.12,109.22 net /X7_IN
+label / local X7_IN at 127,107.95 net /X7_IN
+label / local X7_OUT at 71.12,111.76 net /X7_OUT
+label / local X7_OUT at 127,115.57 net /X7_OUT
+label / power +3V3 at 22.86,22.86 net +3V3
+label / power +3V3 at 22.86,63.5 net +3V3
+label / power +3V3 at 71.12,104.14 net +3V3
+label / power +3V3 at 119.38,22.86 net +3V3
+label / power +3V3 at 167.64,63.5 net +3V3
+label / power +3V3 at 215.9,22.86 net +3V3
+label / power +3V3 at 264.16,63.5 net +3V3
+label / power GND at 22.86,25.4 net GND
+label / power GND at 22.86,66.04 net GND
+label / power GND at 71.12,106.68 net GND
+label / power GND at 119.38,25.4 net GND
+label / power GND at 167.64,66.04 net GND
+label / power GND at 215.9,25.4 net GND
+label / power GND at 264.16,66.04 net GND
+net +3V3 class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net +3V3 kind power
+net /X1_IN class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X1_IN kind named
+net /X1_OUT class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X1_OUT kind named
+net /X2_IN class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X2_IN kind named
+net /X2_OUT class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X2_OUT kind named
+net /X3_DRV class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X3_DRV kind named
+net /X3_IN class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X3_IN kind named
+net /X3_OUT class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X3_OUT kind named
+net /X4_DRV class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X4_DRV kind named
+net /X4_IN class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X4_IN kind named
+net /X4_OUT class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X4_OUT kind named
+net /X5_IN class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X5_IN kind named
+net /X5_OUT class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X5_OUT kind named
+net /X6_DRV class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X6_DRV kind named
+net /X6_IN class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X6_IN kind named
+net /X6_OUT class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X6_OUT kind named
+net /X7_IN class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X7_IN kind named
+net /X7_OUT class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net /X7_OUT kind named
+net GND class = Default @ sch clk-9_heavy_crystal.kicad_sch note "effective net class"
+net GND kind power
+part R3 field Value = 1k @ sch clk-9_heavy_crystal.kicad_sch
+part R3 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part R3 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part R3 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part R3 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000049 line 198 at 320.04,30.48 rot 0
+part R3 value = text 1k @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+part R4 field Value = 1k @ sch clk-9_heavy_crystal.kicad_sch
+part R4 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part R4 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part R4 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part R4 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000070 line 246 at 127,71.12 rot 0
+part R4 value = text 1k @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+part R6 field Value = 1k @ sch clk-9_heavy_crystal.kicad_sch
+part R6 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part R6 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part R6 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part R6 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000107 line 330 at 30.48,111.76 rot 0
+part R6 value = text 1k @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+part U1 field Value = STM32G0B1CBT6 @ sch clk-9_heavy_crystal.kicad_sch
+part U1 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part U1 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part U1 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part U1 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part U1 lib MCU_Fixture:STM32G0_48 sheet / symbol MCU_Fixture:STM32G0_48
+part U1 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000001 line 87 at 30.48,30.48 rot 0
+part U1 value = text STM32G0B1CBT6 @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+part U2 field Value = STM32G0B1CBT6 @ sch clk-9_heavy_crystal.kicad_sch
+part U2 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part U2 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part U2 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part U2 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part U2 lib MCU_Fixture:STM32G0_48 sheet / symbol MCU_Fixture:STM32G0_48
+part U2 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000017 line 124 at 127,30.48 rot 0
+part U2 value = text STM32G0B1CBT6 @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+part U3 field Value = STM32G0B1CBT6 @ sch clk-9_heavy_crystal.kicad_sch
+part U3 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part U3 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part U3 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part U3 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part U3 lib MCU_Fixture:STM32G0_48 sheet / symbol MCU_Fixture:STM32G0_48
+part U3 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000033 line 161 at 223.52,30.48 rot 0
+part U3 value = text STM32G0B1CBT6 @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+part U4 field Value = STM32F103CBT6 @ sch clk-9_heavy_crystal.kicad_sch
+part U4 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part U4 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part U4 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part U4 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part U4 lib MCU_Fixture:STM32F1_48 sheet / symbol MCU_Fixture:STM32F1_48
+part U4 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000054 line 208 at 30.48,71.12 rot 0
+part U4 value = text STM32F103CBT6 @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+part U5 field Value = RP2350A @ sch clk-9_heavy_crystal.kicad_sch
+part U5 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part U5 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part U5 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part U5 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part U5 lib MCU_Fixture:RP2350A_XOSC sheet / symbol MCU_Fixture:RP2350A_XOSC
+part U5 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000075 line 256 at 175.26,71.12 rot 0
+part U5 value = text RP2350A @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+part U6 field Value = RP2350A @ sch clk-9_heavy_crystal.kicad_sch
+part U6 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part U6 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part U6 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part U6 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part U6 lib MCU_Fixture:RP2350A_XOSC sheet / symbol MCU_Fixture:RP2350A_XOSC
+part U6 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000091 line 293 at 271.78,71.12 rot 0
+part U6 value = text RP2350A @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+part U7 field Value = STM32G0B1CBT6 @ sch clk-9_heavy_crystal.kicad_sch
+part U7 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part U7 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part U7 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part U7 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part U7 lib MCU_Fixture:STM32G0_48 sheet / symbol MCU_Fixture:STM32G0_48
+part U7 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000112 line 340 at 78.74,111.76 rot 0
+part U7 value = text STM32G0B1CBT6 @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+part Y1 field Mpn1 = ECS-250-18-33-TR @ sch clk-9_heavy_crystal.kicad_sch
+part Y1 field Value = 25MHz @ sch clk-9_heavy_crystal.kicad_sch
+part Y1 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part Y1 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part Y1 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part Y1 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part Y1 lib Device:Crystal sheet / symbol Device:Crystal
+part Y1 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000012 line 113 at 78.74,30.48 rot 0
+part Y1 value = qty 25000000 Hz @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+part Y2 field Mpn1 = ECS-240-8-33-AGN-TR @ sch clk-9_heavy_crystal.kicad_sch
+part Y2 field Value = 24MHz @ sch clk-9_heavy_crystal.kicad_sch
+part Y2 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part Y2 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part Y2 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part Y2 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part Y2 lib Device:Crystal sheet / symbol Device:Crystal
+part Y2 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000028 line 150 at 175.26,30.48 rot 0
+part Y2 value = qty 24000000 Hz @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+part Y3 field Mpn1 = ECS-240-8-33-AGN-TR @ sch clk-9_heavy_crystal.kicad_sch
+part Y3 field Value = 24MHz @ sch clk-9_heavy_crystal.kicad_sch
+part Y3 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part Y3 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part Y3 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part Y3 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part Y3 lib Device:Crystal sheet / symbol Device:Crystal
+part Y3 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000044 line 187 at 271.78,30.48 rot 0
+part Y3 value = qty 24000000 Hz @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+part Y4 field CL = 10pF @ sch clk-9_heavy_crystal.kicad_sch
+part Y4 field ESR = 80R @ sch clk-9_heavy_crystal.kicad_sch
+part Y4 field Value = 8MHz @ sch clk-9_heavy_crystal.kicad_sch
+part Y4 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part Y4 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part Y4 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part Y4 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part Y4 lib Device:Crystal sheet / symbol Device:Crystal
+part Y4 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000065 line 234 at 78.74,71.12 rot 0
+part Y4 value = qty 8000000 Hz @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+part Y5 field Mpn1 = ABM8-272-T3 @ sch clk-9_heavy_crystal.kicad_sch
+part Y5 field Value = 12MHz @ sch clk-9_heavy_crystal.kicad_sch
+part Y5 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part Y5 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part Y5 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part Y5 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part Y5 lib Device:Crystal sheet / symbol Device:Crystal
+part Y5 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000086 line 282 at 223.52,71.12 rot 0
+part Y5 value = qty 12000000 Hz @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+part Y6 field Mpn1 = ABM8-272-T3 @ sch clk-9_heavy_crystal.kicad_sch
+part Y6 field Value = 12MHz @ sch clk-9_heavy_crystal.kicad_sch
+part Y6 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part Y6 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part Y6 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part Y6 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part Y6 lib Device:Crystal sheet / symbol Device:Crystal
+part Y6 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000102 line 319 at 320.04,71.12 rot 0
+part Y6 value = qty 12000000 Hz @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+part Y7 field CL = 18pF @ sch clk-9_heavy_crystal.kicad_sch
+part Y7 field Value = 25MHz @ sch clk-9_heavy_crystal.kicad_sch
+part Y7 flag dnp = no @ sch clk-9_heavy_crystal.kicad_sch
+part Y7 flag exclude_from_sim = no @ sch clk-9_heavy_crystal.kicad_sch
+part Y7 flag in_bom = yes @ sch clk-9_heavy_crystal.kicad_sch
+part Y7 flag on_board = yes @ sch clk-9_heavy_crystal.kicad_sch
+part Y7 lib Device:Crystal sheet / symbol Device:Crystal
+part Y7 unit 1 sheet / uuid 2c90510f-0000-4000-8000-000000000123 line 366 at 127,111.76 rot 0
+part Y7 value = qty 25000000 Hz @ sch clk-9_heavy_crystal.kicad_sch note "from the Value field"
+pin R3 1 name "" unit 1 net /X3_DRV
+pin R3 1 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin R3 2 name "" unit 1 net /X3_OUT
+pin R3 2 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin R4 1 name "" unit 1 net /X4_DRV
+pin R4 1 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin R4 2 name "" unit 1 net /X4_OUT
+pin R4 2 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin R6 1 name "" unit 1 net /X6_DRV
+pin R6 1 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin R6 2 name "" unit 1 net /X6_OUT
+pin R6 2 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin U1 6 name VDD unit 1 net +3V3
+pin U1 6 type = power_in @ sch clk-9_heavy_crystal.kicad_sch
+pin U1 7 name VSS unit 1 net GND
+pin U1 7 type = power_in @ sch clk-9_heavy_crystal.kicad_sch
+pin U1 8 name PF0-OSC_IN unit 1 net /X1_IN
+pin U1 8 type = bidirectional @ sch clk-9_heavy_crystal.kicad_sch
+pin U1 9 name PF1-OSC_OUT unit 1 net /X1_OUT
+pin U1 9 type = bidirectional @ sch clk-9_heavy_crystal.kicad_sch
+pin U2 6 name VDD unit 1 net +3V3
+pin U2 6 type = power_in @ sch clk-9_heavy_crystal.kicad_sch
+pin U2 7 name VSS unit 1 net GND
+pin U2 7 type = power_in @ sch clk-9_heavy_crystal.kicad_sch
+pin U2 8 name PF0-OSC_IN unit 1 net /X2_IN
+pin U2 8 type = bidirectional @ sch clk-9_heavy_crystal.kicad_sch
+pin U2 9 name PF1-OSC_OUT unit 1 net /X2_OUT
+pin U2 9 type = bidirectional @ sch clk-9_heavy_crystal.kicad_sch
+pin U3 6 name VDD unit 1 net +3V3
+pin U3 6 type = power_in @ sch clk-9_heavy_crystal.kicad_sch
+pin U3 7 name VSS unit 1 net GND
+pin U3 7 type = power_in @ sch clk-9_heavy_crystal.kicad_sch
+pin U3 8 name PF0-OSC_IN unit 1 net /X3_IN
+pin U3 8 type = bidirectional @ sch clk-9_heavy_crystal.kicad_sch
+pin U3 9 name PF1-OSC_OUT unit 1 net /X3_OUT
+pin U3 9 type = bidirectional @ sch clk-9_heavy_crystal.kicad_sch
+pin U4 5 name PD0-OSC_IN unit 1 net /X4_IN
+pin U4 5 type = bidirectional @ sch clk-9_heavy_crystal.kicad_sch
+pin U4 6 name PD1-OSC_OUT unit 1 net /X4_OUT
+pin U4 6 type = bidirectional @ sch clk-9_heavy_crystal.kicad_sch
+pin U4 23 name VSS unit 1 net GND
+pin U4 23 type = power_in @ sch clk-9_heavy_crystal.kicad_sch
+pin U4 24 name VDD unit 1 net +3V3
+pin U4 24 type = power_in @ sch clk-9_heavy_crystal.kicad_sch
+pin U5 1 name IOVDD unit 1 net +3V3
+pin U5 1 type = power_in @ sch clk-9_heavy_crystal.kicad_sch
+pin U5 21 name XIN unit 1 net /X5_IN
+pin U5 21 type = input @ sch clk-9_heavy_crystal.kicad_sch
+pin U5 22 name XOUT unit 1 net /X5_OUT
+pin U5 22 type = output @ sch clk-9_heavy_crystal.kicad_sch
+pin U5 61 name GND unit 1 net GND
+pin U5 61 type = power_in @ sch clk-9_heavy_crystal.kicad_sch
+pin U6 1 name IOVDD unit 1 net +3V3
+pin U6 1 type = power_in @ sch clk-9_heavy_crystal.kicad_sch
+pin U6 21 name XIN unit 1 net /X6_IN
+pin U6 21 type = input @ sch clk-9_heavy_crystal.kicad_sch
+pin U6 22 name XOUT unit 1 net /X6_OUT
+pin U6 22 type = output @ sch clk-9_heavy_crystal.kicad_sch
+pin U6 61 name GND unit 1 net GND
+pin U6 61 type = power_in @ sch clk-9_heavy_crystal.kicad_sch
+pin U7 6 name VDD unit 1 net +3V3
+pin U7 6 type = power_in @ sch clk-9_heavy_crystal.kicad_sch
+pin U7 7 name VSS unit 1 net GND
+pin U7 7 type = power_in @ sch clk-9_heavy_crystal.kicad_sch
+pin U7 8 name PF0-OSC_IN unit 1 net /X7_IN
+pin U7 8 type = bidirectional @ sch clk-9_heavy_crystal.kicad_sch
+pin U7 9 name PF1-OSC_OUT unit 1 net /X7_OUT
+pin U7 9 type = bidirectional @ sch clk-9_heavy_crystal.kicad_sch
+pin Y1 1 name 1 unit 1 net /X1_IN
+pin Y1 1 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin Y1 2 name 2 unit 1 net /X1_OUT
+pin Y1 2 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin Y2 1 name 1 unit 1 net /X2_IN
+pin Y2 1 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin Y2 2 name 2 unit 1 net /X2_OUT
+pin Y2 2 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin Y3 1 name 1 unit 1 net /X3_IN
+pin Y3 1 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin Y3 2 name 2 unit 1 net /X3_DRV
+pin Y3 2 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin Y4 1 name 1 unit 1 net /X4_IN
+pin Y4 1 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin Y4 2 name 2 unit 1 net /X4_DRV
+pin Y4 2 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin Y5 1 name 1 unit 1 net /X5_IN
+pin Y5 1 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin Y5 2 name 2 unit 1 net /X5_OUT
+pin Y5 2 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin Y6 1 name 1 unit 1 net /X6_IN
+pin Y6 1 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin Y6 2 name 2 unit 1 net /X6_DRV
+pin Y6 2 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin Y7 1 name 1 unit 1 net /X7_IN
+pin Y7 1 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+pin Y7 2 name 2 unit 1 net /X7_OUT
+pin Y7 2 type = passive @ sch clk-9_heavy_crystal.kicad_sch
+sheet / name "" file clk-9_heavy_crystal.kicad_sch uuid /
+source file clk-9_heavy_crystal.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:Crystal description "Two pin crystal"
+symbol Device:Crystal field Description "Two pin crystal"
+symbol Device:Crystal field Reference Y
+symbol Device:Crystal field Value Crystal
+symbol Device:Crystal hash 588b12466ac4a06f
+symbol Device:Crystal pin 1 unit 1 body 1 name 1 type passive style line
+symbol Device:Crystal pin 2 unit 1 body 1 name 2 type passive style line
+symbol Device:Crystal units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:RP2350A_XOSC description "Microcontroller, its crystal oscillator"
+symbol MCU_Fixture:RP2350A_XOSC field Description "Microcontroller, its crystal oscillator"
+symbol MCU_Fixture:RP2350A_XOSC field Reference U
+symbol MCU_Fixture:RP2350A_XOSC field Value RP2350A_XOSC
+symbol MCU_Fixture:RP2350A_XOSC hash 1f0e3a6111005532
+symbol MCU_Fixture:RP2350A_XOSC pin 1 unit 1 body 1 name IOVDD type power_in style line
+symbol MCU_Fixture:RP2350A_XOSC pin 21 unit 1 body 1 name XIN type input style line
+symbol MCU_Fixture:RP2350A_XOSC pin 22 unit 1 body 1 name XOUT type output style line
+symbol MCU_Fixture:RP2350A_XOSC pin 61 unit 1 body 1 name GND type power_in style line
+symbol MCU_Fixture:RP2350A_XOSC units 1
+symbol MCU_Fixture:STM32F1_48 description Microcontroller
+symbol MCU_Fixture:STM32F1_48 field Description Microcontroller
+symbol MCU_Fixture:STM32F1_48 field Reference U
+symbol MCU_Fixture:STM32F1_48 field Value STM32F1_48
+symbol MCU_Fixture:STM32F1_48 hash 9366c6b9313b4faa
+symbol MCU_Fixture:STM32F1_48 pin 5 unit 1 body 1 name PD0-OSC_IN type bidirectional style line
+symbol MCU_Fixture:STM32F1_48 pin 6 unit 1 body 1 name PD1-OSC_OUT type bidirectional style line
+symbol MCU_Fixture:STM32F1_48 pin 23 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:STM32F1_48 pin 24 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:STM32F1_48 units 1
+symbol MCU_Fixture:STM32G0_48 description Microcontroller
+symbol MCU_Fixture:STM32G0_48 field Description Microcontroller
+symbol MCU_Fixture:STM32G0_48 field Reference U
+symbol MCU_Fixture:STM32G0_48 field Value STM32G0_48
+symbol MCU_Fixture:STM32G0_48 hash 436e3ad3a9ecc2ca
+symbol MCU_Fixture:STM32G0_48 pin 6 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:STM32G0_48 pin 7 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:STM32G0_48 pin 8 unit 1 body 1 name PF0-OSC_IN type bidirectional style line
+symbol MCU_Fixture:STM32G0_48 pin 9 unit 1 body 1 name PF1-OSC_OUT type bidirectional style line
+symbol MCU_Fixture:STM32G0_48 units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

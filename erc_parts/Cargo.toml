@@ -6,7 +6,7 @@ edition.workspace = true
 version.workspace = true
 rust-version.workspace = true
 license.workspace = true
-include = ["**/*.rs", "Cargo.toml", "data/**", "parts/**"]
+include = ["**/*.rs", "Cargo.toml", "data/**", "parts/**", "schemes/**"]
 
 [features]
 # The mx3 part store as a part source (`mx3::Mx3Source`): its HTTP client, reqwest with rustls
@@ -20,6 +20,8 @@ toml = { version = "1", default-features = false, features = ["std", "parse", "d
 mx3_api_lab = { git = "https://github.com/vhrdtech/mx3_api", default-features = false, optional = true }
 # The mx3: datasheet link reader (`datasheet_link`): types and parsing only, no HTTP client
 mx3_api_core = { git = "https://github.com/vhrdtech/mx3_api", default-features = false }
+# Order codes of passives and what their series implies
+mpn_schemes = { git = "https://github.com/vhrdtech/mpn_schemes", tag = "v0.2.0", default-features = false }
 
 [dev-dependencies]
 erc_fake_mx3 = { path = "../erc_fake_mx3" }

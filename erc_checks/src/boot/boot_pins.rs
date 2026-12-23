@@ -123,6 +123,19 @@ impl Level {
             .filter(move |p| b.pin(*p).part != own && cx.fitted(b.pin(*p).part))
     }
 
+    /// Whether anything but a resistor on the nets of `pin` might hold its level: a pin of an IC, firmware included, a
+    /// connector, a transistor, a switch or a diode
+    pub fn may_be_held(&self, cx: &Ctx, pin: PinId) -> bool {
+        self.others(cx, pin).any(|p| {
+            let class = cx.classes().get(cx.board().pin(p).part);
+            class.is_ic()
+                || class.is_connector()
+                || class.is_transistor()
+                || class.is_switch()
+                || class.is_diode()
+        })
+    }
+
     /// Whether another part may set the level itself: a push-pull output, a transistor or switch to ground or a
     /// rail, a three-pin header for a jumper cap. An open-drain output only pulls low when it is told to, and the
     /// firmware of another MCU does not run yet.

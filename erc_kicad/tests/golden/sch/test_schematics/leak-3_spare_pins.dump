@@ -1,0 +1,204 @@
+board leak-3_spare_pins
+label / local +3V3 at 53.34,43.18 net /+3V3
+label / local +3V3 at 53.34,93.98 net /+3V3
+label / local +3V3 at 129.54,43.18 net /+3V3
+label / local +3V3 at 129.54,93.98 net /+3V3
+label / local +3V3 at 205.74,43.18 net /+3V3
+label / local GND at 53.34,45.72 net /GND
+label / local GND at 53.34,96.52 net /GND
+label / local GND at 129.54,45.72 net /GND
+label / local GND at 129.54,96.52 net /GND
+label / local GND at 205.74,45.72 net /GND
+label / local IO_A at 53.34,101.6 net /IO_A
+label / local IO_A at 129.54,50.8 net /IO_A
+label / local IO_B at 53.34,104.14 net /IO_B
+label / local IO_B at 129.54,53.34 net /IO_B
+label / local IO_C at 53.34,106.68 net /IO_C
+label / local IO_C at 129.54,55.88 net /IO_C
+label / local NRST at 53.34,48.26 net /NRST
+label / local NRST at 53.34,99.06 net /NRST
+label / local NRST at 129.54,48.26 net /NRST
+label / local NRST at 129.54,99.06 net /NRST
+label / local NRST at 205.74,48.26 net /NRST
+nc / at 55.88,50.8 pin U1 8
+nc / at 132.08,58.42 pin U2 46
+net /+3V3 class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /GND class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net /GND kind named
+net /IO_A class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net /IO_A kind named
+net /IO_B class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net /IO_B kind named
+net /IO_C class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net /IO_C kind named
+net /NRST class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net /NRST kind named
+net unconnected-(U1-PA0-Pad14) class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net unconnected-(U1-PA0-Pad14) kind unconnected
+net unconnected-(U1-PA13-Pad46) class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net unconnected-(U1-PA13-Pad46) kind unconnected
+net unconnected-(U1-PC0-Pad8) class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net unconnected-(U1-PC0-Pad8) kind unconnected
+net unconnected-(U1-PC1-Pad9) class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net unconnected-(U1-PC1-Pad9) kind unconnected
+net unconnected-(U2-PA13-Pad46) class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net unconnected-(U2-PA13-Pad46) kind unconnected
+net unconnected-(U3-PA13-Pad49) class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net unconnected-(U3-PA13-Pad49) kind unconnected
+net unconnected-(U4-PA0-Pad14) class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net unconnected-(U4-PA0-Pad14) kind unconnected
+net unconnected-(U4-PA13-Pad46) class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net unconnected-(U4-PA13-Pad46) kind unconnected
+net unconnected-(U4-PC0-Pad8) class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net unconnected-(U4-PC0-Pad8) kind unconnected
+net unconnected-(U4-PC1-Pad9) class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net unconnected-(U4-PC1-Pad9) kind unconnected
+net unconnected-(U5-PA0-Pad12) class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net unconnected-(U5-PA0-Pad12) kind unconnected
+net unconnected-(U5-PA13-Pad49) class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net unconnected-(U5-PA13-Pad49) kind unconnected
+net unconnected-(U5-PC0-Pad8) class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net unconnected-(U5-PC0-Pad8) kind unconnected
+net unconnected-(U5-PC1-Pad9) class = Default @ sch leak-3_spare_pins.kicad_sch note "effective net class"
+net unconnected-(U5-PC1-Pad9) kind unconnected
+part U1 field Value = STM32F105RBTx @ sch leak-3_spare_pins.kicad_sch
+part U1 flag dnp = no @ sch leak-3_spare_pins.kicad_sch
+part U1 flag exclude_from_sim = no @ sch leak-3_spare_pins.kicad_sch
+part U1 flag in_bom = yes @ sch leak-3_spare_pins.kicad_sch
+part U1 flag on_board = yes @ sch leak-3_spare_pins.kicad_sch
+part U1 lib MCU_Fixture:F105 sheet / symbol MCU_Fixture:F105
+part U1 unit 1 sheet / uuid 1e030000-0000-4000-8000-000000000002 line 88 at 76.2,50.8 rot 0
+part U1 value = text STM32F105RBTx @ sch leak-3_spare_pins.kicad_sch note "from the Value field"
+part U2 field Value = STM32F105RBTx @ sch leak-3_spare_pins.kicad_sch
+part U2 flag dnp = no @ sch leak-3_spare_pins.kicad_sch
+part U2 flag exclude_from_sim = no @ sch leak-3_spare_pins.kicad_sch
+part U2 flag in_bom = yes @ sch leak-3_spare_pins.kicad_sch
+part U2 flag on_board = yes @ sch leak-3_spare_pins.kicad_sch
+part U2 lib MCU_Fixture:F105 sheet / symbol MCU_Fixture:F105
+part U2 unit 1 sheet / uuid 1e030000-0000-4000-8000-000000000017 line 100 at 152.4,50.8 rot 0
+part U2 value = text STM32F105RBTx @ sch leak-3_spare_pins.kicad_sch note "from the Value field"
+part U3 field Value = STM32G474RETx @ sch leak-3_spare_pins.kicad_sch
+part U3 flag dnp = no @ sch leak-3_spare_pins.kicad_sch
+part U3 flag exclude_from_sim = no @ sch leak-3_spare_pins.kicad_sch
+part U3 flag in_bom = yes @ sch leak-3_spare_pins.kicad_sch
+part U3 flag on_board = yes @ sch leak-3_spare_pins.kicad_sch
+part U3 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
+part U3 unit 1 sheet / uuid 1e030000-0000-4000-8000-000000000038 line 112 at 76.2,101.6 rot 0
+part U3 value = text STM32G474RETx @ sch leak-3_spare_pins.kicad_sch note "from the Value field"
+part U4 field Value = STM32F105RBTx @ sch leak-3_spare_pins.kicad_sch
+part U4 flag dnp = yes @ sch leak-3_spare_pins.kicad_sch
+part U4 flag exclude_from_sim = no @ sch leak-3_spare_pins.kicad_sch
+part U4 flag in_bom = yes @ sch leak-3_spare_pins.kicad_sch
+part U4 flag on_board = yes @ sch leak-3_spare_pins.kicad_sch
+part U4 lib MCU_Fixture:F105 sheet / symbol MCU_Fixture:F105
+part U4 unit 1 sheet / uuid 1e030000-0000-4000-8000-000000000072 line 136 at 152.4,101.6 rot 0
+part U4 value = text STM32F105RBTx @ sch leak-3_spare_pins.kicad_sch note "from the Value field"
+part U5 field Value = STM32G474RETx @ sch leak-3_spare_pins.kicad_sch
+part U5 flag dnp = no @ sch leak-3_spare_pins.kicad_sch
+part U5 flag exclude_from_sim = no @ sch leak-3_spare_pins.kicad_sch
+part U5 flag in_bom = yes @ sch leak-3_spare_pins.kicad_sch
+part U5 flag on_board = yes @ sch leak-3_spare_pins.kicad_sch
+part U5 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
+part U5 unit 1 sheet / uuid 1e030000-0000-4000-8000-000000000058 line 124 at 228.6,50.8 rot 0
+part U5 value = text STM32G474RETx @ sch leak-3_spare_pins.kicad_sch note "from the Value field"
+pin U1 7 name NRST unit 1 net /NRST
+pin U1 7 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U1 8 name PC0 unit 1 nc net unconnected-(U1-PC0-Pad8)
+pin U1 8 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U1 9 name PC1 unit 1 net unconnected-(U1-PC1-Pad9)
+pin U1 9 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U1 14 name PA0 unit 1 net unconnected-(U1-PA0-Pad14)
+pin U1 14 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U1 46 name PA13 unit 1 net unconnected-(U1-PA13-Pad46)
+pin U1 46 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U1 63 name VSS unit 1 net /GND
+pin U1 63 type = power_in @ sch leak-3_spare_pins.kicad_sch
+pin U1 64 name VDD unit 1 net /+3V3
+pin U1 64 type = power_in @ sch leak-3_spare_pins.kicad_sch
+pin U2 7 name NRST unit 1 net /NRST
+pin U2 7 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U2 8 name PC0 unit 1 net /IO_A
+pin U2 8 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U2 9 name PC1 unit 1 net /IO_B
+pin U2 9 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U2 14 name PA0 unit 1 net /IO_C
+pin U2 14 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U2 46 name PA13 unit 1 nc net unconnected-(U2-PA13-Pad46)
+pin U2 46 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U2 63 name VSS unit 1 net /GND
+pin U2 63 type = power_in @ sch leak-3_spare_pins.kicad_sch
+pin U2 64 name VDD unit 1 net /+3V3
+pin U2 64 type = power_in @ sch leak-3_spare_pins.kicad_sch
+pin U3 7 name PG10-NRST unit 1 net /NRST
+pin U3 7 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U3 8 name PC0 unit 1 net /IO_A
+pin U3 8 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U3 9 name PC1 unit 1 net /IO_B
+pin U3 9 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U3 12 name PA0 unit 1 net /IO_C
+pin U3 12 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U3 15 name VSS unit 1 net /GND
+pin U3 15 type = power_in @ sch leak-3_spare_pins.kicad_sch
+pin U3 16 name VDD unit 1 net /+3V3
+pin U3 16 type = power_in @ sch leak-3_spare_pins.kicad_sch
+pin U3 49 name PA13 unit 1 net unconnected-(U3-PA13-Pad49)
+pin U3 49 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U4 7 name NRST unit 1 net /NRST
+pin U4 7 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U4 8 name PC0 unit 1 net unconnected-(U4-PC0-Pad8)
+pin U4 8 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U4 9 name PC1 unit 1 net unconnected-(U4-PC1-Pad9)
+pin U4 9 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U4 14 name PA0 unit 1 net unconnected-(U4-PA0-Pad14)
+pin U4 14 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U4 46 name PA13 unit 1 net unconnected-(U4-PA13-Pad46)
+pin U4 46 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U4 63 name VSS unit 1 net /GND
+pin U4 63 type = power_in @ sch leak-3_spare_pins.kicad_sch
+pin U4 64 name VDD unit 1 net /+3V3
+pin U4 64 type = power_in @ sch leak-3_spare_pins.kicad_sch
+pin U5 7 name PG10-NRST unit 1 net /NRST
+pin U5 7 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U5 8 name PC0 unit 1 net unconnected-(U5-PC0-Pad8)
+pin U5 8 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U5 9 name PC1 unit 1 net unconnected-(U5-PC1-Pad9)
+pin U5 9 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U5 12 name PA0 unit 1 net unconnected-(U5-PA0-Pad12)
+pin U5 12 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+pin U5 15 name VSS unit 1 net /GND
+pin U5 15 type = power_in @ sch leak-3_spare_pins.kicad_sch
+pin U5 16 name VDD unit 1 net /+3V3
+pin U5 16 type = power_in @ sch leak-3_spare_pins.kicad_sch
+pin U5 49 name PA13 unit 1 net unconnected-(U5-PA13-Pad49)
+pin U5 49 type = bidirectional @ sch leak-3_spare_pins.kicad_sch
+sheet / name "" file leak-3_spare_pins.kicad_sch uuid /
+source file leak-3_spare_pins.kicad_sch
+source tool kicad
+source version 8.0
+symbol MCU_Fixture:F105 description Microcontroller
+symbol MCU_Fixture:F105 field Description Microcontroller
+symbol MCU_Fixture:F105 field Reference U
+symbol MCU_Fixture:F105 field Value F105
+symbol MCU_Fixture:F105 hash 8a34d5f11608caee
+symbol MCU_Fixture:F105 pin 7 unit 1 body 1 name NRST type bidirectional style line
+symbol MCU_Fixture:F105 pin 8 unit 1 body 1 name PC0 type bidirectional style line
+symbol MCU_Fixture:F105 pin 9 unit 1 body 1 name PC1 type bidirectional style line
+symbol MCU_Fixture:F105 pin 14 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:F105 pin 46 unit 1 body 1 name PA13 type bidirectional style line
+symbol MCU_Fixture:F105 pin 63 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:F105 pin 64 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:F105 units 1
+symbol MCU_Fixture:G4 description Microcontroller
+symbol MCU_Fixture:G4 field Description Microcontroller
+symbol MCU_Fixture:G4 field Reference U
+symbol MCU_Fixture:G4 field Value G4
+symbol MCU_Fixture:G4 hash ff3d97315cdcb778
+symbol MCU_Fixture:G4 pin 7 unit 1 body 1 name PG10-NRST type bidirectional style line
+symbol MCU_Fixture:G4 pin 8 unit 1 body 1 name PC0 type bidirectional style line
+symbol MCU_Fixture:G4 pin 9 unit 1 body 1 name PC1 type bidirectional style line
+symbol MCU_Fixture:G4 pin 12 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:G4 pin 15 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G4 pin 16 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G4 pin 49 unit 1 body 1 name PA13 type bidirectional style line
+symbol MCU_Fixture:G4 units 1

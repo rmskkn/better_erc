@@ -1,0 +1,137 @@
+# What better_erc finds on pas-4_backup_leakage.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part BT1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part D1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part D2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part D3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part D4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part D5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U4"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3", "part U4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBAT1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBAT2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBAT3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBAT4"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net /VBAT1", "part U1"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net /VBAT2", "part U2"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net /VBAT4", "part U4"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net /VBAT1", "part U1"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net /VBAT2", "part U2"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net /VBAT3", "part U3"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net /VBAT4", "part U4"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C10", "part C20", "part C30", "part C4", "part C40"]
+
+[[finding]]
+check = "PAS-4"
+subjects = ["part C1", "pin U1.4"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBAT1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBAT2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBAT3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBAT4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

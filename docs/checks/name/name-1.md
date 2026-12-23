@@ -44,6 +44,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: one style for the project, X_N as most nets use it (`~{...}` renders as an overbar, `_N` survives every tool)
 ```
 
-NAME-1 also fires on the test schematics of other checks: `wire-2_similar_names`.
+NAME-1 also fires on the test schematics of other checks: `io-13_pulled_into_reset`, `wire-2_similar_names`.
 
 <!-- berc:generated-end -->

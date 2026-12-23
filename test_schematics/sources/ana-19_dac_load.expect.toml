@@ -1,0 +1,75 @@
+# What better_erc finds on ana-19_dac_load.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "ANA-19"
+subjects = ["part U1", "pin U1.14"]
+
+[[finding]]
+check = "ANA-19"
+subjects = ["part U2", "pin U2.14"]
+
+[[finding]]
+check = "ANA-19"
+subjects = ["part U5", "pin U5.14"]
+confidence = "estimate"
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ana-19_dac_load"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U5", "part U6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "LIB-5"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LIB-5"
+subjects = ["part U2"]
+
+[[finding]]
+check = "LIB-5"
+subjects = ["part U3"]
+
+[[finding]]
+check = "LIB-5"
+subjects = ["part U4"]
+
+[[finding]]
+check = "LIB-5"
+subjects = ["part U5"]
+
+[[finding]]
+check = "LIB-5"
+subjects = ["part U6"]
+
+[[finding]]
+check = "RAIL-19"
+subjects = ["net +3V3", "pin U1.9", "pin U2.9", "pin U3.9", "pin U4.9", "pin U5.9", "pin U6.9"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

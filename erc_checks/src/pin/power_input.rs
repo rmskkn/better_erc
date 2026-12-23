@@ -19,7 +19,7 @@ use std::collections::{BTreeMap, BTreeSet};
 
 /// A connector's or battery's pins that bring a supply in
 #[derive(Clone, Debug)]
-pub(super) struct PowerInput {
+pub(crate) struct PowerInput {
     pub port: Port,
     pub kind: InputKind,
     /// The nets its power gets to, each with the parts on the way
@@ -29,7 +29,7 @@ pub(super) struct PowerInput {
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub(super) enum InputKind {
+pub(crate) enum InputKind {
     Battery,
     Barrel,
     Usb,
@@ -78,7 +78,7 @@ pub(super) fn always_carries(l: &Link) -> bool {
 }
 
 /// The power inputs of the board, by part and net
-pub(super) fn power_inputs(cx: &Ctx) -> Vec<PowerInput> {
+pub(crate) fn power_inputs(cx: &Ctx) -> Vec<PowerInput> {
     let made = made_on_board(cx);
     let fed = cx.feeds().reach(made.iter().copied(), &carries);
     let always_fed = cx.feeds().reach(made, &always_carries);

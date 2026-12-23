@@ -38,7 +38,7 @@ static META: CheckMeta = CheckMeta {
 
 /// Whether a cable, card or plug from outside the board's enclosure goes into a connector: what the project states,
 /// else its kind. A header, a flat cable or a coaxial connector may be internal and is left out.
-fn external(cx: &Ctx, connector: PartId) -> bool {
+pub(crate) fn external(cx: &Ctx, connector: PartId) -> bool {
     let designator = &cx.board().part(connector).designator;
     if let Some(facts) = cx.config().connectors.get(designator) {
         if facts.hot_plug == Some(true) {

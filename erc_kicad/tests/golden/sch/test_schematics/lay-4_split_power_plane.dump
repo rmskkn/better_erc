@@ -1,0 +1,167 @@
+board lay-4_split_power_plane
+fp J1 lib Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical value Conn_01x02 side front at 105,105 rot 0 mount through_hole
+fp J1 text F.Fab Conn_01x02 at 105,110 size 1
+fp J1 text F.SilkS J1 at 105,102.5 size 1
+fp J2 lib Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical value Conn_01x02 side front at 145,105 rot 0 mount through_hole
+fp J2 text F.Fab Conn_01x02 at 145,110 size 1
+fp J2 text F.SilkS J2 at 145,102.5 size 1
+fp J3 lib Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical value Conn_01x02 side front at 105,130 rot 0 mount through_hole
+fp J3 text F.Fab Conn_01x02 at 105,135 size 1
+fp J3 text F.SilkS J3 at 105,127.5 size 1
+fp J4 lib Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical value Conn_01x02 side front at 145,130 rot 0 mount through_hole
+fp J4 text F.Fab Conn_01x02 at 145,135 size 1
+fp J4 text F.SilkS J4 at 145,127.5 size 1
+fp J5 lib Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical value Conn_01x02 side front at 125,105 rot 0 mount through_hole
+fp J5 text F.Fab Conn_01x02 at 125,110 size 1
+fp J5 text F.SilkS J5 at 125,102.5 size 1
+fp J6 lib Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical value Conn_01x02 side front at 125,130 rot 0 mount through_hole
+fp J6 text F.Fab Conn_01x02 at 125,135 size 1
+fp J6 text F.SilkS J6 at 125,127.5 size 1
+gfx Edge.Cuts width 0.1 rect 100,100 150,137
+label / local +3V3 at 43.18,50.8 net /+3V3
+label / local +5V at 93.98,50.8 net /+5V
+label / local GND at 43.18,53.34 net /GND
+label / local GND at 43.18,104.14 net /GND
+label / local GND at 93.98,53.34 net /GND
+label / local GND at 93.98,104.14 net /GND
+label / local GND at 144.78,53.34 net /GND
+label / local GND at 144.78,104.14 net /GND
+label / local SIG_A at 93.98,101.6 net /SIG_A
+label / local SIG_A at 144.78,50.8 net /SIG_A
+label / local SIG_B at 43.18,101.6 net /SIG_B
+label / local SIG_B at 144.78,101.6 net /SIG_B
+layer 0 F.Cu signal
+layer 1 In1.Cu signal
+layer 2 In2.Cu signal
+layer 31 B.Cu signal
+layer 37 F.SilkS user user F.Silkscreen
+layer 44 Edge.Cuts user
+layer 49 F.Fab user
+layout file lay-4_split_power_plane.kicad_pcb
+net /+3V3 class = Default @ sch lay-4_split_power_plane.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /+5V class = Default @ sch lay-4_split_power_plane.kicad_sch note "effective net class"
+net /+5V kind named
+net /GND class = Default @ sch lay-4_split_power_plane.kicad_sch note "effective net class"
+net /GND kind named
+net /SIG_A class = Default @ sch lay-4_split_power_plane.kicad_sch note "effective net class"
+net /SIG_A kind named
+net /SIG_B class = Default @ sch lay-4_split_power_plane.kicad_sch note "effective net class"
+net /SIG_B kind named
+pad J1 1 kind thru_hole shape circle at 105,105 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /+3V3
+pad J1 2 kind thru_hole shape circle at 105,107.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /GND
+pad J2 1 kind thru_hole shape circle at 145,105 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /+5V
+pad J2 2 kind thru_hole shape circle at 145,107.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /GND
+pad J3 1 kind thru_hole shape circle at 105,130 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /SIG_A
+pad J3 2 kind thru_hole shape circle at 105,132.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /GND
+pad J4 1 kind thru_hole shape circle at 145,130 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /SIG_B
+pad J4 2 kind thru_hole shape circle at 145,132.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /GND
+pad J5 1 kind thru_hole shape circle at 125,105 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /SIG_A
+pad J5 2 kind thru_hole shape circle at 125,107.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /GND
+pad J6 1 kind thru_hole shape circle at 125,130 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /SIG_B
+pad J6 2 kind thru_hole shape circle at 125,132.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /GND
+part J1 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical @ sch lay-4_split_power_plane.kicad_sch
+part J1 field Value = Conn_01x02 @ sch lay-4_split_power_plane.kicad_sch
+part J1 flag dnp = no @ sch lay-4_split_power_plane.kicad_sch
+part J1 flag exclude_from_sim = no @ sch lay-4_split_power_plane.kicad_sch
+part J1 flag in_bom = yes @ sch lay-4_split_power_plane.kicad_sch
+part J1 flag on_board = yes @ sch lay-4_split_power_plane.kicad_sch
+part J1 lib Connector:Conn_01x02 sheet / symbol Connector:Conn_01x02
+part J1 unit 1 sheet / uuid 1a040000-0000-4000-8000-000000000002 line 44 at 50.8,50.8 rot 0
+part J1 value = text Conn_01x02 @ sch lay-4_split_power_plane.kicad_sch note "from the Value field"
+part J2 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical @ sch lay-4_split_power_plane.kicad_sch
+part J2 field Value = Conn_01x02 @ sch lay-4_split_power_plane.kicad_sch
+part J2 flag dnp = no @ sch lay-4_split_power_plane.kicad_sch
+part J2 flag exclude_from_sim = no @ sch lay-4_split_power_plane.kicad_sch
+part J2 flag in_bom = yes @ sch lay-4_split_power_plane.kicad_sch
+part J2 flag on_board = yes @ sch lay-4_split_power_plane.kicad_sch
+part J2 lib Connector:Conn_01x02 sheet / symbol Connector:Conn_01x02
+part J2 unit 1 sheet / uuid 1a040000-0000-4000-8000-000000000009 line 51 at 101.6,50.8 rot 0
+part J2 value = text Conn_01x02 @ sch lay-4_split_power_plane.kicad_sch note "from the Value field"
+part J3 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical @ sch lay-4_split_power_plane.kicad_sch
+part J3 field Value = Conn_01x02 @ sch lay-4_split_power_plane.kicad_sch
+part J3 flag dnp = no @ sch lay-4_split_power_plane.kicad_sch
+part J3 flag exclude_from_sim = no @ sch lay-4_split_power_plane.kicad_sch
+part J3 flag in_bom = yes @ sch lay-4_split_power_plane.kicad_sch
+part J3 flag on_board = yes @ sch lay-4_split_power_plane.kicad_sch
+part J3 lib Connector:Conn_01x02 sheet / symbol Connector:Conn_01x02
+part J3 unit 1 sheet / uuid 1a040000-0000-4000-8000-000000000016 line 58 at 152.4,50.8 rot 0
+part J3 value = text Conn_01x02 @ sch lay-4_split_power_plane.kicad_sch note "from the Value field"
+part J4 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical @ sch lay-4_split_power_plane.kicad_sch
+part J4 field Value = Conn_01x02 @ sch lay-4_split_power_plane.kicad_sch
+part J4 flag dnp = no @ sch lay-4_split_power_plane.kicad_sch
+part J4 flag exclude_from_sim = no @ sch lay-4_split_power_plane.kicad_sch
+part J4 flag in_bom = yes @ sch lay-4_split_power_plane.kicad_sch
+part J4 flag on_board = yes @ sch lay-4_split_power_plane.kicad_sch
+part J4 lib Connector:Conn_01x02 sheet / symbol Connector:Conn_01x02
+part J4 unit 1 sheet / uuid 1a040000-0000-4000-8000-000000000023 line 65 at 50.8,101.6 rot 0
+part J4 value = text Conn_01x02 @ sch lay-4_split_power_plane.kicad_sch note "from the Value field"
+part J5 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical @ sch lay-4_split_power_plane.kicad_sch
+part J5 field Value = Conn_01x02 @ sch lay-4_split_power_plane.kicad_sch
+part J5 flag dnp = no @ sch lay-4_split_power_plane.kicad_sch
+part J5 flag exclude_from_sim = no @ sch lay-4_split_power_plane.kicad_sch
+part J5 flag in_bom = yes @ sch lay-4_split_power_plane.kicad_sch
+part J5 flag on_board = yes @ sch lay-4_split_power_plane.kicad_sch
+part J5 lib Connector:Conn_01x02 sheet / symbol Connector:Conn_01x02
+part J5 unit 1 sheet / uuid 1a040000-0000-4000-8000-000000000030 line 72 at 101.6,101.6 rot 0
+part J5 value = text Conn_01x02 @ sch lay-4_split_power_plane.kicad_sch note "from the Value field"
+part J6 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical @ sch lay-4_split_power_plane.kicad_sch
+part J6 field Value = Conn_01x02 @ sch lay-4_split_power_plane.kicad_sch
+part J6 flag dnp = no @ sch lay-4_split_power_plane.kicad_sch
+part J6 flag exclude_from_sim = no @ sch lay-4_split_power_plane.kicad_sch
+part J6 flag in_bom = yes @ sch lay-4_split_power_plane.kicad_sch
+part J6 flag on_board = yes @ sch lay-4_split_power_plane.kicad_sch
+part J6 lib Connector:Conn_01x02 sheet / symbol Connector:Conn_01x02
+part J6 unit 1 sheet / uuid 1a040000-0000-4000-8000-000000000037 line 79 at 152.4,101.6 rot 0
+part J6 value = text Conn_01x02 @ sch lay-4_split_power_plane.kicad_sch note "from the Value field"
+pcbnet /+3V3
+pcbnet /+5V
+pcbnet /GND
+pcbnet /SIG_A
+pcbnet /SIG_B
+pin J1 1 name Pin_1 unit 1 net /+3V3
+pin J1 1 type = passive @ sch lay-4_split_power_plane.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /GND
+pin J1 2 type = passive @ sch lay-4_split_power_plane.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /+5V
+pin J2 1 type = passive @ sch lay-4_split_power_plane.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /GND
+pin J2 2 type = passive @ sch lay-4_split_power_plane.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /SIG_A
+pin J3 1 type = passive @ sch lay-4_split_power_plane.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /GND
+pin J3 2 type = passive @ sch lay-4_split_power_plane.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /SIG_B
+pin J4 1 type = passive @ sch lay-4_split_power_plane.kicad_sch
+pin J4 2 name Pin_2 unit 1 net /GND
+pin J4 2 type = passive @ sch lay-4_split_power_plane.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /SIG_A
+pin J5 1 type = passive @ sch lay-4_split_power_plane.kicad_sch
+pin J5 2 name Pin_2 unit 1 net /GND
+pin J5 2 type = passive @ sch lay-4_split_power_plane.kicad_sch
+pin J6 1 name Pin_1 unit 1 net /SIG_B
+pin J6 1 type = passive @ sch lay-4_split_power_plane.kicad_sch
+pin J6 2 name Pin_2 unit 1 net /GND
+pin J6 2 type = passive @ sch lay-4_split_power_plane.kicad_sch
+sheet / name "" file lay-4_split_power_plane.kicad_sch uuid /
+source file lay-4_split_power_plane.kicad_pcb
+source file lay-4_split_power_plane.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:Conn_01x02 description "Pin header"
+symbol Connector:Conn_01x02 field Description "Pin header"
+symbol Connector:Conn_01x02 field Reference J
+symbol Connector:Conn_01x02 field Value Conn_01x02
+symbol Connector:Conn_01x02 hash fd6ccb6da510cd66
+symbol Connector:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector:Conn_01x02 units 1
+track B.Cu 125,130 130,125 width 0.2 net /SIG_B
+track B.Cu 130,125 140,125 width 0.2 net /SIG_B
+track B.Cu 140,125 145,130 width 0.2 net /SIG_B
+track F.Cu 105,130 110,125 width 0.2 net /SIG_A
+track F.Cu 110,125 120,110 width 0.2 net /SIG_A
+track F.Cu 120,110 125,105 width 0.2 net /SIG_A
+zone net /+3V3 layers In2.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 100.5,100.5 124,100.5 124,136.5 100.5,136.5
+zone net /+5V layers In2.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 125,100.5 149.5,100.5 149.5,136.5 125,136.5
+zone net /GND layers In1.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 100.5,100.5 149.5,100.5 149.5,136.5 100.5,136.5

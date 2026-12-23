@@ -1,0 +1,40 @@
+[docs]
+ARJM11-G = "Abracon ARJM11 series, revision G, 15 October 2026"
+
+[[part]]
+name = "ARJM11-009"
+match = ["ARJM11A1-009*", "ARJM11A3-009*", "ARJM11B1-009*", "ARJM11C7-009*", "ARJM11D7-009*"]
+
+[part.figures]
+isolation_dc = { max = 2250.0, doc = "ARJM11-G electrical specifications p. 1, 60 s" }
+
+[part.magnetics]
+phy_taps = ["4", "5"]
+poe = false
+doc = "ARJM11-G schematic 009 p. 16, 100Base-T part numbers p. 4, without PoE"
+
+[[part]]
+name = "ARJM11-104"
+match = ["ARJM11A1-104*", "ARJM11A3-104*", "ARJM11B1-104*", "ARJM11C7-104*", "ARJM11D7-104*"]
+
+[part.figures]
+isolation_dc = { max = 2250.0, doc = "ARJM11-G electrical specifications p. 1, 60 s" }
+
+[part.magnetics]
+phy_taps = ["5"]
+cable_taps = ["9", "10"]
+poe = true
+doc = "ARJM11-G schematic 104 p. 16, PoE+ part numbers p. 4"
+
+[[part]]
+name = "ARJM11-114"
+match = ["ARJM11A1-114*", "ARJM11A3-114*", "ARJM11B1-114*", "ARJM11C7-114*", "ARJM11D7-114*"]
+
+[part.figures]
+isolation_dc = { max = 2250.0, doc = "ARJM11-G electrical specifications p. 1, 60 s" }
+
+[part.magnetics]
+phy_taps = ["9", "4"]
+cable_taps = ["7", "2"]
+poe = true
+doc = "ARJM11-G schematic 114 p. 17, PoE part numbers p. 4"

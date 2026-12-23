@@ -43,6 +43,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a reset of their own for the peripherals, from a GPIO with a pull (IO-13) or the supervisor; NRST for the MCU and the debugger
 ```
 
-CLK-15 also fires on the test schematics of other checks: `mux-4_reset_pin_as_gpio`.
+CLK-15 also fires on the test schematics of other checks: `boot-2_shared_straps`, `leak-3_spare_pins`, `mux-4_reset_pin_as_gpio`.
 
 <!-- berc:generated-end -->

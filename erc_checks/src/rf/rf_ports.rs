@@ -368,7 +368,7 @@ fn controls(cx: &Ctx, part: PartId) -> Vec<PinId> {
 
 /// Whether a part is an antenna: by its symbol's name, its designator (`AE1`), or a description of a part with a few
 /// pins
-pub(super) fn is_antenna(cx: &Ctx, part: PartId) -> bool {
+pub(crate) fn is_antenna(cx: &Ctx, part: PartId) -> bool {
     let p = cx.board().part(part);
     if cx.classes().get(part).is_connector() {
         return false;

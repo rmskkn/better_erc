@@ -52,6 +52,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: wire the channel as a follower with its input at mid-supply, or any voltage inside the input and output ranges
 ```
 
-ANA-11 also fires on the test schematics of other checks: `ana-9_capacitive_loads`, `dec-10_unsourced_bypass`, `draw-12_right_to_left`, `draw-36_loop_and_stub_labels`, `lib-13_units_disagree`, `lib-14_unplaced_units`, `mux-6_analog_on_digital_pin`.
+ANA-11 also fires on the test schematics of other checks: `ana-6_common_mode_range`, `ana-7_output_swing`, `ana-9_capacitive_loads`, `dec-10_unsourced_bypass`, `draw-12_right_to_left`, `draw-36_loop_and_stub_labels`, `lib-13_units_disagree`, `lib-14_unplaced_units`, `mux-6_analog_on_digital_pin`.
 
 <!-- berc:generated-end -->

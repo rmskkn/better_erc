@@ -5,6 +5,10 @@ check = "BOM-14"
 subjects = ["board boot-8_waiting_hubs"]
 
 [[finding]]
+check = "BOOT-2"
+subjects = ["pin U5.5"]
+
+[[finding]]
 check = "BOOT-8"
 subjects = ["part U1"]
 

@@ -1,0 +1,102 @@
+[docs]
+SNLS484J = "Texas Instruments DP83867IR, DP83867CR, SNLS484J, February 2015, revised June 2026"
+
+[[part]]
+name = "DP83867"
+match = ["DP83867IR*", "DP83867CR*"]
+
+[part.ethernet_phy]
+lines = ["TD_P_A", "TD_M_A", "TD_P_B", "TD_M_B", "TD_P_C", "TD_M_C", "TD_P_D", "TD_M_D"]
+centre_taps = "capacitors"
+doc = "SNLS484J figure 9-2 note A p. 115"
+
+[[part.pin]]
+names = ["RX_D0"]
+supply = "VDDIO"
+pull = { side = "down", ohms = { min = 6750.0, typ = 9000.0, max = 11250.0, doc = "SNLS484J section 7.5.1 p. 42, ±25 %" }, doc = "SNLS484J section 7.5.1 p. 42" }
+strap = { windows = [{ min = 0.0, max = 0.098 }, { min = 0.140, max = 0.191 }, { min = 0.225, max = 0.284 }, { min = 0.694, max = 0.888 }] }
+doc = "SNLS484J table 7-5 p. 42, table 7-6 p. 43"
+
+[[part.pin]]
+names = ["RX_D2"]
+supply = "VDDIO"
+pull = { side = "down", ohms = { min = 6750.0, typ = 9000.0, max = 11250.0, doc = "SNLS484J section 7.5.1 p. 42, ±25 %" }, doc = "SNLS484J section 7.5.1 p. 42" }
+strap = { windows = [{ min = 0.0, max = 0.098 }, { min = 0.140, max = 0.191 }, { min = 0.225, max = 0.284 }, { min = 0.694, max = 0.888 }] }
+doc = "SNLS484J table 7-5 p. 42, table 7-6 p. 43"
+
+[[part.pin]]
+names = ["RX_D4"]
+supply = "VDDIO"
+pull = { side = "down", ohms = { min = 6750.0, typ = 9000.0, max = 11250.0, doc = "SNLS484J section 7.5.1 p. 42, ±25 %" }, doc = "SNLS484J section 7.5.1 p. 42" }
+strap = { windows = [{ min = 0.0, max = 0.098 }, { min = 0.140, max = 0.191 }, { min = 0.225, max = 0.284 }, { min = 0.694, max = 0.888 }] }
+doc = "SNLS484J table 7-5 p. 42, table 7-6 p. 43"
+
+[[part.pin]]
+names = ["RX_D5"]
+supply = "VDDIO"
+pull = { side = "down", ohms = { min = 6750.0, typ = 9000.0, max = 11250.0, doc = "SNLS484J section 7.5.1 p. 42, ±25 %" }, doc = "SNLS484J section 7.5.1 p. 42" }
+strap = { windows = [{ min = 0.0, max = 0.098 }, { min = 0.140, max = 0.191 }, { min = 0.225, max = 0.284 }, { min = 0.694, max = 0.888 }] }
+doc = "SNLS484J table 7-5 p. 42, table 7-6 p. 43"
+
+[[part.pin]]
+names = ["RX_D6"]
+supply = "VDDIO"
+pull = { side = "down", ohms = { min = 6750.0, typ = 9000.0, max = 11250.0, doc = "SNLS484J section 7.5.1 p. 42, ±25 %" }, doc = "SNLS484J section 7.5.1 p. 42" }
+strap = { windows = [{ min = 0.0, max = 0.098 }, { min = 0.140, max = 0.191 }, { min = 0.225, max = 0.284 }, { min = 0.694, max = 0.888 }] }
+doc = "SNLS484J table 7-5 p. 42, table 7-6 p. 43"
+
+[[part.pin]]
+names = ["RX_D7"]
+supply = "VDDIO"
+pull = { side = "down", ohms = { min = 6750.0, typ = 9000.0, max = 11250.0, doc = "SNLS484J section 7.5.1 p. 42, ±25 %" }, doc = "SNLS484J section 7.5.1 p. 42" }
+strap = { windows = [{ min = 0.0, max = 0.098 }, { min = 0.140, max = 0.191 }, { min = 0.225, max = 0.284 }, { min = 0.694, max = 0.888 }] }
+doc = "SNLS484J table 7-5 p. 42, table 7-6 p. 43"
+
+[[part.pin]]
+names = ["RX_DV", "RX_CTRL"]
+supply = "VDDIO"
+pull = { side = "down", ohms = { min = 6750.0, typ = 9000.0, max = 11250.0, doc = "SNLS484J section 7.5.1 p. 42, ±25 %" }, doc = "SNLS484J section 7.5.1 p. 42" }
+strap = { windows = [{ min = 0.0, max = 0.098 }, { min = 0.140, max = 0.191 }, { min = 0.225, max = 0.284 }, { min = 0.694, max = 0.888 }] }
+doc = "SNLS484J table 7-5 p. 42, table 7-6 p. 43"
+
+[[part.pin]]
+names = ["CRS"]
+supply = "VDDIO"
+pull = { side = "down", ohms = { min = 6750.0, typ = 9000.0, max = 11250.0, doc = "SNLS484J section 7.5.1 p. 42, ±25 %" }, doc = "SNLS484J section 7.5.1 p. 42" }
+strap = { windows = [{ min = 0.0, max = 0.098 }, { min = 0.140, max = 0.191 }, { min = 0.225, max = 0.284 }, { min = 0.694, max = 0.888 }] }
+doc = "SNLS484J table 7-5 p. 42, table 7-6 p. 43"
+
+[[part.pin]]
+names = ["LED_2"]
+supply = "VDDIO"
+pull = { side = "down", ohms = { min = 6750.0, typ = 9000.0, max = 11250.0, doc = "SNLS484J section 7.5.1 p. 42, ±25 %" }, doc = "SNLS484J section 7.5.1 p. 42" }
+strap = { led_follows = true, windows = [{ min = 0.0, max = 0.098 }, { min = 0.140, max = 0.191 }, { min = 0.225, max = 0.284 }, { min = 0.694, max = 0.888 }] }
+doc = "SNLS484J table 7-5 p. 42, table 7-6 p. 44, section 7.5.2 p. 45"
+
+[[part.pin]]
+names = ["LED_1"]
+supply = "VDDIO"
+pull = { side = "down", ohms = { min = 6750.0, typ = 9000.0, max = 11250.0, doc = "SNLS484J section 7.5.1 p. 42, ±25 %" }, doc = "SNLS484J section 7.5.1 p. 42" }
+strap = { led_follows = true, windows = [{ min = 0.0, max = 0.098 }, { min = 0.140, max = 0.191 }, { min = 0.225, max = 0.284 }, { min = 0.694, max = 0.888 }] }
+doc = "SNLS484J table 7-5 p. 42, table 7-6 p. 44, section 7.5.2 p. 45"
+
+[[part.pin]]
+names = ["LED_0"]
+supply = "VDDIO"
+pull = { side = "down", ohms = { min = 6750.0, typ = 9000.0, max = 11250.0, doc = "SNLS484J section 7.5.1 p. 42, ±25 %" }, doc = "SNLS484J section 7.5.1 p. 42" }
+strap = { led_follows = true, windows = [{ min = 0.0, max = 0.098 }, { min = 0.140, max = 0.191 }, { min = 0.225, max = 0.284 }, { min = 0.694, max = 0.888 }] }
+doc = "SNLS484J table 7-5 p. 42, table 7-6 p. 44, section 7.5.2 p. 45"
+
+[[part.pin]]
+names = ["GPIO_0"]
+supply = "VDDIO"
+pull = { side = "down", ohms = { min = 6750.0, typ = 9000.0, max = 11250.0, doc = "SNLS484J section 7.5.1 p. 42, ±25 %" }, doc = "SNLS484J section 7.5.1 p. 42" }
+strap = { windows = [{ min = 0.0, max = 0.098 }, { min = 0.140, max = 0.191 }, { min = 0.225, max = 0.284 }, { min = 0.694, max = 0.888 }] }
+doc = "SNLS484J table 7-5 p. 42, table 7-6 p. 44"
+
+[[part.pin]]
+names = ["GPIO_1"]
+supply = "VDDIO"
+pull = { side = "down", ohms = { min = 6750.0, typ = 9000.0, max = 11250.0, doc = "SNLS484J section 7.5.1 p. 42, ±25 %" }, doc = "SNLS484J section 7.5.1 p. 42" }
+strap = { windows = [{ min = 0.0, max = 0.098 }, { min = 0.140, max = 0.191 }, { min = 0.225, max = 0.284 }, { min = 0.694, max = 0.888 }] }
+doc = "SNLS484J table 7-5 p. 42, table 7-6 p. 44"

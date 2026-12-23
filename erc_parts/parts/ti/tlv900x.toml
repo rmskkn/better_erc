@@ -7,3 +7,12 @@ match = ["TLV900[124]", "TLV900[124][ISTUXZ]*"]
 
 [part.figures]
 cap_load_max = { max = 500e-12, doc = "SBOS833R section 3 p. 1, capacitive-load drive" }
+in_footroom = { max = -0.1, doc = "SBOS833R section 7.10 p. 17" }
+in_headroom = { max = -0.1, doc = "SBOS833R section 7.10 p. 17" }
+out_footroom = { typ = 0.01, max = 0.02, doc = "SBOS833R section 7.10 p. 17, 10 kΩ to half the supply" }
+out_headroom = { typ = 0.01, max = 0.02, doc = "SBOS833R section 7.10 p. 17, 10 kΩ to half the supply" }
+
+[[part.pin]]
+names = ["IN+", "IN-", "+", "-", "IN1+", "IN1-", "IN2+", "IN2-", "IN3+", "IN3-", "IN4+", "IN4-"]
+abs_max = { above_supply = 0.5 }
+doc = "SBOS833R table 7.1 p. 14: input pins are diode-clamped to the supply rails"

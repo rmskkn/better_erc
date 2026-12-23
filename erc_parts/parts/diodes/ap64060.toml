@@ -4,12 +4,15 @@ DS44123 = "Diodes Incorporated AP64060, AP64062, DS44123 Rev. 4, May 2025"
 [[part]]
 name = "AP64060"
 match = ["AP64060W*"]
+light_load_skips = { is = true, doc = "DS44123 p. 10, PFM operation" }
 
 [part.figures]
 vin = { min = 4.5, max = 40.0, doc = "DS44123 p. 4" }
 vin_abs_max = { max = 42.0, doc = "DS44123 p. 4, continuous" }
 vfb = { min = 0.784, typ = 0.8, max = 0.816, doc = "DS44123 p. 5" }
 frequency = { typ = 2e6, doc = "DS44123 p. 5" }
+switch_limit = { min = 0.8, typ = 0.9, max = 1.3, doc = "DS44123 p. 5" }
+soft_start_time = { typ = 1e-3, doc = "DS44123 p. 5" }
 iout_max = { max = 0.6, doc = "DS44123 p. 1" }
 on_time_min = { typ = 60e-9, doc = "DS44123 p. 5" }
 inductance = { min = 4.7e-6, max = 33e-6, doc = "DS44123 p. 13" }

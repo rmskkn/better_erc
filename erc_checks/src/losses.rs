@@ -96,6 +96,11 @@ pub(crate) fn rail_of(cx: &Ctx, net: NetId, without: Option<PartId>) -> BTreeSet
         .collect()
 }
 
+/// The largest current the project states for a net itself, without the rest of its rail
+pub(crate) fn net_current(cx: &Ctx, net: NetId) -> Option<Stated> {
+    Stated::largest(cx, &BTreeSet::from([net]))
+}
+
 /// What brings power to a rail
 #[derive(Default)]
 struct Fed {

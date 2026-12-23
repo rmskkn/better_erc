@@ -1,0 +1,135 @@
+# What the analyses find on power_states.kicad_sch (erc_analysis/tests/analyses.rs; BLESS=1 rewrites it)
+
+ground_groups = ["GND"]
+switching_nodes = ["/SW4"]
+labels = [
+    "/ local `CARD_EN`: sheet /, net /CARD_EN",
+    "/ local `CARD_EN`: sheet /, net /CARD_EN",
+    "/ local `CARD_GATE`: sheet /, net /CARD_GATE",
+    "/ local `CARD_GATE`: sheet /, net /CARD_GATE",
+    "/ local `CARD_GATE`: sheet /, net /CARD_GATE",
+    "/ local `EXT_EN`: sheet /, net /EXT_EN",
+    "/ local `EXT_EN`: sheet /, net /EXT_EN",
+    "/ local `FB_4`: sheet /, net /FB_4",
+    "/ local `FB_4`: sheet /, net /FB_4",
+    "/ local `FB_4`: sheet /, net /FB_4",
+    "/ local `LDO_EN`: sheet /, net /LDO_EN",
+    "/ local `LDO_EN`: sheet /, net /LDO_EN",
+    "/ local `PG_4`: sheet /, net /PG_4",
+    "/ local `PG_4`: sheet /, net /PG_4",
+    "/ local `PG_4`: sheet /, net /PG_4",
+    "/ local `SLOW_EN`: sheet /, net /SLOW_EN",
+    "/ local `SLOW_EN`: sheet /, net /SLOW_EN",
+    "/ local `SW4`: sheet /, net /SW4",
+    "/ local `SW4`: sheet /, net /SW4",
+    "/ power `+1V2`: global, net +1V2",
+    "/ power `+1V2`: global, net +1V2",
+    "/ power `+1V5`: global, net +1V5",
+    "/ power `+1V8`: global, net +1V8",
+    "/ power `+2V5`: global, net +2V5",
+    "/ power `+2V8`: global, net +2V8",
+    "/ power `+3V3_SD`: global, net +3V3_SD",
+    "/ power `+3V3_SD`: global, net +3V3_SD",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+5V_USB`: global, net +5V_USB",
+    "/ power `+5V_USB`: global, net +5V_USB",
+    "/ power `+5V_USB`: global, net +5V_USB",
+    "/ power `+5V_USB`: global, net +5V_USB",
+    "/ power `+VBAT`: global, net +VBAT",
+    "/ power `+VBAT`: global, net +VBAT",
+    "/ power `+VSYS`: global, net +VSYS",
+    "/ power `+VSYS`: global, net +VSYS",
+    "/ power `+VSYS`: global, net +VSYS",
+    "/ power `+VSYS`: global, net +VSYS",
+    "/ power `+VSYS`: global, net +VSYS",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+]
+no_connects = [
+    "/ on U2.5",
+    "/ on U8.3",
+]
+
+[classes]
+BT1 = "battery (derived class from the library symbol)"
+C1 = "capacitor (derived class from the library symbol)"
+D1 = "Schottky diode (derived class from the library symbol)"
+D2 = "Schottky diode (derived class from the library symbol)"
+J1 = "USB-C connector (derived class from the library symbol)"
+J2 = "header connector (derived class from the library symbol)"
+J3 = "header connector (derived class from the library symbol)"
+L1 = "inductor (derived class from the library symbol)"
+Q1 = "P-channel MOSFET (derived class from the library symbol)"
+Q2 = "N-channel MOSFET (derived class from the library symbol)"
+R1 = "resistor (derived class from the library symbol)"
+R2 = "resistor (derived class from the library symbol)"
+R3 = "resistor (derived class from the library symbol)"
+R4 = "resistor (derived class from the library symbol)"
+U1 = "LDO regulator (derived class from the library symbol)"
+U2 = "MCU (derived class from the library symbol)"
+U3 = "LDO regulator (derived class from the library symbol)"
+U4 = "buck regulator (derived class from the library symbol)"
+U5 = "LDO regulator (derived class from the library symbol)"
+U6 = "LDO regulator (derived class from the library symbol)"
+U7 = "LDO regulator (derived class from the library symbol)"
+U8 = "IC (assumed class from the designator prefix)"
+
+[values]
+BT1 = "18650 (text)"
+C1 = "100n = 100 nF E3"
+D1 = "SS34 (text)"
+D2 = "SS34 (text)"
+J1 = "USB (text)"
+J2 = "EN (text)"
+J3 = "OUT (text)"
+L1 = "1u = 1 µH E3"
+Q1 = "PMOS (text)"
+Q2 = "NMOS (text)"
+R1 = "100k = 100 kΩ E3"
+R2 = "10k = 10 kΩ E3"
+R3 = "10k = 10 kΩ E3"
+R4 = "100k = 100 kΩ E3"
+U1 = "LDO 3.3V (text)"
+U2 = "MCU_IO3 (text)"
+U3 = "LDO 1.8V (text)"
+U4 = "Buck (text)"
+U5 = "LDO 2.5V (text)"
+U6 = "LDO 2.8V (text)"
+U7 = "LDO 1.5V (text)"
+U8 = "Accel (text)"
+
+[rails]
+"+1V2" = "1.2 V (derived voltage from the net name), Supply, by Name PowerSymbol"
+"+1V5" = "1.5 V (derived voltage from the net name), Supply, by Name PowerSymbol PowerPin"
+"+1V8" = "1.8 V (derived voltage from the net name), Supply, by Name PowerSymbol PowerPin"
+"+2V5" = "2.5 V (derived voltage from the net name), Supply, by Name PowerSymbol PowerPin"
+"+2V8" = "2.8 V (derived voltage from the net name), Supply, by Name PowerSymbol PowerPin"
+"+3V3" = "3.3 V (derived voltage from the net name), Supply, by Name PowerSymbol PowerPin"
+"+3V3_SD" = "3.3 V (derived voltage from the net name), Supply, by Name PowerSymbol PowerPin"
+"+5V_USB" = "5 V (derived voltage from the net name), Supply, by Name PowerSymbol PowerPin"
+"+VBAT" = "no voltage, Battery, by Name PowerSymbol"
+"+VSYS" = "no voltage, Supply, by Name PowerSymbol PowerPin"
+
+[grounds]
+GND = "Signal, by Name PowerSymbol GroundPin"

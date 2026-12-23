@@ -8,8 +8,15 @@ match = ["LM2596S-*", "LM2596T-*"]
 [part.figures]
 vin = { min = 4.5, max = 40.0, doc = "SNVS124G table 7.3 p. 5" }
 vin_abs_max = { max = 45.0, doc = "SNVS124G table 7.1 p. 5" }
+switch_limit = { min = 3.6, typ = 4.5, max = 6.9, doc = "SNVS124G table 7.9 p. 7, 25 °C" }
 iout_max = { max = 3.0, doc = "SNVS124G p. 1" }
 frequency = { min = 110e3, typ = 150e3, max = 173e3, doc = "SNVS124G table 7.9 p. 7" }
+
+[[part.output_select]]
+param = "technology"
+any = ["al_wet", "al_polymer", "al_hybrid", "tantalum"]
+says = "Low impedance or low-ESR electrolytic or solid tantalum capacitors designed for switching regulator applications must be used"
+doc = "SNVS124G section 9.1.3 p. 17"
 
 [[part.pin]]
 names = ["OUTPUT", "OUT", "SW"]

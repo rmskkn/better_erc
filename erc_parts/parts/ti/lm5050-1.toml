@@ -1,0 +1,17 @@
+[docs]
+SNVS629F = "Texas Instruments LM5050-1, LM5050-1-Q1, SNVS629F, December 2019"
+
+[[part]]
+name = "LM5050-1"
+class = "IC"
+match = ["LM5050MK-1*", "LM5050Q?MK-1*", "LM5050-1*"]
+
+[part.figures]
+gate_current = { min = 20e-6, typ = 32e-6, max = 41e-6, doc = "SNVS629F table 6.6 p. 5, at 12 V to 75 V" }
+gate_drive = { min = 9.0, typ = 12.0, max = 14.0, doc = "SNVS629F table 6.6 p. 5, at 12 V to 75 V" }
+
+[[part.pin]]
+names = ["OFF"]
+abs_max = { volts = 7.0 }
+when_open = "allowed"
+doc = "SNVS629F table 6.1 p. 4, open pin p. 3"

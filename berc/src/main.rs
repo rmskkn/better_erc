@@ -617,7 +617,7 @@ struct CheckArgs {
     /// Check this variant (DNP and field overrides applied) instead of the base design
     #[arg(long, value_name = "V", add = ArgValueCandidates::new(complete::variants))]
     variant: Option<String>,
-    /// Power state to check in: reserved, power states are not built yet (NET-8)
+    /// Power state to check in: reserved, a project cannot name one yet (NET-8)
     #[arg(long, value_name = "S")]
     state: Option<String>,
     /// Only these check ids and categories, comma-separated (`I2C,BOM-5`); a finding id (`#k3f`, as the report
@@ -1203,8 +1203,8 @@ fn check_config(args: &CheckArgs) -> Result<better_erc::Config, String> {
 fn check(args: CheckArgs) -> ExitCode {
     if args.state.is_some() {
         error(
-            "--state is reserved for power states, which are not built yet (NET-8): \
-             the checks run with everything powered",
+            "--state is reserved for power states a project names, which it cannot do yet (NET-8): \
+             the checks that need power states look at each one the schematic gives",
         );
         return ExitCode::from(CheckError::EXIT_CODE);
     }

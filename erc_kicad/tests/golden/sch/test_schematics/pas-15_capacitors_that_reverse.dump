@@ -1,0 +1,444 @@
+board pas-15_capacitors_that_reverse
+label / local CANH at 43.18,88.9 net /CANH
+label / local CANH at 152.4,118.11 net /CANH
+label / local CANH at 312.42,48.26 net /CANH
+label / local CANL at 43.18,91.44 net /CANL
+label / local CANL at 312.42,50.8 net /CANL
+label / local CAN_RX at 93.98,58.42 net /CAN_RX
+label / local CAN_RX at 297.18,55.88 net /CAN_RX
+label / local CAN_TX at 93.98,55.88 net /CAN_TX
+label / local CAN_TX at 297.18,48.26 net /CAN_TX
+label / local EN_A at 93.98,53.34 net /EN_A
+label / local EN_A at 195.58,53.34 net /EN_A
+label / local EN_A at 246.38,53.34 net /EN_A
+label / local SENSE at 43.18,86.36 net /SENSE
+label / local SENSE at 101.6,153.67 net /SENSE
+label / local SIGNAL at 43.18,83.82 net /SIGNAL
+label / local SIGNAL at 50.8,118.11 net /SIGNAL
+label / local SIGNAL at 152.4,153.67 net /SIGNAL
+label / power +3V3 at 50.8,153.67 net +3V3
+label / power +3V3 at 93.98,48.26 net +3V3
+label / power +3V3 at 101.6,125.73 net +3V3
+label / power +3V3 at 101.6,161.29 net +3V3
+label / power +3V3 at 144.78,55.88 net +3V3
+label / power +3V3 at 203.2,161.29 net +3V3
+label / power +3V3 at 254,161.29 net +3V3
+label / power +3V3 at 304.8,161.29 net +3V3
+label / power +3V3_A at 43.18,190.5 net +3V3_A
+label / power +3V3_A at 50.8,161.29 net +3V3_A
+label / power +3V3_A at 101.6,118.11 net +3V3_A
+label / power +3V3_A at 195.58,55.88 net +3V3_A
+label / power +3V3_B at 93.98,190.5 net +3V3_B
+label / power +3V3_B at 203.2,153.67 net +3V3_B
+label / power +3V3_B at 246.38,55.88 net +3V3_B
+label / power +3V3_B at 254,153.67 net +3V3_B
+label / power +5V at 50.8,46.99 net +5V
+label / power +5V at 144.78,48.26 net +5V
+label / power +5V at 144.78,53.34 net +5V
+label / power +5V at 195.58,48.26 net +5V
+label / power +5V at 246.38,48.26 net +5V
+label / power +5V at 297.18,53.34 net +5V
+label / power GND at 43.18,193.04 net GND
+label / power GND at 50.8,54.61 net GND
+label / power GND at 50.8,125.73 net GND
+label / power GND at 93.98,50.8 net GND
+label / power GND at 93.98,193.04 net GND
+label / power GND at 144.78,50.8 net GND
+label / power GND at 152.4,125.73 net GND
+label / power GND at 152.4,161.29 net GND
+label / power GND at 195.58,50.8 net GND
+label / power GND at 246.38,50.8 net GND
+label / power GND at 297.18,50.8 net GND
+label / power GND at 304.8,153.67 net GND
+net +3V3 class = Default @ sch pas-15_capacitors_that_reverse.kicad_sch note "effective net class"
+net +3V3 kind power
+net +3V3_A class = Default @ sch pas-15_capacitors_that_reverse.kicad_sch note "effective net class"
+net +3V3_A kind power
+net +3V3_B class = Default @ sch pas-15_capacitors_that_reverse.kicad_sch note "effective net class"
+net +3V3_B kind power
+net +5V class = Default @ sch pas-15_capacitors_that_reverse.kicad_sch note "effective net class"
+net +5V kind power
+net /CANH class = Default @ sch pas-15_capacitors_that_reverse.kicad_sch note "effective net class"
+net /CANH kind named
+net /CANL class = Default @ sch pas-15_capacitors_that_reverse.kicad_sch note "effective net class"
+net /CANL kind named
+net /CAN_RX class = Default @ sch pas-15_capacitors_that_reverse.kicad_sch note "effective net class"
+net /CAN_RX kind named
+net /CAN_TX class = Default @ sch pas-15_capacitors_that_reverse.kicad_sch note "effective net class"
+net /CAN_TX kind named
+net /EN_A class = Default @ sch pas-15_capacitors_that_reverse.kicad_sch note "effective net class"
+net /EN_A kind named
+net /SENSE class = Default @ sch pas-15_capacitors_that_reverse.kicad_sch note "effective net class"
+net /SENSE kind named
+net /SIGNAL class = Default @ sch pas-15_capacitors_that_reverse.kicad_sch note "effective net class"
+net /SIGNAL kind named
+net GND class = Default @ sch pas-15_capacitors_that_reverse.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Value = 10u @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C1 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C1 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C1 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C1 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C1 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C1 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000082 line 363 at 50.8,121.92 rot 0
+part C1 value = text 10u @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part C2 field Value = 10u @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C2 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C2 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C2 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C2 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C2 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C2 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000088 line 379 at 101.6,121.92 rot 0
+part C2 value = text 10u @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part C3 field Value = 10u @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C3 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C3 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C3 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C3 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C3 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C3 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000095 line 401 at 152.4,121.92 rot 0
+part C3 value = text 10u @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part C4 field Value = 10u @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C4 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C4 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C4 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C4 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C4 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C4 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000101 line 417 at 50.8,157.48 rot 0
+part C4 value = text 10u @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part C5 field Value = 10u @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C5 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C5 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C5 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C5 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C5 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C5 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000108 line 439 at 101.6,157.48 rot 0
+part C5 value = text 10u @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part C6 field Value = 10u @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C6 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C6 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C6 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C6 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000114 line 455 at 152.4,157.48 rot 0
+part C6 value = text 10u @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part C7 field Value = 10u @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C7 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C7 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C7 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C7 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C7 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C7 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000120 line 471 at 203.2,157.48 rot 0
+part C7 value = text 10u @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part C8 field Value = 10u @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C8 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C8 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C8 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C8 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part C8 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C8 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000134 line 515 at 304.8,157.48 rot 0
+part C8 value = text 10u @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part D1 field Value = SS14 @ sch pas-15_capacitors_that_reverse.kicad_sch
+part D1 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part D1 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part D1 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part D1 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part D1 lib Device:D sheet / symbol Device:D
+part D1 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000127 line 493 at 254,157.48 rot 0
+part D1 value = text SS14 @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part J1 field Value = Supply @ sch pas-15_capacitors_that_reverse.kicad_sch
+part J1 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part J1 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part J1 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part J1 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000001 line 167 at 50.8,50.8 rot 0
+part J1 value = text Supply @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part J2 field Value = Lines @ sch pas-15_capacitors_that_reverse.kicad_sch
+part J2 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part J2 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part J2 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part J2 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part J2 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J2 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000073 line 349 at 50.8,86.36 rot 0
+part J2 value = text Lines @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part U1 field Value = MCU_IO12_Test @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U1 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U1 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U1 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U1 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U1 lib MCU_ST_STM32G0:MCU_IO12_Test sheet / symbol MCU_ST_STM32G0:MCU_IO12_Test
+part U1 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000008 line 189 at 101.6,50.8 rot 0
+part U1 value = text MCU_IO12_Test @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part U2 field Value = LDO_EN_Test @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U2 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U2 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U2 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U2 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U2 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U2 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000021 line 217 at 152.4,50.8 rot 0
+part U2 value = text LDO_EN_Test @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part U3 field Value = LDO_EN_Test @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U3 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U3 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U3 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U3 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U3 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U3 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000034 line 255 at 203.2,50.8 rot 0
+part U3 value = text LDO_EN_Test @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part U4 field Value = CAN_Test @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U4 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U4 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U4 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U4 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U4 lib Interface_CAN_LIN:CAN_Test sheet / symbol Interface_CAN_LIN:CAN_Test
+part U4 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000058 line 319 at 304.8,50.8 rot 0
+part U4 value = text CAN_Test @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part U5 field Value = LDO_EN_Test @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U5 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U5 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U5 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U5 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U5 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U5 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000046 line 287 at 254,50.8 rot 0
+part U5 value = text LDO_EN_Test @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part U6 field Value = Logic_Test @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U6 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U6 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U6 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U6 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U6 lib Interface:Logic_Test sheet / symbol Interface:Logic_Test
+part U6 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000141 line 537 at 50.8,193.04 rot 0
+part U6 value = text Logic_Test @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+part U7 field Value = Logic_Test @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U7 flag dnp = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U7 flag exclude_from_sim = no @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U7 flag in_bom = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U7 flag on_board = yes @ sch pas-15_capacitors_that_reverse.kicad_sch
+part U7 lib Interface:Logic_Test sheet / symbol Interface:Logic_Test
+part U7 unit 1 sheet / uuid a5150001-0000-4000-8000-000000000148 line 559 at 101.6,193.04 rot 0
+part U7 value = text Logic_Test @ sch pas-15_capacitors_that_reverse.kicad_sch note "from the Value field"
+pin C1 1 name + unit 1 net /SIGNAL
+pin C1 1 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin C1 2 name - unit 1 net GND
+pin C1 2 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin C2 1 name + unit 1 net +3V3_A
+pin C2 1 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin C2 2 name - unit 1 net +3V3
+pin C2 2 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin C3 1 name + unit 1 net /CANH
+pin C3 1 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin C3 2 name - unit 1 net GND
+pin C3 2 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin C4 1 name + unit 1 net +3V3
+pin C4 1 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin C4 2 name - unit 1 net +3V3_A
+pin C4 2 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin C5 1 name + unit 1 net /SENSE
+pin C5 1 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin C5 2 name - unit 1 net +3V3
+pin C5 2 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin C6 1 name "" unit 1 net /SIGNAL
+pin C6 1 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin C6 2 name "" unit 1 net GND
+pin C6 2 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin C7 1 name + unit 1 net +3V3_B
+pin C7 1 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin C7 2 name - unit 1 net +3V3
+pin C7 2 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin C8 1 name + unit 1 net GND
+pin C8 1 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin C8 2 name - unit 1 net +3V3
+pin C8 2 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin D1 1 name K unit 1 net +3V3_B
+pin D1 1 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin D1 2 name A unit 1 net +3V3
+pin D1 2 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +5V
+pin J1 1 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /SIGNAL
+pin J2 1 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /SENSE
+pin J2 2 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin J2 3 name Pin_3 unit 1 net /CANH
+pin J2 3 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin J2 4 name Pin_4 unit 1 net /CANL
+pin J2 4 type = passive @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U1 3 name PA0 unit 1 net /EN_A
+pin U1 3 type = bidirectional @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U1 4 name PA1 unit 1 net /CAN_TX
+pin U1 4 type = bidirectional @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U1 5 name PA2 unit 1 net /CAN_RX
+pin U1 5 type = bidirectional @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U2 1 name IN unit 1 net +5V
+pin U2 1 type = power_in @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U2 3 name EN unit 1 net +5V
+pin U2 3 type = input @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U2 4 name OUT unit 1 net +3V3
+pin U2 4 type = power_out @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U3 1 name IN unit 1 net +5V
+pin U3 1 type = power_in @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U3 3 name EN unit 1 net /EN_A
+pin U3 3 type = input @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U3 4 name OUT unit 1 net +3V3_A
+pin U3 4 type = power_out @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U4 1 name TXD unit 1 net /CAN_TX
+pin U4 1 type = input @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U4 3 name VCC unit 1 net +5V
+pin U4 3 type = power_in @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U4 4 name RXD unit 1 net /CAN_RX
+pin U4 4 type = output @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U4 6 name CANL unit 1 net /CANL
+pin U4 6 type = bidirectional @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U4 7 name CANH unit 1 net /CANH
+pin U4 7 type = bidirectional @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U5 1 name IN unit 1 net +5V
+pin U5 1 type = power_in @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U5 3 name EN unit 1 net /EN_A
+pin U5 3 type = input @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U5 4 name OUT unit 1 net +3V3_B
+pin U5 4 type = power_out @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U6 1 name VCC unit 1 net +3V3_A
+pin U6 1 type = power_in @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U7 1 name VCC unit 1 net +3V3_B
+pin U7 1 type = power_in @ sch pas-15_capacitors_that_reverse.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch pas-15_capacitors_that_reverse.kicad_sch
+sheet / name "" file pas-15_capacitors_that_reverse.kicad_sch uuid /
+source file pas-15_capacitors_that_reverse.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 14c525a21a3448bf
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Connector_Generic:Conn_01x04 description "Generic connector, single row, 01x04"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector, single row, 01x04"
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash e32a33e05e0950df
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 4f61469a234b07ab
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:C_Polarized description "Polarized capacitor"
+symbol Device:C_Polarized field Description "Polarized capacitor"
+symbol Device:C_Polarized field Reference C
+symbol Device:C_Polarized field Value C_Polarized
+symbol Device:C_Polarized hash bdcd187de9eeed7b
+symbol Device:C_Polarized pin 1 unit 1 body 1 name + type passive style line
+symbol Device:C_Polarized pin 2 unit 1 body 1 name - type passive style line
+symbol Device:C_Polarized units 1
+symbol Device:D description Diode
+symbol Device:D field Description Diode
+symbol Device:D field Reference D
+symbol Device:D field Value D
+symbol Device:D hash bf1f831fcfef1133
+symbol Device:D pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D units 1
+symbol Interface:Logic_Test description "Logic, test symbol"
+symbol Interface:Logic_Test field Description "Logic, test symbol"
+symbol Interface:Logic_Test field Reference U
+symbol Interface:Logic_Test field Value Logic_Test
+symbol Interface:Logic_Test hash 863767180c6f3bce
+symbol Interface:Logic_Test pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Interface:Logic_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface:Logic_Test units 1
+symbol Interface_CAN_LIN:CAN_Test description "CAN transceiver, test symbol"
+symbol Interface_CAN_LIN:CAN_Test field Description "CAN transceiver, test symbol"
+symbol Interface_CAN_LIN:CAN_Test field Reference U
+symbol Interface_CAN_LIN:CAN_Test field Value CAN_Test
+symbol Interface_CAN_LIN:CAN_Test hash 215cd7ebd45a2f27
+symbol Interface_CAN_LIN:CAN_Test pin 1 unit 1 body 1 name TXD type input style line
+symbol Interface_CAN_LIN:CAN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_CAN_LIN:CAN_Test pin 3 unit 1 body 1 name VCC type power_in style line
+symbol Interface_CAN_LIN:CAN_Test pin 4 unit 1 body 1 name RXD type output style line
+symbol Interface_CAN_LIN:CAN_Test pin 6 unit 1 body 1 name CANL type bidirectional style line
+symbol Interface_CAN_LIN:CAN_Test pin 7 unit 1 body 1 name CANH type bidirectional style line
+symbol Interface_CAN_LIN:CAN_Test units 1
+symbol MCU_ST_STM32G0:MCU_IO12_Test description "Microcontroller, test symbol"
+symbol MCU_ST_STM32G0:MCU_IO12_Test field Description "Microcontroller, test symbol"
+symbol MCU_ST_STM32G0:MCU_IO12_Test field Reference U
+symbol MCU_ST_STM32G0:MCU_IO12_Test field Value MCU_IO12_Test
+symbol MCU_ST_STM32G0:MCU_IO12_Test hash dd637cb68989f061
+symbol MCU_ST_STM32G0:MCU_IO12_Test pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32G0:MCU_IO12_Test pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32G0:MCU_IO12_Test pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_ST_STM32G0:MCU_IO12_Test pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_ST_STM32G0:MCU_IO12_Test pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_ST_STM32G0:MCU_IO12_Test units 1
+symbol Regulator_Linear:LDO_EN_Test description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Reference U
+symbol Regulator_Linear:LDO_EN_Test field Value LDO_EN_Test
+symbol Regulator_Linear:LDO_EN_Test hash 1397a0b6fd00f81b
+symbol Regulator_Linear:LDO_EN_Test pin 1 unit 1 body 1 name IN type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Linear:LDO_EN_Test pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Regulator_Linear:LDO_EN_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+3V3_A description "Power symbol +3V3_A"
+symbol power:+3V3_A field Description "Power symbol +3V3_A"
+symbol power:+3V3_A field Reference "#PWR"
+symbol power:+3V3_A field Value +3V3_A
+symbol power:+3V3_A hash cac8e9b52d0bdb07
+symbol power:+3V3_A pin 1 unit 1 body 1 name +3V3_A type power_in style line
+symbol power:+3V3_A units 1 power global
+symbol power:+3V3_B description "Power symbol +3V3_B"
+symbol power:+3V3_B field Description "Power symbol +3V3_B"
+symbol power:+3V3_B field Reference "#PWR"
+symbol power:+3V3_B field Value +3V3_B
+symbol power:+3V3_B hash 9c6019b51f184efc
+symbol power:+3V3_B pin 1 unit 1 body 1 name +3V3_B type power_in style line
+symbol power:+3V3_B units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

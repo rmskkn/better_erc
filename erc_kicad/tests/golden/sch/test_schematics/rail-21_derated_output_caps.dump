@@ -1,0 +1,797 @@
+board rail-21_derated_output_caps
+label / local FB1 at 134.62,60.96 net /FB1
+label / local FB1 at 233.68,54.61 net /FB1
+label / local FB1 at 279.4,46.99 net /FB1
+label / local FB2 at 43.18,99.06 net /FB2
+label / local FB2 at 142.24,92.71 net /FB2
+label / local FB2 at 187.96,85.09 net /FB2
+label / local FB5 at 50.8,161.29 net /FB5
+label / local FB5 at 271.78,134.62 net /FB5
+label / local FB5 at 370.84,130.81 net /FB5
+label / local FB6 at 180.34,172.72 net /FB6
+label / local FB6 at 279.4,168.91 net /FB6
+label / local FB6 at 325.12,161.29 net /FB6
+label / local FB7 at 88.9,213.36 net /FB7
+label / local FB7 at 187.96,207.01 net /FB7
+label / local FB7 at 233.68,199.39 net /FB7
+label / local SW1 at 134.62,55.88 net /SW1
+label / local SW1 at 187.96,54.61 net /SW1
+label / local SW2 at 43.18,93.98 net /SW2
+label / local SW2 at 96.52,92.71 net /SW2
+label / local SW3 at 271.78,93.98 net /SW3
+label / local SW3 at 325.12,85.09 net /SW3
+label / local SW4 at 134.62,132.08 net /SW4
+label / local SW4 at 187.96,123.19 net /SW4
+label / local SW5 at 271.78,132.08 net /SW5
+label / local SW5 at 325.12,123.19 net /SW5
+label / local SW6 at 180.34,170.18 net /SW6
+label / local SW6 at 233.68,161.29 net /SW6
+label / local SW7 at 88.9,208.28 net /SW7
+label / local SW7 at 142.24,207.01 net /SW7
+label / power +1V8_C at 50.8,123.19 net +1V8_C
+label / power +1V8_C at 96.52,123.19 net +1V8_C
+label / power +1V8_C at 271.78,96.52 net +1V8_C
+label / power +1V8_C at 325.12,92.71 net +1V8_C
+label / power +1V8_C at 370.84,85.09 net +1V8_C
+label / power +1V8_D at 134.62,134.62 net +1V8_D
+label / power +1V8_D at 187.96,130.81 net +1V8_D
+label / power +1V8_D at 233.68,123.19 net +1V8_D
+label / power +3V3 at 43.18,86.36 net +3V3
+label / power +3V3 at 43.18,91.44 net +3V3
+label / power +3V3 at 50.8,46.99 net +3V3
+label / power +3V3 at 88.9,200.66 net +3V3
+label / power +3V3 at 88.9,205.74 net +3V3
+label / power +3V3 at 96.52,85.09 net +3V3
+label / power +3V3 at 134.62,48.26 net +3V3
+label / power +3V3 at 134.62,53.34 net +3V3
+label / power +3V3 at 134.62,124.46 net +3V3
+label / power +3V3 at 134.62,129.54 net +3V3
+label / power +3V3 at 142.24,199.39 net +3V3
+label / power +3V3 at 187.96,46.99 net +3V3
+label / power +3V3 at 271.78,86.36 net +3V3
+label / power +3V3 at 271.78,91.44 net +3V3
+label / power +5V_A at 134.62,58.42 net +5V_A
+label / power +5V_A at 233.68,46.99 net +5V_A
+label / power +5V_A at 325.12,46.99 net +5V_A
+label / power +5V_A at 370.84,46.99 net +5V_A
+label / power +5V_B at 43.18,96.52 net +5V_B
+label / power +5V_B at 142.24,85.09 net +5V_B
+label / power +5V_B at 233.68,85.09 net +5V_B
+label / power +5V_E at 96.52,161.29 net +5V_E
+label / power +5V_E at 142.24,161.29 net +5V_E
+label / power +5V_E at 325.12,130.81 net +5V_E
+label / power +5V_E at 370.84,123.19 net +5V_E
+label / power +5V_F at 50.8,199.39 net +5V_F
+label / power +5V_F at 233.68,168.91 net +5V_F
+label / power +5V_F at 279.4,161.29 net +5V_F
+label / power +5V_F at 370.84,161.29 net +5V_F
+label / power +5V_G at 88.9,210.82 net +5V_G
+label / power +5V_G at 187.96,199.39 net +5V_G
+label / power +5V_G at 279.4,199.39 net +5V_G
+label / power +12V at 96.52,46.99 net +12V
+label / power +12V at 180.34,162.56 net +12V
+label / power +12V at 180.34,167.64 net +12V
+label / power +12V at 271.78,124.46 net +12V
+label / power +12V at 271.78,129.54 net +12V
+label / power GND at 43.18,88.9 net GND
+label / power GND at 50.8,54.61 net GND
+label / power GND at 50.8,130.81 net GND
+label / power GND at 50.8,168.91 net GND
+label / power GND at 50.8,207.01 net GND
+label / power GND at 88.9,203.2 net GND
+label / power GND at 96.52,54.61 net GND
+label / power GND at 96.52,130.81 net GND
+label / power GND at 96.52,168.91 net GND
+label / power GND at 134.62,50.8 net GND
+label / power GND at 134.62,127 net GND
+label / power GND at 142.24,168.91 net GND
+label / power GND at 180.34,165.1 net GND
+label / power GND at 187.96,92.71 net GND
+label / power GND at 233.68,92.71 net GND
+label / power GND at 233.68,130.81 net GND
+label / power GND at 233.68,207.01 net GND
+label / power GND at 271.78,88.9 net GND
+label / power GND at 271.78,127 net GND
+label / power GND at 279.4,54.61 net GND
+label / power GND at 279.4,207.01 net GND
+label / power GND at 325.12,54.61 net GND
+label / power GND at 325.12,168.91 net GND
+label / power GND at 370.84,54.61 net GND
+label / power GND at 370.84,92.71 net GND
+label / power GND at 370.84,168.91 net GND
+net +1V8_C class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net +1V8_C kind power
+net +1V8_D class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net +1V8_D kind power
+net +3V3 class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V_A class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net +5V_A kind power
+net +5V_B class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net +5V_B kind power
+net +5V_E class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net +5V_E kind power
+net +5V_F class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net +5V_F kind power
+net +5V_G class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net +5V_G kind power
+net +12V class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net +12V kind power
+net /FB1 class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net /FB1 kind named
+net /FB2 class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net /FB2 kind named
+net /FB5 class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net /FB5 kind named
+net /FB6 class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net /FB6 kind named
+net /FB7 class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net /FB7 kind named
+net /SW1 class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net /SW1 kind named
+net /SW2 class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net /SW2 kind named
+net /SW3 class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net /SW3 kind named
+net /SW4 class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net /SW4 kind named
+net /SW5 class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net /SW5 kind named
+net /SW6 class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net /SW6 kind named
+net /SW7 class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net /SW7 kind named
+net GND class = Default @ sch rail-21_derated_output_caps.kicad_sch note "effective net class"
+net GND kind power
+part C11 field Mpn1 = UMK212BB7225KG-T @ sch rail-21_derated_output_caps.kicad_sch
+part C11 field Value = 2.2uF @ sch rail-21_derated_output_caps.kicad_sch
+part C11 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part C11 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part C11 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C11 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C11 lib Device:C sheet / symbol Device:C
+part C11 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000050 line 324 at 325.12,50.8 rot 0
+part C11 value = qty 0.0000022 F @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part C12 field Mpn1 = UMK212BB7225KG-T @ sch rail-21_derated_output_caps.kicad_sch
+part C12 field Value = 2.2uF @ sch rail-21_derated_output_caps.kicad_sch
+part C12 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part C12 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part C12 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C12 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C12 lib Device:C sheet / symbol Device:C
+part C12 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000057 line 347 at 370.84,50.8 rot 0
+part C12 value = qty 0.0000022 F @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part C21 field Mpn1 = LMK212BBJ226MG-T @ sch rail-21_derated_output_caps.kicad_sch
+part C21 field Value = 22uF @ sch rail-21_derated_output_caps.kicad_sch
+part C21 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part C21 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part C21 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C21 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C21 lib Device:C sheet / symbol Device:C
+part C21 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000099 line 460 at 233.68,88.9 rot 0
+part C21 value = qty 0.000022 F @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part C31 field Mpn1 = LMK212BBJ226MG-T @ sch rail-21_derated_output_caps.kicad_sch
+part C31 field Value = 22uF @ sch rail-21_derated_output_caps.kicad_sch
+part C31 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part C31 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part C31 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C31 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C31 lib Device:C sheet / symbol Device:C
+part C31 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000127 line 539 at 370.84,88.9 rot 0
+part C31 value = qty 0.000022 F @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part C32 field Mpn1 = LMK212BBJ226MG-T @ sch rail-21_derated_output_caps.kicad_sch
+part C32 field Value = 22uF @ sch rail-21_derated_output_caps.kicad_sch
+part C32 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part C32 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part C32 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C32 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C32 lib Device:C sheet / symbol Device:C
+part C32 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000134 line 562 at 50.8,127 rot 0
+part C32 value = qty 0.000022 F @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part C33 field Mpn1 = LMK212BBJ226MG-T @ sch rail-21_derated_output_caps.kicad_sch
+part C33 field Value = 22uF @ sch rail-21_derated_output_caps.kicad_sch
+part C33 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part C33 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part C33 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C33 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C33 lib Device:C sheet / symbol Device:C
+part C33 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000141 line 585 at 96.52,127 rot 0
+part C33 value = qty 0.000022 F @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part C41 field Mpn1 = LMK212BBJ226MG-T @ sch rail-21_derated_output_caps.kicad_sch
+part C41 field Value = 22uF @ sch rail-21_derated_output_caps.kicad_sch
+part C41 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part C41 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part C41 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C41 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C41 lib Device:C sheet / symbol Device:C
+part C41 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000169 line 664 at 233.68,127 rot 0
+part C41 value = qty 0.000022 F @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part C51 field Mpn1 = LMK212BBJ226MG-T @ sch rail-21_derated_output_caps.kicad_sch
+part C51 field Value = 22uF @ sch rail-21_derated_output_caps.kicad_sch
+part C51 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part C51 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part C51 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C51 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C51 lib Device:C sheet / symbol Device:C
+part C51 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000208 line 769 at 96.52,165.1 rot 0
+part C51 value = qty 0.000022 F @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part C52 field Mpn1 = UUR1C471MNL6GS @ sch rail-21_derated_output_caps.kicad_sch
+part C52 field Value = 470uF @ sch rail-21_derated_output_caps.kicad_sch
+part C52 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part C52 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part C52 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C52 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C52 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C52 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000215 line 792 at 142.24,165.1 rot 0
+part C52 value = qty 0.00047 F @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part C61 field Mpn1 = LMK212BBJ226MG-T @ sch rail-21_derated_output_caps.kicad_sch
+part C61 field Value = 22uF @ sch rail-21_derated_output_caps.kicad_sch
+part C61 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part C61 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part C61 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C61 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C61 lib Device:C sheet / symbol Device:C
+part C61 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000254 line 897 at 370.84,165.1 rot 0
+part C61 value = qty 0.000022 F @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part C62 field Mpn1 = UUR1C101MCL6GS @ sch rail-21_derated_output_caps.kicad_sch
+part C62 field Value = 100uF @ sch rail-21_derated_output_caps.kicad_sch
+part C62 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part C62 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part C62 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C62 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C62 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C62 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000261 line 920 at 50.8,203.2 rot 0
+part C62 value = qty 0.0001 F @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part C71 field Value = 4.7uF @ sch rail-21_derated_output_caps.kicad_sch
+part C71 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part C71 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part C71 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C71 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part C71 lib Device:C sheet / symbol Device:C
+part C71 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000303 line 1033 at 279.4,203.2 rot 0
+part C71 value = qty 0.0000047 F @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch rail-21_derated_output_caps.kicad_sch
+part J1 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part J1 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part J1 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part J1 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000001 line 190 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part J2 field Value = PWR @ sch rail-21_derated_output_caps.kicad_sch
+part J2 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part J2 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part J2 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part J2 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000008 line 212 at 96.52,50.8 rot 0
+part J2 value = text PWR @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part L1 field Value = 1uH @ sch rail-21_derated_output_caps.kicad_sch
+part L1 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part L1 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part L1 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part L1 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part L1 lib Device:L sheet / symbol Device:L
+part L1 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000032 line 276 at 187.96,50.8 rot 0
+part L1 value = qty 0.000001 H @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part L2 field Value = 1uH @ sch rail-21_derated_output_caps.kicad_sch
+part L2 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part L2 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part L2 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part L2 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part L2 lib Device:L sheet / symbol Device:L
+part L2 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000081 line 412 at 96.52,88.9 rot 0
+part L2 value = qty 0.000001 H @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part L3 field Value = 2.2uH @ sch rail-21_derated_output_caps.kicad_sch
+part L3 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part L3 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part L3 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part L3 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part L3 lib Device:L sheet / symbol Device:L
+part L3 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000121 line 523 at 325.12,88.9 rot 0
+part L3 value = qty 0.0000022 H @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part L4 field Value = 2.2uH @ sch rail-21_derated_output_caps.kicad_sch
+part L4 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part L4 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part L4 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part L4 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part L4 lib Device:L sheet / symbol Device:L
+part L4 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000163 line 648 at 187.96,127 rot 0
+part L4 value = qty 0.0000022 H @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part L5 field Value = 10uH @ sch rail-21_derated_output_caps.kicad_sch
+part L5 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part L5 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part L5 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part L5 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part L5 lib Device:L sheet / symbol Device:L
+part L5 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000190 line 721 at 325.12,127 rot 0
+part L5 value = qty 0.00001 H @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part L6 field Value = 10uH @ sch rail-21_derated_output_caps.kicad_sch
+part L6 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part L6 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part L6 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part L6 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part L6 lib Device:L sheet / symbol Device:L
+part L6 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000236 line 849 at 233.68,165.1 rot 0
+part L6 value = qty 0.00001 H @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part L7 field Value = 1uH @ sch rail-21_derated_output_caps.kicad_sch
+part L7 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part L7 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part L7 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part L7 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part L7 lib Device:L sheet / symbol Device:L
+part L7 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000285 line 985 at 142.24,203.2 rot 0
+part L7 value = qty 0.000001 H @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part R11 field Value = 732k @ sch rail-21_derated_output_caps.kicad_sch
+part R11 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part R11 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part R11 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R11 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000038 line 292 at 233.68,50.8 rot 0
+part R11 value = text 732k @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part R12 field Value = 100k @ sch rail-21_derated_output_caps.kicad_sch
+part R12 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part R12 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part R12 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R12 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000044 line 308 at 279.4,50.8 rot 0
+part R12 value = text 100k @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part R21 field Value = 732k @ sch rail-21_derated_output_caps.kicad_sch
+part R21 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part R21 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part R21 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R21 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R21 lib Device:R sheet / symbol Device:R
+part R21 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000087 line 428 at 142.24,88.9 rot 0
+part R21 value = text 732k @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part R22 field Value = 100k @ sch rail-21_derated_output_caps.kicad_sch
+part R22 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part R22 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part R22 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R22 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R22 lib Device:R sheet / symbol Device:R
+part R22 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000093 line 444 at 187.96,88.9 rot 0
+part R22 value = text 100k @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part R51 field Value = 52.5k @ sch rail-21_derated_output_caps.kicad_sch
+part R51 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part R51 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part R51 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R51 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R51 lib Device:R sheet / symbol Device:R
+part R51 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000196 line 737 at 370.84,127 rot 0
+part R51 value = text 52.5k @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part R52 field Value = 10k @ sch rail-21_derated_output_caps.kicad_sch
+part R52 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part R52 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part R52 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R52 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R52 lib Device:R sheet / symbol Device:R
+part R52 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000202 line 753 at 50.8,165.1 rot 0
+part R52 value = text 10k @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part R61 field Value = 52.5k @ sch rail-21_derated_output_caps.kicad_sch
+part R61 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part R61 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part R61 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R61 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R61 lib Device:R sheet / symbol Device:R
+part R61 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000242 line 865 at 279.4,165.1 rot 0
+part R61 value = text 52.5k @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part R62 field Value = 10k @ sch rail-21_derated_output_caps.kicad_sch
+part R62 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part R62 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part R62 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R62 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R62 lib Device:R sheet / symbol Device:R
+part R62 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000248 line 881 at 325.12,165.1 rot 0
+part R62 value = text 10k @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part R71 field Value = 732k @ sch rail-21_derated_output_caps.kicad_sch
+part R71 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part R71 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part R71 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R71 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R71 lib Device:R sheet / symbol Device:R
+part R71 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000291 line 1001 at 187.96,203.2 rot 0
+part R71 value = text 732k @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part R72 field Value = 100k @ sch rail-21_derated_output_caps.kicad_sch
+part R72 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part R72 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part R72 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R72 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part R72 lib Device:R sheet / symbol Device:R
+part R72 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000297 line 1017 at 233.68,203.2 rot 0
+part R72 value = text 100k @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part U1 field Value = TPS61023DRLR @ sch rail-21_derated_output_caps.kicad_sch
+part U1 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part U1 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part U1 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part U1 lib Regulator_Switching:Boost_Test sheet / symbol Regulator_Switching:Boost_Test
+part U1 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000015 line 234 at 142.24,50.8 rot 0
+part U1 value = text TPS61023DRLR @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part U2 field Value = TPS61023DRLR @ sch rail-21_derated_output_caps.kicad_sch
+part U2 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part U2 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part U2 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part U2 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part U2 lib Regulator_Switching:Boost_Test sheet / symbol Regulator_Switching:Boost_Test
+part U2 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000064 line 370 at 50.8,88.9 rot 0
+part U2 value = text TPS61023DRLR @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part U3 field Value = TPS62840DLCR @ sch rail-21_derated_output_caps.kicad_sch
+part U3 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part U3 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part U3 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part U3 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part U3 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
+part U3 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000106 line 483 at 279.4,88.9 rot 0
+part U3 value = text TPS62840DLCR @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part U4 field Value = TPS62840DLCR @ sch rail-21_derated_output_caps.kicad_sch
+part U4 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part U4 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part U4 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part U4 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part U4 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
+part U4 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000148 line 608 at 142.24,127 rot 0
+part U4 value = text TPS62840DLCR @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part U5 field Value = AP64060WU-7 @ sch rail-21_derated_output_caps.kicad_sch
+part U5 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part U5 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part U5 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part U5 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part U5 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
+part U5 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000176 line 687 at 279.4,127 rot 0
+part U5 value = text AP64060WU-7 @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part U6 field Value = AP64060WU-7 @ sch rail-21_derated_output_caps.kicad_sch
+part U6 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part U6 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part U6 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part U6 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part U6 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
+part U6 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000222 line 815 at 187.96,165.1 rot 0
+part U6 value = text AP64060WU-7 @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+part U7 field Value = TPS61023DRLR @ sch rail-21_derated_output_caps.kicad_sch
+part U7 flag dnp = no @ sch rail-21_derated_output_caps.kicad_sch
+part U7 flag exclude_from_sim = no @ sch rail-21_derated_output_caps.kicad_sch
+part U7 flag in_bom = yes @ sch rail-21_derated_output_caps.kicad_sch
+part U7 flag on_board = yes @ sch rail-21_derated_output_caps.kicad_sch
+part U7 lib Regulator_Switching:Boost_Test sheet / symbol Regulator_Switching:Boost_Test
+part U7 unit 1 sheet / uuid 5c210000-0000-4000-8000-000000000268 line 943 at 96.52,203.2 rot 0
+part U7 value = text TPS61023DRLR @ sch rail-21_derated_output_caps.kicad_sch note "from the Value field"
+pin C11 1 name "" unit 1 net +5V_A
+pin C11 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C11 2 name "" unit 1 net GND
+pin C11 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C12 1 name "" unit 1 net +5V_A
+pin C12 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C12 2 name "" unit 1 net GND
+pin C12 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C21 1 name "" unit 1 net +5V_B
+pin C21 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C21 2 name "" unit 1 net GND
+pin C21 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C31 1 name "" unit 1 net +1V8_C
+pin C31 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C31 2 name "" unit 1 net GND
+pin C31 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C32 1 name "" unit 1 net +1V8_C
+pin C32 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C32 2 name "" unit 1 net GND
+pin C32 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C33 1 name "" unit 1 net +1V8_C
+pin C33 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C33 2 name "" unit 1 net GND
+pin C33 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C41 1 name "" unit 1 net +1V8_D
+pin C41 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C41 2 name "" unit 1 net GND
+pin C41 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C51 1 name "" unit 1 net +5V_E
+pin C51 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C51 2 name "" unit 1 net GND
+pin C51 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C52 1 name "" unit 1 net +5V_E
+pin C52 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C52 2 name "" unit 1 net GND
+pin C52 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C61 1 name "" unit 1 net +5V_F
+pin C61 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C61 2 name "" unit 1 net GND
+pin C61 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C62 1 name "" unit 1 net +5V_F
+pin C62 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C62 2 name "" unit 1 net GND
+pin C62 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C71 1 name "" unit 1 net +5V_G
+pin C71 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin C71 2 name "" unit 1 net GND
+pin C71 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +12V
+pin J2 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin L1 1 name "" unit 1 net +3V3
+pin L1 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin L1 2 name "" unit 1 net /SW1
+pin L1 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin L2 1 name "" unit 1 net +3V3
+pin L2 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin L2 2 name "" unit 1 net /SW2
+pin L2 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin L3 1 name "" unit 1 net /SW3
+pin L3 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin L3 2 name "" unit 1 net +1V8_C
+pin L3 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin L4 1 name "" unit 1 net /SW4
+pin L4 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin L4 2 name "" unit 1 net +1V8_D
+pin L4 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin L5 1 name "" unit 1 net /SW5
+pin L5 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin L5 2 name "" unit 1 net +5V_E
+pin L5 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin L6 1 name "" unit 1 net /SW6
+pin L6 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin L6 2 name "" unit 1 net +5V_F
+pin L6 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin L7 1 name "" unit 1 net +3V3
+pin L7 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin L7 2 name "" unit 1 net /SW7
+pin L7 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R11 1 name "" unit 1 net +5V_A
+pin R11 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R11 2 name "" unit 1 net /FB1
+pin R11 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R12 1 name "" unit 1 net /FB1
+pin R12 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R12 2 name "" unit 1 net GND
+pin R12 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R21 1 name "" unit 1 net +5V_B
+pin R21 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R21 2 name "" unit 1 net /FB2
+pin R21 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R22 1 name "" unit 1 net /FB2
+pin R22 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R22 2 name "" unit 1 net GND
+pin R22 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R51 1 name "" unit 1 net +5V_E
+pin R51 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R51 2 name "" unit 1 net /FB5
+pin R51 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R52 1 name "" unit 1 net /FB5
+pin R52 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R52 2 name "" unit 1 net GND
+pin R52 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R61 1 name "" unit 1 net +5V_F
+pin R61 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R61 2 name "" unit 1 net /FB6
+pin R61 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R62 1 name "" unit 1 net /FB6
+pin R62 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R62 2 name "" unit 1 net GND
+pin R62 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R71 1 name "" unit 1 net +5V_G
+pin R71 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R71 2 name "" unit 1 net /FB7
+pin R71 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R72 1 name "" unit 1 net /FB7
+pin R72 1 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin R72 2 name "" unit 1 net GND
+pin R72 2 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin U1 1 name VIN unit 1 net +3V3
+pin U1 1 type = power_in @ sch rail-21_derated_output_caps.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch rail-21_derated_output_caps.kicad_sch
+pin U1 3 name EN unit 1 net +3V3
+pin U1 3 type = input @ sch rail-21_derated_output_caps.kicad_sch
+pin U1 4 name SW unit 1 net /SW1
+pin U1 4 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin U1 5 name VOUT unit 1 net +5V_A
+pin U1 5 type = power_out @ sch rail-21_derated_output_caps.kicad_sch
+pin U1 6 name FB unit 1 net /FB1
+pin U1 6 type = input @ sch rail-21_derated_output_caps.kicad_sch
+pin U2 1 name VIN unit 1 net +3V3
+pin U2 1 type = power_in @ sch rail-21_derated_output_caps.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch rail-21_derated_output_caps.kicad_sch
+pin U2 3 name EN unit 1 net +3V3
+pin U2 3 type = input @ sch rail-21_derated_output_caps.kicad_sch
+pin U2 4 name SW unit 1 net /SW2
+pin U2 4 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin U2 5 name VOUT unit 1 net +5V_B
+pin U2 5 type = power_out @ sch rail-21_derated_output_caps.kicad_sch
+pin U2 6 name FB unit 1 net /FB2
+pin U2 6 type = input @ sch rail-21_derated_output_caps.kicad_sch
+pin U3 1 name VIN unit 1 net +3V3
+pin U3 1 type = power_in @ sch rail-21_derated_output_caps.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch rail-21_derated_output_caps.kicad_sch
+pin U3 3 name EN unit 1 net +3V3
+pin U3 3 type = input @ sch rail-21_derated_output_caps.kicad_sch
+pin U3 4 name SW unit 1 net /SW3
+pin U3 4 type = output @ sch rail-21_derated_output_caps.kicad_sch
+pin U3 5 name FB unit 1 net +1V8_C
+pin U3 5 type = input @ sch rail-21_derated_output_caps.kicad_sch
+pin U4 1 name VIN unit 1 net +3V3
+pin U4 1 type = power_in @ sch rail-21_derated_output_caps.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch rail-21_derated_output_caps.kicad_sch
+pin U4 3 name EN unit 1 net +3V3
+pin U4 3 type = input @ sch rail-21_derated_output_caps.kicad_sch
+pin U4 4 name SW unit 1 net /SW4
+pin U4 4 type = output @ sch rail-21_derated_output_caps.kicad_sch
+pin U4 5 name FB unit 1 net +1V8_D
+pin U4 5 type = input @ sch rail-21_derated_output_caps.kicad_sch
+pin U5 1 name VIN unit 1 net +12V
+pin U5 1 type = power_in @ sch rail-21_derated_output_caps.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch rail-21_derated_output_caps.kicad_sch
+pin U5 3 name EN unit 1 net +12V
+pin U5 3 type = input @ sch rail-21_derated_output_caps.kicad_sch
+pin U5 4 name SW unit 1 net /SW5
+pin U5 4 type = output @ sch rail-21_derated_output_caps.kicad_sch
+pin U5 5 name FB unit 1 net /FB5
+pin U5 5 type = input @ sch rail-21_derated_output_caps.kicad_sch
+pin U6 1 name VIN unit 1 net +12V
+pin U6 1 type = power_in @ sch rail-21_derated_output_caps.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch rail-21_derated_output_caps.kicad_sch
+pin U6 3 name EN unit 1 net +12V
+pin U6 3 type = input @ sch rail-21_derated_output_caps.kicad_sch
+pin U6 4 name SW unit 1 net /SW6
+pin U6 4 type = output @ sch rail-21_derated_output_caps.kicad_sch
+pin U6 5 name FB unit 1 net /FB6
+pin U6 5 type = input @ sch rail-21_derated_output_caps.kicad_sch
+pin U7 1 name VIN unit 1 net +3V3
+pin U7 1 type = power_in @ sch rail-21_derated_output_caps.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch rail-21_derated_output_caps.kicad_sch
+pin U7 3 name EN unit 1 net +3V3
+pin U7 3 type = input @ sch rail-21_derated_output_caps.kicad_sch
+pin U7 4 name SW unit 1 net /SW7
+pin U7 4 type = passive @ sch rail-21_derated_output_caps.kicad_sch
+pin U7 5 name VOUT unit 1 net +5V_G
+pin U7 5 type = power_out @ sch rail-21_derated_output_caps.kicad_sch
+pin U7 6 name FB unit 1 net /FB7
+pin U7 6 type = input @ sch rail-21_derated_output_caps.kicad_sch
+sheet / name "" file rail-21_derated_output_caps.kicad_sch uuid /
+source file rail-21_derated_output_caps.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:C_Polarized description "Polarized capacitor"
+symbol Device:C_Polarized field Description "Polarized capacitor"
+symbol Device:C_Polarized field Reference C
+symbol Device:C_Polarized field Value C_Polarized
+symbol Device:C_Polarized hash 4715d104940be009
+symbol Device:C_Polarized pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C_Polarized pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C_Polarized units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Regulator_Switching:Boost_Test description "Step-up converter, test symbol"
+symbol Regulator_Switching:Boost_Test field Description "Step-up converter, test symbol"
+symbol Regulator_Switching:Boost_Test field Reference U
+symbol Regulator_Switching:Boost_Test field Value Boost_Test
+symbol Regulator_Switching:Boost_Test hash 8a0a578aeb5520a6
+symbol Regulator_Switching:Boost_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Boost_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Boost_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Switching:Boost_Test pin 4 unit 1 body 1 name SW type passive style line
+symbol Regulator_Switching:Boost_Test pin 5 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Switching:Boost_Test pin 6 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:Boost_Test units 1
+symbol Regulator_Switching:Buck_EN_Test description "Step-down converter with enable, test symbol"
+symbol Regulator_Switching:Buck_EN_Test field Description "Step-down converter with enable, test symbol"
+symbol Regulator_Switching:Buck_EN_Test field Reference U
+symbol Regulator_Switching:Buck_EN_Test field Value Buck_EN_Test
+symbol Regulator_Switching:Buck_EN_Test hash e03b22496c0f582a
+symbol Regulator_Switching:Buck_EN_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Buck_EN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Buck_EN_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Switching:Buck_EN_Test pin 4 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Buck_EN_Test pin 5 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:Buck_EN_Test units 1
+symbol power:+1V8_C description "Power symbol +1V8_C"
+symbol power:+1V8_C field Description "Power symbol +1V8_C"
+symbol power:+1V8_C field Reference "#PWR"
+symbol power:+1V8_C field Value +1V8_C
+symbol power:+1V8_C hash f7740d6bf868818c
+symbol power:+1V8_C pin 1 unit 1 body 1 name +1V8_C type power_in style line
+symbol power:+1V8_C units 1 power global
+symbol power:+1V8_D description "Power symbol +1V8_D"
+symbol power:+1V8_D field Description "Power symbol +1V8_D"
+symbol power:+1V8_D field Reference "#PWR"
+symbol power:+1V8_D field Value +1V8_D
+symbol power:+1V8_D hash 9a7825072db866a3
+symbol power:+1V8_D pin 1 unit 1 body 1 name +1V8_D type power_in style line
+symbol power:+1V8_D units 1 power global
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V_A description "Power symbol +5V_A"
+symbol power:+5V_A field Description "Power symbol +5V_A"
+symbol power:+5V_A field Reference "#PWR"
+symbol power:+5V_A field Value +5V_A
+symbol power:+5V_A hash 5e83fa91a5d57efa
+symbol power:+5V_A pin 1 unit 1 body 1 name +5V_A type power_in style line
+symbol power:+5V_A units 1 power global
+symbol power:+5V_B description "Power symbol +5V_B"
+symbol power:+5V_B field Description "Power symbol +5V_B"
+symbol power:+5V_B field Reference "#PWR"
+symbol power:+5V_B field Value +5V_B
+symbol power:+5V_B hash f27c62048212a979
+symbol power:+5V_B pin 1 unit 1 body 1 name +5V_B type power_in style line
+symbol power:+5V_B units 1 power global
+symbol power:+5V_E description "Power symbol +5V_E"
+symbol power:+5V_E field Description "Power symbol +5V_E"
+symbol power:+5V_E field Reference "#PWR"
+symbol power:+5V_E field Value +5V_E
+symbol power:+5V_E hash 2b7783668ef3c16e
+symbol power:+5V_E pin 1 unit 1 body 1 name +5V_E type power_in style line
+symbol power:+5V_E units 1 power global
+symbol power:+5V_F description "Power symbol +5V_F"
+symbol power:+5V_F field Description "Power symbol +5V_F"
+symbol power:+5V_F field Reference "#PWR"
+symbol power:+5V_F field Value +5V_F
+symbol power:+5V_F hash 48cc45243d6f77a5
+symbol power:+5V_F pin 1 unit 1 body 1 name +5V_F type power_in style line
+symbol power:+5V_F units 1 power global
+symbol power:+5V_G description "Power symbol +5V_G"
+symbol power:+5V_G field Description "Power symbol +5V_G"
+symbol power:+5V_G field Reference "#PWR"
+symbol power:+5V_G field Value +5V_G
+symbol power:+5V_G hash 7d36320b5910d5d8
+symbol power:+5V_G pin 1 unit 1 body 1 name +5V_G type power_in style line
+symbol power:+5V_G units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

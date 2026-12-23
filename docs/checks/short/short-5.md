@@ -18,7 +18,7 @@
 
 **Example.** A sensor's VDD pin connected to a `GND` power symbol that was meant for the neighbouring VSS pin, both pins one grid step apart: the sensor is unpowered, its IO pins back-feed it (`BKF-2`).
 
-**How to check.** Pin names and types against the power structure (`NET-5`); combine with `WIRE-14` for the ground side.
+**How to check.** Pin names and types against the power structure (`NET-5`); combine with `WIRE-14` for the ground side. The supply pin of a 1-Wire device whose part data (`[part.one_wire]`) names it is left out on a ground: the data line powers the device then (`SER-22`).
 
 **Fix.** Rewire the pin; check the symbol pin numbers against the datasheet pinout.
 
@@ -59,6 +59,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: rewire the pin; check the symbol's pin numbers against the datasheet pinout
 ```
 
-SHORT-5 also fires on the test schematics of other checks: `gnd-3_split_ground_joints`.
+SHORT-5 also fires on the test schematics of other checks: `gnd-3_split_ground_joints`, `lib-2_standard_pinouts`.
 
 <!-- berc:generated-end -->

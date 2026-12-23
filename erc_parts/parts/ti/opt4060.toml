@@ -6,6 +6,7 @@ name = "OPT4060"
 match = ["OPT4060*"]
 
 [part.figures]
+i2c_timeout = { typ = 28e-3, doc = "SBASA67 section 8.5.1 p. 19" }
 vin = { min = 1.6, max = 3.6, doc = "SBASA67 table 6-1 p. 3" }
 
 [part.i2c]

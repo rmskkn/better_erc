@@ -25,6 +25,10 @@ check = "DBG-4"
 subjects = ["net /N2 = dut/GND"]
 
 [[finding]]
+check = "LAY-23"
+subjects = ["board dut"]
+
+[[finding]]
 check = "LAY-7"
 subjects = ["part TP1"]
 
@@ -91,6 +95,10 @@ subjects = ["net /N1 = dut/+3V3"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net /N2 = dut/GND"]
+
+[[finding]]
+check = "TEST-7"
+subjects = ["part TP3", "part TP4"]
 
 [[finding]]
 check = "TEST-8"

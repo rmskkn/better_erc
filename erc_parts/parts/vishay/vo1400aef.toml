@@ -1,0 +1,16 @@
+[docs]
+D84724 = "Vishay VO1400AEF, document 84724, Rev. 1.9, 28 January 2026"
+
+[[part]]
+name = "VO1400AEF"
+match = ["VO1400AEF*"]
+class = "solid-state relay"
+
+[part.figures]
+forward_current_max = { max = 0.05, doc = "D84724 absolute maximum ratings p. 2" }
+forward_voltage = { min = 0.8, typ = 1.2, max = 1.5, doc = "D84724 electrical characteristics p. 3, 5 mA" }
+led_trigger_current = { typ = 2.5e-3, max = 5e-3, doc = "D84724 electrical characteristics p. 3, 100 mA load, 25 °C" }
+
+[[part.optocoupler]]
+led = ["1", "2"]
+doc = "D84724 p. 1"

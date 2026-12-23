@@ -57,6 +57,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: one 1.5 kΩ (1-4.7 kΩ) pull-up to the PHY's IO rail per MDIO bus
 ```
 
-ETH-3 also fires on the test schematics of other checks: `mux-2_pin_lacks_function`.
+ETH-3 also fires on the test schematics of other checks: `eth-11_series_resistors`, `mux-2_pin_lacks_function`.
 
 <!-- berc:generated-end -->

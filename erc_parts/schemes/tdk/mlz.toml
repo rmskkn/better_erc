@@ -1,0 +1,69 @@
+# TDK MLZ: multilayer ferrite inductors for decoupling, 2012 size.
+# Not covered yet: MLZ1005 and MLZ1608.
+[scheme]
+id = "tdk.mlz"
+version = 1
+maker = "TDK Corporation"
+aliases = ["TDK"]
+class = "inductor.chip"
+title = "TDK MLZ multilayer ferrite inductors"
+sources = [
+  { doc = "TDK catalog: Inductors for decoupling circuits, multilayer ferrite, MLZ series (for automotive), MLZ2012 type (28 May 2025)", url = "https://product.tdk.com/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_automotive_decoupling_mlz2012_en.pdf", fetched = "2026-12-23", pages = "1-2" },
+]
+min_stem = "size"
+
+[implies]
+series = "MLZ"
+tolerance = "±20%"
+
+[[segment]]
+name = "series"
+literal = "MLZ"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 1"
+table = { "2012" = "0805" }
+
+[[segment]]
+name = "product_code"
+note = "p. 1: product identification code, the thickness"
+free = { chars = "A-Z", len = 1 }
+
+[[segment]]
+name = "inductance"
+param = "inductance"
+note = "p. 1"
+code = "eia3"
+unit = "µH"
+
+[[segment]]
+name = "characteristic"
+note = "p. 1-2"
+table = { H = "ultra large current", D = "high frequency", W = "large current", L = "low resistance" }
+
+[[segment]]
+name = "packaging"
+note = "p. 1"
+table = { T = "taping" }
+
+[[segment]]
+name = "internal"
+note = "p. 1"
+table = { "D25" = "automotive series", "000" = "commercial series, as listed" }
+
+[[example]]
+mpn = "MLZ2012M100HTD25"
+params = { case_eia = "0805", inductance = "10µH" }
+source = "catalog p. 1, part number construction"
+
+[[example]]
+mpn = "MLZ2012M6R8HTD25"
+params = { case_eia = "0805", inductance = "6.8µH" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "MLZ2012M6R8HT000"
+params = { case_eia = "0805", inductance = "6.8µH" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

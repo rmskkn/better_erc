@@ -1,0 +1,380 @@
+board io-13_pulled_into_reset
+label / local DISP_RST at 22.86,33.02 net /DISP_RST
+label / local DISP_RST at 167.64,27.94 net /DISP_RST
+label / local DISP_RST at 223.52,34.29 net /DISP_RST
+label / local NRST at 22.86,27.94 net /NRST
+label / local NRST at 30.48,140.97 net /NRST
+label / local ~{AUX_RST} at 264.16,81.28 net /~{AUX_RST}
+label / local ~{AUX_RST} at 320.04,80.01 net /~{AUX_RST}
+label / local ~{CAM_RST} at 22.86,35.56 net /~{CAM_RST}
+label / local ~{CAM_RST} at 264.16,27.94 net /~{CAM_RST}
+label / local ~{CAM_RST} at 320.04,34.29 net /~{CAM_RST}
+label / local ~{HUB_RST} at 22.86,30.48 net /~{HUB_RST}
+label / local ~{HUB_RST} at 71.12,27.94 net /~{HUB_RST}
+label / local ~{HUB_RST} at 127,26.67 net /~{HUB_RST}
+label / local ~{NET_RST} at 22.86,40.64 net /~{NET_RST}
+label / local ~{NET_RST} at 119.38,81.28 net /~{NET_RST}
+label / local ~{NET_RST} at 175.26,80.01 net /~{NET_RST}
+label / local ~{NET_RST} at 215.9,81.28 net /~{NET_RST}
+label / local ~{PHY_RST} at 22.86,38.1 net /~{PHY_RST}
+label / local ~{PHY_RST} at 22.86,81.28 net /~{PHY_RST}
+label / local ~{PHY_RST} at 78.74,80.01 net /~{PHY_RST}
+label / power +3V3 at 22.86,22.86 net +3V3
+label / power +3V3 at 22.86,76.2 net +3V3
+label / power +3V3 at 30.48,133.35 net +3V3
+label / power +3V3 at 71.12,22.86 net +3V3
+label / power +3V3 at 119.38,76.2 net +3V3
+label / power +3V3 at 167.64,22.86 net +3V3
+label / power +3V3 at 215.9,76.2 net +3V3
+label / power +3V3 at 223.52,26.67 net +3V3
+label / power +3V3 at 264.16,22.86 net +3V3
+label / power +3V3 at 264.16,76.2 net +3V3
+label / power +3V3 at 320.04,26.67 net +3V3
+label / power GND at 22.86,25.4 net GND
+label / power GND at 22.86,78.74 net GND
+label / power GND at 71.12,25.4 net GND
+label / power GND at 78.74,87.63 net GND
+label / power GND at 119.38,78.74 net GND
+label / power GND at 127,34.29 net GND
+label / power GND at 167.64,25.4 net GND
+label / power GND at 175.26,87.63 net GND
+label / power GND at 215.9,78.74 net GND
+label / power GND at 264.16,25.4 net GND
+label / power GND at 264.16,78.74 net GND
+label / power GND at 320.04,87.63 net GND
+nc / at 22.86,43.18 pin U1 9
+nc / at 22.86,45.72 pin U1 10
+nc / at 22.86,48.26 pin U1 11
+nc / at 22.86,83.82 pin U5 4
+nc / at 22.86,86.36 pin U5 5
+nc / at 22.86,88.9 pin U5 6
+net +3V3 class = Default @ sch io-13_pulled_into_reset.kicad_sch note "effective net class"
+net +3V3 kind power
+net /DISP_RST class = Default @ sch io-13_pulled_into_reset.kicad_sch note "effective net class"
+net /DISP_RST kind named
+net /NRST class = Default @ sch io-13_pulled_into_reset.kicad_sch note "effective net class"
+net /NRST kind named
+net /~{AUX_RST} class = Default @ sch io-13_pulled_into_reset.kicad_sch note "effective net class"
+net /~{AUX_RST} kind named
+net /~{CAM_RST} class = Default @ sch io-13_pulled_into_reset.kicad_sch note "effective net class"
+net /~{CAM_RST} kind named
+net /~{HUB_RST} class = Default @ sch io-13_pulled_into_reset.kicad_sch note "effective net class"
+net /~{HUB_RST} kind named
+net /~{NET_RST} class = Default @ sch io-13_pulled_into_reset.kicad_sch note "effective net class"
+net /~{NET_RST} kind named
+net /~{PHY_RST} class = Default @ sch io-13_pulled_into_reset.kicad_sch note "effective net class"
+net /~{PHY_RST} kind named
+net GND class = Default @ sch io-13_pulled_into_reset.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PA5-Pad9) class = Default @ sch io-13_pulled_into_reset.kicad_sch note "effective net class"
+net unconnected-(U1-PA5-Pad9) kind unconnected
+net unconnected-(U1-PA6-Pad10) class = Default @ sch io-13_pulled_into_reset.kicad_sch note "effective net class"
+net unconnected-(U1-PA6-Pad10) kind unconnected
+net unconnected-(U1-PA7-Pad11) class = Default @ sch io-13_pulled_into_reset.kicad_sch note "effective net class"
+net unconnected-(U1-PA7-Pad11) kind unconnected
+net unconnected-(U5-DIR-Pad5) class = Default @ sch io-13_pulled_into_reset.kicad_sch note "effective net class"
+net unconnected-(U5-DIR-Pad5) kind unconnected
+net unconnected-(U5-NXT-Pad6) class = Default @ sch io-13_pulled_into_reset.kicad_sch note "effective net class"
+net unconnected-(U5-NXT-Pad6) kind unconnected
+net unconnected-(U5-STP-Pad4) class = Default @ sch io-13_pulled_into_reset.kicad_sch note "effective net class"
+net unconnected-(U5-STP-Pad4) kind unconnected
+part R1 field Value = 10k @ sch io-13_pulled_into_reset.kicad_sch
+part R1 flag dnp = no @ sch io-13_pulled_into_reset.kicad_sch
+part R1 flag exclude_from_sim = no @ sch io-13_pulled_into_reset.kicad_sch
+part R1 flag in_bom = yes @ sch io-13_pulled_into_reset.kicad_sch
+part R1 flag on_board = yes @ sch io-13_pulled_into_reset.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 71fe9b98-0000-4000-8000-000000000035 line 172 at 127,30.48 rot 0
+part R1 value = text 10k @ sch io-13_pulled_into_reset.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch io-13_pulled_into_reset.kicad_sch
+part R2 flag dnp = no @ sch io-13_pulled_into_reset.kicad_sch
+part R2 flag exclude_from_sim = no @ sch io-13_pulled_into_reset.kicad_sch
+part R2 flag in_bom = yes @ sch io-13_pulled_into_reset.kicad_sch
+part R2 flag on_board = yes @ sch io-13_pulled_into_reset.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 71fe9b98-0000-4000-8000-000000000050 line 212 at 223.52,30.48 rot 0
+part R2 value = text 10k @ sch io-13_pulled_into_reset.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch io-13_pulled_into_reset.kicad_sch
+part R3 flag dnp = no @ sch io-13_pulled_into_reset.kicad_sch
+part R3 flag exclude_from_sim = no @ sch io-13_pulled_into_reset.kicad_sch
+part R3 flag in_bom = yes @ sch io-13_pulled_into_reset.kicad_sch
+part R3 flag on_board = yes @ sch io-13_pulled_into_reset.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 71fe9b98-0000-4000-8000-000000000065 line 252 at 320.04,30.48 rot 0
+part R3 value = text 10k @ sch io-13_pulled_into_reset.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch io-13_pulled_into_reset.kicad_sch
+part R4 flag dnp = no @ sch io-13_pulled_into_reset.kicad_sch
+part R4 flag exclude_from_sim = no @ sch io-13_pulled_into_reset.kicad_sch
+part R4 flag in_bom = yes @ sch io-13_pulled_into_reset.kicad_sch
+part R4 flag on_board = yes @ sch io-13_pulled_into_reset.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 71fe9b98-0000-4000-8000-000000000086 line 298 at 78.74,83.82 rot 0
+part R4 value = text 10k @ sch io-13_pulled_into_reset.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch io-13_pulled_into_reset.kicad_sch
+part R5 flag dnp = no @ sch io-13_pulled_into_reset.kicad_sch
+part R5 flag exclude_from_sim = no @ sch io-13_pulled_into_reset.kicad_sch
+part R5 flag in_bom = yes @ sch io-13_pulled_into_reset.kicad_sch
+part R5 flag on_board = yes @ sch io-13_pulled_into_reset.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 71fe9b98-0000-4000-8000-000000000101 line 338 at 175.26,83.82 rot 0
+part R5 value = text 10k @ sch io-13_pulled_into_reset.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch io-13_pulled_into_reset.kicad_sch
+part R6 flag dnp = no @ sch io-13_pulled_into_reset.kicad_sch
+part R6 flag exclude_from_sim = no @ sch io-13_pulled_into_reset.kicad_sch
+part R6 flag in_bom = yes @ sch io-13_pulled_into_reset.kicad_sch
+part R6 flag on_board = yes @ sch io-13_pulled_into_reset.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 71fe9b98-0000-4000-8000-000000000131 line 418 at 30.48,137.16 rot 0
+part R6 value = text 10k @ sch io-13_pulled_into_reset.kicad_sch note "from the Value field"
+part R7 field Value = 10k @ sch io-13_pulled_into_reset.kicad_sch
+part R7 flag dnp = no @ sch io-13_pulled_into_reset.kicad_sch
+part R7 flag exclude_from_sim = no @ sch io-13_pulled_into_reset.kicad_sch
+part R7 flag in_bom = yes @ sch io-13_pulled_into_reset.kicad_sch
+part R7 flag on_board = yes @ sch io-13_pulled_into_reset.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 71fe9b98-0000-4000-8000-000000000125 line 402 at 320.04,83.82 rot 0
+part R7 value = text 10k @ sch io-13_pulled_into_reset.kicad_sch note "from the Value field"
+part U1 field Value = MCU_RST8 @ sch io-13_pulled_into_reset.kicad_sch
+part U1 flag dnp = no @ sch io-13_pulled_into_reset.kicad_sch
+part U1 flag exclude_from_sim = no @ sch io-13_pulled_into_reset.kicad_sch
+part U1 flag in_bom = yes @ sch io-13_pulled_into_reset.kicad_sch
+part U1 flag on_board = yes @ sch io-13_pulled_into_reset.kicad_sch
+part U1 lib MCU_Fixture:MCU_RST8 sheet / symbol MCU_Fixture:MCU_RST8
+part U1 unit 1 sheet / uuid 71fe9b98-0000-4000-8000-000000000001 line 108 at 30.48,30.48 rot 0
+part U1 value = text MCU_RST8 @ sch io-13_pulled_into_reset.kicad_sch note "from the Value field"
+part U2 field Value = Hub @ sch io-13_pulled_into_reset.kicad_sch
+part U2 flag dnp = no @ sch io-13_pulled_into_reset.kicad_sch
+part U2 flag exclude_from_sim = no @ sch io-13_pulled_into_reset.kicad_sch
+part U2 flag in_bom = yes @ sch io-13_pulled_into_reset.kicad_sch
+part U2 flag on_board = yes @ sch io-13_pulled_into_reset.kicad_sch
+part U2 lib Interface_Fixture:Hub sheet / symbol Interface_Fixture:Hub
+part U2 unit 1 sheet / uuid 71fe9b98-0000-4000-8000-000000000026 line 148 at 78.74,30.48 rot 0
+part U2 value = text Hub @ sch io-13_pulled_into_reset.kicad_sch note "from the Value field"
+part U3 field Value = Display @ sch io-13_pulled_into_reset.kicad_sch
+part U3 flag dnp = no @ sch io-13_pulled_into_reset.kicad_sch
+part U3 flag exclude_from_sim = no @ sch io-13_pulled_into_reset.kicad_sch
+part U3 flag in_bom = yes @ sch io-13_pulled_into_reset.kicad_sch
+part U3 flag on_board = yes @ sch io-13_pulled_into_reset.kicad_sch
+part U3 lib Display_Fixture:Display sheet / symbol Display_Fixture:Display
+part U3 unit 1 sheet / uuid 71fe9b98-0000-4000-8000-000000000041 line 188 at 175.26,30.48 rot 0
+part U3 value = text Display @ sch io-13_pulled_into_reset.kicad_sch note "from the Value field"
+part U4 field Value = Hub @ sch io-13_pulled_into_reset.kicad_sch
+part U4 flag dnp = no @ sch io-13_pulled_into_reset.kicad_sch
+part U4 flag exclude_from_sim = no @ sch io-13_pulled_into_reset.kicad_sch
+part U4 flag in_bom = yes @ sch io-13_pulled_into_reset.kicad_sch
+part U4 flag on_board = yes @ sch io-13_pulled_into_reset.kicad_sch
+part U4 lib Interface_Fixture:Hub sheet / symbol Interface_Fixture:Hub
+part U4 unit 1 sheet / uuid 71fe9b98-0000-4000-8000-000000000056 line 228 at 271.78,30.48 rot 0
+part U4 value = text Hub @ sch io-13_pulled_into_reset.kicad_sch note "from the Value field"
+part U5 field Value = ULPI_PHY @ sch io-13_pulled_into_reset.kicad_sch
+part U5 flag dnp = no @ sch io-13_pulled_into_reset.kicad_sch
+part U5 flag exclude_from_sim = no @ sch io-13_pulled_into_reset.kicad_sch
+part U5 flag in_bom = yes @ sch io-13_pulled_into_reset.kicad_sch
+part U5 flag on_board = yes @ sch io-13_pulled_into_reset.kicad_sch
+part U5 lib Interface_Fixture:ULPI_PHY sheet / symbol Interface_Fixture:ULPI_PHY
+part U5 unit 1 sheet / uuid 71fe9b98-0000-4000-8000-000000000071 line 268 at 30.48,83.82 rot 0
+part U5 value = text ULPI_PHY @ sch io-13_pulled_into_reset.kicad_sch note "from the Value field"
+part U6 field Value = Hub @ sch io-13_pulled_into_reset.kicad_sch
+part U6 flag dnp = no @ sch io-13_pulled_into_reset.kicad_sch
+part U6 flag exclude_from_sim = no @ sch io-13_pulled_into_reset.kicad_sch
+part U6 flag in_bom = yes @ sch io-13_pulled_into_reset.kicad_sch
+part U6 flag on_board = yes @ sch io-13_pulled_into_reset.kicad_sch
+part U6 lib Interface_Fixture:Hub sheet / symbol Interface_Fixture:Hub
+part U6 unit 1 sheet / uuid 71fe9b98-0000-4000-8000-000000000092 line 314 at 127,83.82 rot 0
+part U6 value = text Hub @ sch io-13_pulled_into_reset.kicad_sch note "from the Value field"
+part U7 field Value = Hub @ sch io-13_pulled_into_reset.kicad_sch
+part U7 flag dnp = no @ sch io-13_pulled_into_reset.kicad_sch
+part U7 flag exclude_from_sim = no @ sch io-13_pulled_into_reset.kicad_sch
+part U7 flag in_bom = yes @ sch io-13_pulled_into_reset.kicad_sch
+part U7 flag on_board = yes @ sch io-13_pulled_into_reset.kicad_sch
+part U7 lib Interface_Fixture:Hub sheet / symbol Interface_Fixture:Hub
+part U7 unit 1 sheet / uuid 71fe9b98-0000-4000-8000-000000000116 line 378 at 271.78,83.82 rot 0
+part U7 value = text Hub @ sch io-13_pulled_into_reset.kicad_sch note "from the Value field"
+part U8 field Value = Supervisor @ sch io-13_pulled_into_reset.kicad_sch
+part U8 flag dnp = no @ sch io-13_pulled_into_reset.kicad_sch
+part U8 flag exclude_from_sim = no @ sch io-13_pulled_into_reset.kicad_sch
+part U8 flag in_bom = yes @ sch io-13_pulled_into_reset.kicad_sch
+part U8 flag on_board = yes @ sch io-13_pulled_into_reset.kicad_sch
+part U8 lib Power_Fixture:Supervisor sheet / symbol Power_Fixture:Supervisor
+part U8 unit 1 sheet / uuid 71fe9b98-0000-4000-8000-000000000107 line 354 at 223.52,83.82 rot 0
+part U8 value = text Supervisor @ sch io-13_pulled_into_reset.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /~{HUB_RST}
+pin R1 1 type = passive @ sch io-13_pulled_into_reset.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch io-13_pulled_into_reset.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch io-13_pulled_into_reset.kicad_sch
+pin R2 2 name "" unit 1 net /DISP_RST
+pin R2 2 type = passive @ sch io-13_pulled_into_reset.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch io-13_pulled_into_reset.kicad_sch
+pin R3 2 name "" unit 1 net /~{CAM_RST}
+pin R3 2 type = passive @ sch io-13_pulled_into_reset.kicad_sch
+pin R4 1 name "" unit 1 net /~{PHY_RST}
+pin R4 1 type = passive @ sch io-13_pulled_into_reset.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch io-13_pulled_into_reset.kicad_sch
+pin R5 1 name "" unit 1 net /~{NET_RST}
+pin R5 1 type = passive @ sch io-13_pulled_into_reset.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch io-13_pulled_into_reset.kicad_sch
+pin R6 1 name "" unit 1 net +3V3
+pin R6 1 type = passive @ sch io-13_pulled_into_reset.kicad_sch
+pin R6 2 name "" unit 1 net /NRST
+pin R6 2 type = passive @ sch io-13_pulled_into_reset.kicad_sch
+pin R7 1 name "" unit 1 net /~{AUX_RST}
+pin R7 1 type = passive @ sch io-13_pulled_into_reset.kicad_sch
+pin R7 2 name "" unit 1 net GND
+pin R7 2 type = passive @ sch io-13_pulled_into_reset.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch io-13_pulled_into_reset.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch io-13_pulled_into_reset.kicad_sch
+pin U1 3 name ~{NRST} unit 1 net /NRST
+pin U1 3 type = input @ sch io-13_pulled_into_reset.kicad_sch
+pin U1 4 name PA0 unit 1 net /~{HUB_RST}
+pin U1 4 type = bidirectional @ sch io-13_pulled_into_reset.kicad_sch
+pin U1 5 name PA1 unit 1 net /DISP_RST
+pin U1 5 type = bidirectional @ sch io-13_pulled_into_reset.kicad_sch
+pin U1 6 name PA2 unit 1 net /~{CAM_RST}
+pin U1 6 type = bidirectional @ sch io-13_pulled_into_reset.kicad_sch
+pin U1 7 name PA3 unit 1 net /~{PHY_RST}
+pin U1 7 type = bidirectional @ sch io-13_pulled_into_reset.kicad_sch
+pin U1 8 name PA4 unit 1 net /~{NET_RST}
+pin U1 8 type = bidirectional @ sch io-13_pulled_into_reset.kicad_sch
+pin U1 9 name PA5 unit 1 nc net unconnected-(U1-PA5-Pad9)
+pin U1 9 type = bidirectional @ sch io-13_pulled_into_reset.kicad_sch
+pin U1 10 name PA6 unit 1 nc net unconnected-(U1-PA6-Pad10)
+pin U1 10 type = bidirectional @ sch io-13_pulled_into_reset.kicad_sch
+pin U1 11 name PA7 unit 1 nc net unconnected-(U1-PA7-Pad11)
+pin U1 11 type = bidirectional @ sch io-13_pulled_into_reset.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch io-13_pulled_into_reset.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch io-13_pulled_into_reset.kicad_sch
+pin U2 3 name ~{RESET} unit 1 net /~{HUB_RST}
+pin U2 3 type = input @ sch io-13_pulled_into_reset.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch io-13_pulled_into_reset.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch io-13_pulled_into_reset.kicad_sch
+pin U3 3 name RESET unit 1 net /DISP_RST
+pin U3 3 type = input @ sch io-13_pulled_into_reset.kicad_sch
+pin U4 1 name VDD unit 1 net +3V3
+pin U4 1 type = power_in @ sch io-13_pulled_into_reset.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch io-13_pulled_into_reset.kicad_sch
+pin U4 3 name ~{RESET} unit 1 net /~{CAM_RST}
+pin U4 3 type = input @ sch io-13_pulled_into_reset.kicad_sch
+pin U5 1 name VDD unit 1 net +3V3
+pin U5 1 type = power_in @ sch io-13_pulled_into_reset.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch io-13_pulled_into_reset.kicad_sch
+pin U5 3 name ~{RESET} unit 1 net /~{PHY_RST}
+pin U5 3 type = input @ sch io-13_pulled_into_reset.kicad_sch
+pin U5 4 name STP unit 1 nc net unconnected-(U5-STP-Pad4)
+pin U5 4 type = input @ sch io-13_pulled_into_reset.kicad_sch
+pin U5 5 name DIR unit 1 nc net unconnected-(U5-DIR-Pad5)
+pin U5 5 type = output @ sch io-13_pulled_into_reset.kicad_sch
+pin U5 6 name NXT unit 1 nc net unconnected-(U5-NXT-Pad6)
+pin U5 6 type = output @ sch io-13_pulled_into_reset.kicad_sch
+pin U6 1 name VDD unit 1 net +3V3
+pin U6 1 type = power_in @ sch io-13_pulled_into_reset.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch io-13_pulled_into_reset.kicad_sch
+pin U6 3 name ~{RESET} unit 1 net /~{NET_RST}
+pin U6 3 type = input @ sch io-13_pulled_into_reset.kicad_sch
+pin U7 1 name VDD unit 1 net +3V3
+pin U7 1 type = power_in @ sch io-13_pulled_into_reset.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch io-13_pulled_into_reset.kicad_sch
+pin U7 3 name ~{RESET} unit 1 net /~{AUX_RST}
+pin U7 3 type = input @ sch io-13_pulled_into_reset.kicad_sch
+pin U8 1 name VDD unit 1 net +3V3
+pin U8 1 type = power_in @ sch io-13_pulled_into_reset.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch io-13_pulled_into_reset.kicad_sch
+pin U8 3 name OUT unit 1 net /~{NET_RST}
+pin U8 3 type = open_collector @ sch io-13_pulled_into_reset.kicad_sch
+sheet / name "" file io-13_pulled_into_reset.kicad_sch uuid /
+source file io-13_pulled_into_reset.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Display_Fixture:Display description "Display controller with a reset input active high"
+symbol Display_Fixture:Display field Description "Display controller with a reset input active high"
+symbol Display_Fixture:Display field Reference U
+symbol Display_Fixture:Display field Value Display
+symbol Display_Fixture:Display hash c89901ebcdaf5f66
+symbol Display_Fixture:Display pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Display_Fixture:Display pin 2 unit 1 body 1 name GND type power_in style line
+symbol Display_Fixture:Display pin 3 unit 1 body 1 name RESET type input style line
+symbol Display_Fixture:Display units 1
+symbol Interface_Fixture:Hub description "Hub with a reset input"
+symbol Interface_Fixture:Hub field Description "Hub with a reset input"
+symbol Interface_Fixture:Hub field Reference U
+symbol Interface_Fixture:Hub field Value Hub
+symbol Interface_Fixture:Hub hash 511d75bf3f0f2ac3
+symbol Interface_Fixture:Hub pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Interface_Fixture:Hub pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_Fixture:Hub pin 3 unit 1 body 1 name ~{RESET} type input style line
+symbol Interface_Fixture:Hub units 1
+symbol Interface_Fixture:ULPI_PHY description "USB transceiver with ULPI"
+symbol Interface_Fixture:ULPI_PHY field Description "USB transceiver with ULPI"
+symbol Interface_Fixture:ULPI_PHY field Reference U
+symbol Interface_Fixture:ULPI_PHY field Value ULPI_PHY
+symbol Interface_Fixture:ULPI_PHY hash d71d026286a1c724
+symbol Interface_Fixture:ULPI_PHY pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Interface_Fixture:ULPI_PHY pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_Fixture:ULPI_PHY pin 3 unit 1 body 1 name ~{RESET} type input style line
+symbol Interface_Fixture:ULPI_PHY pin 4 unit 1 body 1 name STP type input style line
+symbol Interface_Fixture:ULPI_PHY pin 5 unit 1 body 1 name DIR type output style line
+symbol Interface_Fixture:ULPI_PHY pin 6 unit 1 body 1 name NXT type output style line
+symbol Interface_Fixture:ULPI_PHY units 1
+symbol MCU_Fixture:MCU_RST8 description "Fixture microcontroller with a reset input"
+symbol MCU_Fixture:MCU_RST8 field Description "Fixture microcontroller with a reset input"
+symbol MCU_Fixture:MCU_RST8 field Reference U
+symbol MCU_Fixture:MCU_RST8 field Value MCU_RST8
+symbol MCU_Fixture:MCU_RST8 hash a846817f1a3f54b3
+symbol MCU_Fixture:MCU_RST8 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_RST8 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_RST8 pin 3 unit 1 body 1 name ~{NRST} type input style line
+symbol MCU_Fixture:MCU_RST8 pin 4 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_RST8 pin 5 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_RST8 pin 6 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_RST8 pin 7 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_RST8 pin 8 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_RST8 pin 9 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_Fixture:MCU_RST8 pin 10 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_Fixture:MCU_RST8 pin 11 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_Fixture:MCU_RST8 units 1
+symbol Power_Fixture:Supervisor description "Voltage supervisor, open-drain output"
+symbol Power_Fixture:Supervisor field Description "Voltage supervisor, open-drain output"
+symbol Power_Fixture:Supervisor field Reference U
+symbol Power_Fixture:Supervisor field Value Supervisor
+symbol Power_Fixture:Supervisor hash f254cae5df7d0618
+symbol Power_Fixture:Supervisor pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Power_Fixture:Supervisor pin 2 unit 1 body 1 name GND type power_in style line
+symbol Power_Fixture:Supervisor pin 3 unit 1 body 1 name OUT type open_collector style line
+symbol Power_Fixture:Supervisor units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

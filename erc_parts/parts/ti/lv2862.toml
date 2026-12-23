@@ -4,11 +4,13 @@ SNVSA49B = "Texas Instruments LV2862, SNVSA49B, June 2023"
 [[part]]
 name = "LV2862"
 match = ["LV2862*"]
+light_load_skips = { is = true, doc = "SNVSA49B section 7.3.3 p. 8, Eco-mode" }
 
 [part.figures]
 vin = { min = 4.0, max = 60.0, doc = "SNVSA49B table 6.3 p. 4" }
 vin_abs_max = { max = 65.0, doc = "SNVSA49B table 6.1 p. 4" }
 vfb = { min = 0.74, typ = 0.765, max = 0.79, doc = "SNVSA49B table 6.5 p. 5" }
+switch_limit = { typ = 1.2, doc = "SNVSA49B table 6.5 p. 5" }
 iout_max = { max = 0.6, doc = "SNVSA49B p. 1" }
 feedback_bottom = { min = 1e3, max = 100e3, doc = "SNVSA49B p. 9" }
 on_time_min = { typ = 80e-9, doc = "SNVSA49B table 6.5 p. 5" }

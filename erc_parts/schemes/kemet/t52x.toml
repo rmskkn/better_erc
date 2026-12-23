@@ -1,0 +1,76 @@
+# KEMET KO-CAP T520 to T530: tantalum capacitors with a polymer cathode.
+# The language has no technology word for tantalum with polymer.
+# Not covered yet: the automotive T598 and T599, and TF08.
+[scheme]
+id = "kemet.t52x"
+version = 1
+maker = "KEMET"
+aliases = ["KEMET Electronics", "KEMET Electronics Corporation", "YAGEO KEMET"]
+class = "capacitor.tantalum"
+title = "KEMET KO-CAP T52X and T530 polymer capacitors"
+sources = [
+  { doc = "KEMET data sheet: KO-CAP T52X/T530 polymer electrolytic capacitors, T2076 (3 Dec 2026)", url = "https://content.kemet.com/datasheets/KEM_T2076_T52X-530.pdf", fetched = "2026-12-23", pages = "3" },
+]
+min_stem = "case"
+
+[[segment]]
+name = "series"
+param = "series"
+note = "p. 3"
+table = { "T520" = "T520", "T521" = "T521", "T523" = "T523", "T525" = "T525", "T527" = "T527", "T529" = "T529", "T530" = "T530" }
+
+[[segment]]
+name = "case"
+param = "case_metric"
+note = "p. 3 and the ratings table; V is 7343-19 in part of it"
+table = { A = "3216-18", B = "3528-20", C = "6032-28", D = "7343-31", H = "7360-20", I = "3216-10", J = "7360-15", K = "3528-10", L = "6032-19", M = "3528-15", P = "2012-10", Q = "7343-12", S = "3216-12", T = "3528-12", U = "6032-15", W = "7343-15", X = "7343-43", Y = "7343-40", V = "7343-20" }
+
+[[segment]]
+name = "capacitance"
+param = "capacitance"
+note = "p. 3"
+code = "eia3"
+unit = "pF"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 3"
+table = { K = "±10%", M = "±20%" }
+
+[[segment]]
+name = "voltage"
+param = "rated_voltage"
+note = "p. 3"
+table = { "002" = "2V", "2R5" = "2.5V", "003" = "3V", "004" = "4V", "006" = "6.3V", "010" = "10V", "016" = "16V", "020" = "20V", "025" = "25V", "035" = "35V", "050" = "50V", "008" = "8V", "011" = "11V", "12R" = "12.5V", "018" = "18V", "063" = "63V", "075" = "75V" }
+
+[[segment]]
+name = "failure_rate"
+note = "p. 3"
+table = { A = "not applicable", N = "2000 h endurance" }
+
+[[segment]]
+name = "termination"
+note = "p. 3"
+table = { T = "100 % matte Sn", H = "SnPb", P = "Ni-Pd-Au", A = "Ni-Au" }
+
+[[segment]]
+name = "esr_mark"
+note = "p. 3"
+table = { E = "leakage up to 0.1 CV", K = "leakage up to 0.05 CV", I = "leakage up to 0.03 CV" }
+
+[[segment]]
+name = "esr"
+note = "the last three digits give the ESR in mOhm; the language has no key for it"
+free = { chars = "A-Z0-9", len = 3 }
+
+[[segment]]
+name = "reel"
+optional = true
+note = "nothing for a 7 inch reel"
+table = { "7280" = "13 inch reel" }
+
+[[example]]
+mpn = "T520V157M006ATE045"
+params = { series = "T520", case_metric = "7343-20", capacitance = "150µF", tolerance = "±20%", rated_voltage = "6.3V" }
+source = "data sheet p. 3, ordering information"

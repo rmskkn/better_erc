@@ -9,3 +9,9 @@ match = ["LTC4267", "LTC4267[CI]*"]
 feedback_bias = { typ = 10e-9, max = 50e-9, doc = "4267fc electrical characteristics p. 3" }
 frequency = { min = 180e3, typ = 200e3, max = 240e3, doc = "4267fc electrical characteristics p. 3" }
 vfb = { min = 0.780, typ = 0.800, max = 0.812, doc = "4267fc electrical characteristics p. 3" }
+
+# The signature resistor is inside (RSIGNATURE p. 3), and RCLASS may stay open for class 0 (table 2 p. 12)
+[part.powered_device]
+inputs = ["VPORTP", "VPORTN"]
+output = "POUT"
+doc = "4267fc pin functions p. 8"

@@ -1,0 +1,360 @@
+board eth-14_strap_dividers
+label / local S1_A at 22.86,33.02 net /S1_A
+label / local S1_A at 78.74,34.29 net /S1_A
+label / local S1_A at 127,26.67 net /S1_A
+label / local S1_B at 22.86,35.56 net /S1_B
+label / local S1_B at 175.26,34.29 net /S1_B
+label / local S1_B at 223.52,26.67 net /S1_B
+label / local S1_B at 320.04,26.67 net /S1_B
+label / local S1_C at 22.86,38.1 net /S1_C
+label / local S1_C at 271.78,34.29 net /S1_C
+label / local S2_B at 22.86,76.2 net /S2_B
+label / local S2_B at 78.74,74.93 net /S2_B
+label / local S2_B at 127,67.31 net /S2_B
+label / local S2_C at 22.86,78.74 net /S2_C
+label / local S2_C at 175.26,74.93 net /S2_C
+label / local S2_C at 223.52,67.31 net /S2_C
+label / local S2_C at 271.78,67.31 net /S2_C
+label / local S3_B at 30.48,115.57 net /S3_B
+label / local S3_B at 78.74,107.95 net /S3_B
+label / local S3_B at 312.42,76.2 net /S3_B
+label / power +3V3 at 22.86,22.86 net +3V3
+label / power +3V3 at 22.86,63.5 net +3V3
+label / power +3V3 at 30.48,107.95 net +3V3
+label / power +3V3 at 78.74,26.67 net +3V3
+label / power +3V3 at 78.74,67.31 net +3V3
+label / power +3V3 at 175.26,26.67 net +3V3
+label / power +3V3 at 175.26,67.31 net +3V3
+label / power +3V3 at 271.78,26.67 net +3V3
+label / power +3V3 at 312.42,63.5 net +3V3
+label / power GND at 22.86,25.4 net GND
+label / power GND at 22.86,66.04 net GND
+label / power GND at 78.74,115.57 net GND
+label / power GND at 127,34.29 net GND
+label / power GND at 127,74.93 net GND
+label / power GND at 223.52,34.29 net GND
+label / power GND at 223.52,74.93 net GND
+label / power GND at 271.78,74.93 net GND
+label / power GND at 312.42,66.04 net GND
+label / power GND at 320.04,34.29 net GND
+nc / at 22.86,27.94 pin U1 17
+nc / at 22.86,30.48 pin U1 16
+nc / at 22.86,68.58 pin U2 17
+nc / at 22.86,71.12 pin U2 16
+nc / at 22.86,73.66 pin U2 33
+nc / at 312.42,68.58 pin U3 17
+nc / at 312.42,71.12 pin U3 16
+nc / at 312.42,73.66 pin U3 33
+nc / at 312.42,78.74 pin U3 38
+net +3V3 class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net +3V3 kind power
+net /S1_A class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net /S1_A kind named
+net /S1_B class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net /S1_B kind named
+net /S1_C class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net /S1_C kind named
+net /S2_B class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net /S2_B kind named
+net /S2_C class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net /S2_C kind named
+net /S3_B class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net /S3_B kind named
+net GND class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-MDC-Pad16) class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net unconnected-(U1-MDC-Pad16) kind unconnected
+net unconnected-(U1-MDIO-Pad17) class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net unconnected-(U1-MDIO-Pad17) kind unconnected
+net unconnected-(U2-MDC-Pad16) class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net unconnected-(U2-MDC-Pad16) kind unconnected
+net unconnected-(U2-MDIO-Pad17) class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net unconnected-(U2-MDIO-Pad17) kind unconnected
+net unconnected-(U2-RX_D0-Pad33) class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net unconnected-(U2-RX_D0-Pad33) kind unconnected
+net unconnected-(U3-MDC-Pad16) class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net unconnected-(U3-MDC-Pad16) kind unconnected
+net unconnected-(U3-MDIO-Pad17) class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net unconnected-(U3-MDIO-Pad17) kind unconnected
+net unconnected-(U3-RX_CTRL-Pad38) class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net unconnected-(U3-RX_CTRL-Pad38) kind unconnected
+net unconnected-(U3-RX_D0-Pad33) class = Default @ sch eth-14_strap_dividers.kicad_sch note "effective net class"
+net unconnected-(U3-RX_D0-Pad33) kind unconnected
+part C1 field Value = 100n @ sch eth-14_strap_dividers.kicad_sch
+part C1 flag dnp = no @ sch eth-14_strap_dividers.kicad_sch
+part C1 flag exclude_from_sim = no @ sch eth-14_strap_dividers.kicad_sch
+part C1 flag in_bom = yes @ sch eth-14_strap_dividers.kicad_sch
+part C1 flag on_board = yes @ sch eth-14_strap_dividers.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 62d74b40-0000-4000-8000-000000000095 line 297 at 271.78,71.12 rot 0
+part C1 value = text 100n @ sch eth-14_strap_dividers.kicad_sch note "from the Value field"
+part C2 field Value = 10p @ sch eth-14_strap_dividers.kicad_sch
+part C2 flag dnp = no @ sch eth-14_strap_dividers.kicad_sch
+part C2 flag exclude_from_sim = no @ sch eth-14_strap_dividers.kicad_sch
+part C2 flag in_bom = yes @ sch eth-14_strap_dividers.kicad_sch
+part C2 flag on_board = yes @ sch eth-14_strap_dividers.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 62d74b40-0000-4000-8000-000000000048 line 181 at 320.04,30.48 rot 0
+part C2 value = text 10p @ sch eth-14_strap_dividers.kicad_sch note "from the Value field"
+part R1 field Tolerance = 1% @ sch eth-14_strap_dividers.kicad_sch
+part R1 field Value = 10k @ sch eth-14_strap_dividers.kicad_sch
+part R1 flag dnp = no @ sch eth-14_strap_dividers.kicad_sch
+part R1 flag exclude_from_sim = no @ sch eth-14_strap_dividers.kicad_sch
+part R1 flag in_bom = yes @ sch eth-14_strap_dividers.kicad_sch
+part R1 flag on_board = yes @ sch eth-14_strap_dividers.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 62d74b40-0000-4000-8000-000000000018 line 96 at 78.74,30.48 rot 0
+part R1 value = text 10k @ sch eth-14_strap_dividers.kicad_sch note "from the Value field"
+part R2 field Tolerance = 1% @ sch eth-14_strap_dividers.kicad_sch
+part R2 field Value = 2.49k @ sch eth-14_strap_dividers.kicad_sch
+part R2 flag dnp = no @ sch eth-14_strap_dividers.kicad_sch
+part R2 flag exclude_from_sim = no @ sch eth-14_strap_dividers.kicad_sch
+part R2 flag in_bom = yes @ sch eth-14_strap_dividers.kicad_sch
+part R2 flag on_board = yes @ sch eth-14_strap_dividers.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 62d74b40-0000-4000-8000-000000000024 line 113 at 127,30.48 rot 0
+part R2 value = text 2.49k @ sch eth-14_strap_dividers.kicad_sch note "from the Value field"
+part R3 field Tolerance = 1% @ sch eth-14_strap_dividers.kicad_sch
+part R3 field Value = 5.76k @ sch eth-14_strap_dividers.kicad_sch
+part R3 flag dnp = no @ sch eth-14_strap_dividers.kicad_sch
+part R3 flag exclude_from_sim = no @ sch eth-14_strap_dividers.kicad_sch
+part R3 flag in_bom = yes @ sch eth-14_strap_dividers.kicad_sch
+part R3 flag on_board = yes @ sch eth-14_strap_dividers.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 62d74b40-0000-4000-8000-000000000030 line 130 at 175.26,30.48 rot 0
+part R3 value = text 5.76k @ sch eth-14_strap_dividers.kicad_sch note "from the Value field"
+part R4 field Tolerance = 1% @ sch eth-14_strap_dividers.kicad_sch
+part R4 field Value = 2.49k @ sch eth-14_strap_dividers.kicad_sch
+part R4 flag dnp = no @ sch eth-14_strap_dividers.kicad_sch
+part R4 flag exclude_from_sim = no @ sch eth-14_strap_dividers.kicad_sch
+part R4 flag in_bom = yes @ sch eth-14_strap_dividers.kicad_sch
+part R4 flag on_board = yes @ sch eth-14_strap_dividers.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 62d74b40-0000-4000-8000-000000000036 line 147 at 223.52,30.48 rot 0
+part R4 value = text 2.49k @ sch eth-14_strap_dividers.kicad_sch note "from the Value field"
+part R5 field Tolerance = 1% @ sch eth-14_strap_dividers.kicad_sch
+part R5 field Value = 2.49k @ sch eth-14_strap_dividers.kicad_sch
+part R5 flag dnp = no @ sch eth-14_strap_dividers.kicad_sch
+part R5 flag exclude_from_sim = no @ sch eth-14_strap_dividers.kicad_sch
+part R5 flag in_bom = yes @ sch eth-14_strap_dividers.kicad_sch
+part R5 flag on_board = yes @ sch eth-14_strap_dividers.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 62d74b40-0000-4000-8000-000000000042 line 164 at 271.78,30.48 rot 0
+part R5 value = text 2.49k @ sch eth-14_strap_dividers.kicad_sch note "from the Value field"
+part R6 field Tolerance = 1% @ sch eth-14_strap_dividers.kicad_sch
+part R6 field Value = 10k @ sch eth-14_strap_dividers.kicad_sch
+part R6 flag dnp = no @ sch eth-14_strap_dividers.kicad_sch
+part R6 flag exclude_from_sim = no @ sch eth-14_strap_dividers.kicad_sch
+part R6 flag in_bom = yes @ sch eth-14_strap_dividers.kicad_sch
+part R6 flag on_board = yes @ sch eth-14_strap_dividers.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 62d74b40-0000-4000-8000-000000000071 line 229 at 78.74,71.12 rot 0
+part R6 value = text 10k @ sch eth-14_strap_dividers.kicad_sch note "from the Value field"
+part R7 field Tolerance = 1% @ sch eth-14_strap_dividers.kicad_sch
+part R7 field Value = 3.3k @ sch eth-14_strap_dividers.kicad_sch
+part R7 flag dnp = no @ sch eth-14_strap_dividers.kicad_sch
+part R7 flag exclude_from_sim = no @ sch eth-14_strap_dividers.kicad_sch
+part R7 flag in_bom = yes @ sch eth-14_strap_dividers.kicad_sch
+part R7 flag on_board = yes @ sch eth-14_strap_dividers.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 62d74b40-0000-4000-8000-000000000077 line 246 at 127,71.12 rot 0
+part R7 value = text 3.3k @ sch eth-14_strap_dividers.kicad_sch note "from the Value field"
+part R8 field Value = "5.76k 5%" @ sch eth-14_strap_dividers.kicad_sch
+part R8 flag dnp = no @ sch eth-14_strap_dividers.kicad_sch
+part R8 flag exclude_from_sim = no @ sch eth-14_strap_dividers.kicad_sch
+part R8 flag in_bom = yes @ sch eth-14_strap_dividers.kicad_sch
+part R8 flag on_board = yes @ sch eth-14_strap_dividers.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 62d74b40-0000-4000-8000-000000000118 line 345 at 30.48,111.76 rot 0
+part R8 value = text "5.76k 5%" @ sch eth-14_strap_dividers.kicad_sch note "from the Value field"
+part R9 field Value = "2.49k 5%" @ sch eth-14_strap_dividers.kicad_sch
+part R9 flag dnp = no @ sch eth-14_strap_dividers.kicad_sch
+part R9 flag exclude_from_sim = no @ sch eth-14_strap_dividers.kicad_sch
+part R9 flag in_bom = yes @ sch eth-14_strap_dividers.kicad_sch
+part R9 flag on_board = yes @ sch eth-14_strap_dividers.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 62d74b40-0000-4000-8000-000000000124 line 361 at 78.74,111.76 rot 0
+part R9 value = text "2.49k 5%" @ sch eth-14_strap_dividers.kicad_sch note "from the Value field"
+part R10 field Tolerance = 1% @ sch eth-14_strap_dividers.kicad_sch
+part R10 field Value = 10k @ sch eth-14_strap_dividers.kicad_sch
+part R10 flag dnp = no @ sch eth-14_strap_dividers.kicad_sch
+part R10 flag exclude_from_sim = no @ sch eth-14_strap_dividers.kicad_sch
+part R10 flag in_bom = yes @ sch eth-14_strap_dividers.kicad_sch
+part R10 flag on_board = yes @ sch eth-14_strap_dividers.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid 62d74b40-0000-4000-8000-000000000083 line 263 at 175.26,71.12 rot 0
+part R10 value = text 10k @ sch eth-14_strap_dividers.kicad_sch note "from the Value field"
+part R11 field Tolerance = 1% @ sch eth-14_strap_dividers.kicad_sch
+part R11 field Value = 2.49k @ sch eth-14_strap_dividers.kicad_sch
+part R11 flag dnp = no @ sch eth-14_strap_dividers.kicad_sch
+part R11 flag exclude_from_sim = no @ sch eth-14_strap_dividers.kicad_sch
+part R11 flag in_bom = yes @ sch eth-14_strap_dividers.kicad_sch
+part R11 flag on_board = yes @ sch eth-14_strap_dividers.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 62d74b40-0000-4000-8000-000000000089 line 280 at 223.52,71.12 rot 0
+part R11 value = text 2.49k @ sch eth-14_strap_dividers.kicad_sch note "from the Value field"
+part U1 field Value = DP83867IR @ sch eth-14_strap_dividers.kicad_sch
+part U1 flag dnp = no @ sch eth-14_strap_dividers.kicad_sch
+part U1 flag exclude_from_sim = no @ sch eth-14_strap_dividers.kicad_sch
+part U1 flag in_bom = yes @ sch eth-14_strap_dividers.kicad_sch
+part U1 flag on_board = yes @ sch eth-14_strap_dividers.kicad_sch
+part U1 lib Interface_Ethernet:DP83867IR_Straps sheet / symbol Interface_Ethernet:DP83867IR_Straps
+part U1 unit 1 sheet / uuid 62d74b40-0000-4000-8000-000000000001 line 64 at 30.48,30.48 rot 0
+part U1 value = text DP83867IR @ sch eth-14_strap_dividers.kicad_sch note "from the Value field"
+part U2 field Value = DP83867IR @ sch eth-14_strap_dividers.kicad_sch
+part U2 flag dnp = no @ sch eth-14_strap_dividers.kicad_sch
+part U2 flag exclude_from_sim = no @ sch eth-14_strap_dividers.kicad_sch
+part U2 flag in_bom = yes @ sch eth-14_strap_dividers.kicad_sch
+part U2 flag on_board = yes @ sch eth-14_strap_dividers.kicad_sch
+part U2 lib Interface_Ethernet:DP83867IR_Straps sheet / symbol Interface_Ethernet:DP83867IR_Straps
+part U2 unit 1 sheet / uuid 62d74b40-0000-4000-8000-000000000054 line 197 at 30.48,71.12 rot 0
+part U2 value = text DP83867IR @ sch eth-14_strap_dividers.kicad_sch note "from the Value field"
+part U3 field Value = DP83867IR @ sch eth-14_strap_dividers.kicad_sch
+part U3 flag dnp = no @ sch eth-14_strap_dividers.kicad_sch
+part U3 flag exclude_from_sim = no @ sch eth-14_strap_dividers.kicad_sch
+part U3 flag in_bom = yes @ sch eth-14_strap_dividers.kicad_sch
+part U3 flag on_board = yes @ sch eth-14_strap_dividers.kicad_sch
+part U3 lib Interface_Ethernet:DP83867IR_Straps sheet / symbol Interface_Ethernet:DP83867IR_Straps
+part U3 unit 1 sheet / uuid 62d74b40-0000-4000-8000-000000000101 line 313 at 320.04,71.12 rot 0
+part U3 value = text DP83867IR @ sch eth-14_strap_dividers.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /S2_C
+pin C1 1 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin C2 1 name "" unit 1 net /S1_B
+pin C2 1 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R1 2 name "" unit 1 net /S1_A
+pin R1 2 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R2 1 name "" unit 1 net /S1_A
+pin R2 1 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R3 2 name "" unit 1 net /S1_B
+pin R3 2 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R4 1 name "" unit 1 net /S1_B
+pin R4 1 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R5 2 name "" unit 1 net /S1_C
+pin R5 2 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R6 1 name "" unit 1 net +3V3
+pin R6 1 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R6 2 name "" unit 1 net /S2_B
+pin R6 2 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R7 1 name "" unit 1 net /S2_B
+pin R7 1 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R7 2 name "" unit 1 net GND
+pin R7 2 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R8 1 name "" unit 1 net +3V3
+pin R8 1 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R8 2 name "" unit 1 net /S3_B
+pin R8 2 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R9 1 name "" unit 1 net /S3_B
+pin R9 1 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R9 2 name "" unit 1 net GND
+pin R9 2 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R10 1 name "" unit 1 net +3V3
+pin R10 1 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R10 2 name "" unit 1 net /S2_C
+pin R10 2 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R11 1 name "" unit 1 net /S2_C
+pin R11 1 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin R11 2 name "" unit 1 net GND
+pin R11 2 type = passive @ sch eth-14_strap_dividers.kicad_sch
+pin U1 16 name MDC unit 1 nc net unconnected-(U1-MDC-Pad16)
+pin U1 16 type = input @ sch eth-14_strap_dividers.kicad_sch
+pin U1 17 name MDIO unit 1 nc net unconnected-(U1-MDIO-Pad17)
+pin U1 17 type = bidirectional @ sch eth-14_strap_dividers.kicad_sch
+pin U1 33 name RX_D0 unit 1 net /S1_A
+pin U1 33 type = output @ sch eth-14_strap_dividers.kicad_sch
+pin U1 35 name RX_D2 unit 1 net /S1_B
+pin U1 35 type = output @ sch eth-14_strap_dividers.kicad_sch
+pin U1 38 name RX_CTRL unit 1 net /S1_C
+pin U1 38 type = output @ sch eth-14_strap_dividers.kicad_sch
+pin U1 41 name VDDIO unit 1 net +3V3
+pin U1 41 type = power_in @ sch eth-14_strap_dividers.kicad_sch
+pin U1 49 name GND unit 1 net GND
+pin U1 49 type = power_in @ sch eth-14_strap_dividers.kicad_sch
+pin U2 16 name MDC unit 1 nc net unconnected-(U2-MDC-Pad16)
+pin U2 16 type = input @ sch eth-14_strap_dividers.kicad_sch
+pin U2 17 name MDIO unit 1 nc net unconnected-(U2-MDIO-Pad17)
+pin U2 17 type = bidirectional @ sch eth-14_strap_dividers.kicad_sch
+pin U2 33 name RX_D0 unit 1 nc net unconnected-(U2-RX_D0-Pad33)
+pin U2 33 type = output @ sch eth-14_strap_dividers.kicad_sch
+pin U2 35 name RX_D2 unit 1 net /S2_B
+pin U2 35 type = output @ sch eth-14_strap_dividers.kicad_sch
+pin U2 38 name RX_CTRL unit 1 net /S2_C
+pin U2 38 type = output @ sch eth-14_strap_dividers.kicad_sch
+pin U2 41 name VDDIO unit 1 net +3V3
+pin U2 41 type = power_in @ sch eth-14_strap_dividers.kicad_sch
+pin U2 49 name GND unit 1 net GND
+pin U2 49 type = power_in @ sch eth-14_strap_dividers.kicad_sch
+pin U3 16 name MDC unit 1 nc net unconnected-(U3-MDC-Pad16)
+pin U3 16 type = input @ sch eth-14_strap_dividers.kicad_sch
+pin U3 17 name MDIO unit 1 nc net unconnected-(U3-MDIO-Pad17)
+pin U3 17 type = bidirectional @ sch eth-14_strap_dividers.kicad_sch
+pin U3 33 name RX_D0 unit 1 nc net unconnected-(U3-RX_D0-Pad33)
+pin U3 33 type = output @ sch eth-14_strap_dividers.kicad_sch
+pin U3 35 name RX_D2 unit 1 net /S3_B
+pin U3 35 type = output @ sch eth-14_strap_dividers.kicad_sch
+pin U3 38 name RX_CTRL unit 1 nc net unconnected-(U3-RX_CTRL-Pad38)
+pin U3 38 type = output @ sch eth-14_strap_dividers.kicad_sch
+pin U3 41 name VDDIO unit 1 net +3V3
+pin U3 41 type = power_in @ sch eth-14_strap_dividers.kicad_sch
+pin U3 49 name GND unit 1 net GND
+pin U3 49 type = power_in @ sch eth-14_strap_dividers.kicad_sch
+sheet / name "" file eth-14_strap_dividers.kicad_sch uuid /
+source file eth-14_strap_dividers.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_Ethernet:DP83867IR_Straps description "Gigabit Ethernet PHY, some of its strap pins"
+symbol Interface_Ethernet:DP83867IR_Straps field Description "Gigabit Ethernet PHY, some of its strap pins"
+symbol Interface_Ethernet:DP83867IR_Straps field Reference U
+symbol Interface_Ethernet:DP83867IR_Straps field Value DP83867IR_Straps
+symbol Interface_Ethernet:DP83867IR_Straps hash 2e85c7126012ddf4
+symbol Interface_Ethernet:DP83867IR_Straps pin 16 unit 1 body 1 name MDC type input style line
+symbol Interface_Ethernet:DP83867IR_Straps pin 17 unit 1 body 1 name MDIO type bidirectional style line
+symbol Interface_Ethernet:DP83867IR_Straps pin 33 unit 1 body 1 name RX_D0 type output style line
+symbol Interface_Ethernet:DP83867IR_Straps pin 35 unit 1 body 1 name RX_D2 type output style line
+symbol Interface_Ethernet:DP83867IR_Straps pin 38 unit 1 body 1 name RX_CTRL type output style line
+symbol Interface_Ethernet:DP83867IR_Straps pin 41 unit 1 body 1 name VDDIO type power_in style line
+symbol Interface_Ethernet:DP83867IR_Straps pin 49 unit 1 body 1 name GND type power_in style line
+symbol Interface_Ethernet:DP83867IR_Straps units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

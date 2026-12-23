@@ -1,0 +1,80 @@
+# What the analyses find on net-24_passive_technology.kicad_sch (erc_analysis/tests/analyses.rs; BLESS=1 rewrites it)
+
+no_connects = [
+    "/ on C1.1",
+    "/ on C1.2",
+    "/ on C2.1",
+    "/ on C2.2",
+    "/ on C3.1",
+    "/ on C3.2",
+    "/ on C4.1",
+    "/ on C4.2",
+    "/ on C5.1",
+    "/ on C5.2",
+    "/ on C6.1",
+    "/ on C6.2",
+    "/ on C7.1",
+    "/ on C7.2",
+    "/ on C8.1",
+    "/ on C8.2",
+    "/ on C9.1",
+    "/ on C9.2",
+    "/ on FB1.1",
+    "/ on FB1.2",
+    "/ on L1.1",
+    "/ on L1.2",
+    "/ on L2.1",
+    "/ on L2.2",
+    "/ on R1.1",
+    "/ on R1.2",
+    "/ on R2.1",
+    "/ on R2.2",
+    "/ on R3.1",
+    "/ on R3.2",
+    "/ on R4.1",
+    "/ on R4.2",
+    "/ on R5.1",
+    "/ on R5.2",
+    "/ on R6.1",
+    "/ on R6.2",
+]
+
+[classes]
+C1 = "capacitor (derived class from the library symbol)"
+C2 = "polarized capacitor (derived class from the library symbol)"
+C3 = "capacitor (derived class from the library symbol)"
+C4 = "capacitor (derived class from the library symbol)"
+C5 = "capacitor (derived class from the library symbol)"
+C6 = "polarized capacitor (derived class from the library symbol)"
+C7 = "polarized capacitor (derived class from the library symbol)"
+C8 = "capacitor (derived class from the library symbol)"
+C9 = "capacitor (derived class from the library symbol)"
+FB1 = "ferrite bead (derived class from the library symbol)"
+L1 = "inductor (derived class from the library symbol)"
+L2 = "inductor (derived class from the library symbol)"
+R1 = "resistor (derived class from the library symbol)"
+R2 = "resistor (derived class from the library symbol)"
+R3 = "resistor (derived class from the library symbol)"
+R4 = "resistor (derived class from the library symbol)"
+R5 = "resistor (derived class from the library symbol)"
+R6 = "resistor (derived class from the library symbol)"
+
+[values]
+C1 = "100n = 100 nF E3"
+C2 = "10u = 10 µF E3"
+C3 = "100n = 100 nF E3"
+C4 = "1n = 1 nF E3"
+C5 = "4u7 X7R 25V 10% = 4.7 µF ±10% 25 V X7R E3"
+C6 = "100u = 100 µF E3"
+C7 = "100u = 100 µF E3"
+C8 = "1u = 1 µF E3"
+C9 = "1u = 1 µF E3"
+FB1 = "600R@100MHz = 600 Ω 100 MHz"
+L1 = "6u8 = 6.8 µH E6"
+L2 = "10u = 10 µH E3"
+R1 = "10k = 10 kΩ E3"
+R2 = "WSL2512R0100FEA (text)"
+R3 = "10k = 10 kΩ E3"
+R4 = "100 = 100 Ω E3"
+R5 = "10k = 10 kΩ E3"
+R6 = "10k = 10 kΩ E3"

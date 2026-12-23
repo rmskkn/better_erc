@@ -3,6 +3,7 @@
 //!
 //! Every number names the document it was read from. A figure the datasheet does not state is absent, never a guess.
 
+use crate::passive::{DielectricClass, ParamKind, PassiveParam, PassiveValue, Technology};
 use crate::{PartClass, PartId, PinId};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
@@ -141,6 +142,17 @@ pub struct Strap {
     /// The datasheet asks for an external resistor when the pin is connected to a load, whatever the internal pull
     #[serde(default)]
     pub resistor_with_load: bool,
+    /// The voltages a strap of more than two levels is read at, lowest first; empty for a plain high or low
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub windows: Vec<StrapWindow>,
+}
+
+/// The range of voltages at a strap pin that the part reads as one mode, as shares of the pin's supply
+#[derive(Clone, Copy, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct StrapWindow {
+    pub min: f64,
+    pub max: f64,
 }
 
 /// Which way an Ethernet PHY's pin carries the 50 MHz RMII reference clock
@@ -203,6 +215,10 @@ pub struct PinData {
     pub pull: Option<InnerPull>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub reset: Option<ResetState>,
+    /// From reset until firmware sets it up the pin is an input that is read, with nothing inside to hold it: left open
+    /// it may draw current
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub reset_input: Option<bool>,
     /// Input safe with the part's supply off (Ioff, fail-safe)
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub fail_safe: Option<bool>,
@@ -227,6 +243,16 @@ pub struct PinData {
     /// The pin takes or gives an Ethernet PHY's 50 MHz RMII reference clock
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub rmii_ref_clk: Option<RefClkPin>,
+    /// The current that the pin drives into its own network: the reference current of a SET pin, the charge current of
+    /// a soft-start or timing capacitor. A magnitude, with its spread as `min` and `max`
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub source_current: Option<Figure>,
+    /// The voltage that a ramp on the pin has to reach, V
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub ramp_end: Option<f64>,
+    /// The current that the pin draws while it alone keeps the part's clock or memory alive (VBAT)
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub backup_current: Option<Figure>,
     /// The highest leakage current, into or out of the pin, while it reads or is off, A
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub leakage: Option<f64>,
@@ -286,7 +312,198 @@ pub struct Required {
     /// The allowed value, in farads, ohms or henries; absent for a tie
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub value: Option<Figure>,
+    /// The circuit works without the part: only what is fitted there has to be right
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub optional: bool,
+    /// What kind of part it has to be
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub select: Vec<Selection>,
     pub doc: String,
+}
+
+/// What a datasheet asks of the passive at a pin beside its value: one parameter, and the values it may have
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Selection {
+    pub param: PassiveParam,
+    /// The least the parameter may be, in its unit
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub min: Option<f64>,
+    /// The most it may be: in its unit, a tolerance in percent and a temperature coefficient in ppm/K
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub max: Option<f64>,
+    /// The words it may have. A dielectric also takes `class1` to `class3`; `tantalum` and `film` stand for every kind
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub any: Vec<String>,
+    /// The words it must not have, written like those of `any`
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub not: Vec<String>,
+    /// The datasheet recommends it and does not ask for it
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub prefer: bool,
+    /// Holds only on a board whose `[intent]` states this key
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub intent: Option<String>,
+    /// The datasheet's own words
+    pub says: String,
+    pub doc: String,
+}
+
+/// Whether the word of a passive is the one a selection writes; `None` when the passive's word is too general to tell
+fn word_is(param: PassiveParam, has: &str, wanted: &str) -> Option<bool> {
+    match param {
+        PassiveParam::Dielectric => {
+            let class = match wanted {
+                "class1" => DielectricClass::Class1,
+                "class2" => DielectricClass::Class2,
+                "class3" => DielectricClass::Class3,
+                _ => {
+                    return Some(crate::passive::dielectric_code(wanted).eq_ignore_ascii_case(has));
+                }
+            };
+            DielectricClass::of(has).map(|c| c == class)
+        }
+        PassiveParam::Technology => {
+            let (has, wanted) = (Technology::from_name(has)?, Technology::from_name(wanted)?);
+            match (has, wanted) {
+                _ if has == wanted => Some(true),
+                (_, Technology::Tantalum) => Some(has.is_tantalum()),
+                (_, Technology::Film) => Some(has.is_film_capacitor()),
+                (Technology::Tantalum, _) if wanted.is_tantalum() => None,
+                (Technology::Film, _) if wanted.is_film_capacitor() => None,
+                _ => Some(false),
+            }
+        }
+        _ => Some(has.eq_ignore_ascii_case(wanted)),
+    }
+}
+
+impl Selection {
+    /// Whether a passive with this value of the parameter meets the selection; `None` when the value does not tell.
+    /// `nominal` is the passive's main value, for a tolerance that is not in percent.
+    pub fn met_by(&self, value: &PassiveValue, nominal: Option<f64>) -> Option<bool> {
+        match value {
+            PassiveValue::Word(has) => {
+                let are = |words: &[String]| -> Vec<Option<bool>> {
+                    words.iter().map(|w| word_is(self.param, has, w)).collect()
+                };
+                let (any, not) = (are(&self.any), are(&self.not));
+                if not.contains(&Some(true)) {
+                    return Some(false);
+                }
+                if not.contains(&None) {
+                    return None;
+                }
+                if any.is_empty() || any.contains(&Some(true)) {
+                    return Some(true);
+                }
+                (!any.contains(&None)).then_some(false)
+            }
+            PassiveValue::Number(n) => Some(self.takes(*n)),
+            PassiveValue::Band(band) => {
+                let amount = match self.param {
+                    PassiveParam::Tolerance => band.percent(nominal)?,
+                    _ => band.widest(),
+                };
+                Some(self.takes(amount))
+            }
+            PassiveValue::Flag(_) => None,
+        }
+    }
+
+    /// Whether a number lies within the bounds, up to rounding noise
+    fn takes(&self, n: f64) -> bool {
+        const NOISE: f64 = 1e-6;
+        self.min.is_none_or(|min| n >= min * (1.0 - NOISE))
+            && self.max.is_none_or(|max| n <= max * (1.0 + NOISE))
+    }
+
+    /// `0.1 to 1 Ω`, `at most 25 ppm/K`, `C0G or X7R`, `not class2`: the values it takes, in words
+    pub fn wanted(&self) -> String {
+        let unit = match self.param.kind() {
+            ParamKind::Number(unit) => unit,
+            ParamKind::Band if self.param == PassiveParam::Tolerance => "%",
+            ParamKind::Band => "ppm/K",
+            _ => "",
+        };
+        let words = |words: &[String]| {
+            let shown: Vec<&str> = words
+                .iter()
+                .map(|w| match w.as_str() {
+                    "class1" => "class 1",
+                    "class2" => "class 2",
+                    "class3" => "class 3",
+                    w if self.param == PassiveParam::Technology => {
+                        Technology::from_name(w).map_or(w, |t| t.describe())
+                    }
+                    w => w,
+                })
+                .collect();
+            shown.join(" or ")
+        };
+        let mut out = Vec::new();
+        match (self.min, self.max) {
+            (Some(min), Some(max)) => out.push(format!("{min} to {max} {unit}")),
+            (Some(min), None) => out.push(format!("at least {min} {unit}")),
+            (None, Some(max)) => out.push(format!("at most {max} {unit}")),
+            (None, None) => {}
+        }
+        if !self.any.is_empty() {
+            out.push(words(&self.any));
+        }
+        if !self.not.is_empty() {
+            out.push(format!("not {}", words(&self.not)));
+        }
+        out.join(", ")
+    }
+
+    /// What is wrong with it as written; `None` for one a check can judge
+    pub fn mistake(&self) -> Option<String> {
+        let numbers = self.min.is_some() || self.max.is_some();
+        let words = !self.any.is_empty() || !self.not.is_empty();
+        if self.says.trim().is_empty() {
+            return Some("`says` is empty".to_owned());
+        }
+        if [self.min, self.max]
+            .into_iter()
+            .flatten()
+            .any(|n| !n.is_finite() || n < 0.0)
+        {
+            return Some("a bound is not a number of zero or more".to_owned());
+        }
+        if self.min.zip(self.max).is_some_and(|(min, max)| min > max) {
+            return Some("`min` is above `max`".to_owned());
+        }
+        let known = |word: &str| match self.param {
+            PassiveParam::Dielectric => {
+                matches!(word, "class1" | "class2" | "class3")
+                    || DielectricClass::of(word).is_some()
+            }
+            _ => self
+                .param
+                .check(PassiveValue::Word(word.to_owned()))
+                .is_ok(),
+        };
+        match self.param.kind() {
+            ParamKind::Flag => Some("a yes or no is not selected by".to_owned()),
+            ParamKind::Number(_) if words || !numbers => {
+                Some("this parameter takes `min` and `max`".to_owned())
+            }
+            ParamKind::Band if words || self.min.is_some() || self.max.is_none() => {
+                Some("this parameter takes `max`".to_owned())
+            }
+            ParamKind::Word(_) | ParamKind::Text if numbers || !words => {
+                Some("this parameter takes `any` and `not`".to_owned())
+            }
+            ParamKind::Word(_) | ParamKind::Text => self
+                .any
+                .iter()
+                .chain(&self.not)
+                .find(|w| !known(w))
+                .map(|w| format!("unknown word `{w}`")),
+            ParamKind::Number(_) | ParamKind::Band => None,
+        }
+    }
 }
 
 /// A resistor to ground that a strap pin of an I2C address is read by
@@ -473,6 +690,215 @@ pub struct FuelGauge {
     pub doc: String,
 }
 
+/// A coil of a relay, by the pad numbers of its ends: symbols seldom name them
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct CoilData {
+    pub pads: [String; 2],
+    /// Its DC resistance, ohms
+    pub ohms: Figure,
+}
+
+/// A channel of an optocoupler, photorelay or photo-MOS, by pad numbers: symbols seldom name them
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct OptoChannel {
+    /// The anode and the cathode of its LED
+    pub led: [String; 2],
+    /// The collector and the emitter of a phototransistor output; absent for an output of another kind
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub transistor: Option<[String; 2]>,
+    pub doc: String,
+}
+
+/// What a 1-Wire device takes from the data line when the line is its only supply
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct OneWire {
+    /// The pin on the 1-Wire line, by name
+    pub data: String,
+    /// The pin tied to ground when the line supplies the part, by name; absent for a part without a supply pin
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub supply: Option<String>,
+    /// The highest current during a conversion or a memory write, A
+    pub current: f64,
+    /// The lowest line voltage the part works from without another supply
+    pub volts_min: f64,
+    pub doc: String,
+}
+
+/// Where a PHY's datasheet connects the transformer's centre taps on its side
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum CentreTaps {
+    /// To the analog supply, which biases the line drivers (current mode)
+    Supply,
+    /// Each through a capacitor of its own to ground and to nothing else: the drivers set the common-mode voltage of
+    /// each pair (voltage mode)
+    Capacitors,
+}
+
+/// The line and MAC sides of an Ethernet PHY
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct EthernetPhy {
+    /// The pins of the twisted pairs, by name
+    pub lines: Vec<String>,
+    pub centre_taps: CentreTaps,
+    /// The outputs to the MAC that the datasheet wants a series resistor at, by name
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub series_outputs: Vec<String>,
+    /// That resistor, ohms
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub series_resistor: Option<Figure>,
+    /// Of `lines` and `centre_taps`
+    pub doc: String,
+}
+
+/// The transformer of an Ethernet port, alone or inside a jack, by pad numbers: datasheets often have several pins of
+/// one name (`CT`)
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Magnetics {
+    /// The centre taps on the side of the PHY
+    pub phy_taps: Vec<String>,
+    /// The centre taps on the side of the cable that have a pad
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub cable_taps: Vec<String>,
+    /// The datasheet rates it for the current of power over Ethernet
+    pub poe: bool,
+    pub doc: String,
+}
+
+/// A resistor by which a PoE powered device tells the source about itself
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct PoeResistor {
+    /// The pin it is on, by name
+    pub pin: String,
+    /// The pin at its other end, by name
+    pub to: String,
+    /// The allowed values
+    pub ohms: Figure,
+}
+
+/// The interface controller of a PoE powered device
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct PoweredDevice {
+    /// The supply pins behind the input rectifier, positive then negative, by name
+    pub inputs: [String; 2],
+    /// The pin of the switched negative supply, by name
+    pub output: String,
+    /// Absent when the part has it inside
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub detection: Option<PoeResistor>,
+    /// Absent when the datasheet allows the pin open
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub classification: Option<PoeResistor>,
+    pub doc: String,
+}
+
+/// Pins of an FPGA that its configuration reads or drives, and what the guide wants outside
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct ConfigPins {
+    pub pins: Vec<String>,
+    /// The pull outside the part that the guide asks for where nothing drives the pin
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub pull: Option<PullSide>,
+    /// The part drives the pin as an open drain, so that only a resistor takes it high
+    #[serde(default)]
+    pub open_drain: bool,
+    /// The highest pull-down that the pin reads low with, Ω
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub pull_down_max: Option<f64>,
+    pub doc: String,
+}
+
+/// The pins of a USB hub that configure it, and its ports
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct UsbHub {
+    /// The data lines to the host
+    pub upstream: Vec<String>,
+    /// The data lines of each port, port 1 first
+    pub ports: Vec<Vec<String>>,
+    /// The input that watches the host's VBUS
+    pub vbus_detect: String,
+    /// The pins that select where the configuration comes from, with no pull inside
+    pub mode: Vec<String>,
+    /// The mode pin that makes the hub read its straps when it is low
+    pub straps_when_low: String,
+    /// The number of ports with soldered devices, port 1 first, as a binary number, its lowest bit first
+    pub non_removable: Vec<String>,
+    pub doc: String,
+}
+
+/// How a circuit looks that an erratum shows in
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case", deny_unknown_fields)]
+pub enum ErratumWhen {
+    /// A switch or button takes one of the pins to a supply, and no resistor of at most this many ohms takes it back to
+    /// ground
+    SwitchedHigh {
+        pins: Vec<String>,
+        pull_down_max: f64,
+    },
+    /// A crystal is on the `crystal` pins while one of the `signal` pins carries a signal
+    BesideCrystal {
+        crystal: Vec<String>,
+        signal: Vec<String>,
+    },
+    /// Another part shares the `bus` pins, and nothing holds the `reset` pin low while the supply rises
+    BusWithoutHeldReset { bus: Vec<String>, reset: String },
+    /// The part is the controller of an I2C bus
+    I2cController,
+}
+
+/// A documented fault of the silicon, with the circuit it shows in
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Erratum {
+    /// The maker's name or section number of it: `RP2350-E9`, `2.2.6`
+    pub id: String,
+    /// The part numbers of the entry that it applies to, all when empty: a fault of some packages only
+    #[serde(default, rename = "match", skip_serializing_if = "Vec::is_empty")]
+    pub patterns: Vec<String>,
+    /// The steppings without the fault, as the end of an order code names them
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub fixed_in: Vec<String>,
+    pub when: ErratumWhen,
+    /// What happens, to read after a colon
+    pub effect: String,
+    /// The workaround
+    pub fix: String,
+    /// Firmware alone works around it: the circuit may stay as it is
+    #[serde(default)]
+    pub by_firmware: bool,
+    /// The errata sheet, section and page
+    pub doc: String,
+}
+
+/// Whether a part does something, by its datasheet
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Behaviour {
+    pub is: bool,
+    pub doc: String,
+}
+
+/// Supplies that the datasheet wants up before others
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct SupplyOrder {
+    /// The supply pins that come up first, by name
+    pub first: Vec<String>,
+    /// The supply pins that come up together with those at the earliest, by name
+    pub then: Vec<String>,
+    pub doc: String,
+}
+
 /// One entry of the part database, as matched to a part
 #[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -487,6 +913,20 @@ pub struct PartData {
     pub pins: Vec<PinData>,
     #[serde(default)]
     pub required: Vec<Required>,
+    /// The kind of output capacitor that the loop of a switching regulator is made for
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub output_select: Vec<Selection>,
+    /// Whether a regulator or load switch passes no current back when its output is held above its input
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub reverse_blocked: Option<Behaviour>,
+    /// Whether a boost converter cuts its output off from its input while it is disabled
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub load_disconnect: Option<Behaviour>,
+    /// Whether a switching converter leaves out pulses at light load, so that its frequency falls with the load
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub light_load_skips: Option<Behaviour>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub supply_order: Vec<SupplyOrder>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub i2c: Option<I2cData>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
@@ -497,9 +937,51 @@ pub struct PartData {
     pub card_detect: Option<CardDetect>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub radio: Option<RadioData>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub ethernet_phy: Option<EthernetPhy>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub magnetics: Option<Magnetics>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub powered_device: Option<PoweredDevice>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub one_wire: Option<OneWire>,
+    #[serde(default, rename = "coil", skip_serializing_if = "Vec::is_empty")]
+    pub coils: Vec<CoilData>,
+    #[serde(default, rename = "optocoupler", skip_serializing_if = "Vec::is_empty")]
+    pub optocouplers: Vec<OptoChannel>,
     /// Peripherals of an MCU that cannot run at the same time
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     pub exclusive: Vec<Exclusive>,
+    /// What a passive is, by the names of [`crate::passive::PassiveParam`] (`technology`, `termination`)
+    #[serde(default, skip_serializing_if = "BTreeMap::is_empty")]
+    pub passive: BTreeMap<String, StatedParam>,
+    /// What a ceramic capacitor keeps under DC bias
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub bias: Option<BiasCurve>,
+    #[serde(default, rename = "erratum", skip_serializing_if = "Vec::is_empty")]
+    pub errata: Vec<Erratum>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub config_pins: Vec<ConfigPins>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub usb_hub: Option<UsbHub>,
+}
+
+/// What a capacitor keeps of its capacitance at a DC voltage, by its maker's curve
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct BiasCurve {
+    /// Points of the curve, from 0 V up: volts, and the fraction of the nominal capacitance left
+    pub left: Vec<[f64; 2]>,
+    pub doc: String,
+}
+
+/// The value of one parameter of a passive, with where the document says so
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct StatedParam {
+    /// In the unit of the parameter
+    pub is: crate::passive::PassiveValue,
+    pub doc: String,
 }
 
 /// The entry of a part and where it was found

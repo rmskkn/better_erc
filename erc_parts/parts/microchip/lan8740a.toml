@@ -5,6 +5,11 @@
 name = "LAN8740A"
 match = ["LAN8740A*"]
 
+[part.ethernet_phy]
+lines = ["TXP", "TXN", "RXP", "RXN"]
+centre_taps = "supply"
+doc = "LAN8740A-1.1 figure 3.20 p. 66"
+
 [[part.pin]]
 names = ["VDDIO", "VDD1A", "VDD2A"]
 abs_max = { volts = 3.6 }

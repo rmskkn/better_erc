@@ -1,0 +1,231 @@
+board lay-18_keepouts
+fp AE1 lib Fixture:Antenna_Chip_3.2x1.6mm value 2.4GHz side front at 110,135 rot 0 mount smd
+fp AE1 text F.Fab 2.4GHz at 110,137.5 size 1
+fp AE1 text F.SilkS AE1 at 110,132.5 size 1
+fp AE2 lib Fixture:Antenna_Chip_3.2x1.6mm value 2.4GHz side front at 140,135 rot 0 mount smd
+fp AE2 text F.Fab 2.4GHz at 140,137.5 size 1
+fp AE2 text F.SilkS AE2 at 140,132.5 size 1
+fp R1 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 175,135 rot 0 mount smd
+fp R1 text F.Fab 10k at 175,137.5 size 1
+fp R1 text F.SilkS R1 at 175,132.5 size 1
+fp Y1 lib Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm value 16MHz side front at 110,110 rot 0 mount smd
+fp Y1 text F.Fab 16MHz at 110,112.5 size 1
+fp Y1 text F.SilkS Y1 at 110,107.5 size 1
+fp Y2 lib Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm value 16MHz side front at 130,110 rot 0 mount smd
+fp Y2 text F.Fab 16MHz at 130,112.5 size 1
+fp Y2 text F.SilkS Y2 at 130,107.5 size 1
+fp Y3 lib Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm value 16MHz side front at 150,110 rot 0 mount smd
+fp Y3 text F.Fab 16MHz at 150,112.5 size 1
+fp Y3 text F.SilkS Y3 at 150,107.5 size 1
+fp Y4 lib Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm value 16MHz side front at 170,110 rot 0 mount smd
+fp Y4 text F.Fab 16MHz at 170,112.5 size 1
+fp Y4 text F.SilkS Y4 at 170,107.5 size 1
+gfx Edge.Cuts width 0.1 rect 100,100 190,145
+label / local GND at 127,105.41 net /GND
+label / local RF1 at 22.86,106.68 net /RF1
+label / local RF2 at 60.96,106.68 net /RF2
+label / local SIG at 127,97.79 net /SIG
+label / local XTAL1_IN at 21.59,50.8 net /XTAL1_IN
+label / local XTAL1_OUT at 29.21,50.8 net /XTAL1_OUT
+label / local XTAL2_IN at 59.69,50.8 net /XTAL2_IN
+label / local XTAL2_OUT at 67.31,50.8 net /XTAL2_OUT
+label / local XTAL3_IN at 97.79,50.8 net /XTAL3_IN
+label / local XTAL3_OUT at 105.41,50.8 net /XTAL3_OUT
+label / local XTAL4_IN at 135.89,50.8 net /XTAL4_IN
+label / local XTAL4_OUT at 143.51,50.8 net /XTAL4_OUT
+layer 0 F.Cu signal
+layer 1 In1.Cu signal
+layer 2 In2.Cu signal
+layer 31 B.Cu signal
+layer 36 B.SilkS user user B.Silkscreen
+layer 37 F.SilkS user user F.Silkscreen
+layer 38 B.Mask user
+layer 39 F.Mask user
+layer 44 Edge.Cuts user
+layer 49 F.Fab user
+layout file lay-18_keepouts.kicad_pcb
+nc / at 27.94,106.68 pin AE1 2
+nc / at 66.04,106.68 pin AE2 2
+net /GND class = Default @ sch lay-18_keepouts.kicad_sch note "effective net class"
+net /GND kind named
+net /RF1 class = Default @ sch lay-18_keepouts.kicad_sch note "effective net class"
+net /RF1 kind named
+net /RF2 class = Default @ sch lay-18_keepouts.kicad_sch note "effective net class"
+net /RF2 kind named
+net /SIG class = Default @ sch lay-18_keepouts.kicad_sch note "effective net class"
+net /SIG kind named
+net /XTAL1_IN class = Default @ sch lay-18_keepouts.kicad_sch note "effective net class"
+net /XTAL1_IN kind named
+net /XTAL1_OUT class = Default @ sch lay-18_keepouts.kicad_sch note "effective net class"
+net /XTAL1_OUT kind named
+net /XTAL2_IN class = Default @ sch lay-18_keepouts.kicad_sch note "effective net class"
+net /XTAL2_IN kind named
+net /XTAL2_OUT class = Default @ sch lay-18_keepouts.kicad_sch note "effective net class"
+net /XTAL2_OUT kind named
+net /XTAL3_IN class = Default @ sch lay-18_keepouts.kicad_sch note "effective net class"
+net /XTAL3_IN kind named
+net /XTAL3_OUT class = Default @ sch lay-18_keepouts.kicad_sch note "effective net class"
+net /XTAL3_OUT kind named
+net /XTAL4_IN class = Default @ sch lay-18_keepouts.kicad_sch note "effective net class"
+net /XTAL4_IN kind named
+net /XTAL4_OUT class = Default @ sch lay-18_keepouts.kicad_sch note "effective net class"
+net /XTAL4_OUT kind named
+net unconnected-(AE1-PCB_Trace-Pad2) class = Default @ sch lay-18_keepouts.kicad_sch note "effective net class"
+net unconnected-(AE1-PCB_Trace-Pad2) kind unconnected
+net unconnected-(AE2-PCB_Trace-Pad2) class = Default @ sch lay-18_keepouts.kicad_sch note "effective net class"
+net unconnected-(AE2-PCB_Trace-Pad2) kind unconnected
+pad AE1 1 kind smd shape rect at 108.6,135 rot 0 size 0.6,1.6 layers F.Cu,F.Paste,F.Mask net /RF1
+pad AE1 2 kind smd shape rect at 111.4,135 rot 0 size 0.6,1.6 layers F.Cu,F.Paste,F.Mask net unconnected-(AE1-PCB_Trace-Pad2)
+pad AE2 1 kind smd shape rect at 138.6,135 rot 0 size 0.6,1.6 layers F.Cu,F.Paste,F.Mask net /RF2
+pad AE2 2 kind smd shape rect at 141.4,135 rot 0 size 0.6,1.6 layers F.Cu,F.Paste,F.Mask net unconnected-(AE2-PCB_Trace-Pad2)
+pad R1 1 kind smd shape rect at 174.175,135 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /SIG
+pad R1 2 kind smd shape rect at 175.825,135 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /GND
+pad Y1 1 kind smd shape rect at 108.15,110 rot 0 size 2,2.4 layers F.Cu,F.Paste,F.Mask net /XTAL1_IN
+pad Y1 2 kind smd shape rect at 111.85,110 rot 0 size 2,2.4 layers F.Cu,F.Paste,F.Mask net /XTAL1_OUT
+pad Y2 1 kind smd shape rect at 128.15,110 rot 0 size 2,2.4 layers F.Cu,F.Paste,F.Mask net /XTAL2_IN
+pad Y2 2 kind smd shape rect at 131.85,110 rot 0 size 2,2.4 layers F.Cu,F.Paste,F.Mask net /XTAL2_OUT
+pad Y3 1 kind smd shape rect at 148.15,110 rot 0 size 2,2.4 layers F.Cu,F.Paste,F.Mask net /XTAL3_IN
+pad Y3 2 kind smd shape rect at 151.85,110 rot 0 size 2,2.4 layers F.Cu,F.Paste,F.Mask net /XTAL3_OUT
+pad Y4 1 kind smd shape rect at 168.15,110 rot 0 size 2,2.4 layers F.Cu,F.Paste,F.Mask net /XTAL4_IN
+pad Y4 2 kind smd shape rect at 171.85,110 rot 0 size 2,2.4 layers F.Cu,F.Paste,F.Mask net /XTAL4_OUT
+part AE1 field Footprint = Fixture:Antenna_Chip_3.2x1.6mm @ sch lay-18_keepouts.kicad_sch
+part AE1 field Value = 2.4GHz @ sch lay-18_keepouts.kicad_sch
+part AE1 flag dnp = no @ sch lay-18_keepouts.kicad_sch
+part AE1 flag exclude_from_sim = no @ sch lay-18_keepouts.kicad_sch
+part AE1 flag in_bom = yes @ sch lay-18_keepouts.kicad_sch
+part AE1 flag on_board = yes @ sch lay-18_keepouts.kicad_sch
+part AE1 lib Device:Antenna_Chip sheet / symbol Device:Antenna_Chip
+part AE1 unit 1 sheet / uuid 1a180000-0000-4000-8000-000000000042 line 75 at 25.4,101.6 rot 0
+part AE1 value = qty 2400000000 Hz @ sch lay-18_keepouts.kicad_sch note "from the Value field"
+part AE2 field Footprint = Fixture:Antenna_Chip_3.2x1.6mm @ sch lay-18_keepouts.kicad_sch
+part AE2 field Value = 2.4GHz @ sch lay-18_keepouts.kicad_sch
+part AE2 flag dnp = no @ sch lay-18_keepouts.kicad_sch
+part AE2 flag exclude_from_sim = no @ sch lay-18_keepouts.kicad_sch
+part AE2 flag in_bom = yes @ sch lay-18_keepouts.kicad_sch
+part AE2 flag on_board = yes @ sch lay-18_keepouts.kicad_sch
+part AE2 lib Device:Antenna_Chip sheet / symbol Device:Antenna_Chip
+part AE2 unit 1 sheet / uuid 1a180000-0000-4000-8000-000000000052 line 84 at 63.5,101.6 rot 0
+part AE2 value = qty 2400000000 Hz @ sch lay-18_keepouts.kicad_sch note "from the Value field"
+part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-18_keepouts.kicad_sch
+part R1 field Value = 10k @ sch lay-18_keepouts.kicad_sch
+part R1 flag dnp = no @ sch lay-18_keepouts.kicad_sch
+part R1 flag exclude_from_sim = no @ sch lay-18_keepouts.kicad_sch
+part R1 flag in_bom = yes @ sch lay-18_keepouts.kicad_sch
+part R1 flag on_board = yes @ sch lay-18_keepouts.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1a180000-0000-4000-8000-000000000062 line 93 at 127,101.6 rot 0
+part R1 value = text 10k @ sch lay-18_keepouts.kicad_sch note "from the Value field"
+part Y1 field Footprint = Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm @ sch lay-18_keepouts.kicad_sch
+part Y1 field Value = 16MHz @ sch lay-18_keepouts.kicad_sch
+part Y1 flag dnp = no @ sch lay-18_keepouts.kicad_sch
+part Y1 flag exclude_from_sim = no @ sch lay-18_keepouts.kicad_sch
+part Y1 flag in_bom = yes @ sch lay-18_keepouts.kicad_sch
+part Y1 flag on_board = yes @ sch lay-18_keepouts.kicad_sch
+part Y1 lib Device:Crystal sheet / symbol Device:Crystal
+part Y1 unit 1 sheet / uuid 1a180000-0000-4000-8000-000000000002 line 39 at 25.4,50.8 rot 0
+part Y1 value = qty 16000000 Hz @ sch lay-18_keepouts.kicad_sch note "from the Value field"
+part Y2 field Footprint = Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm @ sch lay-18_keepouts.kicad_sch
+part Y2 field Value = 16MHz @ sch lay-18_keepouts.kicad_sch
+part Y2 flag dnp = no @ sch lay-18_keepouts.kicad_sch
+part Y2 flag exclude_from_sim = no @ sch lay-18_keepouts.kicad_sch
+part Y2 flag in_bom = yes @ sch lay-18_keepouts.kicad_sch
+part Y2 flag on_board = yes @ sch lay-18_keepouts.kicad_sch
+part Y2 lib Device:Crystal sheet / symbol Device:Crystal
+part Y2 unit 1 sheet / uuid 1a180000-0000-4000-8000-000000000012 line 48 at 63.5,50.8 rot 0
+part Y2 value = qty 16000000 Hz @ sch lay-18_keepouts.kicad_sch note "from the Value field"
+part Y3 field Footprint = Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm @ sch lay-18_keepouts.kicad_sch
+part Y3 field Value = 16MHz @ sch lay-18_keepouts.kicad_sch
+part Y3 flag dnp = no @ sch lay-18_keepouts.kicad_sch
+part Y3 flag exclude_from_sim = no @ sch lay-18_keepouts.kicad_sch
+part Y3 flag in_bom = yes @ sch lay-18_keepouts.kicad_sch
+part Y3 flag on_board = yes @ sch lay-18_keepouts.kicad_sch
+part Y3 lib Device:Crystal sheet / symbol Device:Crystal
+part Y3 unit 1 sheet / uuid 1a180000-0000-4000-8000-000000000022 line 57 at 101.6,50.8 rot 0
+part Y3 value = qty 16000000 Hz @ sch lay-18_keepouts.kicad_sch note "from the Value field"
+part Y4 field Footprint = Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm @ sch lay-18_keepouts.kicad_sch
+part Y4 field Value = 16MHz @ sch lay-18_keepouts.kicad_sch
+part Y4 flag dnp = no @ sch lay-18_keepouts.kicad_sch
+part Y4 flag exclude_from_sim = no @ sch lay-18_keepouts.kicad_sch
+part Y4 flag in_bom = yes @ sch lay-18_keepouts.kicad_sch
+part Y4 flag on_board = yes @ sch lay-18_keepouts.kicad_sch
+part Y4 lib Device:Crystal sheet / symbol Device:Crystal
+part Y4 unit 1 sheet / uuid 1a180000-0000-4000-8000-000000000032 line 66 at 139.7,50.8 rot 0
+part Y4 value = qty 16000000 Hz @ sch lay-18_keepouts.kicad_sch note "from the Value field"
+pcbnet /GND
+pcbnet /RF1
+pcbnet /RF2
+pcbnet /SIG
+pcbnet /XTAL1_IN
+pcbnet /XTAL1_OUT
+pcbnet /XTAL2_IN
+pcbnet /XTAL2_OUT
+pcbnet /XTAL3_IN
+pcbnet /XTAL3_OUT
+pcbnet /XTAL4_IN
+pcbnet /XTAL4_OUT
+pcbnet unconnected-(AE1-PCB_Trace-Pad2)
+pcbnet unconnected-(AE2-PCB_Trace-Pad2)
+pin AE1 1 name FEED unit 1 net /RF1
+pin AE1 1 type = passive @ sch lay-18_keepouts.kicad_sch
+pin AE1 2 name PCB_Trace unit 1 nc net unconnected-(AE1-PCB_Trace-Pad2)
+pin AE1 2 type = passive @ sch lay-18_keepouts.kicad_sch
+pin AE2 1 name FEED unit 1 net /RF2
+pin AE2 1 type = passive @ sch lay-18_keepouts.kicad_sch
+pin AE2 2 name PCB_Trace unit 1 nc net unconnected-(AE2-PCB_Trace-Pad2)
+pin AE2 2 type = passive @ sch lay-18_keepouts.kicad_sch
+pin R1 1 name "" unit 1 net /SIG
+pin R1 1 type = passive @ sch lay-18_keepouts.kicad_sch
+pin R1 2 name "" unit 1 net /GND
+pin R1 2 type = passive @ sch lay-18_keepouts.kicad_sch
+pin Y1 1 name 1 unit 1 net /XTAL1_IN
+pin Y1 1 type = passive @ sch lay-18_keepouts.kicad_sch
+pin Y1 2 name 2 unit 1 net /XTAL1_OUT
+pin Y1 2 type = passive @ sch lay-18_keepouts.kicad_sch
+pin Y2 1 name 1 unit 1 net /XTAL2_IN
+pin Y2 1 type = passive @ sch lay-18_keepouts.kicad_sch
+pin Y2 2 name 2 unit 1 net /XTAL2_OUT
+pin Y2 2 type = passive @ sch lay-18_keepouts.kicad_sch
+pin Y3 1 name 1 unit 1 net /XTAL3_IN
+pin Y3 1 type = passive @ sch lay-18_keepouts.kicad_sch
+pin Y3 2 name 2 unit 1 net /XTAL3_OUT
+pin Y3 2 type = passive @ sch lay-18_keepouts.kicad_sch
+pin Y4 1 name 1 unit 1 net /XTAL4_IN
+pin Y4 1 type = passive @ sch lay-18_keepouts.kicad_sch
+pin Y4 2 name 2 unit 1 net /XTAL4_OUT
+pin Y4 2 type = passive @ sch lay-18_keepouts.kicad_sch
+sheet / name "" file lay-18_keepouts.kicad_sch uuid /
+source file lay-18_keepouts.kicad_pcb
+source file lay-18_keepouts.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:Antenna_Chip description "Ceramic chip antenna with pin for PCB trace"
+symbol Device:Antenna_Chip field Description "Ceramic chip antenna with pin for PCB trace"
+symbol Device:Antenna_Chip field Reference AE
+symbol Device:Antenna_Chip field Value Antenna_Chip
+symbol Device:Antenna_Chip hash 82cffa9d8baebac2
+symbol Device:Antenna_Chip pin 1 unit 1 body 1 name FEED type passive style line
+symbol Device:Antenna_Chip pin 2 unit 1 body 1 name PCB_Trace type passive style line
+symbol Device:Antenna_Chip units 1
+symbol Device:Crystal description "Two pin crystal"
+symbol Device:Crystal field Description "Two pin crystal"
+symbol Device:Crystal field Reference Y
+symbol Device:Crystal field Value Crystal
+symbol Device:Crystal hash 396cdab4106138cc
+symbol Device:Crystal pin 1 unit 1 body 1 name 1 type passive style line
+symbol Device:Crystal pin 2 unit 1 body 1 name 2 type passive style line
+symbol Device:Crystal units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+track B.Cu 130,104 130,118 width 0.2 net /SIG
+track B.Cu 150,104 150,118 width 0.2 net /SIG
+track F.Cu 110,104 110,118 width 0.2 net /SIG
+track F.Cu 173.95,104 173.95,118 width 0.2 net /SIG
+zone layers *.Cu priority 0 connect thermal clearance 0 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 keepout tracks allowed keepout vias allowed keepout pads allowed keepout copperpour not_allowed keepout footprints allowed outline 136,132 144,132 144,138 136,138
+zone net /GND layers B.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 101,125 189,125 189,144 101,144
+zone net /GND layers In1.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 143,103 157,103 157,119 143,119

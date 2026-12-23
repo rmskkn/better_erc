@@ -1,0 +1,395 @@
+board bom-2_second_ratings
+label / local SENSE at 43.18,53.34 net /SENSE
+label / local SENSE at 203.2,153.67 net /SENSE
+label / power +3V3 at 43.18,48.26 net +3V3
+label / power +3V3 at 50.8,82.55 net +3V3
+label / power +3V3 at 50.8,118.11 net +3V3
+label / power +3V3 at 50.8,189.23 net +3V3
+label / power +3V3 at 50.8,224.79 net +3V3
+label / power +3V3 at 101.6,82.55 net +3V3
+label / power +3V3 at 101.6,118.11 net +3V3
+label / power +3V3 at 101.6,153.67 net +3V3
+label / power +3V3 at 101.6,189.23 net +3V3
+label / power +3V3 at 101.6,224.79 net +3V3
+label / power +3V3 at 152.4,82.55 net +3V3
+label / power +3V3 at 152.4,153.67 net +3V3
+label / power +3V3 at 152.4,189.23 net +3V3
+label / power +3V3 at 152.4,224.79 net +3V3
+label / power +3V3 at 203.2,82.55 net +3V3
+label / power +3V3 at 203.2,224.79 net +3V3
+label / power +3V3 at 254,82.55 net +3V3
+label / power +3V3 at 304.8,82.55 net +3V3
+label / power +24V at 43.18,50.8 net +24V
+label / power +24V at 50.8,153.67 net +24V
+label / power GND at 43.18,55.88 net GND
+label / power GND at 50.8,90.17 net GND
+label / power GND at 50.8,125.73 net GND
+label / power GND at 50.8,161.29 net GND
+label / power GND at 50.8,196.85 net GND
+label / power GND at 50.8,232.41 net GND
+label / power GND at 101.6,90.17 net GND
+label / power GND at 101.6,125.73 net GND
+label / power GND at 101.6,161.29 net GND
+label / power GND at 101.6,196.85 net GND
+label / power GND at 101.6,232.41 net GND
+label / power GND at 152.4,90.17 net GND
+label / power GND at 152.4,161.29 net GND
+label / power GND at 152.4,196.85 net GND
+label / power GND at 152.4,232.41 net GND
+label / power GND at 203.2,90.17 net GND
+label / power GND at 203.2,161.29 net GND
+label / power GND at 203.2,232.41 net GND
+label / power GND at 254,90.17 net GND
+label / power GND at 304.8,90.17 net GND
+net +3V3 class = Default @ sch bom-2_second_ratings.kicad_sch note "effective net class"
+net +3V3 kind power
+net +24V class = Default @ sch bom-2_second_ratings.kicad_sch note "effective net class"
+net +24V kind power
+net /SENSE class = Default @ sch bom-2_second_ratings.kicad_sch note "effective net class"
+net /SENSE kind named
+net GND class = Default @ sch bom-2_second_ratings.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Dielectric = X7R @ sch bom-2_second_ratings.kicad_sch
+part C1 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C1 field Value = 100n @ sch bom-2_second_ratings.kicad_sch
+part C1 field Voltage = 16V @ sch bom-2_second_ratings.kicad_sch
+part C1 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C1 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C1 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C1 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000013 line 93 at 50.8,86.36 rot 0
+part C1 value = text 100n @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C2 field Dielectric = X7R @ sch bom-2_second_ratings.kicad_sch
+part C2 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C2 field Value = 100n @ sch bom-2_second_ratings.kicad_sch
+part C2 field Voltage = 16V @ sch bom-2_second_ratings.kicad_sch
+part C2 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C2 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C2 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C2 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000020 line 117 at 101.6,86.36 rot 0
+part C2 value = text 100n @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C3 field Dielectric = X7R @ sch bom-2_second_ratings.kicad_sch
+part C3 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C3 field Value = 100n @ sch bom-2_second_ratings.kicad_sch
+part C3 field Voltage = 16V @ sch bom-2_second_ratings.kicad_sch
+part C3 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C3 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C3 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C3 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000027 line 141 at 152.4,86.36 rot 0
+part C3 value = text 100n @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C4 field Dielectric = X7R @ sch bom-2_second_ratings.kicad_sch
+part C4 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C4 field Value = 100n @ sch bom-2_second_ratings.kicad_sch
+part C4 field Voltage = 16V @ sch bom-2_second_ratings.kicad_sch
+part C4 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C4 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C4 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C4 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000034 line 165 at 203.2,86.36 rot 0
+part C4 value = text 100n @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C5 field Dielectric = X7R @ sch bom-2_second_ratings.kicad_sch
+part C5 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C5 field Value = 100n @ sch bom-2_second_ratings.kicad_sch
+part C5 field Voltage = 50V @ sch bom-2_second_ratings.kicad_sch
+part C5 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C5 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C5 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C5 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000055 line 237 at 50.8,121.92 rot 0
+part C5 value = text 100n @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C6 field Dielectric = X5R @ sch bom-2_second_ratings.kicad_sch
+part C6 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C6 field Value = 100n @ sch bom-2_second_ratings.kicad_sch
+part C6 field Voltage = 16V @ sch bom-2_second_ratings.kicad_sch
+part C6 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C6 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C6 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C6 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000062 line 261 at 101.6,121.92 rot 0
+part C6 value = text 100n @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C7 field Dielectric = X7R @ sch bom-2_second_ratings.kicad_sch
+part C7 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C7 field Value = 100n @ sch bom-2_second_ratings.kicad_sch
+part C7 field Voltage = 50V @ sch bom-2_second_ratings.kicad_sch
+part C7 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C7 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C7 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C7 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C7 lib Device:C sheet / symbol Device:C
+part C7 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000069 line 285 at 50.8,157.48 rot 0
+part C7 value = text 100n @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C8 field Dielectric = C0G @ sch bom-2_second_ratings.kicad_sch
+part C8 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C8 field Value = 100n @ sch bom-2_second_ratings.kicad_sch
+part C8 field Voltage = 50V @ sch bom-2_second_ratings.kicad_sch
+part C8 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C8 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C8 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C8 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C8 lib Device:C sheet / symbol Device:C
+part C8 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000076 line 309 at 101.6,157.48 rot 0
+part C8 value = text 100n @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C9 field Dielectric = X7R @ sch bom-2_second_ratings.kicad_sch
+part C9 field Footprint = Capacitor_SMD:C_0603_1608Metric @ sch bom-2_second_ratings.kicad_sch
+part C9 field Value = 100n @ sch bom-2_second_ratings.kicad_sch
+part C9 field Voltage = 50V @ sch bom-2_second_ratings.kicad_sch
+part C9 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C9 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C9 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C9 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C9 lib Device:C sheet / symbol Device:C
+part C9 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000083 line 333 at 152.4,157.48 rot 0
+part C9 value = text 100n @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C10 field Dielectric = X7R @ sch bom-2_second_ratings.kicad_sch
+part C10 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C10 field Value = 100n @ sch bom-2_second_ratings.kicad_sch
+part C10 field Voltage = 50V @ sch bom-2_second_ratings.kicad_sch
+part C10 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C10 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C10 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C10 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C10 lib Device:C sheet / symbol Device:C
+part C10 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000090 line 357 at 203.2,157.48 rot 0
+part C10 value = text 100n @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C11 field Dielectric = X7R @ sch bom-2_second_ratings.kicad_sch
+part C11 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C11 field Value = 1u @ sch bom-2_second_ratings.kicad_sch
+part C11 field Voltage = 16V @ sch bom-2_second_ratings.kicad_sch
+part C11 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C11 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C11 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C11 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C11 lib Device:C sheet / symbol Device:C
+part C11 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000096 line 375 at 50.8,193.04 rot 0
+part C11 value = text 1u @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C12 field Dielectric = X7R @ sch bom-2_second_ratings.kicad_sch
+part C12 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C12 field Value = 1u @ sch bom-2_second_ratings.kicad_sch
+part C12 field Voltage = 10V @ sch bom-2_second_ratings.kicad_sch
+part C12 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C12 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C12 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C12 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C12 lib Device:C sheet / symbol Device:C
+part C12 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000103 line 399 at 101.6,193.04 rot 0
+part C12 value = text 1u @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C13 field Dielectric = X5R @ sch bom-2_second_ratings.kicad_sch
+part C13 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C13 field Value = 1u @ sch bom-2_second_ratings.kicad_sch
+part C13 field Voltage = 25V @ sch bom-2_second_ratings.kicad_sch
+part C13 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C13 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C13 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C13 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C13 lib Device:C sheet / symbol Device:C
+part C13 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000110 line 423 at 152.4,193.04 rot 0
+part C13 value = text 1u @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C14 field Dielectric = X5R @ sch bom-2_second_ratings.kicad_sch
+part C14 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C14 field Value = 10n @ sch bom-2_second_ratings.kicad_sch
+part C14 field Voltage = 16V @ sch bom-2_second_ratings.kicad_sch
+part C14 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C14 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C14 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C14 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C14 lib Device:C sheet / symbol Device:C
+part C14 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000117 line 447 at 50.8,228.6 rot 0
+part C14 value = text 10n @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C15 field Dielectric = X5R @ sch bom-2_second_ratings.kicad_sch
+part C15 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C15 field Value = 10n @ sch bom-2_second_ratings.kicad_sch
+part C15 field Voltage = 16V @ sch bom-2_second_ratings.kicad_sch
+part C15 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C15 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C15 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C15 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C15 lib Device:C sheet / symbol Device:C
+part C15 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000124 line 471 at 101.6,228.6 rot 0
+part C15 value = text 10n @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C16 field Dielectric = X5R @ sch bom-2_second_ratings.kicad_sch
+part C16 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C16 field Value = 10n @ sch bom-2_second_ratings.kicad_sch
+part C16 field Voltage = 16V @ sch bom-2_second_ratings.kicad_sch
+part C16 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C16 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C16 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C16 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C16 lib Device:C sheet / symbol Device:C
+part C16 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000131 line 495 at 152.4,228.6 rot 0
+part C16 value = text 10n @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C17 field Dielectric = X7R @ sch bom-2_second_ratings.kicad_sch
+part C17 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C17 field Value = 10n @ sch bom-2_second_ratings.kicad_sch
+part C17 field Voltage = 16V @ sch bom-2_second_ratings.kicad_sch
+part C17 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C17 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C17 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C17 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C17 lib Device:C sheet / symbol Device:C
+part C17 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000138 line 519 at 203.2,228.6 rot 0
+part C17 value = text 10n @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C18 field Dielectric = X7R @ sch bom-2_second_ratings.kicad_sch
+part C18 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C18 field Value = 100n @ sch bom-2_second_ratings.kicad_sch
+part C18 field Voltage = 16V @ sch bom-2_second_ratings.kicad_sch
+part C18 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C18 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C18 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C18 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C18 lib Device:C sheet / symbol Device:C
+part C18 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000041 line 189 at 254,86.36 rot 0
+part C18 value = text 100n @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part C19 field Dielectric = X7R @ sch bom-2_second_ratings.kicad_sch
+part C19 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-2_second_ratings.kicad_sch
+part C19 field Value = 100n @ sch bom-2_second_ratings.kicad_sch
+part C19 field Voltage = 16V @ sch bom-2_second_ratings.kicad_sch
+part C19 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part C19 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part C19 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part C19 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part C19 lib Device:C sheet / symbol Device:C
+part C19 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000048 line 213 at 304.8,86.36 rot 0
+part C19 value = text 100n @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+part J1 field Value = Supply @ sch bom-2_second_ratings.kicad_sch
+part J1 flag dnp = no @ sch bom-2_second_ratings.kicad_sch
+part J1 flag exclude_from_sim = no @ sch bom-2_second_ratings.kicad_sch
+part J1 flag in_bom = yes @ sch bom-2_second_ratings.kicad_sch
+part J1 flag on_board = yes @ sch bom-2_second_ratings.kicad_sch
+part J1 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J1 unit 1 sheet / uuid b0020001-0000-4000-8000-000000000001 line 61 at 50.8,50.8 rot 0
+part J1 value = text Supply @ sch bom-2_second_ratings.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +3V3
+pin C1 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C2 1 name "" unit 1 net +3V3
+pin C2 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C3 1 name "" unit 1 net +3V3
+pin C3 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C4 1 name "" unit 1 net +3V3
+pin C4 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C5 1 name "" unit 1 net +3V3
+pin C5 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C6 1 name "" unit 1 net +3V3
+pin C6 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C6 2 name "" unit 1 net GND
+pin C6 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C7 1 name "" unit 1 net +24V
+pin C7 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C7 2 name "" unit 1 net GND
+pin C7 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C8 1 name "" unit 1 net +3V3
+pin C8 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C8 2 name "" unit 1 net GND
+pin C8 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C9 1 name "" unit 1 net +3V3
+pin C9 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C9 2 name "" unit 1 net GND
+pin C9 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C10 1 name "" unit 1 net /SENSE
+pin C10 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C10 2 name "" unit 1 net GND
+pin C10 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C11 1 name "" unit 1 net +3V3
+pin C11 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C11 2 name "" unit 1 net GND
+pin C11 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C12 1 name "" unit 1 net +3V3
+pin C12 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C12 2 name "" unit 1 net GND
+pin C12 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C13 1 name "" unit 1 net +3V3
+pin C13 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C13 2 name "" unit 1 net GND
+pin C13 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C14 1 name "" unit 1 net +3V3
+pin C14 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C14 2 name "" unit 1 net GND
+pin C14 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C15 1 name "" unit 1 net +3V3
+pin C15 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C15 2 name "" unit 1 net GND
+pin C15 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C16 1 name "" unit 1 net +3V3
+pin C16 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C16 2 name "" unit 1 net GND
+pin C16 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C17 1 name "" unit 1 net +3V3
+pin C17 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C17 2 name "" unit 1 net GND
+pin C17 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C18 1 name "" unit 1 net +3V3
+pin C18 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C18 2 name "" unit 1 net GND
+pin C18 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C19 1 name "" unit 1 net +3V3
+pin C19 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin C19 2 name "" unit 1 net GND
+pin C19 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin J1 2 name Pin_2 unit 1 net +24V
+pin J1 2 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /SENSE
+pin J1 3 type = passive @ sch bom-2_second_ratings.kicad_sch
+pin J1 4 name Pin_4 unit 1 net GND
+pin J1 4 type = passive @ sch bom-2_second_ratings.kicad_sch
+sheet / name "" file bom-2_second_ratings.kicad_sch uuid /
+source file bom-2_second_ratings.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x04 description "Generic connector, single row, 01x04"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector, single row, 01x04"
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash e32a33e05e0950df
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 4f61469a234b07ab
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+24V description "Power symbol +24V"
+symbol power:+24V field Description "Power symbol +24V"
+symbol power:+24V field Reference "#PWR"
+symbol power:+24V field Value +24V
+symbol power:+24V hash 62e37999fe76aae9
+symbol power:+24V pin 1 unit 1 body 1 name +24V type power_in style line
+symbol power:+24V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

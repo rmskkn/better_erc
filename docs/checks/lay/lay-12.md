@@ -6,7 +6,7 @@
 |---|---|---|
 | warning | <span class="berc-dot berc-in-progress">◐</span> in progress | mid, depends on TOOL-3 |
 
-**Missing:** the zone fill is not kept, so the zone's outline stands in for it.
+**Missing:** the zone's outline stands in for its fill.
 
 **Data it needs:** graph, part classes, layout.
 

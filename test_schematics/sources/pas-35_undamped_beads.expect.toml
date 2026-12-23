@@ -1,0 +1,236 @@
+# What better_erc finds on pas-35_undamped_beads.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C1", "part C22", "part C32", "part C42"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C61"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part FB1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part FB2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part FB3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part FB4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part FB5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part FB6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J7"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R11"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R12"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R11", "part R12"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_D"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_E"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_F"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-11"
+subjects = ["net +3V3_B", "part C21", "part C22"]
+
+[[finding]]
+check = "DEC-4"
+subjects = ["net +3V3", "net +3V3_A", "part FB1"]
+confidence = "estimate"
+
+[[finding]]
+check = "DEC-4"
+subjects = ["net +3V3", "net +3V3_B", "part FB2"]
+confidence = "estimate"
+
+[[finding]]
+check = "DEC-4"
+subjects = ["net +3V3", "net +3V3_C", "part FB3"]
+confidence = "estimate"
+
+[[finding]]
+check = "DEC-4"
+subjects = ["net +3V3", "net +3V3_D", "part FB4"]
+confidence = "estimate"
+
+[[finding]]
+check = "DEC-4"
+subjects = ["net +3V3", "net +3V3_E", "part FB5"]
+confidence = "estimate"
+
+[[finding]]
+check = "DEC-4"
+subjects = ["net +3V3", "net +3V3_F", "part FB6"]
+confidence = "estimate"
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW1", "part U1"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C1", "part C11", "part C21", "part C22", "part C31", "part C32", "part C41", "part C42", "part C51", "part C61"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R11", "part R5"]
+
+[[finding]]
+check = "PAS-35"
+subjects = ["net +3V3_A", "part FB1"]
+confidence = "estimate"
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +5V", "part J1", "part U1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_E"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

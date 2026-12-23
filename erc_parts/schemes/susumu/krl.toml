@@ -1,0 +1,88 @@
+# Susumu KRL, long side terminals: metal foil current sense resistors.
+# Not covered yet: the short side terminal sizes (KRL1220 and the like).
+[scheme]
+id = "susumu.krl"
+version = 1
+maker = "Susumu Co., Ltd."
+aliases = ["Susumu"]
+class = "resistor.current_sense"
+title = "Susumu KRL long side terminal metal foil resistors"
+sources = [
+  { doc = "Susumu data sheet: Metal foil low resistance chip resistors, long side terminal type, KRL series (Jun 2023)", url = "https://www.endrich.com/Datenbl%C3%A4tter/Passive%20Komponenten/KRL%20LS.pdf", fetched = "2026-12-23", pages = "1", note = "as Endrich hosts it" },
+]
+min_stem = "size"
+
+[implies]
+technology = "metal_foil"
+series = "KRL"
+aec_q200 = "yes"
+
+[[segment]]
+name = "series"
+literal = "KRL"
+
+[[segment]]
+name = "size"
+param = "case_metric"
+note = "p. 1: the number names the long side first, the value the metric chip with the terminals on the long side"
+table = { "1608" = "0816", "2012" = "1220", "3216" = "1632", "5025" = "2550", "6432" = "3264" }
+
+[[segment]]
+name = "terminal"
+note = "p. 1"
+table = { D = "bottom terminal", E = "wrap around terminal" }
+
+[[segment]]
+name = "dash1"
+literal = "-"
+
+[[segment]]
+name = "type"
+note = "p. 1"
+table = { C = "high operating temperature", M = "low EMF" }
+
+[[segment]]
+name = "dash2"
+literal = "-"
+
+[[segment]]
+name = "resistance"
+param = "resistance"
+note = "p. 1"
+code = "rkm"
+digits = 4
+letters = { R = 0 }
+
+[[segment]]
+name = "dash3"
+literal = "-"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 1"
+table = { F = "±1%", G = "±2%", J = "±5%" }
+
+[[segment]]
+name = "dash4"
+literal = "-"
+
+[[segment]]
+name = "packing"
+note = "p. 1"
+table = { "T05" = "500 pieces", "T1" = "1000 pieces", "T5" = "5000 pieces" }
+
+[[example]]
+mpn = "KRL2012E-C-R010-F-T1"
+params = { case_metric = "1220", resistance = "10mΩ", tolerance = "±1%" }
+source = "data sheet p. 1, part numbering system"
+
+[[example]]
+mpn = "KRL2012E-M-R100-F-T5"
+params = { case_metric = "1220", resistance = "100mΩ", tolerance = "±1%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "KRL2012E-M-R007-F-T5"
+params = { case_metric = "1220", resistance = "7mΩ", tolerance = "±1%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

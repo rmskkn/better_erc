@@ -52,6 +52,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: an RC on the output into the ADC; or ≤ 10 Ω in each sense line and a capacitor across the inputs
 ```
 
-ANA-3 also fires on the test schematics of other checks: `ana-14_common_mode`, `ana-15_shunt_range`, `bom-16_precision_tolerance`.
+ANA-3 also fires on the test schematics of other checks: `ana-14_common_mode`, `ana-15_shunt_range`, `bom-16_precision_tolerance`, `pas-25_shunt_technology`, `pas-38_dcr_sensing`.
 
 <!-- berc:generated-end -->

@@ -1,0 +1,257 @@
+# What better_erc finds on pas-25_shunt_technology.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R1", "part U1"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R2", "part U2"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R3", "part U3"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R4", "part U4"]
+
+[[finding]]
+check = "BOM-11"
+subjects = ["part R3", "part R4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part D1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J7"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part Q1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U7"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J4"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J5"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J6"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J7"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U7"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-6"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /KELVIN5_N", "pin U5.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /KELVIN5_P", "pin U5.1"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN1", "pin U1.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN2", "pin U2.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN3", "pin U3.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN4", "pin U4.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /LOAD1", "pin U1.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /LOAD2", "pin U2.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /LOAD3", "pin U3.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /LOAD4", "pin U4.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "PAS-25"
+subjects = ["part R1"]
+
+[[finding]]
+check = "PAS-25"
+subjects = ["part R2"]
+
+[[finding]]
+check = "PAS-25"
+subjects = ["part R3"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V", "pin J2.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V", "pin J2.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V", "pin J2.1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +12V", "part J2", "part U6"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

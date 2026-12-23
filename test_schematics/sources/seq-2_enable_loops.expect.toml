@@ -1,6 +1,14 @@
 # What better_erc finds on seq-2_enable_loops.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "BKF-5"
+subjects = ["net +3V0", "net +5V_IN", "part U6"]
+
+[[finding]]
+check = "BKF-7"
+subjects = ["net +5V_IN", "part U6"]
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board seq-2_enable_loops"]
 

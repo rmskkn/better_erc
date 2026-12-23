@@ -5,6 +5,10 @@ check = "BOM-14"
 subjects = ["board hs-15_mipi_lane_parts"]
 
 [[finding]]
+check = "CONN-5"
+subjects = ["net /DSI_D0_N", "net /DSI_D0_P", "part J1"]
+
+[[finding]]
 check = "DBG-3"
 subjects = ["part U1"]
 

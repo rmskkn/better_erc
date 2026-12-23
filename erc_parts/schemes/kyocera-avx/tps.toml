@@ -1,0 +1,60 @@
+# KYOCERA AVX TPS: low ESR solid tantalum capacitors with an MnO2 cathode.
+# The language has no technology word for tantalum with MnO2.
+[scheme]
+id = "kyocera-avx.tps"
+version = 1
+maker = "KYOCERA AVX Components Corporation"
+aliases = ["KYOCERA AVX", "Kyocera AVX", "AVX", "AVX Corporation"]
+class = "capacitor.tantalum"
+title = "KYOCERA AVX TPS low ESR tantalum capacitors"
+sources = [
+  { doc = "KYOCERA AVX data sheet: TPS series, low ESR tantalum", url = "https://datasheets.kyocera-avx.com/TPS.pdf", fetched = "2026-12-23", pages = "1" },
+]
+min_stem = "case"
+
+[implies]
+series = "TPS"
+
+[[segment]]
+name = "series"
+literal = "TPS"
+
+[[segment]]
+name = "case"
+param = "case_metric"
+note = "p. 1 and the ratings table"
+table = { A = "3216-18", B = "3528-21", C = "6032-28", D = "7343-31", E = "7343-43", U = "7361-43", V = "7361-38", H = "3528-15", R = "2012-12", T = "3528-12", X = "7343-15", Y = "7343-20" }
+
+[[segment]]
+name = "capacitance"
+param = "capacitance"
+note = "p. 1"
+code = "eia3"
+unit = "pF"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 1"
+table = { K = "±10%", M = "±20%" }
+
+[[segment]]
+name = "voltage"
+param = "rated_voltage"
+note = "p. 1"
+table = { "002" = "2.5V", "004" = "4V", "006" = "6.3V", "010" = "10V", "016" = "16V", "020" = "20V", "025" = "25V", "035" = "35V", "050" = "50V" }
+
+[[segment]]
+name = "packing"
+note = "p. 1"
+table = { R = "Sn, 7 inch reel", S = "Sn, 13 inch reel", A = "Au, 7 inch reel", B = "Au, 13 inch reel", H = "SnPb, 7 inch reel", K = "SnPb, 13 inch reel" }
+
+[[segment]]
+name = "esr"
+note = "p. 1: ESR in mOhm"
+free = { chars = "0-9", len = 4 }
+
+[[example]]
+mpn = "TPSC107M010R0100"
+params = { case_metric = "6032-28", capacitance = "100µF", tolerance = "±20%", rated_voltage = "10V" }
+source = "data sheet p. 1, how to order"

@@ -4,7 +4,7 @@
 
 use crate::catalogue::{catalogue, needs_text, order_key};
 use crate::ctx::{Availability, Config, Ctx};
-use crate::finding::{Confidence, Finding, NotRun};
+use crate::finding::{Confidence, Finding, NotRun, sorted_names};
 use crate::libraries::Libraries;
 use crate::meta::{Check, Need, Scope, Severity, registered};
 use crate::report::{BoardSummary, CheckStatus, Note, Report, Status, Summary, Timing};
@@ -500,7 +500,8 @@ fn on_links(meta: &crate::meta::CheckMeta) -> bool {
 /// A finding on the flattened system pointed back at the boards' own items; it is reported under the board all its
 /// subjects are on, else under the host
 fn map_back(f: &mut Finding, sys: &erc_model::system::System, design: &Design) {
-    for s in f.subjects.iter_mut().chain(f.related.iter_mut()) {
+    let covered = f.covers.iter_mut().flatten();
+    for s in f.subjects.iter_mut().chain(&mut f.related).chain(covered) {
         s.subject = sys.map.subject(s.subject);
     }
     let mut boards = f.subjects.iter().map(|s| s.subject.board());
@@ -566,7 +567,8 @@ fn not_run(id: &str, need: Need, why: &str) -> NotRun {
 }
 
 /// A finding of a check that overlaps another (`≈`) supersedes that one's finding on the same subjects: the other
-/// is dropped and named in `also`
+/// is dropped and named in `also`. So is one on subjects that the finding [covers](FindingBuilder::covers), unless it
+/// is more severe.
 fn fold_overlaps(checks: &[&'static dyn Check], mut all: Vec<Finding>) -> Vec<Finding> {
     let overlaps = |id: &str| -> &'static [&'static str] {
         checks
@@ -584,9 +586,30 @@ fn fold_overlaps(checks: &[&'static dyn Check], mut all: Vec<Finding>) -> Vec<Fi
             for (j, (c2, s2)) in keys.iter().enumerate() {
                 if !drop[j] && c2 == other && s2 == subjects && all[i].board == all[j].board {
                     drop[j] = true;
-                    if !all[i].also.iter().any(|a| a == other) {
-                        all[i].also.push(other.to_string());
-                    }
+                    add_also(&mut all[i], other);
+                }
+            }
+        }
+    }
+    // After the folds on the same subjects, so that a finding dropped there covers nothing
+    for (i, (check, _)) in keys.iter().enumerate() {
+        let covers: BTreeSet<Vec<String>> = std::mem::take(&mut all[i].covers)
+            .iter()
+            .map(|subjects| sorted_names(subjects))
+            .collect();
+        if drop[i] || covers.is_empty() {
+            continue;
+        }
+        for other in overlaps(check) {
+            for (j, (c2, s2)) in keys.iter().enumerate() {
+                if !drop[j]
+                    && c2 == other
+                    && covers.contains(s2)
+                    && all[i].board == all[j].board
+                    && all[i].severity <= all[j].severity
+                {
+                    drop[j] = true;
+                    add_also(&mut all[i], other);
                 }
             }
         }
@@ -596,6 +619,12 @@ fn fold_overlaps(checks: &[&'static dyn Check], mut all: Vec<Finding>) -> Vec<Fi
         .filter(|(_, d)| !d)
         .map(|(f, _)| f)
         .collect()
+}
+
+fn add_also(f: &mut Finding, check: &str) {
+    if !f.also.iter().any(|a| a == check) {
+        f.also.push(check.to_string());
+    }
 }
 
 /// Worst first, then catalogue order (category, number), then the fingerprint (DIAG-4)

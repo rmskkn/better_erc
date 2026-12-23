@@ -15,6 +15,6 @@ References used throughout:
 
 | Check | Severity | Status |
 |---|---|---|
-| [`ERR-1` Part with a known hardware erratum that touches this circuit (by MPN, from a database): RP2350-E9 input pull-down latch needs an external 8.2k, STM32 I2C v1 BUSY flag stuck after a glitch, BCM2835 clock stretching, STM32F103 USB and CAN sharing one SRAM](err-1.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`ERR-1` Part with a known hardware erratum that touches this circuit (by MPN, from a database): RP2350-E9 input pull-down latch needs an external 8.2k, STM32 I2C v1 BUSY flag stuck after a glitch, BCM2835 clock stretching, STM32F103 USB and CAN sharing one SRAM](err-1.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 
 <!-- berc:checks-end -->

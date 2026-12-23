@@ -1,0 +1,49 @@
+# What better_erc finds on lay-13_sliver_contacts.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lay-13_sliver_contacts"]
+
+[[finding]]
+check = "BOM-3"
+subjects = ["part J1", "part J2"]
+
+[[finding]]
+check = "LAY-13"
+subjects = ["net /A", "pin R1.2"]
+
+[[finding]]
+check = "LAY-13"
+subjects = ["net /B", "pin R2.2"]
+
+[[finding]]
+check = "LAY-13"
+subjects = ["net /G", "pin R7.2"]
+
+[[finding]]
+check = "LAY-13"
+subjects = ["net /H", "pin R8.2"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part J1"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part J2"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part R1", "part R10", "part R2", "part R3", "part R4", "part R5", "part R6", "part R7", "part R8", "part R9"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part J1"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part J2"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part R1", "part R10", "part R2", "part R3", "part R4", "part R5", "part R6", "part R7", "part R8", "part R9"]

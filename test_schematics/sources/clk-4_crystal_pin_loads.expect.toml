@@ -30,6 +30,18 @@ check = "DRV-17"
 subjects = ["part D4"]
 
 [[finding]]
+check = "LEAK-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LEAK-3"
+subjects = ["part U2"]
+
+[[finding]]
+check = "LEAK-3"
+subjects = ["part U3"]
+
+[[finding]]
 check = "RAIL-5"
 subjects = ["net /+3V3"]
 also = ["RAIL-1"]

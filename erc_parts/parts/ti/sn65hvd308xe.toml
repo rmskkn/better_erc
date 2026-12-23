@@ -1,0 +1,10 @@
+[docs]
+SLLS562O = "Texas Instruments SN65HVD3082E, SN65HVD3085E, SN65HVD3088E, SLLS562O, July 2023"
+
+[[part]]
+name = "SN65HVD308xE"
+match = ["SN65HVD3082E*", "SN75HVD3082E*", "SN65HVD3085E*", "SN65HVD3088E*"]
+
+[part.figures]
+bus_short_current = { max = 0.25, doc = "SLLS562O section 6.6 p. 8, -7 V to 12 V" }
+unit_load = { max = 0.125, doc = "SLLS562O p. 1" }

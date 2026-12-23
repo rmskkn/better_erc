@@ -376,6 +376,7 @@ fn sample() -> Design {
         thermal_bridge_width: Some(500_000),
         keepout: vec![],
         filled: true,
+        fills: vec![ZoneFill::new("B.Cu", &[Pt::new(1, 1), Pt::new(9, 1), Pt::new(9, 9)]).unwrap()],
     });
     lay.graphics.push(Shape {
         layer: "Edge.Cuts".into(),

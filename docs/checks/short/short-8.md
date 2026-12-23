@@ -62,4 +62,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:4239c35c1ebdd7b6
 ```
 
+SHORT-8 also fires on the test schematics of other checks: `pas-17_stiff_capacitors`.
+
 <!-- berc:generated-end -->

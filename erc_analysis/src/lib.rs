@@ -16,6 +16,9 @@
 //! - [`pin_name`]: the debug, bus and control functions a pin name states (`PA13/JTMS-SWDIO`, `USART1_TX`).
 //! - [`pins`]: what each pin of a fitted part is for, how it drives, its supply and its levels.
 //! - [`power_tree`]: converters with their enables, rail voltages with what set them, the parts each rail feeds.
+//! - [`power_states`]: which rails can be off while others are on, and why.
+//! - [`passive_role`]: what each resistor, capacitor, inductor and ferrite bead is for.
+//! - [`passive_tech`]: the technology and ratings of each passive, with the source of every figure.
 //! - [`conduction`]: which nets conduct to which, through which parts.
 //! - [`pull`]: the fitted pull-up and pull-down resistors on a net.
 //! - [`power`]: rails and grounds by name grammar, power symbols and pins, ground groups, switching nodes.
@@ -34,6 +37,7 @@
 
 pub mod access;
 pub mod analog;
+pub mod calc;
 pub mod class;
 pub mod conduction;
 pub mod connector;
@@ -50,9 +54,12 @@ pub mod internal_pull;
 pub mod names;
 pub mod outline;
 pub mod package;
+pub mod passive_role;
+pub mod passive_tech;
 pub mod pin_name;
 pub mod pins;
 pub mod power;
+pub mod power_states;
 pub mod power_tree;
 pub mod pull;
 pub mod scene;

@@ -1,0 +1,311 @@
+board pas-29_inrush_bypass
+label / local GATE at 93.98,40.64 net /GATE
+label / local GATE at 154.94,27.94 net /GATE
+label / local RELAY_ON at 33.02,43.18 net /RELAY_ON
+label / local RELAY_ON at 154.94,25.4 net /RELAY_ON
+label / power +5V at 33.02,40.64 net +5V
+label / power +5V at 93.98,25.4 net +5V
+label / power +48V at 20.32,64.77 net +48V
+label / power +48V at 33.02,25.4 net +48V
+label / power +48V at 33.02,45.72 net +48V
+label / power +48V at 76.2,64.77 net +48V
+label / power +48V at 93.98,45.72 net +48V
+label / power +48V at 132.08,64.77 net +48V
+label / power +48V_A at 20.32,77.47 net +48V_A
+label / power +48V_A at 48.26,64.77 net +48V_A
+label / power +48V_A at 215.9,25.4 net +48V_A
+label / power +48V_B at 33.02,48.26 net +48V_B
+label / power +48V_B at 76.2,77.47 net +48V_B
+label / power +48V_B at 104.14,64.77 net +48V_B
+label / power +48V_B at 276.86,25.4 net +48V_B
+label / power +48V_C at 93.98,43.18 net +48V_C
+label / power +48V_C at 132.08,77.47 net +48V_C
+label / power +48V_C at 160.02,64.77 net +48V_C
+label / power +48V_C at 337.82,25.4 net +48V_C
+label / power GND at 33.02,27.94 net GND
+label / power GND at 48.26,77.47 net GND
+label / power GND at 93.98,27.94 net GND
+label / power GND at 104.14,77.47 net GND
+label / power GND at 160.02,77.47 net GND
+label / power GND at 215.9,27.94 net GND
+label / power GND at 276.86,27.94 net GND
+label / power GND at 337.82,27.94 net GND
+net +5V class = Default @ sch pas-29_inrush_bypass.kicad_sch note "effective net class"
+net +5V kind power
+net +48V class = Default @ sch pas-29_inrush_bypass.kicad_sch note "effective net class"
+net +48V kind power
+net +48V_A class = Default @ sch pas-29_inrush_bypass.kicad_sch note "effective net class"
+net +48V_A kind power
+net +48V_B class = Default @ sch pas-29_inrush_bypass.kicad_sch note "effective net class"
+net +48V_B kind power
+net +48V_C class = Default @ sch pas-29_inrush_bypass.kicad_sch note "effective net class"
+net +48V_C kind power
+net /GATE class = Default @ sch pas-29_inrush_bypass.kicad_sch note "effective net class"
+net /GATE kind named
+net /RELAY_ON class = Default @ sch pas-29_inrush_bypass.kicad_sch note "effective net class"
+net /RELAY_ON kind named
+net GND class = Default @ sch pas-29_inrush_bypass.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Value = 470u @ sch pas-29_inrush_bypass.kicad_sch
+part C1 flag dnp = no @ sch pas-29_inrush_bypass.kicad_sch
+part C1 flag exclude_from_sim = no @ sch pas-29_inrush_bypass.kicad_sch
+part C1 flag in_bom = yes @ sch pas-29_inrush_bypass.kicad_sch
+part C1 flag on_board = yes @ sch pas-29_inrush_bypass.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 5a290000-0000-4000-8000-000000000090 line 344 at 48.26,71.12 rot 0
+part C1 value = text 470u @ sch pas-29_inrush_bypass.kicad_sch note "from the Value field"
+part C2 field Value = 470u @ sch pas-29_inrush_bypass.kicad_sch
+part C2 flag dnp = no @ sch pas-29_inrush_bypass.kicad_sch
+part C2 flag exclude_from_sim = no @ sch pas-29_inrush_bypass.kicad_sch
+part C2 flag in_bom = yes @ sch pas-29_inrush_bypass.kicad_sch
+part C2 flag on_board = yes @ sch pas-29_inrush_bypass.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 5a290000-0000-4000-8000-000000000108 line 392 at 104.14,71.12 rot 0
+part C2 value = text 470u @ sch pas-29_inrush_bypass.kicad_sch note "from the Value field"
+part C3 field Value = 470u @ sch pas-29_inrush_bypass.kicad_sch
+part C3 flag dnp = no @ sch pas-29_inrush_bypass.kicad_sch
+part C3 flag exclude_from_sim = no @ sch pas-29_inrush_bypass.kicad_sch
+part C3 flag in_bom = yes @ sch pas-29_inrush_bypass.kicad_sch
+part C3 flag on_board = yes @ sch pas-29_inrush_bypass.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 5a290000-0000-4000-8000-000000000126 line 440 at 160.02,71.12 rot 0
+part C3 value = text 470u @ sch pas-29_inrush_bypass.kicad_sch note "from the Value field"
+part J1 field Value = Conn_01x02 @ sch pas-29_inrush_bypass.kicad_sch
+part J1 flag dnp = no @ sch pas-29_inrush_bypass.kicad_sch
+part J1 flag exclude_from_sim = no @ sch pas-29_inrush_bypass.kicad_sch
+part J1 flag in_bom = yes @ sch pas-29_inrush_bypass.kicad_sch
+part J1 flag on_board = yes @ sch pas-29_inrush_bypass.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 5a290000-0000-4000-8000-000000000001 line 125 at 50.8,25.4 rot 0
+part J1 value = text Conn_01x02 @ sch pas-29_inrush_bypass.kicad_sch note "from the Value field"
+part J2 field Value = Conn_01x02 @ sch pas-29_inrush_bypass.kicad_sch
+part J2 flag dnp = no @ sch pas-29_inrush_bypass.kicad_sch
+part J2 flag exclude_from_sim = no @ sch pas-29_inrush_bypass.kicad_sch
+part J2 flag in_bom = yes @ sch pas-29_inrush_bypass.kicad_sch
+part J2 flag on_board = yes @ sch pas-29_inrush_bypass.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 5a290000-0000-4000-8000-000000000010 line 149 at 111.76,25.4 rot 0
+part J2 value = text Conn_01x02 @ sch pas-29_inrush_bypass.kicad_sch note "from the Value field"
+part J3 field Value = Conn_01x02 @ sch pas-29_inrush_bypass.kicad_sch
+part J3 flag dnp = no @ sch pas-29_inrush_bypass.kicad_sch
+part J3 flag exclude_from_sim = no @ sch pas-29_inrush_bypass.kicad_sch
+part J3 flag in_bom = yes @ sch pas-29_inrush_bypass.kicad_sch
+part J3 flag on_board = yes @ sch pas-29_inrush_bypass.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 5a290000-0000-4000-8000-000000000019 line 173 at 172.72,25.4 rot 0
+part J3 value = text Conn_01x02 @ sch pas-29_inrush_bypass.kicad_sch note "from the Value field"
+part J4 field Value = Conn_01x02 @ sch pas-29_inrush_bypass.kicad_sch
+part J4 flag dnp = no @ sch pas-29_inrush_bypass.kicad_sch
+part J4 flag exclude_from_sim = no @ sch pas-29_inrush_bypass.kicad_sch
+part J4 flag in_bom = yes @ sch pas-29_inrush_bypass.kicad_sch
+part J4 flag on_board = yes @ sch pas-29_inrush_bypass.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid 5a290000-0000-4000-8000-000000000026 line 185 at 233.68,25.4 rot 0
+part J4 value = text Conn_01x02 @ sch pas-29_inrush_bypass.kicad_sch note "from the Value field"
+part J5 field Value = Conn_01x02 @ sch pas-29_inrush_bypass.kicad_sch
+part J5 flag dnp = no @ sch pas-29_inrush_bypass.kicad_sch
+part J5 flag exclude_from_sim = no @ sch pas-29_inrush_bypass.kicad_sch
+part J5 flag in_bom = yes @ sch pas-29_inrush_bypass.kicad_sch
+part J5 flag on_board = yes @ sch pas-29_inrush_bypass.kicad_sch
+part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J5 unit 1 sheet / uuid 5a290000-0000-4000-8000-000000000035 line 209 at 294.64,25.4 rot 0
+part J5 value = text Conn_01x02 @ sch pas-29_inrush_bypass.kicad_sch note "from the Value field"
+part J6 field Value = Conn_01x02 @ sch pas-29_inrush_bypass.kicad_sch
+part J6 flag dnp = no @ sch pas-29_inrush_bypass.kicad_sch
+part J6 flag exclude_from_sim = no @ sch pas-29_inrush_bypass.kicad_sch
+part J6 flag in_bom = yes @ sch pas-29_inrush_bypass.kicad_sch
+part J6 flag on_board = yes @ sch pas-29_inrush_bypass.kicad_sch
+part J6 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J6 unit 1 sheet / uuid 5a290000-0000-4000-8000-000000000044 line 233 at 355.6,25.4 rot 0
+part J6 value = text Conn_01x02 @ sch pas-29_inrush_bypass.kicad_sch note "from the Value field"
+part K1 field Value = Relay_SPST_Test @ sch pas-29_inrush_bypass.kicad_sch
+part K1 flag dnp = no @ sch pas-29_inrush_bypass.kicad_sch
+part K1 flag exclude_from_sim = no @ sch pas-29_inrush_bypass.kicad_sch
+part K1 flag in_bom = yes @ sch pas-29_inrush_bypass.kicad_sch
+part K1 flag on_board = yes @ sch pas-29_inrush_bypass.kicad_sch
+part K1 lib Relay:Relay_SPST_Test sheet / symbol Relay:Relay_SPST_Test
+part K1 unit 1 sheet / uuid 5a290000-0000-4000-8000-000000000053 line 257 at 50.8,40.64 rot 0
+part K1 value = text Relay_SPST_Test @ sch pas-29_inrush_bypass.kicad_sch note "from the Value field"
+part Q1 field Value = Q_NMOS @ sch pas-29_inrush_bypass.kicad_sch
+part Q1 flag dnp = no @ sch pas-29_inrush_bypass.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch pas-29_inrush_bypass.kicad_sch
+part Q1 flag in_bom = yes @ sch pas-29_inrush_bypass.kicad_sch
+part Q1 flag on_board = yes @ sch pas-29_inrush_bypass.kicad_sch
+part Q1 lib Device:Q_NMOS_GSD sheet / symbol Device:Q_NMOS_GSD
+part Q1 unit 1 sheet / uuid 5a290000-0000-4000-8000-000000000069 line 293 at 111.76,40.64 rot 0
+part Q1 value = text Q_NMOS @ sch pas-29_inrush_bypass.kicad_sch note "from the Value field"
+part TH1 field Value = 5 @ sch pas-29_inrush_bypass.kicad_sch
+part TH1 flag dnp = no @ sch pas-29_inrush_bypass.kicad_sch
+part TH1 flag exclude_from_sim = no @ sch pas-29_inrush_bypass.kicad_sch
+part TH1 flag in_bom = yes @ sch pas-29_inrush_bypass.kicad_sch
+part TH1 flag on_board = yes @ sch pas-29_inrush_bypass.kicad_sch
+part TH1 lib Device:Thermistor_NTC sheet / symbol Device:Thermistor_NTC
+part TH1 unit 1 sheet / uuid 5a290000-0000-4000-8000-000000000081 line 320 at 20.32,71.12 rot 0
+part TH1 value = text 5 @ sch pas-29_inrush_bypass.kicad_sch note "from the Value field"
+part TH2 field Value = 5 @ sch pas-29_inrush_bypass.kicad_sch
+part TH2 flag dnp = no @ sch pas-29_inrush_bypass.kicad_sch
+part TH2 flag exclude_from_sim = no @ sch pas-29_inrush_bypass.kicad_sch
+part TH2 flag in_bom = yes @ sch pas-29_inrush_bypass.kicad_sch
+part TH2 flag on_board = yes @ sch pas-29_inrush_bypass.kicad_sch
+part TH2 lib Device:Thermistor_NTC sheet / symbol Device:Thermistor_NTC
+part TH2 unit 1 sheet / uuid 5a290000-0000-4000-8000-000000000099 line 368 at 76.2,71.12 rot 0
+part TH2 value = text 5 @ sch pas-29_inrush_bypass.kicad_sch note "from the Value field"
+part TH3 field Value = 5 @ sch pas-29_inrush_bypass.kicad_sch
+part TH3 flag dnp = no @ sch pas-29_inrush_bypass.kicad_sch
+part TH3 flag exclude_from_sim = no @ sch pas-29_inrush_bypass.kicad_sch
+part TH3 flag in_bom = yes @ sch pas-29_inrush_bypass.kicad_sch
+part TH3 flag on_board = yes @ sch pas-29_inrush_bypass.kicad_sch
+part TH3 lib Device:Thermistor_NTC sheet / symbol Device:Thermistor_NTC
+part TH3 unit 1 sheet / uuid 5a290000-0000-4000-8000-000000000117 line 416 at 132.08,71.12 rot 0
+part TH3 value = text 5 @ sch pas-29_inrush_bypass.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +48V_A
+pin C1 1 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin C2 1 name "" unit 1 net +48V_B
+pin C2 1 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin C3 1 name "" unit 1 net +48V_C
+pin C3 1 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +48V
+pin J1 1 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +5V
+pin J2 1 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /RELAY_ON
+pin J3 1 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /GATE
+pin J3 2 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin J4 1 name Pin_1 unit 1 net +48V_A
+pin J4 1 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin J4 2 name Pin_2 unit 1 net GND
+pin J4 2 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin J5 1 name Pin_1 unit 1 net +48V_B
+pin J5 1 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin J5 2 name Pin_2 unit 1 net GND
+pin J5 2 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin J6 1 name Pin_1 unit 1 net +48V_C
+pin J6 1 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin J6 2 name Pin_2 unit 1 net GND
+pin J6 2 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin K1 1 name A1 unit 1 net +5V
+pin K1 1 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin K1 2 name A2 unit 1 net /RELAY_ON
+pin K1 2 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin K1 3 name 11 unit 1 net +48V
+pin K1 3 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin K1 4 name 14 unit 1 net +48V_B
+pin K1 4 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin Q1 1 name G unit 1 net /GATE
+pin Q1 1 type = input @ sch pas-29_inrush_bypass.kicad_sch
+pin Q1 2 name S unit 1 net +48V_C
+pin Q1 2 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin Q1 3 name D unit 1 net +48V
+pin Q1 3 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin TH1 1 name "" unit 1 net +48V
+pin TH1 1 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin TH1 2 name "" unit 1 net +48V_A
+pin TH1 2 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin TH2 1 name "" unit 1 net +48V
+pin TH2 1 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin TH2 2 name "" unit 1 net +48V_B
+pin TH2 2 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin TH3 1 name "" unit 1 net +48V
+pin TH3 1 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+pin TH3 2 name "" unit 1 net +48V_C
+pin TH3 2 type = passive @ sch pas-29_inrush_bypass.kicad_sch
+sheet / name "" file pas-29_inrush_bypass.kicad_sch uuid /
+source file pas-29_inrush_bypass.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash c36ba2b19e1040a6
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:Q_NMOS_GSD description "N-MOSFET transistor, gate/source/drain"
+symbol Device:Q_NMOS_GSD field Description "N-MOSFET transistor, gate/source/drain"
+symbol Device:Q_NMOS_GSD field Reference Q
+symbol Device:Q_NMOS_GSD field Value Q_NMOS_GSD
+symbol Device:Q_NMOS_GSD hash 99af91e53be8f3fe
+symbol Device:Q_NMOS_GSD pin 1 unit 1 body 1 name G type input style line
+symbol Device:Q_NMOS_GSD pin 2 unit 1 body 1 name S type passive style line
+symbol Device:Q_NMOS_GSD pin 3 unit 1 body 1 name D type passive style line
+symbol Device:Q_NMOS_GSD units 1
+symbol Device:Thermistor_NTC description "Temperature dependent resistor, negative temperature coefficient"
+symbol Device:Thermistor_NTC field Description "Temperature dependent resistor, negative temperature coefficient"
+symbol Device:Thermistor_NTC field Reference TH
+symbol Device:Thermistor_NTC field Value Thermistor_NTC
+symbol Device:Thermistor_NTC hash 03eb615b6ea6d9fb
+symbol Device:Thermistor_NTC pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:Thermistor_NTC pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:Thermistor_NTC units 1
+symbol Relay:Relay_SPST_Test description "Relay, SPST, normally open, test symbol"
+symbol Relay:Relay_SPST_Test field Description "Relay, SPST, normally open, test symbol"
+symbol Relay:Relay_SPST_Test field Reference K
+symbol Relay:Relay_SPST_Test field Value Relay_SPST_Test
+symbol Relay:Relay_SPST_Test hash ba102003f432c6a1
+symbol Relay:Relay_SPST_Test pin 1 unit 1 body 1 name A1 type passive style line
+symbol Relay:Relay_SPST_Test pin 2 unit 1 body 1 name A2 type passive style line
+symbol Relay:Relay_SPST_Test pin 3 unit 1 body 1 name 11 type passive style line
+symbol Relay:Relay_SPST_Test pin 4 unit 1 body 1 name 14 type passive style line
+symbol Relay:Relay_SPST_Test units 1
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+48V description "Power symbol +48V"
+symbol power:+48V field Description "Power symbol +48V"
+symbol power:+48V field Reference "#PWR"
+symbol power:+48V field Value +48V
+symbol power:+48V hash bd8dfa3dca457663
+symbol power:+48V pin 1 unit 1 body 1 name +48V type power_in style line
+symbol power:+48V units 1 power global
+symbol power:+48V_A description "Power symbol +48V_A"
+symbol power:+48V_A field Description "Power symbol +48V_A"
+symbol power:+48V_A field Reference "#PWR"
+symbol power:+48V_A field Value +48V_A
+symbol power:+48V_A hash 818416bce8aae96f
+symbol power:+48V_A pin 1 unit 1 body 1 name +48V_A type power_in style line
+symbol power:+48V_A units 1 power global
+symbol power:+48V_B description "Power symbol +48V_B"
+symbol power:+48V_B field Description "Power symbol +48V_B"
+symbol power:+48V_B field Reference "#PWR"
+symbol power:+48V_B field Value +48V_B
+symbol power:+48V_B hash c114f940171454b4
+symbol power:+48V_B pin 1 unit 1 body 1 name +48V_B type power_in style line
+symbol power:+48V_B units 1 power global
+symbol power:+48V_C description "Power symbol +48V_C"
+symbol power:+48V_C field Description "Power symbol +48V_C"
+symbol power:+48V_C field Reference "#PWR"
+symbol power:+48V_C field Value +48V_C
+symbol power:+48V_C hash ed1db124ca528715
+symbol power:+48V_C pin 1 unit 1 body 1 name +48V_C type power_in style line
+symbol power:+48V_C units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

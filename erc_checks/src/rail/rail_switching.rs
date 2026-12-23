@@ -14,7 +14,7 @@ use erc_model::{NetId, PartId, Provenance, Unit};
 const FREQUENCY_PINS: &[&str] = &["RT", "FSW", "FREQ", "FSET", "RFREQ", "ROSC"];
 
 /// A converter's switching frequency
-pub(super) struct Frequency {
+pub(crate) struct Frequency {
     pub hertz: f64,
     source: Provenance,
     /// The resistors that set it; empty for a fixed frequency
@@ -24,7 +24,7 @@ pub(super) struct Frequency {
 impl Frequency {
     /// The frequency in the part data, else the one the resistor at the timing pin sets. `None` when the part data
     /// has neither, and when that resistor is missing or has no value.
-    pub(super) fn of(cx: &Ctx, part: PartId) -> Option<Frequency> {
+    pub(crate) fn of(cx: &Ctx, part: PartId) -> Option<Frequency> {
         let figures = &cx.part_data().get(part)?.data.figures;
         if let Some(fixed) = figures.get("frequency") {
             return Some(Frequency {
@@ -63,7 +63,7 @@ impl Frequency {
     }
 
     /// Adds the frequency to a finding's facts and inputs
-    pub(super) fn state<'c, 'a>(
+    pub(crate) fn state<'c, 'a>(
         &self,
         cx: &Ctx,
         part: PartId,

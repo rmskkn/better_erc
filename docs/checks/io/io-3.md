@@ -56,6 +56,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a pull resistor to the off level; if the driver holds that level in reset, state it in its `default_gpio_state` property
 ```
 
-IO-3 also fires on the test schematics of other checks: `bat-3_load_on_battery`, `bat-6_low_lockout`, `dbg-7_enable_pulls`, `i2c-5_address_collision`, `pin-16_sagging_inputs`, `rail-15_enable_levels`, `rail-24_open_enables`.
+IO-3 also fires on the test schematics of other checks: `bat-3_load_on_battery`, `bat-6_low_lockout`, `bkf-12_pull_ups_to_switched_rail`, `bkf-1_switched_domain`, `bkf-2_lines_across_domains`, `bkf-3_translator_body_diodes`, `bkf-7_fed_through_signals`, `bkf-8_device_off_on_live_bus`, `bkf-9_driven_while_off`, `dbg-20_stuck_bus`, `dbg-7_enable_pulls`, `i2c-11_device_off_on_live_bus`, `i2c-19_segment_pull_ups_off`, `i2c-5_address_collision`, `leak-2_pins_into_other_domains`, `pas-15_capacitors_that_reverse`, `pin-16_sagging_inputs`, `rail-13_disabled_boost`, `rail-15_enable_levels`, `rail-24_open_enables`, `seq-7_supply_order`.
 
 <!-- berc:generated-end -->

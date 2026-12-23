@@ -8,15 +8,40 @@ match = ["T8Q144*"]
 [[part.pin]]
 names = ["TCK"]
 reset = "high_z"
-doc = "DST8 table 71 p. 48: no internal pull-up, an external one required"
+fail_safe = false
+doc = "DST8 table 71 p. 48: no internal pull-up, an external one required; table 30 p. 32: clamp diode in an unpowered bank"
 
 [[part.pin]]
 names = ["TMS", "TDI"]
 pull = { side = "up", doc = "DST8 table 71 p. 48" }
-doc = "DST8 table 71 p. 48"
+fail_safe = false
+doc = "DST8 table 71 p. 48, table 30 p. 32: clamp diode in an unpowered bank"
 
 [[part.pin]]
 names = ["CRESET_N"]
 pull = { side = "up", doc = "DST8 table 71 p. 48, weak" }
 held_until_powered = true
-doc = "DST8 power up sequence p. 28: held low for tCRESET_N after all power supplies are stable"
+fail_safe = false
+doc = "DST8 power up sequence p. 28: held low for tCRESET_N after all power supplies are stable; table 30 p. 32: clamp diode in an unpowered bank"
+
+[[part.supply_order]]
+first = ["VCC", "VCCA_TL", "VCCA_TR", "VCCA_BR"]
+then = ["VCCIO1A", "VCCIO1B", "VCCIO1C_1D", "VCCIO1E", "VCCIO3A", "VCCIO3B_3C", "VCCIO3D", "VCCIO3E", "VCCIO4A", "VCCIO4B"]
+doc = "DST8 power up sequence p. 28"
+
+[[part.config_pins]]
+pins = ["CDONE"]
+pull = "up"
+open_drain = true
+doc = "DST8 table 71 p. 48"
+
+[[part.config_pins]]
+pins = ["CRESET_N", "TEST_N", "CSI"]
+pull = "up"
+doc = "DST8 table 71 p. 48, table 72 p. 49"
+
+[[part.pin]]
+names = ["VCC", "VCCA_TL", "VCCA_TR", "VCCA_BR"]
+abs_max = { volts = 1.42 }
+operating_max = { volts = 1.25 }
+doc = "DST8 table 41 and table 42 p. 35, speed grades C3, C4 and I4"

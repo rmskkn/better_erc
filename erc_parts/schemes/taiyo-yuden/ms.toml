@@ -1,0 +1,85 @@
+# Taiyo Yuden MSAS, MSAR, MSAY: multilayer ceramic capacitors of the high dielectric type, part numbers since 2023.
+# Not covered yet: the temperature compensating type, the other category letters (automotive, industrial, medical)
+# and the reversed type MSRL.
+[scheme]
+id = "taiyo-yuden.ms"
+version = 1
+maker = "TAIYO YUDEN CO., LTD."
+aliases = ["Taiyo Yuden"]
+class = "capacitor.ceramic"
+title = "Taiyo Yuden MS multilayer ceramic capacitors, numbers since 2023"
+sources = [
+  { doc = "Taiyo Yuden catalog: Multilayer ceramic capacitors for general electronic equipment for consumer, LW reversal type, c_mlcc_S_e-E10R01 (Mar 2023)", url = "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5731/MSR01_e.pdf", fetched = "2026-12-23", pages = "3-9" },
+]
+min_stem = "size"
+
+[implies]
+technology = "mlcc"
+
+[[segment]]
+name = "series"
+param = "series"
+note = "p. 3 (1): general, high frequency low loss, low distortion; consumer equipment"
+table = { MSAS = "MSAS", MSAR = "MSAR", MSAY = "MSAY" }
+
+[[segment]]
+name = "voltage"
+param = "rated_voltage"
+note = "p. 3 (2)"
+table = { P = "2.5V", A = "4V", J = "6.3V", L = "10V", E = "16V", T = "25V", G = "35V", U = "50V", H = "100V", Q = "250V", S = "630V", X = "2kV" }
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 3 (3)"
+table = { "02" = "008004", "04" = "01005", "06" = "0201", "1L" = "0402", "10" = "0402", "16" = "0603", "21" = "0805", "31" = "1206", "32" = "1210", "45" = "1812" }
+
+[[segment]]
+name = "thickness"
+param = "height"
+note = "p. 3 (4)"
+table = { "1" = "0.125mm", H = "0.13mm", E = "0.18mm", "2" = "0.2mm", "3" = "0.3mm", K = "0.45mm", "5" = "0.5mm", "8" = "0.8mm", "9" = "0.85mm", Q = "1.15mm", G = "1.25mm", L = "1.6mm", N = "1.9mm", M = "2.5mm" }
+
+[[segment]]
+name = "dimension_tolerance"
+note = "p. 4 (5)"
+free = { chars = "A-Z", len = 1 }
+
+[[segment]]
+name = "dielectric"
+param = "dielectric"
+note = "p. 5 (6), high dielectric type"
+table = { "B5" = "X5R", "B7" = "X7R", "C6" = "X6S", "C7" = "X7S", LD = "X5R" }
+
+[[segment]]
+name = "capacitance"
+param = "capacitance"
+note = "p. 5 (7)"
+code = "eia3"
+unit = "pF"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 5 (6)"
+table = { K = "±10%", M = "±20%" }
+
+[[segment]]
+name = "packaging"
+note = "(9)"
+free = { chars = "A-Z0-9", len = 1 }
+
+[[segment]]
+name = "control"
+note = "(10): internal code"
+free = { chars = "A-Z0-9", len = 4 }
+
+[[example]]
+mpn = "MSASG31LSB5106MTNA01"
+params = { series = "MSAS", rated_voltage = "35V", case_eia = "1206", height = "1.6mm", dielectric = "X5R", capacitance = "10µF", tolerance = "±20%" }
+source = "spec sheet MSASG31LSB5106MTNA01"
+
+[[example]]
+mpn = "MSASL21GBB5226MTNA01"
+params = { series = "MSAS", rated_voltage = "10V", case_eia = "0805", height = "1.25mm", dielectric = "X5R", capacitance = "22µF", tolerance = "±20%" }
+source = "spec sheet MSASL21GBB5226MTNA01"

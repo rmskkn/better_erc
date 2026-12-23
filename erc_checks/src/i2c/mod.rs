@@ -2,14 +2,18 @@
 
 mod i2c_1;
 mod i2c_10;
+mod i2c_11;
+mod i2c_12;
 mod i2c_13;
 mod i2c_14;
 mod i2c_15;
 mod i2c_16;
 mod i2c_17;
 mod i2c_18;
+mod i2c_19;
 mod i2c_2;
 mod i2c_21;
+mod i2c_22;
 mod i2c_3;
 mod i2c_4;
 mod i2c_5;
@@ -19,6 +23,8 @@ mod i2c_8;
 mod i2c_9;
 mod i2c_address;
 mod i2c_capacitance;
+pub(crate) mod i2c_controllers;
+pub(crate) mod offbus_devices;
 
 use crate::Ctx;
 use erc_analysis::i2c::{BusIdx, I2cBus};

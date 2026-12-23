@@ -5,6 +5,7 @@ AOZ1375DI = "Alpha & Omega Semiconductor AOZ1375DI, Rev. 2.1, February 2025"
 name = "AOZ1375DI"
 match = ["AOZ1375DI*"]
 class = "load switch"
+reverse_blocked = { is = true, doc = "AOZ1375DI p. 1 and p. 12, back-to-back switches" }
 
 [part.figures]
 vin = { min = 3.4, max = 23.0, doc = "AOZ1375DI p. 3" }

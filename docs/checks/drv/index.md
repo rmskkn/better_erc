@@ -30,11 +30,11 @@ References used throughout:
 | [`DRV-1` MOSFET gate threshold vs driving level](drv-1.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-2` High side MOSFETs driven incorrectly](drv-2.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-3` PWM from MCU or SoC pins driving transistors directly: suggest a driver to protect the pin](drv-3.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`DRV-4` Several gates on one driver: check charge pump capacity](drv-4.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRV-4` Several gates on one driver: check charge pump capacity](drv-4.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`DRV-5` MOSFET as inverter: gate resistor to stop Cgd pulling the output below ground](drv-5.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-6` Q-Q chain not back to back, e.g. pogo-pin VBUS protection; double check thresholds](drv-6.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-7` No snubbers on half bridge output](drv-7.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`DRV-8` Flyback without feedback and no resistive or zener load on output](drv-8.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRV-8` Flyback without feedback and no resistive or zener load on output](drv-8.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`DRV-9` Relays without flyback diode](drv-9.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-10` Gate drive beyond Vgs(max): a high-side PMOS on a 24 V rail with its gate pulled to ground sees −24 V on a ±20 V gate](drv-10.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-11` MOSFET body diode conducting in the off state: source and drain swapped, or a load switch oriented so the load is fed through the diode](drv-11.md) | error | <span class="berc-dot berc-done">●</span> done |

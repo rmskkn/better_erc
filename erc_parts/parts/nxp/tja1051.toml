@@ -6,6 +6,7 @@ name = "TJA1051"
 match = ["TJA1051*"]
 
 [part.figures]
+bus_short_current = { max = 0.1, doc = "TJA1051 table 7 p. 9, dominant, -15 V to 40 V" }
 data_rate_max = { max = 5e6, doc = "TJA1051 section 2.1 p. 1" }
 
 [[part.pin]]

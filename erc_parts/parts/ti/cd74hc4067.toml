@@ -1,0 +1,15 @@
+[docs]
+SCHS209D = "Texas Instruments CD74HC4067, CD74HCT4067, SCHS209D, December 2024"
+
+[[part]]
+name = "CD74HC4067"
+match = ["CD74HC4067*", "CD74HCT4067*"]
+
+[[part.pin]]
+names = [
+    "I0", "I1", "I2", "I3", "I4", "I5", "I6", "I7", "I8", "I9", "I10", "I11", "I12", "I13", "I14", "I15",
+    "COM", "S0", "S1", "S2", "S3", "E",
+]
+supply = "VCC"
+abs_max = { above_supply = 0.5 }
+doc = "SCHS209D section 5 p. 5: the input diodes conduct above VCC + 0.5 V"

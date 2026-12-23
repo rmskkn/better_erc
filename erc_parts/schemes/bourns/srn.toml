@@ -1,0 +1,57 @@
+# Bourns SRN: semi-shielded power inductors on a ferrite core.
+# Not covered yet: the other SRN sizes.
+[scheme]
+id = "bourns.srn"
+version = 1
+maker = "Bourns, Inc."
+aliases = ["Bourns", "Bourns Inc."]
+class = "inductor.power"
+title = "Bourns SRN semi-shielded power inductors"
+sources = [
+  { doc = "Bourns data sheet: SRN5040 series, semi-shielded power inductors", url = "https://www.bourns.com/docs/Product-Datasheets/SRN5040.pdf", fetched = "2026-12-23", pages = "1" },
+  { doc = "Bourns data sheet: SRN6045TA series, semi-shielded power inductors", url = "https://www.bourns.com/docs/Product-Datasheets/SRN6045TA.pdf", fetched = "2026-12-23", pages = "1" },
+]
+min_stem = "model"
+
+[[segment]]
+name = "model"
+param = "series"
+note = "p. 1"
+table = { "SRN5040" = "SRN5040", "SRN6045TA" = "SRN6045TA" }
+
+[[segment]]
+name = "dash"
+literal = "-"
+
+[[segment]]
+name = "inductance"
+param = "inductance"
+note = "p. 1"
+code = "eia3"
+unit = "µH"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 1"
+table = { M = "±20%", Y = "±30%" }
+
+[[example]]
+mpn = "SRN5040-4R7M"
+params = { series = "SRN5040", inductance = "4.7µH", tolerance = "±20%" }
+source = "data sheet p. 1, how to order"
+
+[[example]]
+mpn = "SRN6045TA-100M"
+params = { series = "SRN6045TA", inductance = "10µH", tolerance = "±20%" }
+source = "data sheet p. 1, how to order"
+
+[[example]]
+mpn = "SRN5040-100M"
+params = { series = "SRN5040", inductance = "10µH", tolerance = "±20%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "SRN6045TA-6R8M"
+params = { series = "SRN6045TA", inductance = "6.8µH", tolerance = "±20%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

@@ -1,0 +1,86 @@
+# What better_erc finds on boot-10_fpga_configuration_pins.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R10", "part R12", "part R13", "part R2", "part R3", "part R4", "part R6", "part R7", "part R8", "part R9"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board boot-10_fpga_configuration_pins"]
+
+[[finding]]
+check = "BOOT-10"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOOT-10"
+subjects = ["part U3"]
+
+[[finding]]
+check = "BOOT-10"
+subjects = ["part U5"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U5", "part U6", "part U7", "part U8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RST_A", "pin U1.35"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RST_B", "pin U2.35"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /TEST_A", "pin U1.74"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /TEST_B", "pin U2.74"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SHORT-7"
+subjects = ["net /DONE_A", "pin U1.34", "pin U8.26"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /RST_A"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /RST_B"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /RST_F"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /RST_G"]

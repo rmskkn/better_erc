@@ -43,6 +43,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: move the minority to 0402 unless a power, voltage or DC-bias rating needs the bigger case
 ```
 
-BOM-11 also fires on the test schematics of other checks: `bom-19_odd_one_out`, `bom-4_resistor_arrays`, `lib-17_stale_links`, `lib-6_package_vs_footprint`, `rate-1_capacitor_voltage`, `rate-2_resistor_power`, `rate-9_resistor_voltage`.
+BOM-11 also fires on the test schematics of other checks: `bom-19_odd_one_out`, `bom-2_second_ratings`, `bom-4_resistor_arrays`, `lay-11_tight_small_parts`, `lib-17_stale_links`, `lib-6_package_vs_footprint`, `pas-17_stiff_capacitors`, `pas-19_resistor_ahead_of_clamp`, `pas-25_shunt_technology`, `pas-28_ntc_self_heating`, `rate-1_capacitor_voltage`, `rate-29_zero_ohm_current`, `rate-2_resistor_power`, `rate-9_resistor_voltage`.
 
 <!-- berc:generated-end -->

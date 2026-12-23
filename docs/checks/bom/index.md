@@ -19,7 +19,7 @@ References used throughout:
 | Check | Severity | Status |
 |---|---|---|
 | [`BOM-1` Resistors (or capacitors) with values a step apart that could be one value](bom-1.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`BOM-2` Capacitor voltage, size and dielectric report: find odd ones](bom-2.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`BOM-2` Capacitor voltage, size and dielectric report: find odd ones](bom-2.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`BOM-3` Big and small connectors, big and small parts, SMT and THT mixed and similar](bom-3.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`BOM-4` Propose consolidating identical resistors into resistor networks](bom-4.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`BOM-5` No TODOs or "calculate later" values left ≈ BOM-6](bom-5.md) | error | <span class="berc-dot berc-done">●</span> done |
@@ -30,7 +30,7 @@ References used throughout:
 | [`BOM-10` Value that doesn't parse or isn't a standard series value](bom-10.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`BOM-11` Same value in two packages](bom-11.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`BOM-12` Value field vs the MPN's parameters: resistance, capacitance, voltage, tolerance or package decoded from the part number disagree with the value or footprint (13k3 for 3k3)](bom-12.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`BOM-13` Variant: a part's DNP flag disagrees with its per-variant fields, or a variant BOM is built from the base DNP flags](bom-13.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`BOM-13` Variant: a part's DNP flag disagrees with its per-variant fields, or a variant BOM is built from the base DNP flags](bom-13.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`BOM-14` Mounted part without an MPN](bom-14.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`BOM-15` MPN not recommended for new designs, obsolete or single-source (DPO2036)](bom-15.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`BOM-16` Tolerance missing or loose on a part in a precision role (regulator feedback, ADC reference divider, sense gain)](bom-16.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |

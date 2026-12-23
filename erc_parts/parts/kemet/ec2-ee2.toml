@@ -1,0 +1,102 @@
+[docs]
+R7002 = "KEMET Miniature Signal Relay EC2/EE2, R7002_EC2_EE2, 15 July 2026"
+
+[[part]]
+name = "EC2/EE2 3 V, non-latching"
+match = ["EC2-3N*", "EE2-3N*"]
+
+[[part.coil]]
+pads = ["1", "12"]
+ohms = { min = 57.87, typ = 64.3, max = 70.73, doc = "R7002 non-latch coil specifications p. 9, 20 °C, ±10 %" }
+
+[[part]]
+name = "EC2/EE2 3 V, two latching coils"
+match = ["EC2-3TN*", "EE2-3TN*"]
+
+[[part.coil]]
+pads = ["1", "12"]
+ohms = { min = 57.87, typ = 64.3, max = 70.73, doc = "R7002 double coil latch type p. 9, 20 °C, ±10 %" }
+
+[[part.coil]]
+pads = ["6", "7"]
+ohms = { min = 57.87, typ = 64.3, max = 70.73, doc = "R7002 double coil latch type p. 9, 20 °C, ±10 %" }
+
+[[part]]
+name = "EC2/EE2 4.5 V, non-latching"
+match = ["EC2-4.5N*", "EE2-4.5N*"]
+
+[[part.coil]]
+pads = ["1", "12"]
+ohms = { min = 130.5, typ = 145.0, max = 159.5, doc = "R7002 non-latch coil specifications p. 9, 20 °C, ±10 %" }
+
+[[part]]
+name = "EC2/EE2 4.5 V, two latching coils"
+match = ["EC2-4.5TN*", "EE2-4.5TN*"]
+
+[[part.coil]]
+pads = ["1", "12"]
+ohms = { min = 130.5, typ = 145.0, max = 159.5, doc = "R7002 double coil latch type p. 9, 20 °C, ±10 %" }
+
+[[part.coil]]
+pads = ["6", "7"]
+ohms = { min = 130.5, typ = 145.0, max = 159.5, doc = "R7002 double coil latch type p. 9, 20 °C, ±10 %" }
+
+[[part]]
+name = "EC2/EE2 5 V, non-latching"
+match = ["EC2-5N*", "EE2-5N*"]
+
+[[part.coil]]
+pads = ["1", "12"]
+ohms = { min = 160.2, typ = 178.0, max = 195.8, doc = "R7002 non-latch coil specifications p. 9, 20 °C, ±10 %" }
+
+[[part]]
+name = "EC2/EE2 5 V, two latching coils"
+match = ["EC2-5TN*", "EE2-5TN*"]
+
+[[part.coil]]
+pads = ["1", "12"]
+ohms = { min = 160.2, typ = 178.0, max = 195.8, doc = "R7002 double coil latch type p. 9, 20 °C, ±10 %" }
+
+[[part.coil]]
+pads = ["6", "7"]
+ohms = { min = 160.2, typ = 178.0, max = 195.8, doc = "R7002 double coil latch type p. 9, 20 °C, ±10 %" }
+
+[[part]]
+name = "EC2/EE2 9 V, non-latching"
+match = ["EC2-9N*", "EE2-9N*"]
+
+[[part.coil]]
+pads = ["1", "12"]
+ohms = { min = 521.1, typ = 579.0, max = 636.9, doc = "R7002 non-latch coil specifications p. 9, 20 °C, ±10 %" }
+
+[[part]]
+name = "EC2/EE2 9 V, two latching coils"
+match = ["EC2-9TN*", "EE2-9TN*"]
+
+[[part.coil]]
+pads = ["1", "12"]
+ohms = { min = 521.1, typ = 579.0, max = 636.9, doc = "R7002 double coil latch type p. 9, 20 °C, ±10 %" }
+
+[[part.coil]]
+pads = ["6", "7"]
+ohms = { min = 521.1, typ = 579.0, max = 636.9, doc = "R7002 double coil latch type p. 9, 20 °C, ±10 %" }
+
+[[part]]
+name = "EC2/EE2 12 V, non-latching"
+match = ["EC2-12N*", "EE2-12N*"]
+
+[[part.coil]]
+pads = ["1", "12"]
+ohms = { min = 925.2, typ = 1028.0, max = 1130.8, doc = "R7002 non-latch coil specifications p. 9, 20 °C, ±10 %" }
+
+[[part]]
+name = "EC2/EE2 12 V, two latching coils"
+match = ["EC2-12TN*", "EE2-12TN*"]
+
+[[part.coil]]
+pads = ["1", "12"]
+ohms = { min = 925.2, typ = 1028.0, max = 1130.8, doc = "R7002 double coil latch type p. 9, 20 °C, ±10 %" }
+
+[[part.coil]]
+pads = ["6", "7"]
+ohms = { min = 925.2, typ = 1028.0, max = 1130.8, doc = "R7002 double coil latch type p. 9, 20 °C, ±10 %" }

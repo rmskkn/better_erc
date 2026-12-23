@@ -62,6 +62,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: add the facts to the part source and run `berc parts refresh`
 ```
 
-LIB-6 also fires on the test schematics of other checks: `bom-20_parts_lock`, `bom-21_mpn_makers`.
+LIB-6 also fires on the test schematics of other checks: `bom-20_parts_lock`, `bom-21_mpn_makers`, `rate-29_zero_ohm_current`.
 
 <!-- berc:generated-end -->

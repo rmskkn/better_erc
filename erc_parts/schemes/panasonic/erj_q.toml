@@ -1,0 +1,74 @@
+# Panasonic ERJ 2BS to 14RQ: low resistance thick film chip resistors.
+# Not covered yet: ERJ12R, ERJ12Z, ERJ1TR and ERJL.
+[scheme]
+id = "panasonic.erj_q"
+version = 1
+maker = "Panasonic Industry Co., Ltd."
+aliases = ["Panasonic", "Panasonic Electronic Components", "Panasonic Industry"]
+class = "resistor.current_sense"
+title = "Panasonic ERJ low resistance, S and Q ranges"
+sources = [
+  { doc = "Panasonic data sheet: Thick film chip resistors, low resistance type, ERJ (29 Sep 2023)", url = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf", fetched = "2026-12-23", pages = "1-2" },
+]
+min_stem = "type"
+
+[implies]
+technology = "thick_film"
+
+[[segment]]
+name = "product"
+literal = "ERJ"
+
+[[segment]]
+name = "dash"
+optional = true
+note = "the maker writes the number without it"
+table = { "-" = "as distributors write it" }
+
+[[segment]]
+name = "type"
+param = "case_eia"
+note = "p. 2"
+table = { "2B" = "0402", "3B" = "0603", "3R" = "0603", "6D" = "0805", "6B" = "0805", "6R" = "0805", "8B" = "1206", "8R" = "1206", "14B" = "1210", "14R" = "1210" }
+
+[[segment]]
+name = "range"
+note = "p. 2"
+table = { S = "0.1 to 0.2 Ohm", Q = "0.22 to 9.1 Ohm" }
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 2"
+table = { D = "±0.5%", F = "±1%", G = "±2%", J = "±5%" }
+
+[[segment]]
+name = "resistance"
+param = "resistance"
+note = "p. 2: 3 digits or letters, 4 for some E96 values"
+[[segment.alternatives]]
+code = "eia3"
+unit = "Ω"
+[[segment.alternatives]]
+code = "eia4"
+unit = "Ω"
+
+[[segment]]
+name = "packing"
+note = "p. 2"
+table = { X = "2 mm pitch", V = "4 mm pitch paper", U = "4 mm pitch embossed" }
+
+[[example]]
+mpn = "ERJ8RQFR22V"
+params = { case_eia = "1206", tolerance = "±1%", resistance = "220mΩ" }
+source = "data sheet p. 2, explanation of part numbers"
+
+[[example]]
+mpn = "ERJ-2BQFR47X"
+params = { case_eia = "0402", tolerance = "±1%", resistance = "470mΩ" }
+source = "Digi-Key listing (23 Dec 2026)"
+
+[[example]]
+mpn = "ERJ-2BSFR15X"
+params = { case_eia = "0402", tolerance = "±1%", resistance = "150mΩ" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

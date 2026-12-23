@@ -1,0 +1,86 @@
+# What better_erc finds on eth-11_series_resistors.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board eth-11_series_resistors"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /M1_RXC", "pin U1.38", "pin U2.5"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /M1_RXD", "pin U1.43", "pin U2.6"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /M1_TXD", "pin U1.3", "pin U2.7"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /M2_TXD", "pin U3.3", "pin U4.7"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U2", "part U4", "part U6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "ETH-11"
+subjects = ["part U1", "pin U1.38", "pin U1.43"]
+
+[[finding]]
+check = "ETH-3"
+subjects = ["net /M1_IO", "pin U1.30"]
+
+[[finding]]
+check = "ETH-3"
+subjects = ["net /M2_IO", "pin U3.30"]
+
+[[finding]]
+check = "ETH-3"
+subjects = ["net /M3_IO", "pin U5.12"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /M1_RXD", "pin U1.43"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /M1_TXD", "pin U1.3"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /M2_TXD", "pin U3.3"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /M3_RXD", "pin U5.8"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /M3_TXD", "pin U5.17"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

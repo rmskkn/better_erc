@@ -1,0 +1,111 @@
+# What better_erc finds on i2c-22_several_masters.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board i2c-22_several_masters"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_AUX", "net /SDA_AUX"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_LOW", "net /SDA_LOW"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_MAIN", "net /SDA_MAIN"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_OWN", "net /SDA_OWN"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+2V5"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin U4.8"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+2V5"]
+
+[[finding]]
+check = "I2C-22"
+subjects = ["part U1", "part U2"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net /+2V5", "part U4"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+2V5"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+2V5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_AUX"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_LOW"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_MAIN"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_OWN"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_AUX"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_LOW"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_MAIN"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_OWN"]

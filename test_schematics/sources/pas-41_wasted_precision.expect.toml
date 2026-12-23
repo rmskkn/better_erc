@@ -1,0 +1,129 @@
+# What better_erc finds on pas-41_wasted_precision.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R2", "part R6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part D1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part D2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part D3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part D4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part D5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R8"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U3"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST", "pin U1.3"]
+
+[[finding]]
+check = "DBG-16"
+subjects = ["part D1", "part D2", "part D3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW_U2", "part U2"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW_U3", "part U3"]
+
+[[finding]]
+check = "PAS-41"
+subjects = ["part R1"]
+
+[[finding]]
+check = "PAS-41"
+subjects = ["part R2"]
+
+[[finding]]
+check = "PAS-41"
+subjects = ["part R3", "part R4"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +12V", "part J1", "part U2", "part U3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /NRST"]

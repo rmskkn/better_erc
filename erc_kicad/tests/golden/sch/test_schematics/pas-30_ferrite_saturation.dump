@@ -1,0 +1,638 @@
+board pas-30_ferrite_saturation
+label / local FB1 at 88.9,58.42 net /FB1
+label / local FB1 at 187.96,54.61 net /FB1
+label / local FB1 at 233.68,46.99 net /FB1
+label / local FB2 at 50.8,92.71 net /FB2
+label / local FB2 at 96.52,85.09 net /FB2
+label / local FB2 at 317.5,58.42 net /FB2
+label / local FB3 at 180.34,96.52 net /FB3
+label / local FB3 at 279.4,92.71 net /FB3
+label / local FB3 at 325.12,85.09 net /FB3
+label / local FB4 at 43.18,134.62 net /FB4
+label / local FB4 at 142.24,130.81 net /FB4
+label / local FB4 at 187.96,123.19 net /FB4
+label / local FB5 at 50.8,161.29 net /FB5
+label / local FB5 at 271.78,134.62 net /FB5
+label / local FB5 at 370.84,130.81 net /FB5
+label / local FB6 at 134.62,172.72 net /FB6
+label / local FB6 at 233.68,168.91 net /FB6
+label / local FB6 at 279.4,161.29 net /FB6
+label / local SW1 at 88.9,55.88 net /SW1
+label / local SW1 at 142.24,46.99 net /SW1
+label / local SW2 at 317.5,55.88 net /SW2
+label / local SW2 at 370.84,46.99 net /SW2
+label / local SW3 at 180.34,93.98 net /SW3
+label / local SW3 at 233.68,85.09 net /SW3
+label / local SW4 at 43.18,132.08 net /SW4
+label / local SW4 at 96.52,123.19 net /SW4
+label / local SW5 at 271.78,132.08 net /SW5
+label / local SW5 at 325.12,123.19 net /SW5
+label / local SW6 at 134.62,170.18 net /SW6
+label / local SW6 at 187.96,161.29 net /SW6
+label / power +5V_A at 142.24,54.61 net +5V_A
+label / power +5V_A at 187.96,46.99 net +5V_A
+label / power +5V_A at 279.4,46.99 net +5V_A
+label / power +5V_B at 50.8,85.09 net +5V_B
+label / power +5V_B at 142.24,85.09 net +5V_B
+label / power +5V_B at 370.84,54.61 net +5V_B
+label / power +5V_C at 233.68,92.71 net +5V_C
+label / power +5V_C at 279.4,85.09 net +5V_C
+label / power +5V_C at 370.84,85.09 net +5V_C
+label / power +5V_D at 96.52,130.81 net +5V_D
+label / power +5V_D at 142.24,123.19 net +5V_D
+label / power +5V_D at 233.68,123.19 net +5V_D
+label / power +5V_E at 96.52,161.29 net +5V_E
+label / power +5V_E at 325.12,130.81 net +5V_E
+label / power +5V_E at 370.84,123.19 net +5V_E
+label / power +5V_F at 187.96,168.91 net +5V_F
+label / power +5V_F at 233.68,161.29 net +5V_F
+label / power +5V_F at 325.12,161.29 net +5V_F
+label / power +12V at 43.18,124.46 net +12V
+label / power +12V at 43.18,129.54 net +12V
+label / power +12V at 50.8,46.99 net +12V
+label / power +12V at 88.9,48.26 net +12V
+label / power +12V at 88.9,53.34 net +12V
+label / power +12V at 134.62,162.56 net +12V
+label / power +12V at 134.62,167.64 net +12V
+label / power +12V at 180.34,86.36 net +12V
+label / power +12V at 180.34,91.44 net +12V
+label / power +12V at 271.78,124.46 net +12V
+label / power +12V at 271.78,129.54 net +12V
+label / power +12V at 317.5,48.26 net +12V
+label / power +12V at 317.5,53.34 net +12V
+label / power GND at 43.18,127 net GND
+label / power GND at 50.8,54.61 net GND
+label / power GND at 50.8,168.91 net GND
+label / power GND at 88.9,50.8 net GND
+label / power GND at 96.52,92.71 net GND
+label / power GND at 96.52,168.91 net GND
+label / power GND at 134.62,165.1 net GND
+label / power GND at 142.24,92.71 net GND
+label / power GND at 180.34,88.9 net GND
+label / power GND at 187.96,130.81 net GND
+label / power GND at 233.68,54.61 net GND
+label / power GND at 233.68,130.81 net GND
+label / power GND at 271.78,127 net GND
+label / power GND at 279.4,54.61 net GND
+label / power GND at 279.4,168.91 net GND
+label / power GND at 317.5,50.8 net GND
+label / power GND at 325.12,92.71 net GND
+label / power GND at 325.12,168.91 net GND
+label / power GND at 370.84,92.71 net GND
+net +5V_A class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net +5V_A kind power
+net +5V_B class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net +5V_B kind power
+net +5V_C class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net +5V_C kind power
+net +5V_D class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net +5V_D kind power
+net +5V_E class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net +5V_E kind power
+net +5V_F class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net +5V_F kind power
+net +12V class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net +12V kind power
+net /FB1 class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net /FB1 kind named
+net /FB2 class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net /FB2 kind named
+net /FB3 class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net /FB3 kind named
+net /FB4 class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net /FB4 kind named
+net /FB5 class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net /FB5 kind named
+net /FB6 class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net /FB6 kind named
+net /SW1 class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net /SW1 kind named
+net /SW2 class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net /SW2 kind named
+net /SW3 class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net /SW3 kind named
+net /SW4 class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net /SW4 kind named
+net /SW5 class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net /SW5 kind named
+net /SW6 class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net /SW6 kind named
+net GND class = Default @ sch pas-30_ferrite_saturation.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Value = 22uF @ sch pas-30_ferrite_saturation.kicad_sch
+part C1 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part C1 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part C1 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part C1 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000040 line 249 at 279.4,50.8 rot 0
+part C1 value = qty 0.000022 F @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part C2 field Value = 22uF @ sch pas-30_ferrite_saturation.kicad_sch
+part C2 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part C2 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part C2 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part C2 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000079 line 354 at 142.24,88.9 rot 0
+part C2 value = qty 0.000022 F @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part C3 field Value = 22uF @ sch pas-30_ferrite_saturation.kicad_sch
+part C3 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part C3 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part C3 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part C3 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000118 line 459 at 370.84,88.9 rot 0
+part C3 value = qty 0.000022 F @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part C4 field Value = 22uF @ sch pas-30_ferrite_saturation.kicad_sch
+part C4 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part C4 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part C4 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part C4 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000157 line 565 at 233.68,127 rot 0
+part C4 value = qty 0.000022 F @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part C5 field Value = 22uF @ sch pas-30_ferrite_saturation.kicad_sch
+part C5 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part C5 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part C5 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part C5 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000196 line 669 at 96.52,165.1 rot 0
+part C5 value = qty 0.000022 F @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part C6 field Value = 22uF @ sch pas-30_ferrite_saturation.kicad_sch
+part C6 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part C6 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part C6 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part C6 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000235 line 774 at 325.12,165.1 rot 0
+part C6 value = qty 0.000022 F @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch pas-30_ferrite_saturation.kicad_sch
+part J1 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part J1 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part J1 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part J1 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000001 line 144 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part L1 field Mpn1 = SRN5040-4R7M @ sch pas-30_ferrite_saturation.kicad_sch
+part L1 field Value = 4.7uH @ sch pas-30_ferrite_saturation.kicad_sch
+part L1 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part L1 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part L1 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part L1 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part L1 lib Device:L sheet / symbol Device:L
+part L1 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000022 line 200 at 142.24,50.8 rot 0
+part L1 value = qty 0.0000047 H @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part L2 field Mpn1 = SRN5040-1R5Y @ sch pas-30_ferrite_saturation.kicad_sch
+part L2 field Value = 1.5uH @ sch pas-30_ferrite_saturation.kicad_sch
+part L2 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part L2 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part L2 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part L2 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part L2 lib Device:L sheet / symbol Device:L
+part L2 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000061 line 305 at 370.84,50.8 rot 0
+part L2 value = qty 0.0000015 H @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part L3 field Mpn1 = SRP7050TA-4R7M @ sch pas-30_ferrite_saturation.kicad_sch
+part L3 field Value = 4.7uH @ sch pas-30_ferrite_saturation.kicad_sch
+part L3 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part L3 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part L3 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part L3 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part L3 lib Device:L sheet / symbol Device:L
+part L3 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000100 line 410 at 233.68,88.9 rot 0
+part L3 value = qty 0.0000047 H @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part L4 field Mpn1 = SRN5040-1R5Y @ sch pas-30_ferrite_saturation.kicad_sch
+part L4 field Mpn2 = SRN5040-4R7M @ sch pas-30_ferrite_saturation.kicad_sch
+part L4 field Value = 1.5uH @ sch pas-30_ferrite_saturation.kicad_sch
+part L4 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part L4 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part L4 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part L4 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part L4 lib Device:L sheet / symbol Device:L
+part L4 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000139 line 515 at 96.52,127 rot 0
+part L4 value = qty 0.0000015 H @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part L5 field Value = 4.7uH @ sch pas-30_ferrite_saturation.kicad_sch
+part L5 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part L5 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part L5 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part L5 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part L5 lib Device:L sheet / symbol Device:L
+part L5 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000178 line 621 at 325.12,127 rot 0
+part L5 value = qty 0.0000047 H @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part L6 field Mpn1 = NRS5030T100MMGJ @ sch pas-30_ferrite_saturation.kicad_sch
+part L6 field Value = 10uH @ sch pas-30_ferrite_saturation.kicad_sch
+part L6 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part L6 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part L6 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part L6 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part L6 lib Device:L sheet / symbol Device:L
+part L6 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000217 line 725 at 187.96,165.1 rot 0
+part L6 value = qty 0.00001 H @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part R11 field Value = 56k @ sch pas-30_ferrite_saturation.kicad_sch
+part R11 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R11 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R11 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R11 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000028 line 217 at 187.96,50.8 rot 0
+part R11 value = text 56k @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part R12 field Value = 10k @ sch pas-30_ferrite_saturation.kicad_sch
+part R12 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R12 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R12 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R12 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000034 line 233 at 233.68,50.8 rot 0
+part R12 value = text 10k @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part R21 field Value = 56k @ sch pas-30_ferrite_saturation.kicad_sch
+part R21 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R21 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R21 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R21 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R21 lib Device:R sheet / symbol Device:R
+part R21 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000067 line 322 at 50.8,88.9 rot 0
+part R21 value = text 56k @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part R22 field Value = 10k @ sch pas-30_ferrite_saturation.kicad_sch
+part R22 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R22 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R22 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R22 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R22 lib Device:R sheet / symbol Device:R
+part R22 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000073 line 338 at 96.52,88.9 rot 0
+part R22 value = text 10k @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part R31 field Value = 56k @ sch pas-30_ferrite_saturation.kicad_sch
+part R31 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R31 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R31 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R31 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R31 lib Device:R sheet / symbol Device:R
+part R31 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000106 line 427 at 279.4,88.9 rot 0
+part R31 value = text 56k @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part R32 field Value = 10k @ sch pas-30_ferrite_saturation.kicad_sch
+part R32 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R32 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R32 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R32 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R32 lib Device:R sheet / symbol Device:R
+part R32 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000112 line 443 at 325.12,88.9 rot 0
+part R32 value = text 10k @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part R41 field Value = 56k @ sch pas-30_ferrite_saturation.kicad_sch
+part R41 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R41 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R41 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R41 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R41 lib Device:R sheet / symbol Device:R
+part R41 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000145 line 533 at 142.24,127 rot 0
+part R41 value = text 56k @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part R42 field Value = 10k @ sch pas-30_ferrite_saturation.kicad_sch
+part R42 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R42 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R42 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R42 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R42 lib Device:R sheet / symbol Device:R
+part R42 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000151 line 549 at 187.96,127 rot 0
+part R42 value = text 10k @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part R51 field Value = 56k @ sch pas-30_ferrite_saturation.kicad_sch
+part R51 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R51 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R51 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R51 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R51 lib Device:R sheet / symbol Device:R
+part R51 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000184 line 637 at 370.84,127 rot 0
+part R51 value = text 56k @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part R52 field Value = 10k @ sch pas-30_ferrite_saturation.kicad_sch
+part R52 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R52 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R52 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R52 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R52 lib Device:R sheet / symbol Device:R
+part R52 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000190 line 653 at 50.8,165.1 rot 0
+part R52 value = text 10k @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part R61 field Value = 56k @ sch pas-30_ferrite_saturation.kicad_sch
+part R61 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R61 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R61 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R61 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R61 lib Device:R sheet / symbol Device:R
+part R61 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000223 line 742 at 233.68,165.1 rot 0
+part R61 value = text 56k @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part R62 field Value = 10k @ sch pas-30_ferrite_saturation.kicad_sch
+part R62 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R62 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part R62 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R62 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part R62 lib Device:R sheet / symbol Device:R
+part R62 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000229 line 758 at 279.4,165.1 rot 0
+part R62 value = text 10k @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part U1 field Value = LV14360 @ sch pas-30_ferrite_saturation.kicad_sch
+part U1 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part U1 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part U1 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part U1 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part U1 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
+part U1 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000008 line 166 at 96.52,50.8 rot 0
+part U1 value = text LV14360 @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part U2 field Value = LV14360 @ sch pas-30_ferrite_saturation.kicad_sch
+part U2 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part U2 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part U2 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part U2 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part U2 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
+part U2 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000047 line 271 at 325.12,50.8 rot 0
+part U2 value = text LV14360 @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part U3 field Value = LV14360 @ sch pas-30_ferrite_saturation.kicad_sch
+part U3 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part U3 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part U3 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part U3 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part U3 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
+part U3 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000086 line 376 at 187.96,88.9 rot 0
+part U3 value = text LV14360 @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part U4 field Value = LV14360 @ sch pas-30_ferrite_saturation.kicad_sch
+part U4 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part U4 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part U4 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part U4 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part U4 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
+part U4 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000125 line 481 at 50.8,127 rot 0
+part U4 value = text LV14360 @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part U5 field Value = LV14360 @ sch pas-30_ferrite_saturation.kicad_sch
+part U5 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part U5 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part U5 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part U5 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part U5 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
+part U5 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000164 line 587 at 279.4,127 rot 0
+part U5 value = text LV14360 @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+part U6 field Value = LV14360 @ sch pas-30_ferrite_saturation.kicad_sch
+part U6 flag dnp = no @ sch pas-30_ferrite_saturation.kicad_sch
+part U6 flag exclude_from_sim = no @ sch pas-30_ferrite_saturation.kicad_sch
+part U6 flag in_bom = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part U6 flag on_board = yes @ sch pas-30_ferrite_saturation.kicad_sch
+part U6 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
+part U6 unit 1 sheet / uuid 5a300000-0000-4000-8000-000000000203 line 691 at 142.24,165.1 rot 0
+part U6 value = text LV14360 @ sch pas-30_ferrite_saturation.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +5V_A
+pin C1 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin C2 1 name "" unit 1 net +5V_B
+pin C2 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin C3 1 name "" unit 1 net +5V_C
+pin C3 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin C4 1 name "" unit 1 net +5V_D
+pin C4 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin C5 1 name "" unit 1 net +5V_E
+pin C5 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin C6 1 name "" unit 1 net +5V_F
+pin C6 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin C6 2 name "" unit 1 net GND
+pin C6 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +12V
+pin J1 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin L1 1 name "" unit 1 net /SW1
+pin L1 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin L1 2 name "" unit 1 net +5V_A
+pin L1 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin L2 1 name "" unit 1 net /SW2
+pin L2 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin L2 2 name "" unit 1 net +5V_B
+pin L2 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin L3 1 name "" unit 1 net /SW3
+pin L3 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin L3 2 name "" unit 1 net +5V_C
+pin L3 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin L4 1 name "" unit 1 net /SW4
+pin L4 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin L4 2 name "" unit 1 net +5V_D
+pin L4 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin L5 1 name "" unit 1 net /SW5
+pin L5 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin L5 2 name "" unit 1 net +5V_E
+pin L5 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin L6 1 name "" unit 1 net /SW6
+pin L6 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin L6 2 name "" unit 1 net +5V_F
+pin L6 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R11 1 name "" unit 1 net +5V_A
+pin R11 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R11 2 name "" unit 1 net /FB1
+pin R11 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R12 1 name "" unit 1 net /FB1
+pin R12 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R12 2 name "" unit 1 net GND
+pin R12 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R21 1 name "" unit 1 net +5V_B
+pin R21 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R21 2 name "" unit 1 net /FB2
+pin R21 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R22 1 name "" unit 1 net /FB2
+pin R22 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R22 2 name "" unit 1 net GND
+pin R22 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R31 1 name "" unit 1 net +5V_C
+pin R31 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R31 2 name "" unit 1 net /FB3
+pin R31 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R32 1 name "" unit 1 net /FB3
+pin R32 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R32 2 name "" unit 1 net GND
+pin R32 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R41 1 name "" unit 1 net +5V_D
+pin R41 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R41 2 name "" unit 1 net /FB4
+pin R41 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R42 1 name "" unit 1 net /FB4
+pin R42 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R42 2 name "" unit 1 net GND
+pin R42 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R51 1 name "" unit 1 net +5V_E
+pin R51 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R51 2 name "" unit 1 net /FB5
+pin R51 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R52 1 name "" unit 1 net /FB5
+pin R52 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R52 2 name "" unit 1 net GND
+pin R52 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R61 1 name "" unit 1 net +5V_F
+pin R61 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R61 2 name "" unit 1 net /FB6
+pin R61 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R62 1 name "" unit 1 net /FB6
+pin R62 1 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin R62 2 name "" unit 1 net GND
+pin R62 2 type = passive @ sch pas-30_ferrite_saturation.kicad_sch
+pin U1 1 name VIN unit 1 net +12V
+pin U1 1 type = power_in @ sch pas-30_ferrite_saturation.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch pas-30_ferrite_saturation.kicad_sch
+pin U1 3 name EN unit 1 net +12V
+pin U1 3 type = input @ sch pas-30_ferrite_saturation.kicad_sch
+pin U1 4 name SW unit 1 net /SW1
+pin U1 4 type = output @ sch pas-30_ferrite_saturation.kicad_sch
+pin U1 5 name FB unit 1 net /FB1
+pin U1 5 type = input @ sch pas-30_ferrite_saturation.kicad_sch
+pin U2 1 name VIN unit 1 net +12V
+pin U2 1 type = power_in @ sch pas-30_ferrite_saturation.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch pas-30_ferrite_saturation.kicad_sch
+pin U2 3 name EN unit 1 net +12V
+pin U2 3 type = input @ sch pas-30_ferrite_saturation.kicad_sch
+pin U2 4 name SW unit 1 net /SW2
+pin U2 4 type = output @ sch pas-30_ferrite_saturation.kicad_sch
+pin U2 5 name FB unit 1 net /FB2
+pin U2 5 type = input @ sch pas-30_ferrite_saturation.kicad_sch
+pin U3 1 name VIN unit 1 net +12V
+pin U3 1 type = power_in @ sch pas-30_ferrite_saturation.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch pas-30_ferrite_saturation.kicad_sch
+pin U3 3 name EN unit 1 net +12V
+pin U3 3 type = input @ sch pas-30_ferrite_saturation.kicad_sch
+pin U3 4 name SW unit 1 net /SW3
+pin U3 4 type = output @ sch pas-30_ferrite_saturation.kicad_sch
+pin U3 5 name FB unit 1 net /FB3
+pin U3 5 type = input @ sch pas-30_ferrite_saturation.kicad_sch
+pin U4 1 name VIN unit 1 net +12V
+pin U4 1 type = power_in @ sch pas-30_ferrite_saturation.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch pas-30_ferrite_saturation.kicad_sch
+pin U4 3 name EN unit 1 net +12V
+pin U4 3 type = input @ sch pas-30_ferrite_saturation.kicad_sch
+pin U4 4 name SW unit 1 net /SW4
+pin U4 4 type = output @ sch pas-30_ferrite_saturation.kicad_sch
+pin U4 5 name FB unit 1 net /FB4
+pin U4 5 type = input @ sch pas-30_ferrite_saturation.kicad_sch
+pin U5 1 name VIN unit 1 net +12V
+pin U5 1 type = power_in @ sch pas-30_ferrite_saturation.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch pas-30_ferrite_saturation.kicad_sch
+pin U5 3 name EN unit 1 net +12V
+pin U5 3 type = input @ sch pas-30_ferrite_saturation.kicad_sch
+pin U5 4 name SW unit 1 net /SW5
+pin U5 4 type = output @ sch pas-30_ferrite_saturation.kicad_sch
+pin U5 5 name FB unit 1 net /FB5
+pin U5 5 type = input @ sch pas-30_ferrite_saturation.kicad_sch
+pin U6 1 name VIN unit 1 net +12V
+pin U6 1 type = power_in @ sch pas-30_ferrite_saturation.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch pas-30_ferrite_saturation.kicad_sch
+pin U6 3 name EN unit 1 net +12V
+pin U6 3 type = input @ sch pas-30_ferrite_saturation.kicad_sch
+pin U6 4 name SW unit 1 net /SW6
+pin U6 4 type = output @ sch pas-30_ferrite_saturation.kicad_sch
+pin U6 5 name FB unit 1 net /FB6
+pin U6 5 type = input @ sch pas-30_ferrite_saturation.kicad_sch
+sheet / name "" file pas-30_ferrite_saturation.kicad_sch uuid /
+source file pas-30_ferrite_saturation.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Regulator_Switching:Buck_EN_Test description "Step-down converter with enable, test symbol"
+symbol Regulator_Switching:Buck_EN_Test field Description "Step-down converter with enable, test symbol"
+symbol Regulator_Switching:Buck_EN_Test field Reference U
+symbol Regulator_Switching:Buck_EN_Test field Value Buck_EN_Test
+symbol Regulator_Switching:Buck_EN_Test hash e03b22496c0f582a
+symbol Regulator_Switching:Buck_EN_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Buck_EN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Buck_EN_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Switching:Buck_EN_Test pin 4 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Buck_EN_Test pin 5 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:Buck_EN_Test units 1
+symbol power:+5V_A description "Power symbol +5V_A"
+symbol power:+5V_A field Description "Power symbol +5V_A"
+symbol power:+5V_A field Reference "#PWR"
+symbol power:+5V_A field Value +5V_A
+symbol power:+5V_A hash 5e83fa91a5d57efa
+symbol power:+5V_A pin 1 unit 1 body 1 name +5V_A type power_in style line
+symbol power:+5V_A units 1 power global
+symbol power:+5V_B description "Power symbol +5V_B"
+symbol power:+5V_B field Description "Power symbol +5V_B"
+symbol power:+5V_B field Reference "#PWR"
+symbol power:+5V_B field Value +5V_B
+symbol power:+5V_B hash f27c62048212a979
+symbol power:+5V_B pin 1 unit 1 body 1 name +5V_B type power_in style line
+symbol power:+5V_B units 1 power global
+symbol power:+5V_C description "Power symbol +5V_C"
+symbol power:+5V_C field Description "Power symbol +5V_C"
+symbol power:+5V_C field Reference "#PWR"
+symbol power:+5V_C field Value +5V_C
+symbol power:+5V_C hash 9396b52a27f85c54
+symbol power:+5V_C pin 1 unit 1 body 1 name +5V_C type power_in style line
+symbol power:+5V_C units 1 power global
+symbol power:+5V_D description "Power symbol +5V_D"
+symbol power:+5V_D field Description "Power symbol +5V_D"
+symbol power:+5V_D field Reference "#PWR"
+symbol power:+5V_D field Value +5V_D
+symbol power:+5V_D hash 09610d355b20704b
+symbol power:+5V_D pin 1 unit 1 body 1 name +5V_D type power_in style line
+symbol power:+5V_D units 1 power global
+symbol power:+5V_E description "Power symbol +5V_E"
+symbol power:+5V_E field Description "Power symbol +5V_E"
+symbol power:+5V_E field Reference "#PWR"
+symbol power:+5V_E field Value +5V_E
+symbol power:+5V_E hash 2b7783668ef3c16e
+symbol power:+5V_E pin 1 unit 1 body 1 name +5V_E type power_in style line
+symbol power:+5V_E units 1 power global
+symbol power:+5V_F description "Power symbol +5V_F"
+symbol power:+5V_F field Description "Power symbol +5V_F"
+symbol power:+5V_F field Reference "#PWR"
+symbol power:+5V_F field Value +5V_F
+symbol power:+5V_F hash 48cc45243d6f77a5
+symbol power:+5V_F pin 1 unit 1 body 1 name +5V_F type power_in style line
+symbol power:+5V_F units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -61,18 +61,18 @@ fn is_connector(cx: &Ctx, part: PartId) -> bool {
 }
 
 /// A net through a connector with its whole current
-struct Load {
-    net: NetId,
-    amperes: f64,
-    contacts: usize,
-    source: Provenance,
+pub(super) struct Load {
+    pub net: NetId,
+    pub amperes: f64,
+    pub contacts: usize,
+    pub source: Provenance,
     /// The supply whose return a ground carries
-    supply: Option<NetId>,
+    pub supply: Option<NetId>,
 }
 
 impl Load {
     /// The current of one contact, amperes
-    fn share(&self) -> f64 {
+    pub(super) fn share(&self) -> f64 {
         self.amperes / self.contacts as f64
     }
 }
@@ -135,7 +135,7 @@ fn judge(cx: &Ctx, part: PartId, rated: f64) -> Option<Finding> {
 }
 
 /// The nets of a connector with a known current, the ground last
-fn loads(cx: &Ctx, part: PartId) -> Vec<Load> {
+pub(super) fn loads(cx: &Ctx, part: PartId) -> Vec<Load> {
     let b = cx.board();
     let mut contacts_on: BTreeMap<NetId, usize> = BTreeMap::new();
     for (_, net) in contacts(cx, part) {

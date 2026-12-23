@@ -93,6 +93,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: one notation across the project (`4k7`, `100n`, `2R2`), values from the E-series the parts come from
 ```
 
-BOM-10 also fires on the test schematics of other checks: `ana-16_gain_resistor_range`, `draw-23_dnp_text`, `gnd-2_isolated_converters`, `gnd-5_parts_across_barrier`, `hs-9_choke_on_lanes`, `pin-13_series_diode`, `pin-16_sagging_inputs`, `rail-26_slow_rectifiers`, `ser-14_can_split_termination`.
+BOM-10 also fires on the test schematics of other checks: `ana-16_gain_resistor_range`, `dec-2_too_little_on_a_rail`, `draw-23_dnp_text`, `gnd-2_isolated_converters`, `gnd-5_parts_across_barrier`, `hs-9_choke_on_lanes`, `pas-23_high_voltage_divider`, `pas-34_beads_as_inductors`, `pas-36_choke_for_a_slow_bus`, `pas-6_timing_capacitors`, `pin-13_series_diode`, `pin-16_sagging_inputs`, `rail-21_derated_output_caps`, `rail-26_slow_rectifiers`, `rate-20_termination_fault`, `ser-14_can_split_termination`.
 
 <!-- berc:generated-end -->

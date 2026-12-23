@@ -1,0 +1,210 @@
+board test-7_small_and_close_points
+fp TP1 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 110,110 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP1 text F.Fab TestPoint at 110,112.5 size 1
+fp TP1 text F.SilkS TP1 at 110,107.5 size 1
+fp TP2 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 111.2,110 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP2 text F.Fab TestPoint at 111.2,112.5 size 1
+fp TP2 text F.SilkS TP2 at 111.2,107.5 size 1
+fp TP3 lib TestPoint:TestPoint_Pad_D0.4mm value TestPoint side front at 125,110 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP3 text F.Fab TestPoint at 125,112.5 size 1
+fp TP3 text F.SilkS TP3 at 125,107.5 size 1
+fp TP4 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 140,110 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP4 text F.Fab TestPoint at 140,112.5 size 1
+fp TP4 text F.SilkS TP4 at 140,107.5 size 1
+fp TP5 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 110,125 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP5 text F.Fab TestPoint at 110,127.5 size 1
+fp TP5 text F.SilkS TP5 at 110,122.5 size 1
+fp TP6 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 112,125 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP6 text F.Fab TestPoint at 112,127.5 size 1
+fp TP6 text F.SilkS TP6 at 112,122.5 size 1
+fp TP7 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 125,125 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP7 text F.Fab TestPoint at 125,127.5 size 1
+fp TP7 text F.SilkS TP7 at 125,122.5 size 1
+fp TP8 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 126.2,125 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP8 text F.Fab TestPoint at 126.2,127.5 size 1
+fp TP8 text F.SilkS TP8 at 126.2,122.5 size 1
+fp TP9 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 140,125 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP9 text F.Fab TestPoint at 140,127.5 size 1
+fp TP9 text F.SilkS TP9 at 140,122.5 size 1
+fp TP10 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side back at 140,125 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP10 text B.Fab TestPoint at 140,127.5 size 1 mirrored
+fp TP10 text B.SilkS TP10 at 140,122.5 size 1 mirrored
+gfx Edge.Cuts width 0.1 rect 100,100 150,135
+label / local SIG1 at 25.4,50.8 net /SIG1
+label / local SIG2 at 50.8,50.8 net /SIG2
+label / local SIG3 at 76.2,50.8 net /SIG3
+label / local SIG4 at 101.6,50.8 net /SIG4
+label / local SIG5 at 127,50.8 net /SIG5
+label / local SIG6 at 25.4,101.6 net /SIG6
+label / local SIG7 at 50.8,101.6 net /SIG7
+label / local SIG7 at 76.2,101.6 net /SIG7
+label / local SIG9 at 101.6,101.6 net /SIG9
+label / local SIG10 at 127,101.6 net /SIG10
+layer 0 F.Cu signal
+layer 31 B.Cu signal
+layer 36 B.SilkS user user B.Silkscreen
+layer 37 F.SilkS user user F.Silkscreen
+layer 38 B.Mask user
+layer 39 F.Mask user
+layer 44 Edge.Cuts user
+layer 49 F.Fab user
+layout file test-7_small_and_close_points.kicad_pcb
+net /SIG1 class = Default @ sch test-7_small_and_close_points.kicad_sch note "effective net class"
+net /SIG1 kind named
+net /SIG2 class = Default @ sch test-7_small_and_close_points.kicad_sch note "effective net class"
+net /SIG2 kind named
+net /SIG3 class = Default @ sch test-7_small_and_close_points.kicad_sch note "effective net class"
+net /SIG3 kind named
+net /SIG4 class = Default @ sch test-7_small_and_close_points.kicad_sch note "effective net class"
+net /SIG4 kind named
+net /SIG5 class = Default @ sch test-7_small_and_close_points.kicad_sch note "effective net class"
+net /SIG5 kind named
+net /SIG6 class = Default @ sch test-7_small_and_close_points.kicad_sch note "effective net class"
+net /SIG6 kind named
+net /SIG7 class = Default @ sch test-7_small_and_close_points.kicad_sch note "effective net class"
+net /SIG7 kind named
+net /SIG9 class = Default @ sch test-7_small_and_close_points.kicad_sch note "effective net class"
+net /SIG9 kind named
+net /SIG10 class = Default @ sch test-7_small_and_close_points.kicad_sch note "effective net class"
+net /SIG10 kind named
+pad TP1 1 kind smd shape circle at 110,110 rot 0 size 1,1 layers F.Cu,F.Mask net /SIG1
+pad TP2 1 kind smd shape circle at 111.2,110 rot 0 size 1,1 layers F.Cu,F.Mask net /SIG2
+pad TP3 1 kind smd shape circle at 125,110 rot 0 size 0.4,0.4 layers F.Cu,F.Mask net /SIG3
+pad TP4 1 kind smd shape circle at 140,110 rot 0 size 1,1 layers F.Cu net /SIG4
+pad TP5 1 kind smd shape circle at 110,125 rot 0 size 1,1 layers F.Cu,F.Mask net /SIG5
+pad TP6 1 kind smd shape circle at 112,125 rot 0 size 1,1 layers F.Cu,F.Mask net /SIG6
+pad TP7 1 kind smd shape circle at 125,125 rot 0 size 1,1 layers F.Cu,F.Mask net /SIG7
+pad TP8 1 kind smd shape circle at 126.2,125 rot 0 size 1,1 layers F.Cu,F.Mask net /SIG7
+pad TP9 1 kind smd shape circle at 140,125 rot 0 size 1,1 layers F.Cu,F.Mask net /SIG9
+pad TP10 1 kind smd shape circle at 140,125 rot 0 size 1,1 layers B.Cu,B.Mask net /SIG10
+part TP1 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch test-7_small_and_close_points.kicad_sch
+part TP1 field Value = TestPoint @ sch test-7_small_and_close_points.kicad_sch
+part TP1 flag dnp = no @ sch test-7_small_and_close_points.kicad_sch
+part TP1 flag exclude_from_sim = no @ sch test-7_small_and_close_points.kicad_sch
+part TP1 flag in_bom = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP1 flag on_board = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP1 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP1 unit 1 sheet / uuid 1a190000-0000-4000-8000-000000000002 line 16 at 25.4,50.8 rot 0
+part TP1 value = text TestPoint @ sch test-7_small_and_close_points.kicad_sch note "from the Value field"
+part TP2 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch test-7_small_and_close_points.kicad_sch
+part TP2 field Value = TestPoint @ sch test-7_small_and_close_points.kicad_sch
+part TP2 flag dnp = no @ sch test-7_small_and_close_points.kicad_sch
+part TP2 flag exclude_from_sim = no @ sch test-7_small_and_close_points.kicad_sch
+part TP2 flag in_bom = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP2 flag on_board = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP2 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP2 unit 1 sheet / uuid 1a190000-0000-4000-8000-000000000009 line 23 at 50.8,50.8 rot 0
+part TP2 value = text TestPoint @ sch test-7_small_and_close_points.kicad_sch note "from the Value field"
+part TP3 field Footprint = TestPoint:TestPoint_Pad_D0.4mm @ sch test-7_small_and_close_points.kicad_sch
+part TP3 field Value = TestPoint @ sch test-7_small_and_close_points.kicad_sch
+part TP3 flag dnp = no @ sch test-7_small_and_close_points.kicad_sch
+part TP3 flag exclude_from_sim = no @ sch test-7_small_and_close_points.kicad_sch
+part TP3 flag in_bom = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP3 flag on_board = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP3 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP3 unit 1 sheet / uuid 1a190000-0000-4000-8000-000000000016 line 30 at 76.2,50.8 rot 0
+part TP3 value = text TestPoint @ sch test-7_small_and_close_points.kicad_sch note "from the Value field"
+part TP4 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch test-7_small_and_close_points.kicad_sch
+part TP4 field Value = TestPoint @ sch test-7_small_and_close_points.kicad_sch
+part TP4 flag dnp = no @ sch test-7_small_and_close_points.kicad_sch
+part TP4 flag exclude_from_sim = no @ sch test-7_small_and_close_points.kicad_sch
+part TP4 flag in_bom = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP4 flag on_board = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP4 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP4 unit 1 sheet / uuid 1a190000-0000-4000-8000-000000000023 line 37 at 101.6,50.8 rot 0
+part TP4 value = text TestPoint @ sch test-7_small_and_close_points.kicad_sch note "from the Value field"
+part TP5 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch test-7_small_and_close_points.kicad_sch
+part TP5 field Value = TestPoint @ sch test-7_small_and_close_points.kicad_sch
+part TP5 flag dnp = no @ sch test-7_small_and_close_points.kicad_sch
+part TP5 flag exclude_from_sim = no @ sch test-7_small_and_close_points.kicad_sch
+part TP5 flag in_bom = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP5 flag on_board = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP5 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP5 unit 1 sheet / uuid 1a190000-0000-4000-8000-000000000030 line 44 at 127,50.8 rot 0
+part TP5 value = text TestPoint @ sch test-7_small_and_close_points.kicad_sch note "from the Value field"
+part TP6 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch test-7_small_and_close_points.kicad_sch
+part TP6 field Value = TestPoint @ sch test-7_small_and_close_points.kicad_sch
+part TP6 flag dnp = no @ sch test-7_small_and_close_points.kicad_sch
+part TP6 flag exclude_from_sim = no @ sch test-7_small_and_close_points.kicad_sch
+part TP6 flag in_bom = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP6 flag on_board = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP6 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP6 unit 1 sheet / uuid 1a190000-0000-4000-8000-000000000037 line 51 at 25.4,101.6 rot 0
+part TP6 value = text TestPoint @ sch test-7_small_and_close_points.kicad_sch note "from the Value field"
+part TP7 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch test-7_small_and_close_points.kicad_sch
+part TP7 field Value = TestPoint @ sch test-7_small_and_close_points.kicad_sch
+part TP7 flag dnp = no @ sch test-7_small_and_close_points.kicad_sch
+part TP7 flag exclude_from_sim = no @ sch test-7_small_and_close_points.kicad_sch
+part TP7 flag in_bom = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP7 flag on_board = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP7 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP7 unit 1 sheet / uuid 1a190000-0000-4000-8000-000000000044 line 58 at 50.8,101.6 rot 0
+part TP7 value = text TestPoint @ sch test-7_small_and_close_points.kicad_sch note "from the Value field"
+part TP8 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch test-7_small_and_close_points.kicad_sch
+part TP8 field Value = TestPoint @ sch test-7_small_and_close_points.kicad_sch
+part TP8 flag dnp = no @ sch test-7_small_and_close_points.kicad_sch
+part TP8 flag exclude_from_sim = no @ sch test-7_small_and_close_points.kicad_sch
+part TP8 flag in_bom = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP8 flag on_board = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP8 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP8 unit 1 sheet / uuid 1a190000-0000-4000-8000-000000000051 line 65 at 76.2,101.6 rot 0
+part TP8 value = text TestPoint @ sch test-7_small_and_close_points.kicad_sch note "from the Value field"
+part TP9 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch test-7_small_and_close_points.kicad_sch
+part TP9 field Value = TestPoint @ sch test-7_small_and_close_points.kicad_sch
+part TP9 flag dnp = no @ sch test-7_small_and_close_points.kicad_sch
+part TP9 flag exclude_from_sim = no @ sch test-7_small_and_close_points.kicad_sch
+part TP9 flag in_bom = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP9 flag on_board = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP9 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP9 unit 1 sheet / uuid 1a190000-0000-4000-8000-000000000058 line 72 at 101.6,101.6 rot 0
+part TP9 value = text TestPoint @ sch test-7_small_and_close_points.kicad_sch note "from the Value field"
+part TP10 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch test-7_small_and_close_points.kicad_sch
+part TP10 field Value = TestPoint @ sch test-7_small_and_close_points.kicad_sch
+part TP10 flag dnp = no @ sch test-7_small_and_close_points.kicad_sch
+part TP10 flag exclude_from_sim = no @ sch test-7_small_and_close_points.kicad_sch
+part TP10 flag in_bom = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP10 flag on_board = yes @ sch test-7_small_and_close_points.kicad_sch
+part TP10 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP10 unit 1 sheet / uuid 1a190000-0000-4000-8000-000000000065 line 79 at 127,101.6 rot 0
+part TP10 value = text TestPoint @ sch test-7_small_and_close_points.kicad_sch note "from the Value field"
+pcbnet /SIG1
+pcbnet /SIG2
+pcbnet /SIG3
+pcbnet /SIG4
+pcbnet /SIG5
+pcbnet /SIG6
+pcbnet /SIG7
+pcbnet /SIG9
+pcbnet /SIG10
+pin TP1 1 name 1 unit 1 net /SIG1
+pin TP1 1 type = passive @ sch test-7_small_and_close_points.kicad_sch
+pin TP2 1 name 1 unit 1 net /SIG2
+pin TP2 1 type = passive @ sch test-7_small_and_close_points.kicad_sch
+pin TP3 1 name 1 unit 1 net /SIG3
+pin TP3 1 type = passive @ sch test-7_small_and_close_points.kicad_sch
+pin TP4 1 name 1 unit 1 net /SIG4
+pin TP4 1 type = passive @ sch test-7_small_and_close_points.kicad_sch
+pin TP5 1 name 1 unit 1 net /SIG5
+pin TP5 1 type = passive @ sch test-7_small_and_close_points.kicad_sch
+pin TP6 1 name 1 unit 1 net /SIG6
+pin TP6 1 type = passive @ sch test-7_small_and_close_points.kicad_sch
+pin TP7 1 name 1 unit 1 net /SIG7
+pin TP7 1 type = passive @ sch test-7_small_and_close_points.kicad_sch
+pin TP8 1 name 1 unit 1 net /SIG7
+pin TP8 1 type = passive @ sch test-7_small_and_close_points.kicad_sch
+pin TP9 1 name 1 unit 1 net /SIG9
+pin TP9 1 type = passive @ sch test-7_small_and_close_points.kicad_sch
+pin TP10 1 name 1 unit 1 net /SIG10
+pin TP10 1 type = passive @ sch test-7_small_and_close_points.kicad_sch
+sheet / name "" file test-7_small_and_close_points.kicad_sch uuid /
+source file test-7_small_and_close_points.kicad_pcb
+source file test-7_small_and_close_points.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:TestPoint description "test point"
+symbol Connector:TestPoint field Description "test point"
+symbol Connector:TestPoint field Reference TP
+symbol Connector:TestPoint field Value TestPoint
+symbol Connector:TestPoint hash 456cfa667c76b537
+symbol Connector:TestPoint pin 1 unit 1 body 1 name 1 type passive style line
+symbol Connector:TestPoint units 1

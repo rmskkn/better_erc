@@ -6,5 +6,6 @@ name = "SN75176B"
 match = ["SN65176B*", "SN75176B*"]
 
 [part.figures]
+bus_short_current = { max = 0.25, doc = "SLLS101I driver electrical characteristics p. 5, -7 V to 12 V" }
 receiver_threshold = { max = 0.2, doc = "SLLS101I receiver electrical characteristics p. 6" }
 unit_load = { max = 1.0, doc = "SLLS101I receiver electrical characteristics p. 6, line input current 1 mA at 12 V" }

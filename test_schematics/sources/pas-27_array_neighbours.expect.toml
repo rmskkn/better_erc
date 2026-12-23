@@ -1,0 +1,136 @@
+# What better_erc finds on pas-27_array_neighbours.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BKF-2"
+subjects = ["net +3V3", "net +5V"]
+confidence = "estimate"
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board pas-27_array_neighbours"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /NRST", "pin U1.3"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST", "pin U1.3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V6_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +60V"]
+
+[[finding]]
+check = "DBG-6"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW_U2", "part U2"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW_U3", "part U3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /FB2", "pin U2.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /FB3", "pin U3.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /NRST", "pin U1.3"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +1V6"]
+
+[[finding]]
+check = "PAS-27"
+subjects = ["part RN1"]
+confidence = "estimate"
+
+[[finding]]
+check = "PAS-27"
+subjects = ["part RN2"]
+confidence = "estimate"
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J2.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J3.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J2.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J2.1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +5V", "part J2", "part U2", "part U3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V6"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V6_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +60V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /NRST"]

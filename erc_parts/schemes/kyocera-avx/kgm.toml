@@ -1,0 +1,83 @@
+# KYOCERA AVX KGM: general purpose multilayer ceramic capacitors, 01005 to 2225, X7R and C0G.
+# Not covered yet: the X5R, X6S and X7S data sheets.
+[scheme]
+id = "kyocera-avx.kgm"
+version = 1
+maker = "KYOCERA AVX Components Corporation"
+aliases = ["KYOCERA AVX", "Kyocera AVX", "AVX", "AVX Corporation"]
+class = "capacitor.ceramic"
+title = "KYOCERA AVX KGM general purpose MLCC"
+sources = [
+  { doc = "KYOCERA AVX data sheet: X7R dielectric, KGM series", url = "https://datasheets.kyocera-avx.com/KGM_X7R.pdf", fetched = "2026-12-23", pages = "1", note = "TDS-SMDMLCC-0038 Rev 13" },
+  { doc = "KYOCERA AVX data sheet: C0G (NP0) dielectric, KGM series", url = "https://datasheets.kyocera-avx.com/C0GNP0-KGM.pdf", fetched = "2026-12-23", pages = "1", note = "Rev 7" },
+]
+min_stem = "size"
+
+[implies]
+technology = "mlcc"
+series = "KGM"
+
+[[segment]]
+name = "series"
+literal = "KGM"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 1"
+table = { "02" = "01005", "03" = "0201", "05" = "0402", "15" = "0603", "21" = "0805", "31" = "1206", "32" = "1210", "43" = "1812", "44" = "1825", "55" = "2220", "56" = "2225" }
+
+[[segment]]
+name = "thickness"
+note = "p. 1: see the capacitance chart"
+free = { chars = "A-Z", len = 1 }
+
+[[segment]]
+name = "dielectric"
+param = "dielectric"
+note = "p. 1"
+table = { "R7" = "X7R", CG = "C0G" }
+
+[[segment]]
+name = "voltage"
+param = "rated_voltage"
+note = "p. 1; 2J in the C0G ratings"
+table = { "0G" = "4V", "0J" = "6.3V", "1A" = "10V", "1C" = "16V", "1E" = "25V", "1H" = "50V", "2A" = "100V", "2D" = "200V", "2E" = "250V", "2H" = "500V", "2J" = "630V" }
+
+[[segment]]
+name = "capacitance"
+param = "capacitance"
+note = "p. 1"
+code = "eia3"
+unit = "pF"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 1"
+table = { B = "±0.1pF", C = "±0.25pF", D = "±0.5pF", F = "±1%", G = "±2%", J = "±5%", K = "±10%", M = "±20%" }
+
+[[segment]]
+name = "packing"
+note = "p. 1"
+table = { H = "paper, embossed; the reel depends on the size", N = "paper, embossed; the reel depends on the size", T = "paper, embossed; the reel depends on the size", U = "paper, embossed; the reel depends on the size", M = "paper, embossed; the reel depends on the size", L = "paper, embossed; the reel depends on the size", V = "paper, embossed; the reel depends on the size", S = "paper, embossed; the reel depends on the size" }
+
+[[example]]
+mpn = "KGM05AR71C103KH"
+params = { case_eia = "0402", dielectric = "X7R", rated_voltage = "16V", capacitance = "10nF", tolerance = "±10%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "KGM21AR72A104KU"
+params = { case_eia = "0805", dielectric = "X7R", rated_voltage = "100V", capacitance = "100nF", tolerance = "±10%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "KGM05ACG1H120JN"
+params = { case_eia = "0402", dielectric = "C0G", rated_voltage = "50V", capacitance = "12pF", tolerance = "±5%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "KGM21ACG2J102FL"
+params = { case_eia = "0805", dielectric = "C0G", rated_voltage = "630V", capacitance = "1nF", tolerance = "±1%" }
+source = "C0G data sheet p. 1, how to order"

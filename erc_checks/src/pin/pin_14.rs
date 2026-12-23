@@ -14,7 +14,7 @@ use std::collections::BTreeSet;
 
 pub struct Pin14;
 
-static META: CheckMeta = CheckMeta {
+pub(crate) static META: CheckMeta = CheckMeta {
     id: "PIN-14",
     category: "PIN",
     severity: Severity::Warning,
@@ -103,7 +103,7 @@ pub(super) fn stated(cx: &Ctx, part: PartId, key: &str) -> Provenance {
 }
 
 /// Whether a switch, a clamp or a part of no known kind on the nets of an input may keep its voltage in bounds
-fn guarded(cx: &Ctx, input: &PowerInput) -> bool {
+pub(crate) fn guarded(cx: &Ctx, input: &PowerInput) -> bool {
     let nets: Vec<NetId> = input.reached.keys().copied().collect();
     net_parts(cx.board(), &nets)
         .into_iter()
@@ -121,14 +121,14 @@ fn guarded(cx: &Ctx, input: &PowerInput) -> bool {
 }
 
 /// Why an input rings when power is applied
-struct Rings {
-    how: String,
-    fact: (&'static str, String, Provenance),
+pub(crate) struct Rings {
+    pub(crate) how: String,
+    pub(crate) fact: (&'static str, String, Provenance),
 }
 
 /// What the project says of the connector, else what its kind says. A battery is not plugged in live without a
 /// statement, and a USB cable's supply rises under the control of its host.
-fn rings(cx: &Ctx, input: &PowerInput) -> Option<Rings> {
+pub(crate) fn rings(cx: &Ctx, input: &PowerInput) -> Option<Rings> {
     if input.kind == InputKind::Battery {
         return None;
     }
@@ -184,7 +184,7 @@ fn undamped(cx: &Ctx, input: &PowerInput) -> Option<BTreeSet<PartId>> {
 }
 
 /// Whether a small resistor in series with a capacitor leads from `net` to ground
-fn snubbed(cx: &Ctx, net: NetId) -> bool {
+pub(crate) fn snubbed(cx: &Ctx, net: NetId) -> bool {
     let damping_max = cx.param(&META, "damping_max");
     cx.conduction().edges_at(net).any(|e| {
         let far = e.far(net);
@@ -195,12 +195,12 @@ fn snubbed(cx: &Ctx, net: NetId) -> bool {
 }
 
 /// The supply pin behind an input that stands the least
-struct Weakest {
-    pin: PinId,
-    limit: Fact<f64>,
+pub(crate) struct Weakest {
+    pub(crate) pin: PinId,
+    pub(crate) limit: Fact<f64>,
 }
 
-fn weakest(cx: &Ctx, input: &PowerInput) -> Option<Weakest> {
+pub(crate) fn weakest(cx: &Ctx, input: &PowerInput) -> Option<Weakest> {
     let limits = input
         .reached
         .keys()

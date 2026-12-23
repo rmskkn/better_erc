@@ -1,0 +1,49 @@
+# What better_erc finds on lay-4_split_power_plane.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lay-4_split_power_plane"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "LAY-21"
+subjects = ["board lay-4_split_power_plane"]
+
+[[finding]]
+check = "LAY-4"
+subjects = ["board lay-4_split_power_plane"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part J1", "part J2", "part J3", "part J4", "part J5", "part J6"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part J1", "part J2", "part J3", "part J4", "part J5", "part J6"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /+3V3", "pin J1.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /+5V", "pin J2.1"]

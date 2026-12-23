@@ -6,6 +6,7 @@ name = "TCAN1042-Q1"
 match = ["TCAN1042*Q1"]
 
 [part.figures]
+bus_short_current = { max = 0.1, doc = "SLLSES9D electrical characteristics p. 10, dominant, -5 V to 40 V" }
 data_rate_max = { max = 2e6, doc = "SLLSES9D features p. 1" }
 
 [[part.variant]]

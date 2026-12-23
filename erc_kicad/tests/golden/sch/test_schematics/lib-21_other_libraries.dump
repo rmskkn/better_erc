@@ -1,0 +1,154 @@
+board lib-21_other_libraries
+label / local A1 at 50.8,44.45 net /A1
+label / local A1 at 55.88,101.6 net /A1
+label / local A1 at 106.68,101.6 net /A1
+label / local B1 at 50.8,57.15 net /B1
+label / local B1 at 76.2,44.45 net /B1
+label / local C1 at 76.2,57.15 net /C1
+label / local C1 at 101.6,44.45 net /C1
+label / local D1 at 101.6,57.15 net /D1
+label / local D1 at 127,44.45 net /D1
+label / local E1 at 127,57.15 net /E1
+label / local E1 at 152.4,44.45 net /E1
+label / local F1 at 55.88,104.14 net /F1
+label / local F1 at 106.68,104.14 net /F1
+label / local F1 at 152.4,57.15 net /F1
+net /A1 class = Default @ sch lib-21_other_libraries.kicad_sch note "effective net class"
+net /A1 kind named
+net /B1 class = Default @ sch lib-21_other_libraries.kicad_sch note "effective net class"
+net /B1 kind named
+net /C1 class = Default @ sch lib-21_other_libraries.kicad_sch note "effective net class"
+net /C1 kind named
+net /D1 class = Default @ sch lib-21_other_libraries.kicad_sch note "effective net class"
+net /D1 kind named
+net /E1 class = Default @ sch lib-21_other_libraries.kicad_sch note "effective net class"
+net /E1 kind named
+net /F1 class = Default @ sch lib-21_other_libraries.kicad_sch note "effective net class"
+net /F1 kind named
+part J1 field Footprint = Own_Connector:PinHeader_1x02_P2.54mm_Vertical @ sch lib-21_other_libraries.kicad_sch
+part J1 field Value = Conn_01x02 @ sch lib-21_other_libraries.kicad_sch
+part J1 flag dnp = no @ sch lib-21_other_libraries.kicad_sch
+part J1 flag exclude_from_sim = no @ sch lib-21_other_libraries.kicad_sch
+part J1 flag in_bom = yes @ sch lib-21_other_libraries.kicad_sch
+part J1 flag on_board = yes @ sch lib-21_other_libraries.kicad_sch
+part J1 lib Connector:Conn_01x02 sheet / symbol Connector:Conn_01x02
+part J1 unit 1 sheet / uuid 1b210000-0000-4000-8000-000000000037 line 119 at 63.5,101.6 rot 0
+part J1 value = text Conn_01x02 @ sch lib-21_other_libraries.kicad_sch note "from the Value field"
+part J2 field Footprint = Headers:PinHeader_1x02_P2.54mm_Vertical @ sch lib-21_other_libraries.kicad_sch
+part J2 field Value = Conn_01x02 @ sch lib-21_other_libraries.kicad_sch
+part J2 flag dnp = no @ sch lib-21_other_libraries.kicad_sch
+part J2 flag exclude_from_sim = no @ sch lib-21_other_libraries.kicad_sch
+part J2 flag in_bom = yes @ sch lib-21_other_libraries.kicad_sch
+part J2 flag on_board = yes @ sch lib-21_other_libraries.kicad_sch
+part J2 lib Own_Connector:Conn_01x02 sheet / symbol Own_Connector:Conn_01x02
+part J2 unit 1 sheet / uuid 1b210000-0000-4000-8000-000000000044 line 126 at 114.3,101.6 rot 0
+part J2 value = text Conn_01x02 @ sch lib-21_other_libraries.kicad_sch note "from the Value field"
+part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lib-21_other_libraries.kicad_sch
+part R1 field Value = 10k @ sch lib-21_other_libraries.kicad_sch
+part R1 flag dnp = no @ sch lib-21_other_libraries.kicad_sch
+part R1 flag exclude_from_sim = no @ sch lib-21_other_libraries.kicad_sch
+part R1 flag in_bom = yes @ sch lib-21_other_libraries.kicad_sch
+part R1 flag on_board = yes @ sch lib-21_other_libraries.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1b210000-0000-4000-8000-000000000002 line 84 at 50.8,50.8 rot 0
+part R1 value = text 10k @ sch lib-21_other_libraries.kicad_sch note "from the Value field"
+part R2 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lib-21_other_libraries.kicad_sch
+part R2 field Value = 10k @ sch lib-21_other_libraries.kicad_sch
+part R2 flag dnp = no @ sch lib-21_other_libraries.kicad_sch
+part R2 flag exclude_from_sim = no @ sch lib-21_other_libraries.kicad_sch
+part R2 flag in_bom = yes @ sch lib-21_other_libraries.kicad_sch
+part R2 flag on_board = yes @ sch lib-21_other_libraries.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 1b210000-0000-4000-8000-000000000009 line 91 at 76.2,50.8 rot 0
+part R2 value = text 10k @ sch lib-21_other_libraries.kicad_sch note "from the Value field"
+part R3 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lib-21_other_libraries.kicad_sch
+part R3 field Value = 10k @ sch lib-21_other_libraries.kicad_sch
+part R3 flag dnp = no @ sch lib-21_other_libraries.kicad_sch
+part R3 flag exclude_from_sim = no @ sch lib-21_other_libraries.kicad_sch
+part R3 flag in_bom = yes @ sch lib-21_other_libraries.kicad_sch
+part R3 flag on_board = yes @ sch lib-21_other_libraries.kicad_sch
+part R3 lib Own_Device:R sheet / symbol Own_Device:R
+part R3 unit 1 sheet / uuid 1b210000-0000-4000-8000-000000000016 line 98 at 101.6,50.8 rot 0
+part R3 value = text 10k @ sch lib-21_other_libraries.kicad_sch note "from the Value field"
+part R4 field Footprint = Own_Resistor:R_0603 @ sch lib-21_other_libraries.kicad_sch
+part R4 field Value = 10k @ sch lib-21_other_libraries.kicad_sch
+part R4 flag dnp = no @ sch lib-21_other_libraries.kicad_sch
+part R4 flag exclude_from_sim = no @ sch lib-21_other_libraries.kicad_sch
+part R4 flag in_bom = yes @ sch lib-21_other_libraries.kicad_sch
+part R4 flag on_board = yes @ sch lib-21_other_libraries.kicad_sch
+part R4 lib Own_Device:R sheet / symbol Own_Device:R
+part R4 unit 1 sheet / uuid 1b210000-0000-4000-8000-000000000023 line 105 at 127,50.8 rot 0
+part R4 value = text 10k @ sch lib-21_other_libraries.kicad_sch note "from the Value field"
+part R5 field Footprint = R_0603 @ sch lib-21_other_libraries.kicad_sch
+part R5 field Value = 10k @ sch lib-21_other_libraries.kicad_sch
+part R5 flag dnp = no @ sch lib-21_other_libraries.kicad_sch
+part R5 flag exclude_from_sim = no @ sch lib-21_other_libraries.kicad_sch
+part R5 flag in_bom = yes @ sch lib-21_other_libraries.kicad_sch
+part R5 flag on_board = yes @ sch lib-21_other_libraries.kicad_sch
+part R5 lib Own_Device:R sheet / symbol Own_Device:R
+part R5 unit 1 sheet / uuid 1b210000-0000-4000-8000-000000000030 line 112 at 152.4,50.8 rot 0
+part R5 value = text 10k @ sch lib-21_other_libraries.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net /A1
+pin J1 1 type = passive @ sch lib-21_other_libraries.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /F1
+pin J1 2 type = passive @ sch lib-21_other_libraries.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /A1
+pin J2 1 type = passive @ sch lib-21_other_libraries.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /F1
+pin J2 2 type = passive @ sch lib-21_other_libraries.kicad_sch
+pin R1 1 name "" unit 1 net /A1
+pin R1 1 type = passive @ sch lib-21_other_libraries.kicad_sch
+pin R1 2 name "" unit 1 net /B1
+pin R1 2 type = passive @ sch lib-21_other_libraries.kicad_sch
+pin R2 1 name "" unit 1 net /B1
+pin R2 1 type = passive @ sch lib-21_other_libraries.kicad_sch
+pin R2 2 name "" unit 1 net /C1
+pin R2 2 type = passive @ sch lib-21_other_libraries.kicad_sch
+pin R3 1 name "" unit 1 net /C1
+pin R3 1 type = passive @ sch lib-21_other_libraries.kicad_sch
+pin R3 2 name "" unit 1 net /D1
+pin R3 2 type = passive @ sch lib-21_other_libraries.kicad_sch
+pin R4 1 name "" unit 1 net /D1
+pin R4 1 type = passive @ sch lib-21_other_libraries.kicad_sch
+pin R4 2 name "" unit 1 net /E1
+pin R4 2 type = passive @ sch lib-21_other_libraries.kicad_sch
+pin R5 1 name "" unit 1 net /E1
+pin R5 1 type = passive @ sch lib-21_other_libraries.kicad_sch
+pin R5 2 name "" unit 1 net /F1
+pin R5 2 type = passive @ sch lib-21_other_libraries.kicad_sch
+sheet / name "" file lib-21_other_libraries.kicad_sch uuid /
+source file lib-21_other_libraries.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:Conn_01x02 description "Pin header"
+symbol Connector:Conn_01x02 field Description "Pin header"
+symbol Connector:Conn_01x02 field Reference J
+symbol Connector:Conn_01x02 field Value Conn_01x02
+symbol Connector:Conn_01x02 hash fd6ccb6da510cd66
+symbol Connector:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector:Conn_01x02 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Own_Connector:Conn_01x02 description "Pin header"
+symbol Own_Connector:Conn_01x02 field Description "Pin header"
+symbol Own_Connector:Conn_01x02 field Reference J
+symbol Own_Connector:Conn_01x02 field Value Conn_01x02
+symbol Own_Connector:Conn_01x02 hash 599b33e8135123b1
+symbol Own_Connector:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Own_Connector:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Own_Connector:Conn_01x02 units 1
+symbol Own_Device:R description Resistor
+symbol Own_Device:R field Description Resistor
+symbol Own_Device:R field Reference R
+symbol Own_Device:R field Value R
+symbol Own_Device:R hash 20e4feff8d9d073e
+symbol Own_Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Own_Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Own_Device:R units 1

@@ -1,5 +1,6 @@
 [docs]
 DS13560 = "STMicroelectronics STM32G0B1, DS13560 Rev. 6"
+ES0548 = "STMicroelectronics STM32G0B1xB/xC/xE device errata, ES0548 Rev 4, September 2026"
 
 [[part]]
 name = "STM32G0B1"
@@ -10,8 +11,12 @@ adc_in_max = { max = 4.0, doc = "DS13560 table 21 p. 66, note 3" }
 adc_sample_cap = { typ = 5e-12, doc = "DS13560 table 63 p. 100" }
 adc_source_ohms = { max = 50e3, doc = "DS13560 table 64 p. 102, 12 bits, 160.5 cycles at 35 MHz" }
 clock_error_can = { max = 0.02, doc = "DS13560 table 44 p. 86, drift over temperature" }
+dac_load_cap = { max = 50e-12, doc = "DS13560 table 66 p. 107, buffer on" }
+dac_load_ohms = { min = 5e3, doc = "DS13560 table 66 p. 107, buffer on, to ground; 25 kΩ to the supply" }
+dac_out_ohms = { min = 9.6e3, typ = 11.7e3, max = 13.8e3, doc = "DS13560 table 66 p. 107, buffer off" }
 frequency_in = { min = 4e6, max = 48e6, doc = "DS13560 table 42 p. 83" }
 low_speed_gm_crit = { min = 0.5e-6, max = 2.7e-6, doc = "DS13560 table 43 p. 85, low to high drive" }
+osc_gm_crit = { max = 1.5e-3, doc = "DS13560 table 42 p. 83, at startup" }
 reset_delay = { typ = 250e-6, max = 400e-6, doc = "DS13560 table 26 p. 68, tRSTTEMPO" }
 usb_pull_up = { typ = 0.0, doc = "DS13560 table 80 p. 123, embedded" }
 usb_series_resistor = { typ = 0.0, doc = "DS13560 table 80 note 4 p. 123, matching impedance embedded" }
@@ -23,6 +28,11 @@ names = ["VDD", "VDD/VDDA", "VDDIO2", "VBAT"]
 abs_max = { volts = 4.0 }
 operating_max = { volts = 3.6 }
 doc = "DS13560 table 21 p. 66, table 24 p. 67"
+
+[[part.pin]]
+names = ["VBAT"]
+backup_current = { typ = 210e-9, doc = "DS13560 table 35 p. 76, 3.0 V, 25 °C, RTC on a low-speed crystal" }
+doc = "DS13560 table 35 p. 76"
 
 [[part.pin]]
 names = ["VREF+"]
@@ -110,3 +120,10 @@ vih = { of_supply = 0.7 }
 vil = { of_supply = 0.3 }
 pull = { side = "up", ohms = { min = 25e3, typ = 40e3, max = 55e3, doc = "DS13560 table 60 p. 99" }, doc = "DS13560 table 60 p. 99" }
 doc = "DS13560 table 60 p. 98"
+
+[[part.erratum]]
+id = "2.2.6"
+when = { beside_crystal = { crystal = ["PC14", "PC15"], signal = ["PC13"] } }
+effect = "each edge on it disturbs the 32 kHz oscillator, and the clock runs wrong"
+fix = "a signal on it that keeps its level while the crystal runs, or another pin for the signal"
+doc = "ES0548 section 2.2.6 p. 6"

@@ -1,0 +1,153 @@
+board lay-23_silk_print
+fp C1 gfx F.SilkS width 0.12 line 119.7,102.3 120.3,102.3
+fp C1 gfx F.SilkS width 0.12 line 119.7,103.7 120.3,103.7
+fp C1 lib Fixture:C_0603 value 100nF side front at 120,103 rot 0 mount smd
+fp C1 text F.Fab 100nF at 120,105.5 size 1
+fp C1 text F.SilkS C1 at 120,104.8 size 1
+fp C2 gfx F.SilkS width 0.12 line 134.7,102.3 135.3,102.3
+fp C2 gfx F.SilkS width 0.12 line 134.7,103.7 135.3,103.7
+fp C2 lib Fixture:C_0603 value 100nF side front at 135,103 rot 0 mount smd
+fp C2 text F.Fab 100nF at 135,105.5 size 1
+fp C2 text F.SilkS C2 at 135,104.8 size 1
+fp R1 gfx F.SilkS width 0.12 line 103.8,100 106.2,100
+fp R1 lib Fixture:R_0603_SilkAcross value 10k side front at 105,100 rot 0 mount smd
+fp R1 text F.Fab 10k at 105,102.5 size 1
+fp R1 text F.SilkS R1 at 105,98.4 size 1
+fp R2 gfx F.SilkS width 0.12 line 119.575,100 120.425,100
+fp R2 lib Fixture:R_0603 value 10k side front at 120,100 rot 0 mount smd
+fp R2 text F.Fab 10k at 120,102.5 size 1
+fp R2 text F.SilkS R2 at 119.175,103 size 1
+fp R3 gfx F.SilkS width 0.12 line 134.575,100 135.425,100
+fp R3 lib Fixture:R_0603 value 10k side front at 135,100 rot 0 mount smd
+fp R3 text F.Fab 10k at 135,102.5 size 1
+fp R3 text F.SilkS R3 at 135,98.4 size 1
+layer 0 F.Cu signal
+layer 31 B.Cu signal
+layer 36 B.SilkS user user B.Silkscreen
+layer 37 F.SilkS user user F.Silkscreen
+layer 38 B.Mask user
+layer 39 F.Mask user
+layer 41 Cmts.User user user User.Comments
+layer 44 Edge.Cuts user
+layer 49 F.Fab user
+layout file lay-23_silk_print.kicad_pcb
+net unconnected-(C1-Pad1) class = Default @ sch lay-23_silk_print.kicad_sch note "effective net class"
+net unconnected-(C1-Pad1) kind unconnected
+net unconnected-(C1-Pad2) class = Default @ sch lay-23_silk_print.kicad_sch note "effective net class"
+net unconnected-(C1-Pad2) kind unconnected
+net unconnected-(C2-Pad1) class = Default @ sch lay-23_silk_print.kicad_sch note "effective net class"
+net unconnected-(C2-Pad1) kind unconnected
+net unconnected-(C2-Pad2) class = Default @ sch lay-23_silk_print.kicad_sch note "effective net class"
+net unconnected-(C2-Pad2) kind unconnected
+net unconnected-(R1-Pad1) class = Default @ sch lay-23_silk_print.kicad_sch note "effective net class"
+net unconnected-(R1-Pad1) kind unconnected
+net unconnected-(R1-Pad2) class = Default @ sch lay-23_silk_print.kicad_sch note "effective net class"
+net unconnected-(R1-Pad2) kind unconnected
+net unconnected-(R2-Pad1) class = Default @ sch lay-23_silk_print.kicad_sch note "effective net class"
+net unconnected-(R2-Pad1) kind unconnected
+net unconnected-(R2-Pad2) class = Default @ sch lay-23_silk_print.kicad_sch note "effective net class"
+net unconnected-(R2-Pad2) kind unconnected
+net unconnected-(R3-Pad1) class = Default @ sch lay-23_silk_print.kicad_sch note "effective net class"
+net unconnected-(R3-Pad1) kind unconnected
+net unconnected-(R3-Pad2) class = Default @ sch lay-23_silk_print.kicad_sch note "effective net class"
+net unconnected-(R3-Pad2) kind unconnected
+pad C1 1 kind smd shape rect at 119.175,103 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad C1 2 kind smd shape rect at 120.825,103 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad C2 1 kind smd shape rect at 134.175,103 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad C2 2 kind smd shape rect at 135.825,103 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad R1 1 kind smd shape rect at 104.175,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad R1 2 kind smd shape rect at 105.825,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad R2 1 kind smd shape rect at 119.175,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad R2 2 kind smd shape rect at 120.825,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad R3 1 kind smd shape rect at 134.175,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad R3 2 kind smd shape rect at 135.825,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+part C1 field Footprint = Fixture:C_0603 @ sch lay-23_silk_print.kicad_sch
+part C1 field Value = 100nF @ sch lay-23_silk_print.kicad_sch
+part C1 flag dnp = no @ sch lay-23_silk_print.kicad_sch
+part C1 flag exclude_from_sim = no @ sch lay-23_silk_print.kicad_sch
+part C1 flag in_bom = yes @ sch lay-23_silk_print.kicad_sch
+part C1 flag on_board = yes @ sch lay-23_silk_print.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 1a230000-0000-4000-8000-000000000029 line 49 at 142.24,50.8 rot 0
+part C1 value = qty 0.0000001 F @ sch lay-23_silk_print.kicad_sch note "from the Value field"
+part C2 field Footprint = Fixture:C_0603 @ sch lay-23_silk_print.kicad_sch
+part C2 field Value = 100nF @ sch lay-23_silk_print.kicad_sch
+part C2 flag dnp = no @ sch lay-23_silk_print.kicad_sch
+part C2 flag exclude_from_sim = no @ sch lay-23_silk_print.kicad_sch
+part C2 flag in_bom = yes @ sch lay-23_silk_print.kicad_sch
+part C2 flag on_board = yes @ sch lay-23_silk_print.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 1a230000-0000-4000-8000-000000000039 line 56 at 172.72,50.8 rot 0
+part C2 value = qty 0.0000001 F @ sch lay-23_silk_print.kicad_sch note "from the Value field"
+part R1 field Footprint = Fixture:R_0603_SilkAcross @ sch lay-23_silk_print.kicad_sch
+part R1 field Value = 10k @ sch lay-23_silk_print.kicad_sch
+part R1 flag dnp = no @ sch lay-23_silk_print.kicad_sch
+part R1 flag exclude_from_sim = no @ sch lay-23_silk_print.kicad_sch
+part R1 flag in_bom = yes @ sch lay-23_silk_print.kicad_sch
+part R1 flag on_board = yes @ sch lay-23_silk_print.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1a230000-0000-4000-8000-000000000002 line 28 at 50.8,50.8 rot 0
+part R1 value = text 10k @ sch lay-23_silk_print.kicad_sch note "from the Value field"
+part R2 field Footprint = Fixture:R_0603 @ sch lay-23_silk_print.kicad_sch
+part R2 field Value = 10k @ sch lay-23_silk_print.kicad_sch
+part R2 flag dnp = no @ sch lay-23_silk_print.kicad_sch
+part R2 flag exclude_from_sim = no @ sch lay-23_silk_print.kicad_sch
+part R2 flag in_bom = yes @ sch lay-23_silk_print.kicad_sch
+part R2 flag on_board = yes @ sch lay-23_silk_print.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 1a230000-0000-4000-8000-000000000011 line 35 at 81.28,50.8 rot 0
+part R2 value = text 10k @ sch lay-23_silk_print.kicad_sch note "from the Value field"
+part R3 field Footprint = Fixture:R_0603 @ sch lay-23_silk_print.kicad_sch
+part R3 field Value = 10k @ sch lay-23_silk_print.kicad_sch
+part R3 flag dnp = no @ sch lay-23_silk_print.kicad_sch
+part R3 flag exclude_from_sim = no @ sch lay-23_silk_print.kicad_sch
+part R3 flag in_bom = yes @ sch lay-23_silk_print.kicad_sch
+part R3 flag on_board = yes @ sch lay-23_silk_print.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 1a230000-0000-4000-8000-000000000020 line 42 at 111.76,50.8 rot 0
+part R3 value = text 10k @ sch lay-23_silk_print.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net unconnected-(C1-Pad1)
+pin C1 1 type = passive @ sch lay-23_silk_print.kicad_sch
+pin C1 2 name "" unit 1 net unconnected-(C1-Pad2)
+pin C1 2 type = passive @ sch lay-23_silk_print.kicad_sch
+pin C2 1 name "" unit 1 net unconnected-(C2-Pad1)
+pin C2 1 type = passive @ sch lay-23_silk_print.kicad_sch
+pin C2 2 name "" unit 1 net unconnected-(C2-Pad2)
+pin C2 2 type = passive @ sch lay-23_silk_print.kicad_sch
+pin R1 1 name "" unit 1 net unconnected-(R1-Pad1)
+pin R1 1 type = passive @ sch lay-23_silk_print.kicad_sch
+pin R1 2 name "" unit 1 net unconnected-(R1-Pad2)
+pin R1 2 type = passive @ sch lay-23_silk_print.kicad_sch
+pin R2 1 name "" unit 1 net unconnected-(R2-Pad1)
+pin R2 1 type = passive @ sch lay-23_silk_print.kicad_sch
+pin R2 2 name "" unit 1 net unconnected-(R2-Pad2)
+pin R2 2 type = passive @ sch lay-23_silk_print.kicad_sch
+pin R3 1 name "" unit 1 net unconnected-(R3-Pad1)
+pin R3 1 type = passive @ sch lay-23_silk_print.kicad_sch
+pin R3 2 name "" unit 1 net unconnected-(R3-Pad2)
+pin R3 2 type = passive @ sch lay-23_silk_print.kicad_sch
+sheet / name "" file lay-23_silk_print.kicad_sch uuid /
+source file lay-23_silk_print.kicad_pcb
+source file lay-23_silk_print.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+text B.SilkS BOTTOM at 105,115 size 1
+text B.SilkS MIRRORED at 120,115 size 1 mirrored
+text F.Fab DRAWING at 120,110 size 0.7
+text F.SilkS "INPUT 24V" at 105,110 size 0.7

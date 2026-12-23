@@ -1,0 +1,14 @@
+# Serial ATA signal connector, 7 pins. Source: PICMG, "COM Express Carrier Board Design Guide", rev. 2.0, 6 Dec 2013,
+# section 2.10.1, table 25 (Serial ATA Connector Pin-out), p. 87.
+# Named from the host's side: the host sends on TX. A device sends on pins 5 and 6 instead, on contacts of the same
+# polarity, so the direction is not fixed here and the pins are passive.
+description = "Serial ATA signal connector, 7-pin, named from the host's side"
+
+[pins]
+"1" = { role = "ground", signal = "GND" }
+"2" = { role = "passive", signal = "TX+" }
+"3" = { role = "passive", signal = "TX-" }
+"4" = { role = "ground", signal = "GND" }
+"5" = { role = "passive", signal = "RX-" }
+"6" = { role = "passive", signal = "RX+" }
+"7" = { role = "ground", signal = "GND" }

@@ -61,4 +61,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:cbc72b8d9aa9d53a
 ```
 
+PIN-15 also fires on the test schematics of other checks: `pin-7_fuse_load`.
+
 <!-- berc:generated-end -->

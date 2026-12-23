@@ -1,0 +1,600 @@
+board pas-25_shunt_technology
+label / local CS6 at 33.02,71.12 net /CS6
+label / local CS6 at 187.96,87.63 net /CS6
+label / local CS6 at 215.9,66.04 net /CS6
+label / local GATE6 at 33.02,68.58 net /GATE6
+label / local GATE6 at 215.9,63.5 net /GATE6
+label / local IN1 at 20.32,87.63 net /IN1
+label / local IN1 at 215.9,25.4 net /IN1
+label / local IN1 at 276.86,25.4 net /IN1
+label / local IN2 at 33.02,40.64 net /IN2
+label / local IN2 at 48.26,87.63 net /IN2
+label / local IN2 at 337.82,25.4 net /IN2
+label / local IN3 at 76.2,87.63 net /IN3
+label / local IN3 at 93.98,40.64 net /IN3
+label / local IN3 at 215.9,40.64 net /IN3
+label / local IN4 at 104.14,87.63 net /IN4
+label / local IN4 at 276.86,48.26 net /IN4
+label / local IN4 at 337.82,40.64 net /IN4
+label / local IN5 at 154.94,53.34 net /IN5
+label / local IN5 at 337.82,55.88 net /IN5
+label / local ISENSE1 at 154.94,30.48 net /ISENSE1
+label / local ISENSE1 at 276.86,30.48 net /ISENSE1
+label / local ISENSE2 at 33.02,45.72 net /ISENSE2
+label / local ISENSE2 at 154.94,33.02 net /ISENSE2
+label / local ISENSE3 at 154.94,35.56 net /ISENSE3
+label / local ISENSE3 at 215.9,45.72 net /ISENSE3
+label / local ISENSE4 at 154.94,38.1 net /ISENSE4
+label / local ISENSE4 at 276.86,53.34 net /ISENSE4
+label / local ISENSE5 at 93.98,60.96 net /ISENSE5
+label / local ISENSE5 at 154.94,40.64 net /ISENSE5
+label / local KELVIN5_N at 93.98,58.42 net /KELVIN5_N
+label / local KELVIN5_N at 337.82,60.96 net /KELVIN5_N
+label / local KELVIN5_P at 93.98,55.88 net /KELVIN5_P
+label / local KELVIN5_P at 337.82,58.42 net /KELVIN5_P
+label / local LOAD1 at 20.32,100.33 net /LOAD1
+label / local LOAD1 at 215.9,27.94 net /LOAD1
+label / local LOAD1 at 276.86,27.94 net /LOAD1
+label / local LOAD2 at 33.02,43.18 net /LOAD2
+label / local LOAD2 at 48.26,100.33 net /LOAD2
+label / local LOAD2 at 337.82,27.94 net /LOAD2
+label / local LOAD3 at 76.2,100.33 net /LOAD3
+label / local LOAD3 at 93.98,43.18 net /LOAD3
+label / local LOAD3 at 215.9,43.18 net /LOAD3
+label / local LOAD4 at 104.14,100.33 net /LOAD4
+label / local LOAD4 at 276.86,50.8 net /LOAD4
+label / local LOAD4 at 337.82,43.18 net /LOAD4
+label / local LOAD5 at 154.94,55.88 net /LOAD5
+label / local LOAD5 at 337.82,63.5 net /LOAD5
+label / local SW6 at 132.08,100.33 net /SW6
+label / local SW6 at 160.02,100.33 net /SW6
+label / local SW6 at 215.9,68.58 net /SW6
+label / power +3V3 at 33.02,25.4 net +3V3
+label / power +3V3 at 33.02,48.26 net +3V3
+label / power +3V3 at 93.98,63.5 net +3V3
+label / power +3V3 at 154.94,25.4 net +3V3
+label / power +3V3 at 215.9,48.26 net +3V3
+label / power +3V3 at 276.86,33.02 net +3V3
+label / power +3V3 at 276.86,55.88 net +3V3
+label / power +12V at 33.02,63.5 net +12V
+label / power +12V at 93.98,25.4 net +12V
+label / power +12V at 132.08,87.63 net +12V
+label / power +24V at 160.02,87.63 net +24V
+label / power +24V at 215.9,87.63 net +24V
+label / power GND at 33.02,27.94 net GND
+label / power GND at 33.02,50.8 net GND
+label / power GND at 33.02,66.04 net GND
+label / power GND at 93.98,27.94 net GND
+label / power GND at 93.98,66.04 net GND
+label / power GND at 154.94,27.94 net GND
+label / power GND at 187.96,100.33 net GND
+label / power GND at 215.9,50.8 net GND
+label / power GND at 215.9,100.33 net GND
+label / power GND at 276.86,35.56 net GND
+label / power GND at 276.86,58.42 net GND
+net +3V3 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net +3V3 kind power
+net +12V class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net +12V kind power
+net +24V class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net +24V kind power
+net /CS6 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /CS6 kind named
+net /GATE6 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /GATE6 kind named
+net /IN1 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /IN1 kind named
+net /IN2 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /IN2 kind named
+net /IN3 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /IN3 kind named
+net /IN4 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /IN4 kind named
+net /IN5 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /IN5 kind named
+net /ISENSE1 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /ISENSE1 kind named
+net /ISENSE2 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /ISENSE2 kind named
+net /ISENSE3 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /ISENSE3 kind named
+net /ISENSE4 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /ISENSE4 kind named
+net /ISENSE5 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /ISENSE5 kind named
+net /KELVIN5_N class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /KELVIN5_N kind named
+net /KELVIN5_P class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /KELVIN5_P kind named
+net /LOAD1 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /LOAD1 kind named
+net /LOAD2 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /LOAD2 kind named
+net /LOAD3 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /LOAD3 kind named
+net /LOAD4 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /LOAD4 kind named
+net /LOAD5 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /LOAD5 kind named
+net /SW6 class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net /SW6 kind named
+net GND class = Default @ sch pas-25_shunt_technology.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Value = 10u @ sch pas-25_shunt_technology.kicad_sch
+part C1 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part C1 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part C1 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part C1 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000258 line 657 at 215.9,93.98 rot 0
+part C1 value = text 10u @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part D1 field Value = D_Schottky @ sch pas-25_shunt_technology.kicad_sch
+part D1 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part D1 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part D1 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part D1 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part D1 lib Device:D_Schottky sheet / symbol Device:D_Schottky
+part D1 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000242 line 619 at 160.02,93.98 rot 0
+part D1 value = text D_Schottky @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part J1 field Value = Conn_01x02 @ sch pas-25_shunt_technology.kicad_sch
+part J1 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part J1 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part J1 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part J1 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000001 line 170 at 50.8,25.4 rot 0
+part J1 value = text Conn_01x02 @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part J2 field Value = Conn_01x02 @ sch pas-25_shunt_technology.kicad_sch
+part J2 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part J2 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part J2 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part J2 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000010 line 194 at 111.76,25.4 rot 0
+part J2 value = text Conn_01x02 @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part J3 field Value = Conn_01x02 @ sch pas-25_shunt_technology.kicad_sch
+part J3 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part J3 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part J3 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part J3 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000043 line 257 at 233.68,25.4 rot 0
+part J3 value = text Conn_01x02 @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part J4 field Value = Conn_01x02 @ sch pas-25_shunt_technology.kicad_sch
+part J4 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part J4 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part J4 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part J4 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000068 line 302 at 355.6,25.4 rot 0
+part J4 value = text Conn_01x02 @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part J5 field Value = Conn_01x02 @ sch pas-25_shunt_technology.kicad_sch
+part J5 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part J5 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part J5 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part J5 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J5 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000093 line 347 at 111.76,40.64 rot 0
+part J5 value = text Conn_01x02 @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part J6 field Value = Conn_01x02 @ sch pas-25_shunt_technology.kicad_sch
+part J6 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part J6 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part J6 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part J6 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part J6 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J6 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000118 line 392 at 355.6,40.64 rot 0
+part J6 value = text Conn_01x02 @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part J7 field Value = Conn_01x02 @ sch pas-25_shunt_technology.kicad_sch
+part J7 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part J7 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part J7 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part J7 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part J7 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J7 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000143 line 437 at 172.72,53.34 rot 0
+part J7 value = text Conn_01x02 @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part L1 field Value = 10u @ sch pas-25_shunt_technology.kicad_sch
+part L1 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part L1 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part L1 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part L1 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part L1 lib Device:L sheet / symbol Device:L
+part L1 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000234 line 601 at 132.08,93.98 rot 0
+part L1 value = text 10u @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part Q1 field Value = Q_NMOS @ sch pas-25_shunt_technology.kicad_sch
+part Q1 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part Q1 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part Q1 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part Q1 lib Device:Q_NMOS_GSD sheet / symbol Device:Q_NMOS_GSD
+part Q1 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000196 line 531 at 233.68,63.5 rot 0
+part Q1 value = text Q_NMOS @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part R1 field Footprint = Resistor_SMD:R_1206_3216Metric @ sch pas-25_shunt_technology.kicad_sch
+part R1 field Technology = "Thick film" @ sch pas-25_shunt_technology.kicad_sch
+part R1 field Tolerance = 1% @ sch pas-25_shunt_technology.kicad_sch
+part R1 field Value = 50m @ sch pas-25_shunt_technology.kicad_sch
+part R1 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part R1 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part R1 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part R1 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000206 line 546 at 20.32,93.98 rot 0
+part R1 value = text 50m @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part R2 field Footprint = Resistor_SMD:R_2512_6332Metric @ sch pas-25_shunt_technology.kicad_sch
+part R2 field Technology = "Metal strip" @ sch pas-25_shunt_technology.kicad_sch
+part R2 field Tolerance = 1% @ sch pas-25_shunt_technology.kicad_sch
+part R2 field Value = 5m @ sch pas-25_shunt_technology.kicad_sch
+part R2 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part R2 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part R2 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part R2 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000213 line 560 at 48.26,93.98 rot 0
+part R2 value = text 5m @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part R3 field Footprint = Resistor_SMD:R_1206_3216Metric @ sch pas-25_shunt_technology.kicad_sch
+part R3 field Mpn1 = WSL1206R0200FEA @ sch pas-25_shunt_technology.kicad_sch
+part R3 field Mpn2 = RL1206FR-070R02L @ sch pas-25_shunt_technology.kicad_sch
+part R3 field Value = 20m @ sch pas-25_shunt_technology.kicad_sch
+part R3 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part R3 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part R3 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part R3 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000220 line 574 at 76.2,93.98 rot 0
+part R3 value = text 20m @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part R4 field Footprint = Resistor_SMD:R_2512_6332Metric @ sch pas-25_shunt_technology.kicad_sch
+part R4 field Mpn1 = WSL2512R0200FEA @ sch pas-25_shunt_technology.kicad_sch
+part R4 field Value = 20m @ sch pas-25_shunt_technology.kicad_sch
+part R4 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part R4 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part R4 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part R4 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000227 line 588 at 104.14,93.98 rot 0
+part R4 value = text 20m @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part R5 field Technology = "Metal strip" @ sch pas-25_shunt_technology.kicad_sch
+part R5 field Value = 2m @ sch pas-25_shunt_technology.kicad_sch
+part R5 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part R5 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part R5 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part R5 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part R5 lib Device:R_Shunt sheet / symbol Device:R_Shunt
+part R5 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000168 line 482 at 355.6,55.88 rot 0
+part R5 value = text 2m @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part R6 field Footprint = Resistor_SMD:R_1206_3216Metric @ sch pas-25_shunt_technology.kicad_sch
+part R6 field Technology = "Thick film" @ sch pas-25_shunt_technology.kicad_sch
+part R6 field Tolerance = 1% @ sch pas-25_shunt_technology.kicad_sch
+part R6 field Value = 100m @ sch pas-25_shunt_technology.kicad_sch
+part R6 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part R6 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part R6 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part R6 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000250 line 637 at 187.96,93.98 rot 0
+part R6 value = text 100m @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part U1 field Value = Sense_Test @ sch pas-25_shunt_technology.kicad_sch
+part U1 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part U1 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part U1 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part U1 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part U1 lib Amplifier_Current:Sense_Test sheet / symbol Amplifier_Current:Sense_Test
+part U1 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000050 line 269 at 294.64,25.4 rot 0
+part U1 value = text Sense_Test @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part U2 field Value = Sense_Test @ sch pas-25_shunt_technology.kicad_sch
+part U2 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part U2 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part U2 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part U2 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part U2 lib Amplifier_Current:Sense_Test sheet / symbol Amplifier_Current:Sense_Test
+part U2 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000075 line 314 at 50.8,40.64 rot 0
+part U2 value = text Sense_Test @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part U3 field Value = Sense_Test @ sch pas-25_shunt_technology.kicad_sch
+part U3 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part U3 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part U3 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part U3 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part U3 lib Amplifier_Current:Sense_Test sheet / symbol Amplifier_Current:Sense_Test
+part U3 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000100 line 359 at 233.68,40.64 rot 0
+part U3 value = text Sense_Test @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part U4 field Value = Sense_Test @ sch pas-25_shunt_technology.kicad_sch
+part U4 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part U4 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part U4 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part U4 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part U4 lib Amplifier_Current:Sense_Test sheet / symbol Amplifier_Current:Sense_Test
+part U4 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000125 line 404 at 294.64,48.26 rot 0
+part U4 value = text Sense_Test @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part U5 field Value = Sense_Test @ sch pas-25_shunt_technology.kicad_sch
+part U5 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part U5 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part U5 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part U5 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part U5 lib Amplifier_Current:Sense_Test sheet / symbol Amplifier_Current:Sense_Test
+part U5 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000150 line 449 at 111.76,55.88 rot 0
+part U5 value = text Sense_Test @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part U6 field Value = Boost_Test @ sch pas-25_shunt_technology.kicad_sch
+part U6 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part U6 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part U6 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part U6 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part U6 lib Regulator_Switching:Boost_Test sheet / symbol Regulator_Switching:Boost_Test
+part U6 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000181 line 501 at 50.8,63.5 rot 0
+part U6 value = text Boost_Test @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+part U7 field Value = MCU_Test @ sch pas-25_shunt_technology.kicad_sch
+part U7 flag dnp = no @ sch pas-25_shunt_technology.kicad_sch
+part U7 flag exclude_from_sim = no @ sch pas-25_shunt_technology.kicad_sch
+part U7 flag in_bom = yes @ sch pas-25_shunt_technology.kicad_sch
+part U7 flag on_board = yes @ sch pas-25_shunt_technology.kicad_sch
+part U7 lib MCU_Fixture:MCU_Test5 sheet / symbol MCU_Fixture:MCU_Test5
+part U7 unit 1 sheet / uuid 5a250000-0000-4000-8000-000000000019 line 218 at 172.72,25.4 rot 0
+part U7 value = text MCU_Test @ sch pas-25_shunt_technology.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +24V
+pin C1 1 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin D1 1 name K unit 1 net +24V
+pin D1 1 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin D1 2 name A unit 1 net /SW6
+pin D1 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +12V
+pin J2 1 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /IN1
+pin J3 1 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /LOAD1
+pin J3 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /IN2
+pin J4 1 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin J4 2 name Pin_2 unit 1 net /LOAD2
+pin J4 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /IN3
+pin J5 1 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin J5 2 name Pin_2 unit 1 net /LOAD3
+pin J5 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin J6 1 name Pin_1 unit 1 net /IN4
+pin J6 1 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin J6 2 name Pin_2 unit 1 net /LOAD4
+pin J6 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin J7 1 name Pin_1 unit 1 net /IN5
+pin J7 1 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin J7 2 name Pin_2 unit 1 net /LOAD5
+pin J7 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin L1 1 name "" unit 1 net +12V
+pin L1 1 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin L1 2 name "" unit 1 net /SW6
+pin L1 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin Q1 1 name G unit 1 net /GATE6
+pin Q1 1 type = input @ sch pas-25_shunt_technology.kicad_sch
+pin Q1 2 name S unit 1 net /CS6
+pin Q1 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin Q1 3 name D unit 1 net /SW6
+pin Q1 3 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin R1 1 name "" unit 1 net /IN1
+pin R1 1 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin R1 2 name "" unit 1 net /LOAD1
+pin R1 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin R2 1 name "" unit 1 net /IN2
+pin R2 1 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin R2 2 name "" unit 1 net /LOAD2
+pin R2 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin R3 1 name "" unit 1 net /IN3
+pin R3 1 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin R3 2 name "" unit 1 net /LOAD3
+pin R3 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin R4 1 name "" unit 1 net /IN4
+pin R4 1 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin R4 2 name "" unit 1 net /LOAD4
+pin R4 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin R5 1 name I1 unit 1 net /IN5
+pin R5 1 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin R5 2 name S1 unit 1 net /KELVIN5_P
+pin R5 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin R5 3 name S2 unit 1 net /KELVIN5_N
+pin R5 3 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin R5 4 name I2 unit 1 net /LOAD5
+pin R5 4 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin R6 1 name "" unit 1 net /CS6
+pin R6 1 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin R6 2 name "" unit 1 net GND
+pin R6 2 type = passive @ sch pas-25_shunt_technology.kicad_sch
+pin U1 1 name IN+ unit 1 net /IN1
+pin U1 1 type = input @ sch pas-25_shunt_technology.kicad_sch
+pin U1 2 name IN- unit 1 net /LOAD1
+pin U1 2 type = input @ sch pas-25_shunt_technology.kicad_sch
+pin U1 3 name OUT unit 1 net /ISENSE1
+pin U1 3 type = output @ sch pas-25_shunt_technology.kicad_sch
+pin U1 4 name V+ unit 1 net +3V3
+pin U1 4 type = power_in @ sch pas-25_shunt_technology.kicad_sch
+pin U1 5 name GND unit 1 net GND
+pin U1 5 type = power_in @ sch pas-25_shunt_technology.kicad_sch
+pin U2 1 name IN+ unit 1 net /IN2
+pin U2 1 type = input @ sch pas-25_shunt_technology.kicad_sch
+pin U2 2 name IN- unit 1 net /LOAD2
+pin U2 2 type = input @ sch pas-25_shunt_technology.kicad_sch
+pin U2 3 name OUT unit 1 net /ISENSE2
+pin U2 3 type = output @ sch pas-25_shunt_technology.kicad_sch
+pin U2 4 name V+ unit 1 net +3V3
+pin U2 4 type = power_in @ sch pas-25_shunt_technology.kicad_sch
+pin U2 5 name GND unit 1 net GND
+pin U2 5 type = power_in @ sch pas-25_shunt_technology.kicad_sch
+pin U3 1 name IN+ unit 1 net /IN3
+pin U3 1 type = input @ sch pas-25_shunt_technology.kicad_sch
+pin U3 2 name IN- unit 1 net /LOAD3
+pin U3 2 type = input @ sch pas-25_shunt_technology.kicad_sch
+pin U3 3 name OUT unit 1 net /ISENSE3
+pin U3 3 type = output @ sch pas-25_shunt_technology.kicad_sch
+pin U3 4 name V+ unit 1 net +3V3
+pin U3 4 type = power_in @ sch pas-25_shunt_technology.kicad_sch
+pin U3 5 name GND unit 1 net GND
+pin U3 5 type = power_in @ sch pas-25_shunt_technology.kicad_sch
+pin U4 1 name IN+ unit 1 net /IN4
+pin U4 1 type = input @ sch pas-25_shunt_technology.kicad_sch
+pin U4 2 name IN- unit 1 net /LOAD4
+pin U4 2 type = input @ sch pas-25_shunt_technology.kicad_sch
+pin U4 3 name OUT unit 1 net /ISENSE4
+pin U4 3 type = output @ sch pas-25_shunt_technology.kicad_sch
+pin U4 4 name V+ unit 1 net +3V3
+pin U4 4 type = power_in @ sch pas-25_shunt_technology.kicad_sch
+pin U4 5 name GND unit 1 net GND
+pin U4 5 type = power_in @ sch pas-25_shunt_technology.kicad_sch
+pin U5 1 name IN+ unit 1 net /KELVIN5_P
+pin U5 1 type = input @ sch pas-25_shunt_technology.kicad_sch
+pin U5 2 name IN- unit 1 net /KELVIN5_N
+pin U5 2 type = input @ sch pas-25_shunt_technology.kicad_sch
+pin U5 3 name OUT unit 1 net /ISENSE5
+pin U5 3 type = output @ sch pas-25_shunt_technology.kicad_sch
+pin U5 4 name V+ unit 1 net +3V3
+pin U5 4 type = power_in @ sch pas-25_shunt_technology.kicad_sch
+pin U5 5 name GND unit 1 net GND
+pin U5 5 type = power_in @ sch pas-25_shunt_technology.kicad_sch
+pin U6 1 name VIN unit 1 net +12V
+pin U6 1 type = power_in @ sch pas-25_shunt_technology.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch pas-25_shunt_technology.kicad_sch
+pin U6 3 name DRV unit 1 net /GATE6
+pin U6 3 type = output @ sch pas-25_shunt_technology.kicad_sch
+pin U6 4 name CS unit 1 net /CS6
+pin U6 4 type = input @ sch pas-25_shunt_technology.kicad_sch
+pin U7 1 name VDD unit 1 net +3V3
+pin U7 1 type = power_in @ sch pas-25_shunt_technology.kicad_sch
+pin U7 2 name VSS unit 1 net GND
+pin U7 2 type = power_in @ sch pas-25_shunt_technology.kicad_sch
+pin U7 3 name ADC_IN1 unit 1 net /ISENSE1
+pin U7 3 type = input @ sch pas-25_shunt_technology.kicad_sch
+pin U7 4 name ADC_IN2 unit 1 net /ISENSE2
+pin U7 4 type = input @ sch pas-25_shunt_technology.kicad_sch
+pin U7 5 name ADC_IN3 unit 1 net /ISENSE3
+pin U7 5 type = input @ sch pas-25_shunt_technology.kicad_sch
+pin U7 6 name ADC_IN4 unit 1 net /ISENSE4
+pin U7 6 type = input @ sch pas-25_shunt_technology.kicad_sch
+pin U7 7 name ADC_IN5 unit 1 net /ISENSE5
+pin U7 7 type = input @ sch pas-25_shunt_technology.kicad_sch
+sheet / name "" file pas-25_shunt_technology.kicad_sch uuid /
+source file pas-25_shunt_technology.kicad_sch
+source tool kicad
+source version 8.0
+symbol Amplifier_Current:Sense_Test description "Current-sense amplifier, test symbol"
+symbol Amplifier_Current:Sense_Test field Description "Current-sense amplifier, test symbol"
+symbol Amplifier_Current:Sense_Test field Reference U
+symbol Amplifier_Current:Sense_Test field Value Sense_Test
+symbol Amplifier_Current:Sense_Test hash 8930cd2323942798
+symbol Amplifier_Current:Sense_Test pin 1 unit 1 body 1 name IN+ type input style line
+symbol Amplifier_Current:Sense_Test pin 2 unit 1 body 1 name IN- type input style line
+symbol Amplifier_Current:Sense_Test pin 3 unit 1 body 1 name OUT type output style line
+symbol Amplifier_Current:Sense_Test pin 4 unit 1 body 1 name V+ type power_in style line
+symbol Amplifier_Current:Sense_Test pin 5 unit 1 body 1 name GND type power_in style line
+symbol Amplifier_Current:Sense_Test units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash c36ba2b19e1040a6
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:D_Schottky description "Schottky diode"
+symbol Device:D_Schottky field Description "Schottky diode"
+symbol Device:D_Schottky field Reference D
+symbol Device:D_Schottky field Value D_Schottky
+symbol Device:D_Schottky hash 6555ff281469d822
+symbol Device:D_Schottky pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D_Schottky pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D_Schottky units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:Q_NMOS_GSD description "N-MOSFET transistor, gate/source/drain"
+symbol Device:Q_NMOS_GSD field Description "N-MOSFET transistor, gate/source/drain"
+symbol Device:Q_NMOS_GSD field Reference Q
+symbol Device:Q_NMOS_GSD field Value Q_NMOS_GSD
+symbol Device:Q_NMOS_GSD hash 99af91e53be8f3fe
+symbol Device:Q_NMOS_GSD pin 1 unit 1 body 1 name G type input style line
+symbol Device:Q_NMOS_GSD pin 2 unit 1 body 1 name S type passive style line
+symbol Device:Q_NMOS_GSD pin 3 unit 1 body 1 name D type passive style line
+symbol Device:Q_NMOS_GSD units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Device:R_Shunt description "Shunt resistor with sense terminals"
+symbol Device:R_Shunt field Description "Shunt resistor with sense terminals"
+symbol Device:R_Shunt field Reference R
+symbol Device:R_Shunt field Value R_Shunt
+symbol Device:R_Shunt hash 623e9d73c7185d06
+symbol Device:R_Shunt pin 1 unit 1 body 1 name I1 type passive style line
+symbol Device:R_Shunt pin 2 unit 1 body 1 name S1 type passive style line
+symbol Device:R_Shunt pin 3 unit 1 body 1 name S2 type passive style line
+symbol Device:R_Shunt pin 4 unit 1 body 1 name I2 type passive style line
+symbol Device:R_Shunt units 1
+symbol MCU_Fixture:MCU_Test5 description "ARM Cortex-M4 MCU, test symbol"
+symbol MCU_Fixture:MCU_Test5 field Description "ARM Cortex-M4 MCU, test symbol"
+symbol MCU_Fixture:MCU_Test5 field Reference U
+symbol MCU_Fixture:MCU_Test5 field Value MCU_Test5
+symbol MCU_Fixture:MCU_Test5 hash 9e88a94ea77438c6
+symbol MCU_Fixture:MCU_Test5 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_Test5 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_Test5 pin 3 unit 1 body 1 name ADC_IN1 type input style line
+symbol MCU_Fixture:MCU_Test5 pin 4 unit 1 body 1 name ADC_IN2 type input style line
+symbol MCU_Fixture:MCU_Test5 pin 5 unit 1 body 1 name ADC_IN3 type input style line
+symbol MCU_Fixture:MCU_Test5 pin 6 unit 1 body 1 name ADC_IN4 type input style line
+symbol MCU_Fixture:MCU_Test5 pin 7 unit 1 body 1 name ADC_IN5 type input style line
+symbol MCU_Fixture:MCU_Test5 units 1
+symbol Regulator_Switching:Boost_Test description "Boost controller, test symbol"
+symbol Regulator_Switching:Boost_Test field Description "Boost controller, test symbol"
+symbol Regulator_Switching:Boost_Test field Reference U
+symbol Regulator_Switching:Boost_Test field Value Boost_Test
+symbol Regulator_Switching:Boost_Test hash 2ac40a6a8d28da04
+symbol Regulator_Switching:Boost_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Boost_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Boost_Test pin 3 unit 1 body 1 name DRV type output style line
+symbol Regulator_Switching:Boost_Test pin 4 unit 1 body 1 name CS type input style line
+symbol Regulator_Switching:Boost_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:+24V description "Power symbol +24V"
+symbol power:+24V field Description "Power symbol +24V"
+symbol power:+24V field Reference "#PWR"
+symbol power:+24V field Value +24V
+symbol power:+24V hash 62e37999fe76aae9
+symbol power:+24V pin 1 unit 1 body 1 name +24V type power_in style line
+symbol power:+24V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

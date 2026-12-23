@@ -64,6 +64,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:a84b2e52dccd1283
 ```
 
-BAT-1 also fires on the test schematics of other checks: `bat-4_primary_cells`, `bat-6_low_lockout`, `leak-5_battery_leds`, `leak-7_battery_dividers`, `pin-12_joined_sources`, `pin-1_reversed_inputs`, `pin-4_unfused_inputs`, `pin-5_unclamped_inputs`, `short-8_ahead_of_the_fuse`.
+BAT-1 also fires on the test schematics of other checks: `bat-4_primary_cells`, `bat-6_low_lockout`, `leak-5_battery_leds`, `leak-7_battery_dividers`, `pas-17_stiff_capacitors`, `pin-12_joined_sources`, `pin-1_reversed_inputs`, `pin-4_unfused_inputs`, `pin-5_unclamped_inputs`, `short-8_ahead_of_the_fuse`.
 
 <!-- berc:generated-end -->

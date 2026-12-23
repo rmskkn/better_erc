@@ -1,0 +1,617 @@
+board rate-18_load_current
+label / local IN1 at 88.9,58.42 net /IN1
+label / local IN1 at 134.62,40.64 net /IN1
+label / local IN2 at 88.9,60.96 net /IN2
+label / local IN2 at 134.62,43.18 net /IN2
+label / local IN3 at 88.9,63.5 net /IN3
+label / local IN3 at 134.62,45.72 net /IN3
+label / local IN3 at 134.62,48.26 net /IN3
+label / local K1_LOW at 88.9,45.72 net /K1_LOW
+label / local K1_LOW at 96.52,130.81 net /K1_LOW
+label / local K1_LOW at 180.34,48.26 net /K1_LOW
+label / local K2_LOW at 134.62,53.34 net /K2_LOW
+label / local K2_LOW at 226.06,48.26 net /K2_LOW
+label / local K3_LOW at 43.18,91.44 net /K3_LOW
+label / local K3_LOW at 142.24,92.71 net /K3_LOW
+label / local K3_LOW at 271.78,48.26 net /K3_LOW
+label / local K4_LOW at 134.62,55.88 net /K4_LOW
+label / local K4_LOW at 134.62,58.42 net /K4_LOW
+label / local K4_LOW at 317.5,48.26 net /K4_LOW
+label / local K5_LOW at 88.9,50.8 net /K5_LOW
+label / local K5_LOW at 142.24,130.81 net /K5_LOW
+label / local K5_LOW at 363.22,48.26 net /K5_LOW
+label / local M1_LOW at 180.34,91.44 net /M1_LOW
+label / local M1_LOW at 180.34,129.54 net /M1_LOW
+label / local M1_LOW at 279.4,92.71 net /M1_LOW
+label / local M2_LOW at 50.8,130.81 net /M2_LOW
+label / local M2_LOW at 226.06,129.54 net /M2_LOW
+label / local M2_LOW at 317.5,91.44 net /M2_LOW
+label / local M3_LOW at 134.62,50.8 net /M3_LOW
+label / local M3_LOW at 271.78,129.54 net /M3_LOW
+label / local Q1_B at 43.18,86.36 net /Q1_B
+label / local Q1_B at 96.52,92.71 net /Q1_B
+label / local Q1_DRV at 88.9,48.26 net /Q1_DRV
+label / local Q1_DRV at 96.52,85.09 net /Q1_DRV
+label / local Q2_B at 180.34,86.36 net /Q2_B
+label / local Q2_B at 233.68,92.71 net /Q2_B
+label / local Q2_DRV at 88.9,53.34 net /Q2_DRV
+label / local Q2_DRV at 233.68,85.09 net /Q2_DRV
+label / local Q3_B at 317.5,86.36 net /Q3_B
+label / local Q3_B at 370.84,92.71 net /Q3_B
+label / local Q3_DRV at 88.9,55.88 net /Q3_DRV
+label / local Q3_DRV at 370.84,85.09 net /Q3_DRV
+label / power +3V3 at 43.18,50.8 net +3V3
+label / power +3V3 at 88.9,40.64 net +3V3
+label / power +5V at 43.18,48.26 net +5V
+label / power +5V at 96.52,123.19 net +5V
+label / power +5V at 142.24,85.09 net +5V
+label / power +5V at 142.24,123.19 net +5V
+label / power +5V at 180.34,45.72 net +5V
+label / power +5V at 226.06,45.72 net +5V
+label / power +5V at 271.78,45.72 net +5V
+label / power +5V at 317.5,45.72 net +5V
+label / power +5V at 363.22,45.72 net +5V
+label / power +12V at 43.18,45.72 net +12V
+label / power +12V at 50.8,123.19 net +12V
+label / power +12V at 134.62,60.96 net +12V
+label / power +12V at 180.34,127 net +12V
+label / power +12V at 226.06,127 net +12V
+label / power +12V at 271.78,127 net +12V
+label / power +12V at 279.4,85.09 net +12V
+label / power GND at 43.18,53.34 net GND
+label / power GND at 43.18,88.9 net GND
+label / power GND at 88.9,43.18 net GND
+label / power GND at 134.62,63.5 net GND
+label / power GND at 180.34,88.9 net GND
+label / power GND at 317.5,88.9 net GND
+nc / at 180.34,50.8 pin K1 3
+nc / at 180.34,53.34 pin K1 4
+nc / at 180.34,55.88 pin K1 5
+nc / at 226.06,50.8 pin K2 3
+nc / at 226.06,53.34 pin K2 4
+nc / at 226.06,55.88 pin K2 5
+nc / at 271.78,50.8 pin K3 3
+nc / at 271.78,53.34 pin K3 4
+nc / at 271.78,55.88 pin K3 5
+nc / at 317.5,50.8 pin K4 3
+nc / at 317.5,53.34 pin K4 4
+nc / at 317.5,55.88 pin K4 5
+nc / at 363.22,50.8 pin K5 3
+nc / at 363.22,53.34 pin K5 4
+nc / at 363.22,55.88 pin K5 5
+net +3V3 class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net +5V kind power
+net +12V class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net +12V kind power
+net /IN1 class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /IN1 kind named
+net /IN2 class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /IN2 kind named
+net /IN3 class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /IN3 kind named
+net /K1_LOW class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /K1_LOW kind named
+net /K2_LOW class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /K2_LOW kind named
+net /K3_LOW class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /K3_LOW kind named
+net /K4_LOW class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /K4_LOW kind named
+net /K5_LOW class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /K5_LOW kind named
+net /M1_LOW class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /M1_LOW kind named
+net /M2_LOW class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /M2_LOW kind named
+net /M3_LOW class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /M3_LOW kind named
+net /Q1_B class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /Q1_B kind named
+net /Q1_DRV class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /Q1_DRV kind named
+net /Q2_B class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /Q2_B kind named
+net /Q2_DRV class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /Q2_DRV kind named
+net /Q3_B class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /Q3_B kind named
+net /Q3_DRV class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net /Q3_DRV kind named
+net GND class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(K1-Pad3) class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net unconnected-(K1-Pad3) kind unconnected
+net unconnected-(K1-Pad4) class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net unconnected-(K1-Pad4) kind unconnected
+net unconnected-(K1-Pad5) class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net unconnected-(K1-Pad5) kind unconnected
+net unconnected-(K2-Pad3) class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net unconnected-(K2-Pad3) kind unconnected
+net unconnected-(K2-Pad4) class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net unconnected-(K2-Pad4) kind unconnected
+net unconnected-(K2-Pad5) class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net unconnected-(K2-Pad5) kind unconnected
+net unconnected-(K3-Pad3) class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net unconnected-(K3-Pad3) kind unconnected
+net unconnected-(K3-Pad4) class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net unconnected-(K3-Pad4) kind unconnected
+net unconnected-(K3-Pad5) class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net unconnected-(K3-Pad5) kind unconnected
+net unconnected-(K4-Pad3) class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net unconnected-(K4-Pad3) kind unconnected
+net unconnected-(K4-Pad4) class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net unconnected-(K4-Pad4) kind unconnected
+net unconnected-(K4-Pad5) class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net unconnected-(K4-Pad5) kind unconnected
+net unconnected-(K5-Pad3) class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net unconnected-(K5-Pad3) kind unconnected
+net unconnected-(K5-Pad4) class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net unconnected-(K5-Pad4) kind unconnected
+net unconnected-(K5-Pad5) class = Default @ sch rate-18_load_current.kicad_sch note "effective net class"
+net unconnected-(K5-Pad5) kind unconnected
+part D1 field Value = 1N4148 @ sch rate-18_load_current.kicad_sch
+part D1 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part D1 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part D1 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part D1 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part D1 lib Device:D sheet / symbol Device:D
+part D1 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000133 line 416 at 142.24,88.9 rot 0
+part D1 value = text 1N4148 @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part D2 field Value = 1N4148 @ sch rate-18_load_current.kicad_sch
+part D2 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part D2 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part D2 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part D2 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part D2 lib Device:D sheet / symbol Device:D
+part D2 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000152 line 461 at 279.4,88.9 rot 0
+part D2 value = text 1N4148 @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part D3 field Value = 1N4148 @ sch rate-18_load_current.kicad_sch
+part D3 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part D3 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part D3 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part D3 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part D3 lib Device:D sheet / symbol Device:D
+part D3 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000171 line 506 at 50.8,127 rot 0
+part D3 value = text 1N4148 @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part D4 field Value = 1N4148 @ sch rate-18_load_current.kicad_sch
+part D4 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part D4 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part D4 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part D4 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part D4 lib Device:D sheet / symbol Device:D
+part D4 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000177 line 522 at 96.52,127 rot 0
+part D4 value = text 1N4148 @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part D5 field Value = 1N4148 @ sch rate-18_load_current.kicad_sch
+part D5 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part D5 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part D5 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part D5 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part D5 lib Device:D sheet / symbol Device:D
+part D5 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000183 line 538 at 142.24,127 rot 0
+part D5 value = text 1N4148 @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch rate-18_load_current.kicad_sch
+part J1 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part J1 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part J1 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part J1 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part J1 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J1 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000001 line 156 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part K1 field Mpn1 = EE2-5NU-L @ sch rate-18_load_current.kicad_sch
+part K1 field Value = EE2-5NU-L @ sch rate-18_load_current.kicad_sch
+part K1 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part K1 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part K1 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part K1 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part K1 lib Relay:Relay_Coil_Test sheet / symbol Relay:Relay_Coil_Test
+part K1 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000060 line 272 at 187.96,50.8 rot 0
+part K1 value = text EE2-5NU-L @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part K2 field Mpn1 = EE2-5NU-L @ sch rate-18_load_current.kicad_sch
+part K2 field Value = EE2-5NU-L @ sch rate-18_load_current.kicad_sch
+part K2 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part K2 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part K2 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part K2 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part K2 lib Relay:Relay_Coil_Test sheet / symbol Relay:Relay_Coil_Test
+part K2 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000072 line 295 at 233.68,50.8 rot 0
+part K2 value = text EE2-5NU-L @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part K3 field Mpn1 = EE2-5NU-L @ sch rate-18_load_current.kicad_sch
+part K3 field Value = EE2-5NU-L @ sch rate-18_load_current.kicad_sch
+part K3 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part K3 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part K3 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part K3 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part K3 lib Relay:Relay_Coil_Test sheet / symbol Relay:Relay_Coil_Test
+part K3 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000084 line 318 at 279.4,50.8 rot 0
+part K3 value = text EE2-5NU-L @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part K4 field Mpn1 = EE2-5NU-L @ sch rate-18_load_current.kicad_sch
+part K4 field Value = EE2-5NU-L @ sch rate-18_load_current.kicad_sch
+part K4 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part K4 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part K4 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part K4 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part K4 lib Relay:Relay_Coil_Test sheet / symbol Relay:Relay_Coil_Test
+part K4 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000096 line 341 at 325.12,50.8 rot 0
+part K4 value = text EE2-5NU-L @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part K5 field Mpn1 = RELAY-5V @ sch rate-18_load_current.kicad_sch
+part K5 field Value = RELAY-5V @ sch rate-18_load_current.kicad_sch
+part K5 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part K5 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part K5 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part K5 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part K5 lib Relay:Relay_Coil_Test sheet / symbol Relay:Relay_Coil_Test
+part K5 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000108 line 364 at 370.84,50.8 rot 0
+part K5 value = text RELAY-5V @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part M1 field Value = Motor @ sch rate-18_load_current.kicad_sch
+part M1 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part M1 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part M1 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part M1 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part M1 lib Motor:Motor_Test sheet / symbol Motor:Motor_Test
+part M1 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000189 line 554 at 187.96,127 rot 0
+part M1 value = text Motor @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part M2 field Value = Motor @ sch rate-18_load_current.kicad_sch
+part M2 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part M2 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part M2 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part M2 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part M2 lib Motor:Motor_Test sheet / symbol Motor:Motor_Test
+part M2 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000195 line 570 at 233.68,127 rot 0
+part M2 value = text Motor @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part M3 field Value = Motor @ sch rate-18_load_current.kicad_sch
+part M3 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part M3 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part M3 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part M3 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part M3 lib Motor:Motor_Test sheet / symbol Motor:Motor_Test
+part M3 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000201 line 586 at 279.4,127 rot 0
+part M3 value = text Motor @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part Q1 field Mpn1 = MMBT3904LT1G @ sch rate-18_load_current.kicad_sch
+part Q1 field Value = MMBT3904LT1G @ sch rate-18_load_current.kicad_sch
+part Q1 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part Q1 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part Q1 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part Q1 lib Device:Q_NPN_BEC sheet / symbol Device:Q_NPN_BEC
+part Q1 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000120 line 387 at 50.8,88.9 rot 0
+part Q1 value = text MMBT3904LT1G @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part Q2 field Mpn1 = MMBT3904LT1G @ sch rate-18_load_current.kicad_sch
+part Q2 field Value = MMBT3904LT1G @ sch rate-18_load_current.kicad_sch
+part Q2 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part Q2 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part Q2 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part Q2 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part Q2 lib Device:Q_NPN_BEC sheet / symbol Device:Q_NPN_BEC
+part Q2 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000139 line 432 at 187.96,88.9 rot 0
+part Q2 value = text MMBT3904LT1G @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part Q3 field Mpn1 = MMBT3904LT1G @ sch rate-18_load_current.kicad_sch
+part Q3 field Value = MMBT3904LT1G @ sch rate-18_load_current.kicad_sch
+part Q3 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part Q3 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part Q3 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part Q3 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part Q3 lib Device:Q_NPN_BEC sheet / symbol Device:Q_NPN_BEC
+part Q3 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000158 line 477 at 325.12,88.9 rot 0
+part Q3 value = text MMBT3904LT1G @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part R1 field Value = 1k @ sch rate-18_load_current.kicad_sch
+part R1 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part R1 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part R1 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part R1 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000128 line 406 at 96.52,88.9 rot 0
+part R1 value = text 1k @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part R2 field Value = 1k @ sch rate-18_load_current.kicad_sch
+part R2 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part R2 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part R2 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part R2 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000147 line 451 at 233.68,88.9 rot 0
+part R2 value = text 1k @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part R3 field Value = 1k @ sch rate-18_load_current.kicad_sch
+part R3 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part R3 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part R3 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part R3 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000166 line 496 at 370.84,88.9 rot 0
+part R3 value = text 1k @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part U1 field Mpn1 = STM32G474RET6 @ sch rate-18_load_current.kicad_sch
+part U1 field Value = STM32G474RET6 @ sch rate-18_load_current.kicad_sch
+part U1 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part U1 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part U1 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part U1 lib MCU_Test:MCU_Ports sheet / symbol MCU_Test:MCU_Ports
+part U1 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000014 line 194 at 96.52,50.8 rot 0
+part U1 value = text STM32G474RET6 @ sch rate-18_load_current.kicad_sch note "from the Value field"
+part U2 field Mpn1 = ULN2003ADR @ sch rate-18_load_current.kicad_sch
+part U2 field Value = ULN2003ADR @ sch rate-18_load_current.kicad_sch
+part U2 flag dnp = no @ sch rate-18_load_current.kicad_sch
+part U2 flag exclude_from_sim = no @ sch rate-18_load_current.kicad_sch
+part U2 flag in_bom = yes @ sch rate-18_load_current.kicad_sch
+part U2 flag on_board = yes @ sch rate-18_load_current.kicad_sch
+part U2 lib Transistor_Array:Darlington_Test sheet / symbol Transistor_Array:Darlington_Test
+part U2 unit 1 sheet / uuid 6c180000-0000-4000-8000-000000000037 line 233 at 142.24,50.8 rot 0
+part U2 value = text ULN2003ADR @ sch rate-18_load_current.kicad_sch note "from the Value field"
+pin D1 1 name K unit 1 net +5V
+pin D1 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin D1 2 name A unit 1 net /K3_LOW
+pin D1 2 type = passive @ sch rate-18_load_current.kicad_sch
+pin D2 1 name K unit 1 net +12V
+pin D2 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin D2 2 name A unit 1 net /M1_LOW
+pin D2 2 type = passive @ sch rate-18_load_current.kicad_sch
+pin D3 1 name K unit 1 net +12V
+pin D3 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin D3 2 name A unit 1 net /M2_LOW
+pin D3 2 type = passive @ sch rate-18_load_current.kicad_sch
+pin D4 1 name K unit 1 net +5V
+pin D4 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin D4 2 name A unit 1 net /K1_LOW
+pin D4 2 type = passive @ sch rate-18_load_current.kicad_sch
+pin D5 1 name K unit 1 net +5V
+pin D5 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin D5 2 name A unit 1 net /K5_LOW
+pin D5 2 type = passive @ sch rate-18_load_current.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +12V
+pin J1 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin J1 2 name Pin_2 unit 1 net +5V
+pin J1 2 type = passive @ sch rate-18_load_current.kicad_sch
+pin J1 3 name Pin_3 unit 1 net +3V3
+pin J1 3 type = passive @ sch rate-18_load_current.kicad_sch
+pin J1 4 name Pin_4 unit 1 net GND
+pin J1 4 type = passive @ sch rate-18_load_current.kicad_sch
+pin K1 1 name "" unit 1 net +5V
+pin K1 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin K1 3 name "" unit 1 nc net unconnected-(K1-Pad3)
+pin K1 3 type = passive @ sch rate-18_load_current.kicad_sch
+pin K1 4 name "" unit 1 nc net unconnected-(K1-Pad4)
+pin K1 4 type = passive @ sch rate-18_load_current.kicad_sch
+pin K1 5 name "" unit 1 nc net unconnected-(K1-Pad5)
+pin K1 5 type = passive @ sch rate-18_load_current.kicad_sch
+pin K1 12 name "" unit 1 net /K1_LOW
+pin K1 12 type = passive @ sch rate-18_load_current.kicad_sch
+pin K2 1 name "" unit 1 net +5V
+pin K2 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin K2 3 name "" unit 1 nc net unconnected-(K2-Pad3)
+pin K2 3 type = passive @ sch rate-18_load_current.kicad_sch
+pin K2 4 name "" unit 1 nc net unconnected-(K2-Pad4)
+pin K2 4 type = passive @ sch rate-18_load_current.kicad_sch
+pin K2 5 name "" unit 1 nc net unconnected-(K2-Pad5)
+pin K2 5 type = passive @ sch rate-18_load_current.kicad_sch
+pin K2 12 name "" unit 1 net /K2_LOW
+pin K2 12 type = passive @ sch rate-18_load_current.kicad_sch
+pin K3 1 name "" unit 1 net +5V
+pin K3 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin K3 3 name "" unit 1 nc net unconnected-(K3-Pad3)
+pin K3 3 type = passive @ sch rate-18_load_current.kicad_sch
+pin K3 4 name "" unit 1 nc net unconnected-(K3-Pad4)
+pin K3 4 type = passive @ sch rate-18_load_current.kicad_sch
+pin K3 5 name "" unit 1 nc net unconnected-(K3-Pad5)
+pin K3 5 type = passive @ sch rate-18_load_current.kicad_sch
+pin K3 12 name "" unit 1 net /K3_LOW
+pin K3 12 type = passive @ sch rate-18_load_current.kicad_sch
+pin K4 1 name "" unit 1 net +5V
+pin K4 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin K4 3 name "" unit 1 nc net unconnected-(K4-Pad3)
+pin K4 3 type = passive @ sch rate-18_load_current.kicad_sch
+pin K4 4 name "" unit 1 nc net unconnected-(K4-Pad4)
+pin K4 4 type = passive @ sch rate-18_load_current.kicad_sch
+pin K4 5 name "" unit 1 nc net unconnected-(K4-Pad5)
+pin K4 5 type = passive @ sch rate-18_load_current.kicad_sch
+pin K4 12 name "" unit 1 net /K4_LOW
+pin K4 12 type = passive @ sch rate-18_load_current.kicad_sch
+pin K5 1 name "" unit 1 net +5V
+pin K5 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin K5 3 name "" unit 1 nc net unconnected-(K5-Pad3)
+pin K5 3 type = passive @ sch rate-18_load_current.kicad_sch
+pin K5 4 name "" unit 1 nc net unconnected-(K5-Pad4)
+pin K5 4 type = passive @ sch rate-18_load_current.kicad_sch
+pin K5 5 name "" unit 1 nc net unconnected-(K5-Pad5)
+pin K5 5 type = passive @ sch rate-18_load_current.kicad_sch
+pin K5 12 name "" unit 1 net /K5_LOW
+pin K5 12 type = passive @ sch rate-18_load_current.kicad_sch
+pin M1 1 name + unit 1 net +12V
+pin M1 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin M1 2 name - unit 1 net /M1_LOW
+pin M1 2 type = passive @ sch rate-18_load_current.kicad_sch
+pin M2 1 name + unit 1 net +12V
+pin M2 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin M2 2 name - unit 1 net /M2_LOW
+pin M2 2 type = passive @ sch rate-18_load_current.kicad_sch
+pin M3 1 name + unit 1 net +12V
+pin M3 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin M3 2 name - unit 1 net /M3_LOW
+pin M3 2 type = passive @ sch rate-18_load_current.kicad_sch
+pin Q1 1 name B unit 1 net /Q1_B
+pin Q1 1 type = input @ sch rate-18_load_current.kicad_sch
+pin Q1 2 name E unit 1 net GND
+pin Q1 2 type = passive @ sch rate-18_load_current.kicad_sch
+pin Q1 3 name C unit 1 net /K3_LOW
+pin Q1 3 type = passive @ sch rate-18_load_current.kicad_sch
+pin Q2 1 name B unit 1 net /Q2_B
+pin Q2 1 type = input @ sch rate-18_load_current.kicad_sch
+pin Q2 2 name E unit 1 net GND
+pin Q2 2 type = passive @ sch rate-18_load_current.kicad_sch
+pin Q2 3 name C unit 1 net /M1_LOW
+pin Q2 3 type = passive @ sch rate-18_load_current.kicad_sch
+pin Q3 1 name B unit 1 net /Q3_B
+pin Q3 1 type = input @ sch rate-18_load_current.kicad_sch
+pin Q3 2 name E unit 1 net GND
+pin Q3 2 type = passive @ sch rate-18_load_current.kicad_sch
+pin Q3 3 name C unit 1 net /M2_LOW
+pin Q3 3 type = passive @ sch rate-18_load_current.kicad_sch
+pin R1 1 name "" unit 1 net /Q1_DRV
+pin R1 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin R1 2 name "" unit 1 net /Q1_B
+pin R1 2 type = passive @ sch rate-18_load_current.kicad_sch
+pin R2 1 name "" unit 1 net /Q2_DRV
+pin R2 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin R2 2 name "" unit 1 net /Q2_B
+pin R2 2 type = passive @ sch rate-18_load_current.kicad_sch
+pin R3 1 name "" unit 1 net /Q3_DRV
+pin R3 1 type = passive @ sch rate-18_load_current.kicad_sch
+pin R3 2 name "" unit 1 net /Q3_B
+pin R3 2 type = passive @ sch rate-18_load_current.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch rate-18_load_current.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch rate-18_load_current.kicad_sch
+pin U1 3 name PA0 unit 1 net /K1_LOW
+pin U1 3 type = bidirectional @ sch rate-18_load_current.kicad_sch
+pin U1 4 name PA1 unit 1 net /Q1_DRV
+pin U1 4 type = bidirectional @ sch rate-18_load_current.kicad_sch
+pin U1 5 name PA2 unit 1 net /K5_LOW
+pin U1 5 type = bidirectional @ sch rate-18_load_current.kicad_sch
+pin U1 6 name PA3 unit 1 net /Q2_DRV
+pin U1 6 type = bidirectional @ sch rate-18_load_current.kicad_sch
+pin U1 7 name PA4 unit 1 net /Q3_DRV
+pin U1 7 type = bidirectional @ sch rate-18_load_current.kicad_sch
+pin U1 8 name PA5 unit 1 net /IN1
+pin U1 8 type = bidirectional @ sch rate-18_load_current.kicad_sch
+pin U1 9 name PA6 unit 1 net /IN2
+pin U1 9 type = bidirectional @ sch rate-18_load_current.kicad_sch
+pin U1 10 name PA7 unit 1 net /IN3
+pin U1 10 type = bidirectional @ sch rate-18_load_current.kicad_sch
+pin U2 1 name 1B unit 1 net /IN1
+pin U2 1 type = input @ sch rate-18_load_current.kicad_sch
+pin U2 2 name 2B unit 1 net /IN2
+pin U2 2 type = input @ sch rate-18_load_current.kicad_sch
+pin U2 3 name 3B unit 1 net /IN3
+pin U2 3 type = input @ sch rate-18_load_current.kicad_sch
+pin U2 4 name 4B unit 1 net /IN3
+pin U2 4 type = input @ sch rate-18_load_current.kicad_sch
+pin U2 8 name E unit 1 net GND
+pin U2 8 type = power_in @ sch rate-18_load_current.kicad_sch
+pin U2 9 name COM unit 1 net +12V
+pin U2 9 type = passive @ sch rate-18_load_current.kicad_sch
+pin U2 13 name 4C unit 1 net /K4_LOW
+pin U2 13 type = open_collector @ sch rate-18_load_current.kicad_sch
+pin U2 14 name 3C unit 1 net /K4_LOW
+pin U2 14 type = open_collector @ sch rate-18_load_current.kicad_sch
+pin U2 15 name 2C unit 1 net /K2_LOW
+pin U2 15 type = open_collector @ sch rate-18_load_current.kicad_sch
+pin U2 16 name 1C unit 1 net /M3_LOW
+pin U2 16 type = open_collector @ sch rate-18_load_current.kicad_sch
+sheet / name "" file rate-18_load_current.kicad_sch uuid /
+source file rate-18_load_current.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x04 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash 0fbc4eea62802f6f
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Device:D description Diode
+symbol Device:D field Description Diode
+symbol Device:D field Reference D
+symbol Device:D field Value D
+symbol Device:D hash a2cd49c810dae14f
+symbol Device:D pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D units 1
+symbol Device:Q_NPN_BEC description "NPN transistor, base/emitter/collector"
+symbol Device:Q_NPN_BEC field Description "NPN transistor, base/emitter/collector"
+symbol Device:Q_NPN_BEC field Reference Q
+symbol Device:Q_NPN_BEC field Value Q_NPN_BEC
+symbol Device:Q_NPN_BEC hash eac096461dd14867
+symbol Device:Q_NPN_BEC pin 1 unit 1 body 1 name B type input style line
+symbol Device:Q_NPN_BEC pin 2 unit 1 body 1 name E type passive style line
+symbol Device:Q_NPN_BEC pin 3 unit 1 body 1 name C type passive style line
+symbol Device:Q_NPN_BEC units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Test:MCU_Ports description "Microcontroller, test symbol"
+symbol MCU_Test:MCU_Ports field Description "Microcontroller, test symbol"
+symbol MCU_Test:MCU_Ports field Reference U
+symbol MCU_Test:MCU_Ports field Value MCU_Ports
+symbol MCU_Test:MCU_Ports hash fe14ef0c6669f148
+symbol MCU_Test:MCU_Ports pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Test:MCU_Ports pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Test:MCU_Ports pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Test:MCU_Ports pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Test:MCU_Ports pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Test:MCU_Ports pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Test:MCU_Ports pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Test:MCU_Ports pin 8 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_Test:MCU_Ports pin 9 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_Test:MCU_Ports pin 10 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_Test:MCU_Ports units 1
+symbol Motor:Motor_Test description "DC motor"
+symbol Motor:Motor_Test field Description "DC motor"
+symbol Motor:Motor_Test field Reference M
+symbol Motor:Motor_Test field Value Motor_Test
+symbol Motor:Motor_Test hash 839093c3aeccaa53
+symbol Motor:Motor_Test pin 1 unit 1 body 1 name + type passive style line
+symbol Motor:Motor_Test pin 2 unit 1 body 1 name - type passive style line
+symbol Motor:Motor_Test units 1
+symbol Relay:Relay_Coil_Test description "Miniature relay, SPDT"
+symbol Relay:Relay_Coil_Test field Description "Miniature relay, SPDT"
+symbol Relay:Relay_Coil_Test field Reference K
+symbol Relay:Relay_Coil_Test field Value Relay_Coil_Test
+symbol Relay:Relay_Coil_Test hash b10c6c2ea586ee4a
+symbol Relay:Relay_Coil_Test pin 1 unit 1 body 1 name "" type passive style line
+symbol Relay:Relay_Coil_Test pin 3 unit 1 body 1 name "" type passive style line
+symbol Relay:Relay_Coil_Test pin 4 unit 1 body 1 name "" type passive style line
+symbol Relay:Relay_Coil_Test pin 5 unit 1 body 1 name "" type passive style line
+symbol Relay:Relay_Coil_Test pin 12 unit 1 body 1 name "" type passive style line
+symbol Relay:Relay_Coil_Test units 1
+symbol Transistor_Array:Darlington_Test description "Darlington transistor array, open collector outputs"
+symbol Transistor_Array:Darlington_Test field Description "Darlington transistor array, open collector outputs"
+symbol Transistor_Array:Darlington_Test field Reference U
+symbol Transistor_Array:Darlington_Test field Value Darlington_Test
+symbol Transistor_Array:Darlington_Test hash 5345525e9d5fa7aa
+symbol Transistor_Array:Darlington_Test pin 1 unit 1 body 1 name 1B type input style line
+symbol Transistor_Array:Darlington_Test pin 2 unit 1 body 1 name 2B type input style line
+symbol Transistor_Array:Darlington_Test pin 3 unit 1 body 1 name 3B type input style line
+symbol Transistor_Array:Darlington_Test pin 4 unit 1 body 1 name 4B type input style line
+symbol Transistor_Array:Darlington_Test pin 8 unit 1 body 1 name E type power_in style line
+symbol Transistor_Array:Darlington_Test pin 9 unit 1 body 1 name COM type passive style line
+symbol Transistor_Array:Darlington_Test pin 13 unit 1 body 1 name 4C type open_collector style line
+symbol Transistor_Array:Darlington_Test pin 14 unit 1 body 1 name 3C type open_collector style line
+symbol Transistor_Array:Darlington_Test pin 15 unit 1 body 1 name 2C type open_collector style line
+symbol Transistor_Array:Darlington_Test pin 16 unit 1 body 1 name 1C type open_collector style line
+symbol Transistor_Array:Darlington_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

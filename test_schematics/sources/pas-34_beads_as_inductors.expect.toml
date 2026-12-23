@@ -1,0 +1,258 @@
+# What better_erc finds on pas-34_beads_as_inductors.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C1", "part C2", "part C3", "part C4", "part C5", "part C6", "part C7"]
+
+[[finding]]
+check = "BOM-10"
+subjects = ["part L6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C7"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R11"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R12"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R21"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R22"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R31"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R32"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R41"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R42"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U4"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R11", "part R12", "part R21", "part R22", "part R31", "part R32", "part R41", "part R42"]
+
+[[finding]]
+check = "BOM-17"
+subjects = ["part FB7", "part L1", "part L3", "part L6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_D"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_F"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_G"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_H"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V", "pin U1.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V", "pin U2.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V", "pin U3.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V", "pin U4.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DEC-4"
+subjects = ["net +5V_A", "net +5V_H", "part FB7"]
+confidence = "estimate"
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW2", "part U2"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW3", "part U3"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part FB40", "part FB7"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R12", "part R21", "part R22", "part R31", "part R32", "part R41"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board pas-34_beads_as_inductors"]
+
+[[finding]]
+check = "PAS-30"
+subjects = ["part L2", "part U2"]
+
+[[finding]]
+check = "PAS-34"
+subjects = ["part L1", "part U1"]
+
+[[finding]]
+check = "PAS-34"
+subjects = ["part L3", "part U3"]
+
+[[finding]]
+check = "PAS-34"
+subjects = ["part L5"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +12V", "part J1", "part U1", "part U2", "part U3", "part U4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_G"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_H"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

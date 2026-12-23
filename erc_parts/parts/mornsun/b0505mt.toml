@@ -1,0 +1,13 @@
+[docs]
+B0505MT = "Mornsun B0505MT-1WR4, 2026.12.03-A/4"
+
+[[part]]
+name = "B0505MT-1WR4"
+match = ["B0505MT-1WR4*"]
+
+# The output is not regulated: its load regulation is specified from 10 % of the rated load on
+[part.figures]
+vin = { min = 4.5, max = 5.5, doc = "B0505MT selection guide p. 1" }
+iout_max = { max = 0.2, doc = "B0505MT selection guide p. 1" }
+load_min = { max = 0.1, doc = "B0505MT selection guide p. 1, 20 mA of 200 mA" }
+isolation_rms = { max = 1500.0, doc = "B0505MT general specifications p. 1, 1 minute" }

@@ -43,4 +43,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a resistor from the input to ground (dual supply) or to the bias voltage (single supply); a centre tap or resistors to ground on a transformer secondary
 ```
 
+ANA-21 also fires on the test schematics of other checks: `pas-10_hold_capacitors`.
+
 <!-- berc:generated-end -->

@@ -111,10 +111,14 @@ pub enum Need {
     PinThresholds,
     /// Alternate and reset-time pin functions (NET-12)
     PinFunctions,
-    /// Power states from the project file (NET-8)
+    /// Which rails can be off while others are on (NET-8)
     PowerStates,
     /// Signal following through parts (NET-10)
     Conduction,
+    /// What each passive is for (NET-23)
+    PassiveRoles,
+    /// What each passive is made of, with its parameters (NET-24)
+    PassiveTech,
     /// The board file
     Layout,
     /// The schematic drawing: labels, no-connect flags, sheet pins
@@ -154,6 +158,8 @@ impl Need {
             Need::PinFunctions => "pin functions".into(),
             Need::PowerStates => "power states".into(),
             Need::Conduction => "signal following".into(),
+            Need::PassiveRoles => "passive roles".into(),
+            Need::PassiveTech => "passive technology".into(),
             Need::Layout => "layout".into(),
             Need::Drawing => "schematic drawing".into(),
             Need::Geometry => "drawing geometry".into(),
@@ -182,6 +188,8 @@ impl Need {
         Need::PinFunctions,
         Need::PowerStates,
         Need::Conduction,
+        Need::PassiveRoles,
+        Need::PassiveTech,
         Need::Layout,
         Need::Drawing,
         Need::Geometry,
@@ -207,6 +215,8 @@ impl Need {
             Need::PinFunctions => "pin-functions".into(),
             Need::PowerStates => "power-states".into(),
             Need::Conduction => "conduction".into(),
+            Need::PassiveRoles => "passive-roles".into(),
+            Need::PassiveTech => "passive-tech".into(),
             Need::Layout => "layout".into(),
             Need::Drawing => "drawing".into(),
             Need::Geometry => "geometry".into(),
@@ -244,8 +254,10 @@ impl Need {
             Need::PinRoles => "what each pin is for (NET-7)",
             Need::PinThresholds => "input thresholds and output levels (NET-7)",
             Need::PinFunctions => "alternate and reset-time pin functions (NET-12)",
-            Need::PowerStates => "power states from the project file (NET-8)",
+            Need::PowerStates => "which rails can be off while others are on (NET-8)",
             Need::Conduction => "signal following through parts (NET-10)",
+            Need::PassiveRoles => "what each passive is for (NET-23)",
+            Need::PassiveTech => "what each passive is made of, with its parameters (NET-24)",
             Need::Layout => "the board file",
             Need::Drawing => "labels, no-connect flags, sheet pins",
             Need::Geometry => "the sheets as drawn: symbol boxes, wires, text extents (NET-26)",

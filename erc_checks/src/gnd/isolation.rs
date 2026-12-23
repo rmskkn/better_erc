@@ -59,7 +59,7 @@ struct Barrier {
 /// The parts of each domain that take a net for theirs
 type Votes = BTreeMap<NetId, BTreeSet<PartId>>;
 
-pub(super) struct Isolation {
+pub(crate) struct Isolation {
     barriers: BTreeMap<PartId, Barrier>,
     /// Each ground's domain, named by the first of its grounds
     domains: BTreeMap<NetId, NetId>,
@@ -255,7 +255,7 @@ impl Isolation {
 }
 
 /// A ground of the circuit, not a chassis or protective earth
-pub(super) fn is_circuit_ground(cx: &Ctx, net: NetId) -> bool {
+pub(crate) fn is_circuit_ground(cx: &Ctx, net: NetId) -> bool {
     cx.power()
         .grounds
         .get(&net)

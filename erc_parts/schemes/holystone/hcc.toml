@@ -1,0 +1,78 @@
+# Holy Stone HCC: high capacitance multilayer ceramic capacitors from 1 uF.
+[scheme]
+id = "holystone.hcc"
+version = 1
+maker = "Holy Stone Enterprise Co., Ltd."
+aliases = ["Holy Stone", "Holystone"]
+class = "capacitor.ceramic"
+title = "Holy Stone HCC high capacitance MLCC"
+sources = [
+  { doc = "Holy Stone data sheet: HCC series, high capacitance multilayer ceramic chip capacitors (2017)", url = "https://www.holystonecaps.com/PDF/201612051328350.2017%20HCC%20Series.pdf", fetched = "2026-12-23", pages = "1" },
+]
+min_stem = "size"
+
+[implies]
+technology = "mlcc"
+series = "HCC"
+
+[[segment]]
+name = "series"
+literal = "C"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 1"
+table = { "0402" = "0402", "0603" = "0603", "0805" = "0805", "1206" = "1206", "1210" = "1210", "1812" = "1812", "2220" = "2220" }
+
+[[segment]]
+name = "dielectric"
+param = "dielectric"
+note = "p. 1"
+table = { X = "X7R", S = "X6S", B = "X5R", Y = "Y5V", R = "X7S" }
+
+[[segment]]
+name = "capacitance"
+param = "capacitance"
+note = "p. 1"
+code = "eia3"
+unit = "pF"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 1"
+table = { J = "±5%", K = "±10%", M = "±20%", Z = "+80%/-20%" }
+
+[[segment]]
+name = "voltage"
+param = "rated_voltage"
+note = "p. 1 (004, 007, 010, 025, 050); 016 and 035 by the same rule from the capacitance table"
+table = { "004" = "4V", "007" = "6.3V", "010" = "10V", "016" = "16V", "025" = "25V", "035" = "35V", "050" = "50V" }
+
+[[segment]]
+name = "packaging"
+param = "packaging"
+note = "p. 1: the tape material is not named"
+table = { T = "reel_7in_paper", R = "reel_13in_paper", B = "bulk" }
+
+[[segment]]
+name = "suffix"
+optional = true
+note = "p. 1"
+table = { Y = "suffix code" }
+
+[[example]]
+mpn = "C0805B106K010TY"
+params = { case_eia = "0805", dielectric = "X5R", capacitance = "10µF", tolerance = "±10%", rated_voltage = "10V", packaging = "reel_7in_paper" }
+source = "data sheet p. 1, how to order"
+
+[[example]]
+mpn = "C0805B226M010T"
+params = { case_eia = "0805", dielectric = "X5R", capacitance = "22µF", tolerance = "±20%", rated_voltage = "10V", packaging = "reel_7in_paper" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "C0805X225K050T"
+params = { case_eia = "0805", dielectric = "X7R", capacitance = "2.2µF", tolerance = "±10%", rated_voltage = "50V", packaging = "reel_7in_paper" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

@@ -1,0 +1,412 @@
+board pas-41_wasted_precision
+label / local FB2 at 154.94,33.02 net /FB2
+label / local FB2 at 160.02,62.23 net /FB2
+label / local FB2 at 187.96,49.53 net /FB2
+label / local FB3 at 215.9,33.02 net /FB3
+label / local FB3 at 271.78,62.23 net /FB3
+label / local FB3 at 299.72,49.53 net /FB3
+label / local LED1_A at 20.32,62.23 net /LED1_A
+label / local LED1_A at 48.26,62.23 net /LED1_A
+label / local LED2_A at 327.66,62.23 net /LED2_A
+label / local LED2_A at 355.6,62.23 net /LED2_A
+label / local LED3_A at 20.32,85.09 net /LED3_A
+label / local LED3_A at 48.26,85.09 net /LED3_A
+label / local NRST at 76.2,62.23 net /NRST
+label / local NRST at 93.98,30.48 net /NRST
+label / local SW_U2 at 104.14,49.53 net /SW_U2
+label / local SW_U2 at 132.08,49.53 net /SW_U2
+label / local SW_U2 at 154.94,30.48 net /SW_U2
+label / local SW_U3 at 215.9,30.48 net /SW_U3
+label / local SW_U3 at 215.9,49.53 net /SW_U3
+label / local SW_U3 at 243.84,49.53 net /SW_U3
+label / power +1V8 at 104.14,62.23 net +1V8
+label / power +1V8 at 160.02,49.53 net +1V8
+label / power +3V3 at 20.32,49.53 net +3V3
+label / power +3V3 at 20.32,72.39 net +3V3
+label / power +3V3 at 76.2,49.53 net +3V3
+label / power +3V3 at 93.98,25.4 net +3V3
+label / power +3V3 at 215.9,62.23 net +3V3
+label / power +3V3 at 271.78,49.53 net +3V3
+label / power +12V at 33.02,25.4 net +12V
+label / power +12V at 154.94,25.4 net +12V
+label / power +12V at 215.9,25.4 net +12V
+label / power +12V at 327.66,49.53 net +12V
+label / power GND at 33.02,27.94 net GND
+label / power GND at 48.26,49.53 net GND
+label / power GND at 48.26,72.39 net GND
+label / power GND at 93.98,27.94 net GND
+label / power GND at 132.08,62.23 net GND
+label / power GND at 154.94,27.94 net GND
+label / power GND at 187.96,62.23 net GND
+label / power GND at 215.9,27.94 net GND
+label / power GND at 243.84,62.23 net GND
+label / power GND at 299.72,62.23 net GND
+label / power GND at 355.6,49.53 net GND
+net +1V8 class = Default @ sch pas-41_wasted_precision.kicad_sch note "effective net class"
+net +1V8 kind power
+net +3V3 class = Default @ sch pas-41_wasted_precision.kicad_sch note "effective net class"
+net +3V3 kind power
+net +12V class = Default @ sch pas-41_wasted_precision.kicad_sch note "effective net class"
+net +12V kind power
+net /FB2 class = Default @ sch pas-41_wasted_precision.kicad_sch note "effective net class"
+net /FB2 kind named
+net /FB3 class = Default @ sch pas-41_wasted_precision.kicad_sch note "effective net class"
+net /FB3 kind named
+net /LED1_A class = Default @ sch pas-41_wasted_precision.kicad_sch note "effective net class"
+net /LED1_A kind named
+net /LED2_A class = Default @ sch pas-41_wasted_precision.kicad_sch note "effective net class"
+net /LED2_A kind named
+net /LED3_A class = Default @ sch pas-41_wasted_precision.kicad_sch note "effective net class"
+net /LED3_A kind named
+net /NRST class = Default @ sch pas-41_wasted_precision.kicad_sch note "effective net class"
+net /NRST kind named
+net /SW_U2 class = Default @ sch pas-41_wasted_precision.kicad_sch note "effective net class"
+net /SW_U2 kind named
+net /SW_U3 class = Default @ sch pas-41_wasted_precision.kicad_sch note "effective net class"
+net /SW_U3 kind named
+net GND class = Default @ sch pas-41_wasted_precision.kicad_sch note "effective net class"
+net GND kind power
+part D1 field Value = LED @ sch pas-41_wasted_precision.kicad_sch
+part D1 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part D1 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part D1 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part D1 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part D1 lib Device:LED sheet / symbol Device:LED
+part D1 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000060 line 257 at 48.26,55.88 rot 0
+part D1 value = text LED @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part D2 field Value = LED @ sch pas-41_wasted_precision.kicad_sch
+part D2 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part D2 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part D2 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part D2 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part D2 lib Device:LED sheet / symbol Device:LED
+part D2 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000148 line 461 at 355.6,55.88 rot 0
+part D2 value = text LED @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part D3 field Value = LED @ sch pas-41_wasted_precision.kicad_sch
+part D3 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part D3 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part D3 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part D3 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part D3 lib Device:LED sheet / symbol Device:LED
+part D3 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000164 line 497 at 48.26,78.74 rot 0
+part D3 value = text LED @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part D4 field Value = D_Schottky @ sch pas-41_wasted_precision.kicad_sch
+part D4 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part D4 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part D4 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part D4 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part D4 lib Device:D_Schottky sheet / symbol Device:D_Schottky
+part D4 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000084 line 312 at 132.08,55.88 rot 0
+part D4 value = text D_Schottky @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part D5 field Value = D_Schottky @ sch pas-41_wasted_precision.kicad_sch
+part D5 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part D5 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part D5 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part D5 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part D5 lib Device:D_Schottky sheet / symbol Device:D_Schottky
+part D5 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000116 line 386 at 243.84,55.88 rot 0
+part D5 value = text D_Schottky @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part J1 field Value = Conn_01x02 @ sch pas-41_wasted_precision.kicad_sch
+part J1 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part J1 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part J1 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part J1 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000001 line 127 at 50.8,25.4 rot 0
+part J1 value = text Conn_01x02 @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part L2 field Value = 4.7u @ sch pas-41_wasted_precision.kicad_sch
+part L2 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part L2 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part L2 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part L2 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part L2 lib Device:L sheet / symbol Device:L
+part L2 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000076 line 294 at 104.14,55.88 rot 0
+part L2 value = text 4.7u @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part L3 field Value = 4.7u @ sch pas-41_wasted_precision.kicad_sch
+part L3 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part L3 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part L3 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part L3 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part L3 lib Device:L sheet / symbol Device:L
+part L3 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000108 line 368 at 215.9,55.88 rot 0
+part L3 value = text 4.7u @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-41_wasted_precision.kicad_sch
+part R1 field Mpn1 = RT0603BRD071KL @ sch pas-41_wasted_precision.kicad_sch
+part R1 field Value = 1k @ sch pas-41_wasted_precision.kicad_sch
+part R1 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part R1 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part R1 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part R1 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000052 line 238 at 20.32,55.88 rot 0
+part R1 value = text 1k @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part R2 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-41_wasted_precision.kicad_sch
+part R2 field Mpn1 = RT0603BRD074K7L @ sch pas-41_wasted_precision.kicad_sch
+part R2 field Value = 4.7k @ sch pas-41_wasted_precision.kicad_sch
+part R2 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part R2 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part R2 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part R2 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000068 line 275 at 76.2,55.88 rot 0
+part R2 value = text 4.7k @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part R3 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-41_wasted_precision.kicad_sch
+part R3 field Mpn1 = RT0603BRD079K31L @ sch pas-41_wasted_precision.kicad_sch
+part R3 field Value = 9.31k @ sch pas-41_wasted_precision.kicad_sch
+part R3 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part R3 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part R3 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part R3 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000092 line 330 at 160.02,55.88 rot 0
+part R3 value = text 9.31k @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part R4 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-41_wasted_precision.kicad_sch
+part R4 field Mpn1 = RT0603BRD0720KL @ sch pas-41_wasted_precision.kicad_sch
+part R4 field Value = 20k @ sch pas-41_wasted_precision.kicad_sch
+part R4 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part R4 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part R4 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part R4 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000100 line 349 at 187.96,55.88 rot 0
+part R4 value = text 20k @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part R5 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-41_wasted_precision.kicad_sch
+part R5 field Mpn1 = RT0603BRD0716K9L @ sch pas-41_wasted_precision.kicad_sch
+part R5 field Value = 16.9k @ sch pas-41_wasted_precision.kicad_sch
+part R5 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part R5 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part R5 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part R5 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000124 line 404 at 271.78,55.88 rot 0
+part R5 value = text 16.9k @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part R6 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-41_wasted_precision.kicad_sch
+part R6 field Mpn1 = RT0603BRD0710KL @ sch pas-41_wasted_precision.kicad_sch
+part R6 field Value = 10k @ sch pas-41_wasted_precision.kicad_sch
+part R6 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part R6 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part R6 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part R6 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000132 line 423 at 299.72,55.88 rot 0
+part R6 value = text 10k @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part R7 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-41_wasted_precision.kicad_sch
+part R7 field Mpn1 = RT0603BRD0716K9L @ sch pas-41_wasted_precision.kicad_sch
+part R7 field Value = 16.9k @ sch pas-41_wasted_precision.kicad_sch
+part R7 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part R7 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part R7 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part R7 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000140 line 442 at 327.66,55.88 rot 0
+part R7 value = text 16.9k @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part R8 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-41_wasted_precision.kicad_sch
+part R8 field Value = "1k 1%" @ sch pas-41_wasted_precision.kicad_sch
+part R8 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part R8 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part R8 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part R8 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000156 line 479 at 20.32,78.74 rot 0
+part R8 value = text "1k 1%" @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part U1 field Value = MCU_Test @ sch pas-41_wasted_precision.kicad_sch
+part U1 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part U1 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part U1 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part U1 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part U1 lib MCU_Fixture:MCU_Test1 sheet / symbol MCU_Fixture:MCU_Test1
+part U1 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000010 line 151 at 111.76,25.4 rot 0
+part U1 value = text MCU_Test @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part U2 field Value = LM2596S-ADJ @ sch pas-41_wasted_precision.kicad_sch
+part U2 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part U2 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part U2 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part U2 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part U2 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U2 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000022 line 178 at 172.72,25.4 rot 0
+part U2 value = text LM2596S-ADJ @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+part U3 field Value = LM2596S-ADJ @ sch pas-41_wasted_precision.kicad_sch
+part U3 flag dnp = no @ sch pas-41_wasted_precision.kicad_sch
+part U3 flag exclude_from_sim = no @ sch pas-41_wasted_precision.kicad_sch
+part U3 flag in_bom = yes @ sch pas-41_wasted_precision.kicad_sch
+part U3 flag on_board = yes @ sch pas-41_wasted_precision.kicad_sch
+part U3 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U3 unit 1 sheet / uuid 5a410000-0000-4000-8000-000000000037 line 208 at 233.68,25.4 rot 0
+part U3 value = text LM2596S-ADJ @ sch pas-41_wasted_precision.kicad_sch note "from the Value field"
+pin D1 1 name K unit 1 net GND
+pin D1 1 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin D1 2 name A unit 1 net /LED1_A
+pin D1 2 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin D2 1 name K unit 1 net GND
+pin D2 1 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin D2 2 name A unit 1 net /LED2_A
+pin D2 2 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin D3 1 name K unit 1 net GND
+pin D3 1 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin D3 2 name A unit 1 net /LED3_A
+pin D3 2 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin D4 1 name K unit 1 net /SW_U2
+pin D4 1 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin D4 2 name A unit 1 net GND
+pin D4 2 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin D5 1 name K unit 1 net /SW_U3
+pin D5 1 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin D5 2 name A unit 1 net GND
+pin D5 2 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +12V
+pin J1 1 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin L2 1 name "" unit 1 net /SW_U2
+pin L2 1 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin L2 2 name "" unit 1 net +1V8
+pin L2 2 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin L3 1 name "" unit 1 net /SW_U3
+pin L3 1 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin L3 2 name "" unit 1 net +3V3
+pin L3 2 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin R1 2 name "" unit 1 net /LED1_A
+pin R1 2 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin R2 2 name "" unit 1 net /NRST
+pin R2 2 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin R3 1 name "" unit 1 net +1V8
+pin R3 1 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin R3 2 name "" unit 1 net /FB2
+pin R3 2 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin R4 1 name "" unit 1 net /FB2
+pin R4 1 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin R5 2 name "" unit 1 net /FB3
+pin R5 2 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin R6 1 name "" unit 1 net /FB3
+pin R6 1 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin R6 2 name "" unit 1 net GND
+pin R6 2 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin R7 1 name "" unit 1 net +12V
+pin R7 1 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin R7 2 name "" unit 1 net /LED2_A
+pin R7 2 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin R8 1 name "" unit 1 net +3V3
+pin R8 1 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin R8 2 name "" unit 1 net /LED3_A
+pin R8 2 type = passive @ sch pas-41_wasted_precision.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch pas-41_wasted_precision.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch pas-41_wasted_precision.kicad_sch
+pin U1 3 name NRST unit 1 net /NRST
+pin U1 3 type = input @ sch pas-41_wasted_precision.kicad_sch
+pin U2 1 name VIN unit 1 net +12V
+pin U2 1 type = power_in @ sch pas-41_wasted_precision.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch pas-41_wasted_precision.kicad_sch
+pin U2 3 name SW unit 1 net /SW_U2
+pin U2 3 type = output @ sch pas-41_wasted_precision.kicad_sch
+pin U2 4 name FB unit 1 net /FB2
+pin U2 4 type = input @ sch pas-41_wasted_precision.kicad_sch
+pin U3 1 name VIN unit 1 net +12V
+pin U3 1 type = power_in @ sch pas-41_wasted_precision.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch pas-41_wasted_precision.kicad_sch
+pin U3 3 name SW unit 1 net /SW_U3
+pin U3 3 type = output @ sch pas-41_wasted_precision.kicad_sch
+pin U3 4 name FB unit 1 net /FB3
+pin U3 4 type = input @ sch pas-41_wasted_precision.kicad_sch
+sheet / name "" file pas-41_wasted_precision.kicad_sch uuid /
+source file pas-41_wasted_precision.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash c36ba2b19e1040a6
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:D_Schottky description "Schottky diode"
+symbol Device:D_Schottky field Description "Schottky diode"
+symbol Device:D_Schottky field Reference D
+symbol Device:D_Schottky field Value D_Schottky
+symbol Device:D_Schottky hash 6555ff281469d822
+symbol Device:D_Schottky pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D_Schottky pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D_Schottky units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:LED description "Light emitting diode"
+symbol Device:LED field Description "Light emitting diode"
+symbol Device:LED field Reference D
+symbol Device:LED field Value LED
+symbol Device:LED hash c4732379a7696cb3
+symbol Device:LED pin 1 unit 1 body 1 name K type passive style line
+symbol Device:LED pin 2 unit 1 body 1 name A type passive style line
+symbol Device:LED units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_Test1 description "ARM Cortex-M4 MCU, test symbol"
+symbol MCU_Fixture:MCU_Test1 field Description "ARM Cortex-M4 MCU, test symbol"
+symbol MCU_Fixture:MCU_Test1 field Reference U
+symbol MCU_Fixture:MCU_Test1 field Value MCU_Test1
+symbol MCU_Fixture:MCU_Test1 hash c087a24b3a5214f5
+symbol MCU_Fixture:MCU_Test1 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_Test1 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_Test1 pin 3 unit 1 body 1 name NRST type input style line
+symbol MCU_Fixture:MCU_Test1 units 1
+symbol Regulator_Switching:Buck_Test description "Buck converter, test symbol"
+symbol Regulator_Switching:Buck_Test field Description "Buck converter, test symbol"
+symbol Regulator_Switching:Buck_Test field Reference U
+symbol Regulator_Switching:Buck_Test field Value Buck_Test
+symbol Regulator_Switching:Buck_Test hash fe0760859818a38a
+symbol Regulator_Switching:Buck_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Buck_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Buck_Test pin 3 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Buck_Test pin 4 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:Buck_Test units 1
+symbol power:+1V8 description "Power symbol +1V8"
+symbol power:+1V8 field Description "Power symbol +1V8"
+symbol power:+1V8 field Reference "#PWR"
+symbol power:+1V8 field Value +1V8
+symbol power:+1V8 hash a241c49db20b5bea
+symbol power:+1V8 pin 1 unit 1 body 1 name +1V8 type power_in style line
+symbol power:+1V8 units 1 power global
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

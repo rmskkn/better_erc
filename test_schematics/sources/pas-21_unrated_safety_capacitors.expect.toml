@@ -1,0 +1,101 @@
+# What better_erc finds on pas-21_unrated_safety_capacitors.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C3", "part C4", "part C5", "part C6", "part C8"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C8"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-17"
+subjects = ["part C2", "part C3"]
+
+[[finding]]
+check = "BOM-17"
+subjects = ["part C5", "part C9"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VISO"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "GND-5"
+subjects = ["net GND", "net GND_ISO", "part C10"]
+
+[[finding]]
+check = "GND-7"
+subjects = ["net Earth_Protective"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board pas-21_unrated_safety_capacitors"]
+
+[[finding]]
+check = "PAS-21"
+subjects = ["part C1"]
+
+[[finding]]
+check = "PAS-21"
+subjects = ["part C3"]
+
+[[finding]]
+check = "PAS-21"
+subjects = ["part C5", "part C6"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J2.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J2.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J2.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VISO"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net Earth_Protective"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND_ISO"]

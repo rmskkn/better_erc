@@ -125,6 +125,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: add the facts to the part source and run `berc parts refresh`
 ```
 
-BOM-12 also fires on the test schematics of other checks: `bom-21_mpn_makers`.
+BOM-12 also fires on the test schematics of other checks: `bom-21_mpn_makers`, `pas-30_ferrite_saturation`, `rate-3_shunt_power`.
 
 <!-- berc:generated-end -->

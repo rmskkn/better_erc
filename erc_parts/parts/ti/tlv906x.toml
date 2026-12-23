@@ -7,3 +7,7 @@ match = ["TLV906[124]", "TLV906[124][ISX]*"]
 
 [part.figures]
 cap_load_max = { max = 100e-12, doc = "SBOS839N section 3 p. 1, capacitive load drive" }
+in_footroom = { max = -0.1, doc = "SBOS839N section 6.10 p. 13" }
+in_headroom = { max = -0.1, doc = "SBOS839N section 6.10 p. 13" }
+out_footroom = { max = 0.02, doc = "SBOS839N section 6.10 p. 13, 10 kΩ to half the supply" }
+out_headroom = { max = 0.02, doc = "SBOS839N section 6.10 p. 13, 10 kΩ to half the supply" }

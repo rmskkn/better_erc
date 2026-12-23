@@ -1,0 +1,13 @@
+# The parts snapshot of rate-3_shunt_power.kicad_sch: a made-up shunt with its rated power
+version = 1
+source = "file parts.toml"
+keys = ["capacitance", "case_eia", "dcr", "dielectric", "inductance", "power", "rated_current", "rated_voltage", "resistance", "saturation_current", "technology", "tolerance"]
+unknown_keys = []
+
+[[part]]
+mpn = "SHUNT-R05-HALFWATT"
+match = "found"
+missing = []
+facts = [
+    { key = "power", value = 0.5, unit = "W", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]

@@ -12,6 +12,39 @@ use toml::Value;
 /// Absolute zero, °C: no ambient is below it
 const ABSOLUTE_ZERO: f64 = -273.15;
 
+/// Something about the place a product works in that decides which parts last there, as `environment` lists it
+#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Environment {
+    /// In a road vehicle
+    Automotive,
+    /// In a plant, a machine or outdoors
+    Industrial,
+    /// Sulfur compounds in the air: near rubber, engines, sewage, livestock
+    Sulfur,
+    /// The board shakes or takes knocks
+    Vibration,
+}
+
+impl Environment {
+    pub const ALL: [Environment; 4] = [
+        Environment::Automotive,
+        Environment::Industrial,
+        Environment::Sulfur,
+        Environment::Vibration,
+    ];
+
+    /// The name in the project file
+    pub fn name(self) -> &'static str {
+        match self {
+            Environment::Automotive => "automotive",
+            Environment::Industrial => "industrial",
+            Environment::Sulfur => "sulfur",
+            Environment::Vibration => "vibration",
+        }
+    }
+}
+
 /// `[intent]`
 #[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
 #[serde(default, deny_unknown_fields)]
@@ -24,6 +57,10 @@ pub struct Intent {
     pub field_updatable: Option<bool>,
     /// The product knows the time of day, also after its power was off
     pub keeps_time: Option<bool>,
+    /// Where the product works; an empty set states that nothing of [`Environment`] applies
+    pub environment: Option<BTreeSet<Environment>>,
+    /// The product records or plays sound, or stands where a noise of its own is heard
+    pub audio: Option<bool>,
 }
 
 impl Intent {
@@ -34,8 +71,17 @@ impl Intent {
             "isolation_voltage" => self.isolation_voltage.is_some(),
             "field_updatable" => self.field_updatable.is_some(),
             "keeps_time" => self.keeps_time.is_some(),
+            "environment" => self.environment.is_some(),
+            "audio" => self.audio.is_some(),
             _ => false,
         }
+    }
+
+    /// Whether the project says the product works in such a place; false when it states no environment
+    pub fn is_in(&self, place: Environment) -> bool {
+        self.environment
+            .as_ref()
+            .is_some_and(|e| e.contains(&place))
     }
 
     /// `other` over this: what it states wins, the rest stays
@@ -44,6 +90,10 @@ impl Intent {
         self.isolation_voltage = other.isolation_voltage.or(self.isolation_voltage);
         self.field_updatable = other.field_updatable.or(self.field_updatable);
         self.keeps_time = other.keeps_time.or(self.keeps_time);
+        self.audio = other.audio.or(self.audio);
+        if other.environment.is_some() {
+            self.environment.clone_from(&other.environment);
+        }
     }
 }
 
@@ -178,10 +228,33 @@ pub(super) fn read(r: &mut Reader, v: &Value, intent: &mut Intent) -> Result<(),
             }
             "field_updatable" => intent.field_updatable = Some(r.boolean(&p, v)?),
             "keeps_time" => intent.keeps_time = Some(r.boolean(&p, v)?),
+            "environment" => intent.environment = Some(environment(r, &p, v)?),
+            "audio" => intent.audio = Some(r.boolean(&p, v)?),
             _ => r.unknown(&p),
         }
     }
     Ok(())
+}
+
+/// `["industrial", "sulfur"]`: the words of [`Environment::name`]
+fn environment(
+    r: &Reader,
+    path: &str,
+    v: &Value,
+) -> Result<BTreeSet<Environment>, ProjectFileError> {
+    let Value::Array(words) = v else {
+        return Err(r.err(path, format!("an array of words, not {}", kind(v))));
+    };
+    let read = |word: &Value| {
+        Environment::ALL
+            .into_iter()
+            .find(|place| word.as_str() == Some(place.name()))
+            .ok_or_else(|| {
+                let allowed = "automotive, industrial, sulfur or vibration";
+                r.err(path, format!("{allowed}, not {}", show(word)))
+            })
+    };
+    words.iter().map(read).collect()
 }
 
 /// `{ min = -20, max = 60 }`, °C

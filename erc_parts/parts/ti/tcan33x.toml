@@ -1,0 +1,9 @@
+[docs]
+SLLSEQ7F = "Texas Instruments TCAN330, TCAN332, TCAN334, TCAN337, SLLSEQ7F, May 2025"
+
+[[part]]
+name = "TCAN33x"
+match = ["TCAN330*", "TCAN332*", "TCAN334*", "TCAN337*"]
+
+[part.figures]
+bus_short_current = { max = 0.2, doc = "SLLSEQ7F section 5.5 p. 7, dominant, -12 V to 12 V" }

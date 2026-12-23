@@ -1,0 +1,19 @@
+[docs]
+TLP2270 = "Toshiba TLP2270, Rev. 6.0, 3 July 2026"
+
+[[part]]
+name = "TLP2270"
+match = ["TLP2270*"]
+
+[part.figures]
+forward_current_max = { max = 8e-3, doc = "TLP2270 section 7 p. 3, up to 110 °C" }
+forward_voltage = { min = 1.35, typ = 1.5, max = 1.65, doc = "TLP2270 section 9 p. 4, 1.3 mA, 25 °C" }
+led_trigger_current = { typ = 0.43e-3, max = 1e-3, doc = "TLP2270 section 9 p. 4, up to 125 °C" }
+
+[[part.optocoupler]]
+led = ["1", "2"]
+doc = "TLP2270 section 4 p. 2"
+
+[[part.optocoupler]]
+led = ["4", "3"]
+doc = "TLP2270 section 4 p. 2"

@@ -1,0 +1,104 @@
+# What better_erc finds on boot-2_shared_straps.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board boot-2_shared_straps"]
+
+[[finding]]
+check = "BOOT-2"
+subjects = ["pin U1.61"]
+
+[[finding]]
+check = "BOOT-2"
+subjects = ["pin U5.14"]
+
+[[finding]]
+check = "CLK-15"
+subjects = ["net /NRST", "pin U1.7", "pin U3.7"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST", "pin U1.7", "pin U3.7"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /DATA_IN", "pin U5.24", "pin U6.5"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /NRST", "pin U5.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "LVL-2"
+subjects = ["net /PULSE_B", "part U3", "part U4"]
+confidence = "estimate"
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SHORT-7"
+subjects = ["net /NRST", "pin U1.7", "pin U3.7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net unconnected-(U1-PA13-SWDIO-Pad49)"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net unconnected-(U3-PA13-SWDIO-Pad49)"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /NRST"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.49"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.4", "pin U2.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U3", "pin U3.49"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U4", "pin U4.4", "pin U4.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U5", "pin U5.29"]
+also = ["TEST-1"]

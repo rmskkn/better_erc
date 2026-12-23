@@ -1,0 +1,124 @@
+# What better_erc finds on bkf-7_fed_through_signals.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BKF-2"
+subjects = ["net +3V3", "net +3V3_SENS"]
+confidence = "estimate"
+
+[[finding]]
+check = "BKF-7"
+subjects = ["net +3V3_SENS", "part U5"]
+confidence = "estimate"
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board bkf-7_fed_through_signals"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_SENS"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_USB"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V_USB", "pin U1.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /SENS_EN", "pin U3.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3_SENS"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V_USB"]
+
+[[finding]]
+check = "IO-3"
+subjects = ["net /SENS_EN", "pin U3.3"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /WP_A", "part U4"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /WP_C", "part U6"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /WP_D", "part U7"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /WP_E", "part U8"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /WP_A", "pin U4.3"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /WP_C", "pin U6.3"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /WP_D", "pin U7.3"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /WP_E", "pin U8.3"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V_USB", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V_USB", "pin J1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_SENS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_USB"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /SENS_EN"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.10", "pin U2.11", "pin U2.12", "pin U2.13", "pin U2.14", "pin U2.4", "pin U2.5", "pin U2.6", "pin U2.7", "pin U2.8", "pin U2.9"]
+also = ["TEST-1"]

@@ -2,8 +2,9 @@
 
 use crate::meta::*;
 use crate::{Ctx, Finding};
+use erc_analysis::pins::named_pins;
 use erc_analysis::power::{NameRole, RailKind, read_name};
-use erc_model::NetKind;
+use erc_model::{NetKind, PartId, PinId};
 
 pub struct Short5;
 
@@ -24,12 +25,14 @@ impl Check for Short5 {
     }
 
     /// A pin named as a positive supply (`VDD`, `VCC`, `VIN`, `AVDD`; not a reference) on a ground, and a pin
-    /// named as a ground (`GND`, `VSS`) or a negative supply (`VEE`, `V-`) on a positive rail
+    /// named as a ground (`GND`, `VSS`) or a negative supply (`VEE`, `V-`) on a positive rail. Left out is the
+    /// supply pin of a 1-Wire device that the data line can power: on a ground it selects that mode.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let b = cx.board();
         let power = cx.power();
         let mut out = Vec::new();
         for p in cx.components() {
+            let line_powered = line_powered_supply(cx, p);
             for q in &b.part(p).pins {
                 let pin = b.pin(*q);
                 let Some(net) = pin.net else { continue };
@@ -47,7 +50,8 @@ impl Check for Short5 {
                 let known_positive = rail.and_then(|r| r.volts()).is_some_and(|v| v > 0.0);
                 let wrong = match name.role {
                     NameRole::Rail(kind) if kind != RailKind::Reference && !name.negative => {
-                        power.is_ground(net).then_some("supply pin on a ground")
+                        (power.is_ground(net) && !line_powered.contains(q))
+                            .then_some("supply pin on a ground")
                     }
                     NameRole::Rail(_) if name.negative => {
                         known_positive.then_some("negative supply pin on a positive rail")
@@ -76,6 +80,15 @@ impl Check for Short5 {
     }
 }
 
+/// The supply pins that the datasheet ties to ground when the 1-Wire line powers the part
+fn line_powered_supply(cx: &Ctx, part: PartId) -> Vec<PinId> {
+    cx.part_data()
+        .get(part)
+        .and_then(|entry| entry.data.one_wire.as_ref()?.supply.as_ref())
+        .map(|supply| named_pins(cx.view(), part, std::slice::from_ref(supply)))
+        .unwrap_or_default()
+}
+
 inventory::submit!(Registered(&Short5));
 
 #[cfg(test)]
@@ -89,5 +102,12 @@ mod tests {
                 "SHORT-5:net GND|part U1|pin U1.1",
             ]
         );
+    }
+
+    #[test]
+    fn a_1_wire_device_powered_by_its_line() {
+        // The supply pins of U2, U3 and U5 are on ground, as the datasheet asks for in this mode
+        let found = crate::testing::fingerprints(&super::Short5, "ser-22_parasitic_power");
+        assert!(found.is_empty(), "{found:?}");
     }
 }

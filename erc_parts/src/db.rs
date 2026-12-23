@@ -68,6 +68,12 @@ pub const FIGURES: &[FigureKey] = &[
         "the highest source resistance an MCU's ADC converts at 12 bits, with its longest sampling time",
     ),
     key(
+        "bus_short_current",
+        "A",
+        Bound::Max,
+        "the highest steady current a bus transceiver drives into a line shorted to a supply",
+    ),
+    key(
         "cap_load",
         "F",
         Bound::Any,
@@ -126,6 +132,30 @@ pub const FIGURES: &[FigureKey] = &[
         "",
         Bound::Max,
         "the largest error at 25 °C of the crystal a part may be given, as a fraction",
+    ),
+    key(
+        "ctr",
+        "",
+        Bound::Min,
+        "an optocoupler's current transfer ratio, output over LED current",
+    ),
+    key(
+        "dac_load_cap",
+        "F",
+        Bound::Max,
+        "the capacitance a DAC's output is stable with, its output buffer on",
+    ),
+    key(
+        "dac_load_ohms",
+        "Ω",
+        Bound::Min,
+        "the lowest load resistance a DAC's output drives, its output buffer on",
+    ),
+    key(
+        "dac_out_ohms",
+        "Ω",
+        Bound::Max,
+        "the output resistance of a DAC with its output buffer off",
     ),
     key(
         "data_rate_max",
@@ -236,6 +266,18 @@ pub const FIGURES: &[FigureKey] = &[
         "a MOSFET's total gate charge at the lowest gate voltage the datasheet gives it for",
     ),
     key(
+        "gate_current",
+        "A",
+        Bound::Any,
+        "the current that a driver's charge pump gives the gate of a MOSFET to turn it on",
+    ),
+    key(
+        "gate_drive",
+        "V",
+        Bound::Any,
+        "the gate-source voltage that a driver with a charge pump holds a MOSFET on with",
+    ),
+    key(
         "hold_current",
         "A",
         Bound::Max,
@@ -248,10 +290,34 @@ pub const FIGURES: &[FigureKey] = &[
         "the current a resettable fuse carries without tripping at 85 °C",
     ),
     key(
+        "i2c_timeout",
+        "s",
+        Bound::Any,
+        "how long SCL may stay low before an SMBus or I2C part resets its bus interface",
+    ),
+    key(
+        "in_footroom",
+        "V",
+        Bound::Max,
+        "how far above its negative supply an op-amp's input common-mode range begins, negative where it begins below",
+    ),
+    key(
+        "in_headroom",
+        "V",
+        Bound::Max,
+        "how far below its positive supply an op-amp's input common-mode range ends, negative where it ends above",
+    ),
+    key(
         "inductance",
         "H",
         Bound::Any,
         "the recommended inductor of a converter",
+    ),
+    key(
+        "input_cap_effective",
+        "F",
+        Bound::Any,
+        "the capacitance a converter needs at its supply input with what DC bias, tolerance and temperature take off already gone, where the datasheet asks for an effective value",
     ),
     key(
         "iout_max",
@@ -278,10 +344,22 @@ pub const FIGURES: &[FigureKey] = &[
         "a regulator's highest junction temperature",
     ),
     key(
+        "led_trigger_current",
+        "A",
+        Bound::Max,
+        "the LED current that certainly turns on the output of a photorelay or of an optocoupler with a logic output",
+    ),
+    key(
         "line_capacitance",
         "F",
         Bound::Max,
         "the capacitance a TVS or ESD array puts on one line, to ground",
+    ),
+    key(
+        "load_min",
+        "",
+        Bound::Max,
+        "the least load that a converter without feedback from its output needs, as a fraction of its full output",
     ),
     key(
         "low_speed_cap_load",
@@ -308,6 +386,30 @@ pub const FIGURES: &[FigureKey] = &[
         "the shortest on-time of a converter's switch",
     ),
     key(
+        "osc_gm",
+        "S",
+        Bound::Min,
+        "the least transconductance of an MCU's main crystal oscillator, for a datasheet that gives no critical gain",
+    ),
+    key(
+        "osc_gm_crit",
+        "S",
+        Bound::Max,
+        "the highest critical gain of a crystal that an MCU's main crystal oscillator starts",
+    ),
+    key(
+        "osc_series_resistor",
+        "Ω",
+        Bound::Any,
+        "the resistor the maker asks for between the main crystal oscillator's output and the crystal, against overdriving it",
+    ),
+    key(
+        "out_footroom",
+        "V",
+        Bound::Max,
+        "how far above its negative supply an amplifier's output stops",
+    ),
+    key(
         "out_headroom",
         "V",
         Bound::Max,
@@ -318,6 +420,12 @@ pub const FIGURES: &[FigureKey] = &[
         "F",
         Bound::Any,
         "the output capacitance a regulator is stable with",
+    ),
+    key(
+        "output_cap_effective",
+        "F",
+        Bound::Any,
+        "the capacitance a regulator needs at its output with what DC bias, tolerance and temperature take off already gone, where the datasheet asks for an effective value",
     ),
     key(
         "output_esr",
@@ -386,10 +494,34 @@ pub const FIGURES: &[FigureKey] = &[
         "the recommended inductor ripple current as a fraction of the rated output current",
     ),
     key(
+        "soft_start_time",
+        "s",
+        Bound::Any,
+        "the time a regulator takes to raise its output at start-up, where nothing on the board sets it",
+    ),
+    key(
         "standoff",
         "V",
         Bound::Max,
         "a TVS's reverse stand-off (working) voltage",
+    ),
+    key(
+        "stray_inductance",
+        "H",
+        Bound::Any,
+        "the leakage inductance of a common-mode choke, in series with the differential signal",
+    ),
+    key(
+        "switch_current_max",
+        "A",
+        Bound::Max,
+        "the continuous drain or collector current a transistor is rated for, as a magnitude",
+    ),
+    key(
+        "switch_limit",
+        "A",
+        Bound::Any,
+        "the current at which a converter turns its own switch off in each cycle, for one with the switch inside",
     ),
     key(
         "theta_ja",

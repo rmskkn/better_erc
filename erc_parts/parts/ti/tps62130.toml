@@ -4,10 +4,12 @@ SLVSAG7F = "Texas Instruments TPS62130, TPS62130A, TPS62131, TPS62132, TPS62133,
 [[part]]
 name = "TPS6213x"
 match = ["TPS6213[0123]*"]
+light_load_skips = { is = true, doc = "SLVSAG7F section 8.4.2 p. 11, power save mode" }
 
 [part.figures]
 vin = { min = 3.0, max = 17.0, doc = "SLVSAG7F table 7.3 p. 4" }
 vin_abs_max = { max = 20.0, doc = "SLVSAG7F table 7.1 p. 4" }
+switch_limit = { min = 3.6, typ = 4.2, max = 4.9, doc = "SLVSAG7F table 7.5 p. 5, 25 °C" }
 uvlo = { min = 2.6, typ = 2.7, max = 2.8, doc = "SLVSAG7F table 7.5 p. 5, falling input voltage" }
 
 [[part.pin]]

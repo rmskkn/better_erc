@@ -1,0 +1,70 @@
+# KOA RN73R: precision thin (metal) film flat chip resistors, high reliability, 0402 to 1210.
+[scheme]
+id = "koa.rn73r"
+version = 1
+maker = "KOA Corporation"
+aliases = ["KOA", "KOA Speer", "KOA Speer Electronics, Inc."]
+class = "resistor.chip"
+title = "KOA RN73R thin film high reliability chip resistors"
+sources = [
+  { doc = "KOA Speer data sheet: RN73R precision thin (metal) film flat chip resistors, high reliability (24 Oct 2025)", url = "https://www.koaspeer.com/pdfs/RN73R.pdf", fetched = "2026-12-23", pages = "1" },
+]
+min_stem = "size"
+
+[implies]
+technology = "thin_film"
+series = "RN73R"
+aec_q200 = "yes"
+
+[[segment]]
+name = "series"
+literal = "RN73R"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 1"
+table = { "1E" = "0402", "1J" = "0603", "2A" = "0805", "2B" = "1206", "2E" = "1210" }
+
+[[segment]]
+name = "termination"
+note = "p. 1"
+table = { T = "Sn" }
+
+[[segment]]
+name = "taping"
+note = "p. 1"
+table = { TP = "2 mm pitch punched paper", TD = "4 mm pitch punched paper", TE = "4 mm pitch plastic embossed" }
+
+[[segment]]
+name = "resistance"
+param = "resistance"
+note = "p. 1: 3 significant figures and a multiplier, R below 100 Ohm"
+code = "eia4"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 1"
+table = { A = "±0.05%", B = "±0.1%", C = "±0.25%", D = "±0.5%", F = "±1%" }
+
+[[segment]]
+name = "tcr"
+param = "tcr"
+note = "p. 1"
+table = { "05" = "±5ppm/K", "10" = "±10ppm/K", "25" = "±25ppm/K", "50" = "±50ppm/K", "100" = "±100ppm/K" }
+
+[[example]]
+mpn = "RN73R2BTTD1002B25"
+params = { case_eia = "1206", resistance = "10kΩ", tolerance = "±0.1%", tcr = "±25ppm/K" }
+source = "data sheet p. 1, ordering information"
+
+[[example]]
+mpn = "RN73R1JTTD1002B25"
+params = { case_eia = "0603", resistance = "10kΩ", tolerance = "±0.1%", tcr = "±25ppm/K" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "RN73R1ETTP3971B25"
+params = { case_eia = "0402", resistance = "3.97kΩ", tolerance = "±0.1%", tcr = "±25ppm/K" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

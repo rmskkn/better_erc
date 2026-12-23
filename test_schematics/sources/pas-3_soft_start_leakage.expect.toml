@@ -1,0 +1,185 @@
+# What better_erc finds on pas-3_soft_start_leakage.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R41", "part R42"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C10"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C20"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C30"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C50"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part D4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R41"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R42"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R43"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U5"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R42", "part R43"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_D"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_E"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V", "pin U1.4"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V", "pin U2.4"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V", "pin U3.4"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V", "pin U5.4"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net unconnected-(U4-EN-Pad3)", "pin U4.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW4", "part U4"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C10", "part C20", "part C30", "part C41", "part C5", "part C50"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board pas-3_soft_start_leakage"]
+
+[[finding]]
+check = "PAS-3"
+subjects = ["part C1", "pin U1.5"]
+
+[[finding]]
+check = "PAS-3"
+subjects = ["part C2", "pin U2.5"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +12V", "part J1", "part U4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_E"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

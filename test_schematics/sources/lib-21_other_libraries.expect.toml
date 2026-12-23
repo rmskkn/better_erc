@@ -1,0 +1,17 @@
+# What better_erc finds on lib-21_other_libraries.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lib-21_other_libraries"]
+
+[[finding]]
+check = "LIB-21"
+subjects = ["part J1"]
+
+[[finding]]
+check = "LIB-21"
+subjects = ["part R1", "part R2"]
+
+[[finding]]
+check = "LIB-21"
+subjects = ["part R1", "part R2", "part R3"]

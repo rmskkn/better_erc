@@ -20,7 +20,7 @@ With this, the checks that compare ratings or levels against a rail voltage can 
 | Table | What it holds |
 |---|---|
 | `[nets]` | the voltage, current, kind, and speed of a net |
-| `[intent]` | what the design is for: its ambient temperature, isolation voltage, field updates, and timekeeping |
+| `[intent]` | what the design is for: its ambient temperature, environment, isolation voltage, field updates, timekeeping, and sound |
 | `[connectors]` | what a connector meets: its cable, hot plugging, and ratings |
 | `[derating]` | how far below its rating a part must work |
 | `[checks]` | checks to skip, severities and thresholds |
@@ -84,6 +84,7 @@ ambient = { min = -20, max = 60 }
 isolation_voltage = "1500 V"
 field_updatable = true
 keeps_time = true
+environment = ["industrial", "sulfur"]
 ```
 
 | Key | Value |
@@ -92,6 +93,8 @@ keeps_time = true
 | `isolation_voltage` | the voltage an isolation barrier must hold, in volts RMS |
 | `field_updatable` | `true` when the firmware is updated after the product has shipped |
 | `keeps_time` | `true` when the product must know the time of day, also after its power was off |
+| `environment` | where the product works, as a list: `automotive` (in a road vehicle), `industrial` (in a plant, a machine or outdoors), `sulfur` (sulfur compounds in the air, as near rubber, engines, sewage or livestock), or `vibration`. An empty list, `[]`, states that none of them applies |
+| `audio` | `true` when the product records or plays sound, or stands where a noise of its own is heard |
 
 No key has a default. A check that needs one you have not set is listed as not run, with the key it needs.
 
@@ -204,6 +207,7 @@ The settings you are most likely to set:
 | `grounds.enclosure` | `none` (default), `metal_ground` or `metal_chassis`: what [GND-7](checks/gnd/gnd-7.md) expects connector shells and mounting holes to bond to |
 | `i2c.bus_speed` | `100k` (default), `400k` or `1M`: the rise time and capacitance limits [I2C-8](checks/i2c/i2c-8.md) and [I2C-21](checks/i2c/i2c-21.md) hold the buses to |
 | `i2c.cable_capacitance` | capacitance in pF of the cable, and of what is behind it, on a bus that reaches a connector; default 0 |
+| `libraries.allowed` | the libraries that symbols and footprints may come from, by nickname, separated by commas, `*` at the end for any ending ([LIB-21](checks/lib/lib-21.md)) |
 | `libraries.read` | `no` (default) or `yes`: read the KiCad libraries and 3D model files installed on the PC, for [LIB-17](checks/lib/lib-17.md), [LIB-22](checks/lib/lib-22.md), [LIB-23](checks/lib/lib-23.md), [LIB-24](checks/lib/lib-24.md) and [LIB-26](checks/lib/lib-26.md). What they find depends on what is installed, and the models of a large board take up to a minute to read |
 
 The [DRAW checks overview](checks/draw/index.md) lists every `drawing.*` setting with its default, the [I2C checks overview](checks/i2c/index.md#shared-settings) every `i2c.*` one. `--set NAME=VALUE` on the command line wins over the file here too.
@@ -258,7 +262,7 @@ berc: error: board.berc.toml: derating.resistor_p: a factor from 1 to 10, not 0.
 A key better_erc does not know is only a warning, so a file written for a newer version still works with an older one. The warning shows under the report's notes:
 
 ```text
-  project board.berc.toml: unknown key `intent.vibration`, ignored
+  project board.berc.toml: unknown key `intent.altitude`, ignored
 ```
 
 ## An example

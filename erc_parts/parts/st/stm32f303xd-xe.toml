@@ -9,6 +9,7 @@ match = ["STM32F303?[DE]*"]
 
 [part.figures]
 low_speed_gm_crit = { min = 1.0e-6, max = 5.0e-6, doc = "AN2867 table 5 p. 25, low to high drive" }
+osc_gm = { min = 10e-3, doc = "DocID026415 table 38 p. 90, at startup" }
 usb_pull_up = { typ = 1500.0, doc = "AN4879 table 3 p. 4, to 3.0 V to 3.6 V" }
 usb_series_resistor = { typ = 0.0, doc = "AN4879 section 4 p. 19, matching impedance embedded" }
 

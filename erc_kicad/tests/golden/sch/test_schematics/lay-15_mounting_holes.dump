@@ -1,0 +1,209 @@
+board lay-15_mounting_holes
+fp H1 lib MountingHole:MountingHole_3.2mm_M3_Pad value M3 side front at 110,110 rot 0 exclude_from_pos_files exclude_from_bom
+fp H1 text F.Fab M3 at 110,112.5 size 1
+fp H1 text F.SilkS H1 at 110,107.5 size 1
+fp H2 lib MountingHole:MountingHole_3.2mm_M3 value M3 side front at 130,110 rot 0 exclude_from_pos_files exclude_from_bom
+fp H2 text F.Fab M3 at 130,112.5 size 1
+fp H2 text F.SilkS H2 at 130,107.5 size 1
+fp H3 lib MountingHole:MountingHole_3.2mm_M3 value M3 side front at 150,110 rot 0 exclude_from_pos_files exclude_from_bom
+fp H3 text F.Fab M3 at 150,112.5 size 1
+fp H3 text F.SilkS H3 at 150,107.5 size 1
+fp H4 lib MountingHole:MountingHole_3.2mm_M3_Pad value M3 side front at 170,110 rot 0 exclude_from_pos_files exclude_from_bom
+fp H4 text F.Fab M3 at 170,112.5 size 1
+fp H4 text F.SilkS H4 at 170,107.5 size 1
+fp H5 lib MountingHole:MountingHole_3.2mm_M3 value M3 side front at 110,130 rot 0 exclude_from_pos_files exclude_from_bom
+fp H5 text F.Fab M3 at 110,132.5 size 1
+fp H5 text F.SilkS H5 at 110,127.5 size 1
+fp H6 lib MountingHole:MountingHole_3.2mm_M3_Pad value M3 side front at 130,130 rot 0 exclude_from_pos_files exclude_from_bom
+fp H6 text F.Fab M3 at 130,132.5 size 1
+fp H6 text F.SilkS H6 at 130,127.5 size 1
+fp H7 lib MountingHole:MountingHole_3.2mm_M3 value M3 side front at 150,130 rot 0 exclude_from_pos_files exclude_from_bom
+fp H7 text F.Fab M3 at 150,132.5 size 1
+fp H7 text F.SilkS H7 at 150,127.5 size 1
+fp H8 lib MountingHole:MountingHole_3.2mm_M3 value M3 side front at 170,130 rot 0 exclude_from_pos_files exclude_from_bom
+fp H8 text F.Fab M3 at 170,132.5 size 1
+fp H8 text F.SilkS H8 at 170,127.5 size 1
+fp R1 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 154.425,110 rot 0 mount smd
+fp R1 text F.Fab 10k at 154.425,112.5 size 1
+fp R1 text F.SilkS R1 at 154.425,107.5 size 1
+fp R2 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 180,120 rot 0 mount smd
+fp R2 text F.Fab 10k at 180,122.5 size 1
+fp R2 text F.SilkS R2 at 180,117.5 size 1
+gfx Edge.Cuts width 0.1 rect 100,100 190,140
+label / local GND at 101.6,53.34 net /GND
+label / local GND at 177.8,54.61 net /GND
+label / local SIG at 152.4,46.99 net /SIG
+label / local SIG at 177.8,46.99 net /SIG
+label / local VMAIN at 152.4,54.61 net /VMAIN
+layer 0 F.Cu signal
+layer 31 B.Cu signal
+layer 36 B.SilkS user user B.Silkscreen
+layer 37 F.SilkS user user F.Silkscreen
+layer 38 B.Mask user
+layer 39 F.Mask user
+layer 44 Edge.Cuts user
+layer 49 F.Fab user
+layout file lay-15_mounting_holes.kicad_pcb
+nc / at 50.8,104.14 pin H6 1
+net /GND class = Default @ sch lay-15_mounting_holes.kicad_sch note "effective net class"
+net /GND kind named
+net /SIG class = Default @ sch lay-15_mounting_holes.kicad_sch note "effective net class"
+net /SIG kind named
+net /VMAIN class = Default @ sch lay-15_mounting_holes.kicad_sch note "effective net class"
+net /VMAIN kind named
+net unconnected-(H1-Pad1) class = Default @ sch lay-15_mounting_holes.kicad_sch note "effective net class"
+net unconnected-(H1-Pad1) kind unconnected
+net unconnected-(H6-Pad1) class = Default @ sch lay-15_mounting_holes.kicad_sch note "effective net class"
+net unconnected-(H6-Pad1) kind unconnected
+pad H1 1 kind thru_hole shape circle at 110,110 rot 0 size 6.4,6.4 drill 3.2,3.2 layers *.Cu,*.Mask net unconnected-(H1-Pad1)
+pad H2 "" kind np_thru_hole shape circle at 130,110 rot 0 size 3.2,3.2 drill 3.2,3.2 layers *.Cu,*.Mask
+pad H3 "" kind np_thru_hole shape circle at 150,110 rot 0 size 3.2,3.2 drill 3.2,3.2 layers *.Cu,*.Mask
+pad H4 1 kind thru_hole shape circle at 170,110 rot 0 size 6.4,6.4 drill 3.2,3.2 layers *.Cu,*.Mask net /GND
+pad H5 "" kind np_thru_hole shape circle at 110,130 rot 0 size 3.2,3.2 drill 3.2,3.2 layers *.Cu,*.Mask
+pad H6 1 kind thru_hole shape circle at 130,130 rot 0 size 6.4,6.4 drill 3.2,3.2 layers *.Cu,*.Mask net unconnected-(H6-Pad1)
+pad H7 "" kind np_thru_hole shape circle at 150,130 rot 0 size 3.2,3.2 drill 3.2,3.2 layers *.Cu,*.Mask
+pad H8 "" kind np_thru_hole shape circle at 170,130 rot 0 size 3.2,3.2 drill 3.2,3.2 layers *.Cu,*.Mask
+pad R1 1 kind smd shape rect at 153.6,110 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /SIG
+pad R1 2 kind smd shape rect at 155.25,110 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /VMAIN
+pad R2 1 kind smd shape rect at 179.175,120 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /SIG
+pad R2 2 kind smd shape rect at 180.825,120 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /GND
+part H1 field Footprint = MountingHole:MountingHole_3.2mm_M3_Pad @ sch lay-15_mounting_holes.kicad_sch
+part H1 field Value = M3 @ sch lay-15_mounting_holes.kicad_sch
+part H1 flag dnp = no @ sch lay-15_mounting_holes.kicad_sch
+part H1 flag exclude_from_sim = no @ sch lay-15_mounting_holes.kicad_sch
+part H1 flag in_bom = yes @ sch lay-15_mounting_holes.kicad_sch
+part H1 flag on_board = yes @ sch lay-15_mounting_holes.kicad_sch
+part H1 lib Mechanical:MountingHole_Pad sheet / symbol Mechanical:MountingHole_Pad
+part H1 unit 1 sheet / uuid 1a150000-0000-4000-8000-000000000002 line 34 at 25.4,50.8 rot 0
+part H1 value = text M3 @ sch lay-15_mounting_holes.kicad_sch note "from the Value field"
+part H2 field Footprint = MountingHole:MountingHole_3.2mm_M3 @ sch lay-15_mounting_holes.kicad_sch
+part H2 field Value = M3 @ sch lay-15_mounting_holes.kicad_sch
+part H2 flag dnp = no @ sch lay-15_mounting_holes.kicad_sch
+part H2 flag exclude_from_sim = no @ sch lay-15_mounting_holes.kicad_sch
+part H2 flag in_bom = yes @ sch lay-15_mounting_holes.kicad_sch
+part H2 flag on_board = yes @ sch lay-15_mounting_holes.kicad_sch
+part H2 lib Mechanical:MountingHole sheet / symbol Mechanical:MountingHole
+part H2 unit 1 sheet / uuid 1a150000-0000-4000-8000-000000000008 line 40 at 50.8,50.8 rot 0
+part H2 value = text M3 @ sch lay-15_mounting_holes.kicad_sch note "from the Value field"
+part H3 field Footprint = MountingHole:MountingHole_3.2mm_M3 @ sch lay-15_mounting_holes.kicad_sch
+part H3 field Value = M3 @ sch lay-15_mounting_holes.kicad_sch
+part H3 flag dnp = no @ sch lay-15_mounting_holes.kicad_sch
+part H3 flag exclude_from_sim = no @ sch lay-15_mounting_holes.kicad_sch
+part H3 flag in_bom = yes @ sch lay-15_mounting_holes.kicad_sch
+part H3 flag on_board = yes @ sch lay-15_mounting_holes.kicad_sch
+part H3 lib Mechanical:MountingHole sheet / symbol Mechanical:MountingHole
+part H3 unit 1 sheet / uuid 1a150000-0000-4000-8000-000000000013 line 45 at 76.2,50.8 rot 0
+part H3 value = text M3 @ sch lay-15_mounting_holes.kicad_sch note "from the Value field"
+part H4 field Footprint = MountingHole:MountingHole_3.2mm_M3_Pad @ sch lay-15_mounting_holes.kicad_sch
+part H4 field Value = M3 @ sch lay-15_mounting_holes.kicad_sch
+part H4 flag dnp = no @ sch lay-15_mounting_holes.kicad_sch
+part H4 flag exclude_from_sim = no @ sch lay-15_mounting_holes.kicad_sch
+part H4 flag in_bom = yes @ sch lay-15_mounting_holes.kicad_sch
+part H4 flag on_board = yes @ sch lay-15_mounting_holes.kicad_sch
+part H4 lib Mechanical:MountingHole_Pad sheet / symbol Mechanical:MountingHole_Pad
+part H4 unit 1 sheet / uuid 1a150000-0000-4000-8000-000000000018 line 50 at 101.6,50.8 rot 0
+part H4 value = text M3 @ sch lay-15_mounting_holes.kicad_sch note "from the Value field"
+part H5 field Footprint = MountingHole:MountingHole_3.2mm_M3 @ sch lay-15_mounting_holes.kicad_sch
+part H5 field Value = M3 @ sch lay-15_mounting_holes.kicad_sch
+part H5 flag dnp = no @ sch lay-15_mounting_holes.kicad_sch
+part H5 flag exclude_from_sim = no @ sch lay-15_mounting_holes.kicad_sch
+part H5 flag in_bom = yes @ sch lay-15_mounting_holes.kicad_sch
+part H5 flag on_board = yes @ sch lay-15_mounting_holes.kicad_sch
+part H5 lib Mechanical:MountingHole sheet / symbol Mechanical:MountingHole
+part H5 unit 1 sheet / uuid 1a150000-0000-4000-8000-000000000025 line 57 at 25.4,101.6 rot 0
+part H5 value = text M3 @ sch lay-15_mounting_holes.kicad_sch note "from the Value field"
+part H6 field Footprint = MountingHole:MountingHole_3.2mm_M3_Pad @ sch lay-15_mounting_holes.kicad_sch
+part H6 field Value = M3 @ sch lay-15_mounting_holes.kicad_sch
+part H6 flag dnp = no @ sch lay-15_mounting_holes.kicad_sch
+part H6 flag exclude_from_sim = no @ sch lay-15_mounting_holes.kicad_sch
+part H6 flag in_bom = yes @ sch lay-15_mounting_holes.kicad_sch
+part H6 flag on_board = yes @ sch lay-15_mounting_holes.kicad_sch
+part H6 lib Mechanical:MountingHole_Pad sheet / symbol Mechanical:MountingHole_Pad
+part H6 unit 1 sheet / uuid 1a150000-0000-4000-8000-000000000030 line 62 at 50.8,101.6 rot 0
+part H6 value = text M3 @ sch lay-15_mounting_holes.kicad_sch note "from the Value field"
+part H7 field Footprint = MountingHole:MountingHole_3.2mm_M3 @ sch lay-15_mounting_holes.kicad_sch
+part H7 field Value = M3 @ sch lay-15_mounting_holes.kicad_sch
+part H7 flag dnp = no @ sch lay-15_mounting_holes.kicad_sch
+part H7 flag exclude_from_sim = no @ sch lay-15_mounting_holes.kicad_sch
+part H7 flag in_bom = yes @ sch lay-15_mounting_holes.kicad_sch
+part H7 flag on_board = yes @ sch lay-15_mounting_holes.kicad_sch
+part H7 lib Mechanical:MountingHole sheet / symbol Mechanical:MountingHole
+part H7 unit 1 sheet / uuid 1a150000-0000-4000-8000-000000000037 line 69 at 76.2,101.6 rot 0
+part H7 value = text M3 @ sch lay-15_mounting_holes.kicad_sch note "from the Value field"
+part H8 field Footprint = MountingHole:MountingHole_3.2mm_M3 @ sch lay-15_mounting_holes.kicad_sch
+part H8 field Value = M3 @ sch lay-15_mounting_holes.kicad_sch
+part H8 flag dnp = no @ sch lay-15_mounting_holes.kicad_sch
+part H8 flag exclude_from_sim = no @ sch lay-15_mounting_holes.kicad_sch
+part H8 flag in_bom = yes @ sch lay-15_mounting_holes.kicad_sch
+part H8 flag on_board = yes @ sch lay-15_mounting_holes.kicad_sch
+part H8 lib Mechanical:MountingHole sheet / symbol Mechanical:MountingHole
+part H8 unit 1 sheet / uuid 1a150000-0000-4000-8000-000000000042 line 74 at 101.6,101.6 rot 0
+part H8 value = text M3 @ sch lay-15_mounting_holes.kicad_sch note "from the Value field"
+part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-15_mounting_holes.kicad_sch
+part R1 field Value = 10k @ sch lay-15_mounting_holes.kicad_sch
+part R1 flag dnp = no @ sch lay-15_mounting_holes.kicad_sch
+part R1 flag exclude_from_sim = no @ sch lay-15_mounting_holes.kicad_sch
+part R1 flag in_bom = yes @ sch lay-15_mounting_holes.kicad_sch
+part R1 flag on_board = yes @ sch lay-15_mounting_holes.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1a150000-0000-4000-8000-000000000047 line 79 at 152.4,50.8 rot 0
+part R1 value = text 10k @ sch lay-15_mounting_holes.kicad_sch note "from the Value field"
+part R2 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-15_mounting_holes.kicad_sch
+part R2 field Value = 10k @ sch lay-15_mounting_holes.kicad_sch
+part R2 flag dnp = no @ sch lay-15_mounting_holes.kicad_sch
+part R2 flag exclude_from_sim = no @ sch lay-15_mounting_holes.kicad_sch
+part R2 flag in_bom = yes @ sch lay-15_mounting_holes.kicad_sch
+part R2 flag on_board = yes @ sch lay-15_mounting_holes.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 1a150000-0000-4000-8000-000000000052 line 88 at 177.8,50.8 rot 0
+part R2 value = text 10k @ sch lay-15_mounting_holes.kicad_sch note "from the Value field"
+pcbnet /GND
+pcbnet /SIG
+pcbnet /VMAIN
+pcbnet unconnected-(H1-Pad1)
+pcbnet unconnected-(H6-Pad1)
+pin H1 1 name 1 unit 1 net unconnected-(H1-Pad1)
+pin H1 1 type = passive @ sch lay-15_mounting_holes.kicad_sch
+pin H4 1 name 1 unit 1 net /GND
+pin H4 1 type = passive @ sch lay-15_mounting_holes.kicad_sch
+pin H6 1 name 1 unit 1 nc net unconnected-(H6-Pad1)
+pin H6 1 type = passive @ sch lay-15_mounting_holes.kicad_sch
+pin R1 1 name "" unit 1 net /SIG
+pin R1 1 type = passive @ sch lay-15_mounting_holes.kicad_sch
+pin R1 2 name "" unit 1 net /VMAIN
+pin R1 2 type = passive @ sch lay-15_mounting_holes.kicad_sch
+pin R2 1 name "" unit 1 net /SIG
+pin R2 1 type = passive @ sch lay-15_mounting_holes.kicad_sch
+pin R2 2 name "" unit 1 net /GND
+pin R2 2 type = passive @ sch lay-15_mounting_holes.kicad_sch
+sheet / name "" file lay-15_mounting_holes.kicad_sch uuid /
+source file lay-15_mounting_holes.kicad_pcb
+source file lay-15_mounting_holes.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Mechanical:MountingHole description "Mounting Hole without connection"
+symbol Mechanical:MountingHole field Description "Mounting Hole without connection"
+symbol Mechanical:MountingHole field Reference H
+symbol Mechanical:MountingHole field Value MountingHole
+symbol Mechanical:MountingHole hash f6afc750103c3636
+symbol Mechanical:MountingHole units 1
+symbol Mechanical:MountingHole_Pad description "Mounting Hole with connection"
+symbol Mechanical:MountingHole_Pad field Description "Mounting Hole with connection"
+symbol Mechanical:MountingHole_Pad field Reference H
+symbol Mechanical:MountingHole_Pad field Value MountingHole_Pad
+symbol Mechanical:MountingHole_Pad hash 00db8f8dcab3fd3b
+symbol Mechanical:MountingHole_Pad pin 1 unit 1 body 1 name 1 type passive style line
+symbol Mechanical:MountingHole_Pad units 1
+track F.Cu 105,134 115,134 width 0.2 net /SIG
+track F.Cu 125,112.5 135,112.5 width 0.2 net /SIG
+zone layers F&B.Cu priority 0 connect thermal clearance 0 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 keepout tracks allowed keepout vias allowed keepout pads allowed keepout copperpour not_allowed keepout footprints allowed outline 173.5,130 173.381,130.906 173.031,131.75 172.475,132.475 171.75,133.031 170.906,133.381 170,133.5 169.094,133.381 168.25,133.031 167.525,132.475 166.969,131.75 166.619,130.906 166.5,130 166.619,129.094 166.969,128.25 167.525,127.525 168.25,126.969 169.094,126.619 170,126.5 170.906,126.619 171.75,126.969 172.475,127.525 173.031,128.25 173.381,129.094
+zone net /GND layers B.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 100.5,100.5 189.5,100.5 189.5,139.5 100.5,139.5
+zone net /VMAIN layers F.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 142,122 178,122 178,138 142,138

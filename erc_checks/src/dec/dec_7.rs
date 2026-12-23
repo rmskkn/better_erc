@@ -40,43 +40,104 @@ impl Check for Dec7 {
     /// non-polarized capacitors above `max_decoupling`, which serve no other part. A rail with no capacitor at all
     /// is DEC-1's.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
-        let b = cx.board();
-        let designator = |p: PartId| b.part(p).designator.as_str();
         let max = cx.param(&META, "max_decoupling");
         let mut out = Vec::new();
         for net in cx.power().rails.keys() {
-            let all = caps(cx, *net);
-            if all.is_empty() {
+            let Some(Handed {
+                loads,
+                small,
+                large,
+            }) = Handed::of(cx, *net, max)
+            else {
                 continue;
-            }
-            // A capacitor whose value does not read counts as small (BOM-10 reports the value)
-            let (small, large): (Vec<PartId>, Vec<PartId>) = all
-                .into_iter()
-                .partition(|c| cx.values().get(*c).value.is_none_or(|v| v <= max));
-            let mut loads: Vec<Load> = power_in_by_part(cx.view(), *net)
-                .into_iter()
-                .filter_map(|(part, pins)| Load::of(cx, *net, part, pins, max))
-                .collect();
-            loads.sort_by(|a, b| {
-                a.pins
-                    .len()
-                    .cmp(&b.pins.len())
-                    .then_with(|| natural_cmp(designator(a.part), designator(b.part)))
-            });
-            // Non-polarized capacitors above `max` serve only regulators (their ceramic input capacitors)
-            let bulk: Vec<PartId> = large
-                .iter()
-                .copied()
-                .filter(|c| non_polarized(cx, *c))
-                .collect();
-            hand_out(cx, &bulk, &mut loads, |l| l.regulator);
-            hand_out(cx, &small, &mut loads, |_| true);
+            };
             for load in loads.iter().filter(|l| l.missing() > 0) {
                 out.push(finding(cx, *net, load, &loads, &small, &large, max));
             }
         }
         out
     }
+}
+
+/// The capacitors of a rail, handed out to the parts on it
+struct Handed {
+    loads: Vec<Load>,
+    /// Those of at most `max`
+    small: Vec<PartId>,
+    large: Vec<PartId>,
+}
+
+impl Handed {
+    /// `None` for a rail without a capacitor
+    fn of(cx: &Ctx, net: NetId, max: f64) -> Option<Handed> {
+        let b = cx.board();
+        let designator = |p: PartId| b.part(p).designator.as_str();
+        let all = caps(cx, net);
+        if all.is_empty() {
+            return None;
+        }
+        // A capacitor whose value does not read counts as small (BOM-10 reports the value)
+        let (small, large): (Vec<PartId>, Vec<PartId>) = all
+            .into_iter()
+            .partition(|c| cx.values().get(*c).value.is_none_or(|v| v <= max));
+        let mut loads: Vec<Load> = power_in_by_part(cx.view(), net)
+            .into_iter()
+            .filter_map(|(part, pins)| Load::of(cx, net, part, pins, max))
+            .collect();
+        loads.sort_by(|a, b| {
+            a.pins
+                .len()
+                .cmp(&b.pins.len())
+                .then_with(|| natural_cmp(designator(a.part), designator(b.part)))
+        });
+        // Non-polarized capacitors above `max` serve only regulators (their ceramic input capacitors)
+        let bulk: Vec<PartId> = large
+            .iter()
+            .copied()
+            .filter(|c| non_polarized(cx, *c))
+            .collect();
+        hand_out(cx, &bulk, &mut loads, |l| l.regulator);
+        hand_out(cx, &small, &mut loads, |_| true);
+        Some(Handed {
+            loads,
+            small,
+            large,
+        })
+    }
+}
+
+/// A part the schematic gives a capacitor for each of its supply pins on a rail
+pub(crate) struct Decoupled {
+    pub part: PartId,
+    /// Its supply pins on the rail
+    pub pins: Vec<PinId>,
+    /// Every capacitor that can serve them: the rail's to ground, except polarized ones above `max_decoupling`, and
+    /// those across two of the part's own power pins
+    pub caps: Vec<PartId>,
+}
+
+/// The parts of a rail with enough capacitors for every part, by this check's `max_decoupling`; none of a rail with
+/// too few, which is this check's finding
+pub(crate) fn decoupled(cx: &Ctx, net: NetId) -> Vec<Decoupled> {
+    let max = cx.param(&META, "max_decoupling");
+    let Some(rail) = Handed::of(cx, net, max).filter(|r| r.loads.iter().all(|l| l.missing() == 0))
+    else {
+        return Vec::new();
+    };
+    let shared: Vec<PartId> = rail
+        .small
+        .iter()
+        .chain(rail.large.iter().filter(|c| non_polarized(cx, **c)))
+        .copied()
+        .collect();
+    rail.loads
+        .into_iter()
+        .map(|l| Decoupled {
+            part: l.part,
+            pins: l.pins,
+            caps: shared.iter().copied().chain(l.across).collect(),
+        })
+        .collect()
 }
 
 /// A part on a rail and the capacitors counted for it

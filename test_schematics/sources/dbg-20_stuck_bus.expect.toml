@@ -1,0 +1,169 @@
+# What better_erc finds on dbg-20_stuck_bus.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R10", "part R11", "part R2", "part R3", "part R4", "part R5", "part R6", "part R7", "part R8", "part R9"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board dbg-20_stuck_bus"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /IO_RESET", "pin U4.6"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /IO_RESET", "pin U4.6"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_A", "net /SDA_A"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_B", "net /SDA_B"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_C", "net /SDA_C"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_D", "net /SDA_D"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_E", "net /SDA_E"]
+
+[[finding]]
+check = "DBG-20"
+subjects = ["net /SCL_A", "net /SDA_A", "part U2", "part U3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_IO"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /IO_POWER", "pin U7.3"]
+
+[[finding]]
+check = "DBG-9"
+subjects = ["part U7"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3_IO"]
+
+[[finding]]
+check = "IO-3"
+subjects = ["net /IO_POWER", "pin U7.3"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /IO_RESET", "part U4"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /RST_RC", "part U3"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /IO_RESET", "pin U4.6"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RST_RC", "pin U3.6"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "RATE-11"
+subjects = ["net +3V3", "part U7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_IO"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_A"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_B"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_C"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_D"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_E"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_A"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_B"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_C"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_D"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_E"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /IO_POWER"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /IO_RESET"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /RST_RC"]

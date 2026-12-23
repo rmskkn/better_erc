@@ -53,6 +53,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:e9e7c4afab12eae9
 ```
 
-LIB-1 also fires on the test schematics of other checks: `boot-9_loaded_straps`, `clk-5_internal_pull`, `io-17_pull_window`, `leak-4_closed_contacts`, `logic-6_pin_currents`, `logic-7_fan_tach`, `rail-18_module_schematic`.
+LIB-1 also fires on the test schematics of other checks: `boot-9_loaded_straps`, `clk-5_internal_pull`, `err-1_errata_in_the_circuit`, `io-17_pull_window`, `leak-4_closed_contacts`, `logic-6_pin_currents`, `logic-7_fan_tach`, `rail-18_module_schematic`, `rate-18_load_current`, `rate-23_optocoupler_drive`.
 
 <!-- berc:generated-end -->

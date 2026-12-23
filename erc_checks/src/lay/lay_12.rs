@@ -41,7 +41,7 @@ static META: CheckMeta = CheckMeta {
 const SOLID: i32 = 2;
 
 /// How KiCad names the zones it makes for teardrops
-const TEARDROP: &str = "$teardrop";
+pub(super) const TEARDROP: &str = "$teardrop";
 
 /// The area of a zone's outline, mm²
 fn area(outline: &[Pt]) -> f64 {
@@ -55,7 +55,7 @@ fn area(outline: &[Pt]) -> f64 {
 }
 
 /// Whether `at` is inside the outline (an even-odd count of the edges to its right)
-fn holds(outline: &[Pt], at: Pt) -> bool {
+pub(super) fn holds(outline: &[Pt], at: Pt) -> bool {
     let next = outline.iter().cycle().skip(1);
     let crossed = outline.iter().zip(next).filter(|(a, b)| {
         (a.y > at.y) != (b.y > at.y) && {
@@ -67,7 +67,7 @@ fn holds(outline: &[Pt], at: Pt) -> bool {
 }
 
 /// Whether a layer list names the copper layer, itself or by a wildcard
-fn lists(layers: &[String], layer: &str) -> bool {
+pub(super) fn lists(layers: &[String], layer: &str) -> bool {
     layers
         .iter()
         .any(|l| l == layer || l == "*.Cu" || (l == "F&B.Cu" && matches!(layer, "F.Cu" | "B.Cu")))
@@ -166,7 +166,7 @@ fn solid_pads(
 }
 
 /// The board's copper layers: those of its layer table and its zones, the outer ones always
-fn copper_layers(layout: &Layout) -> BTreeSet<&str> {
+pub(super) fn copper_layers(layout: &Layout) -> BTreeSet<&str> {
     layout
         .zones
         .iter()

@@ -23,7 +23,7 @@ References used throughout:
 | Check | Severity | Status |
 |---|---|---|
 | [`HS-1` PCIe, DP: correct AC caps present vs connector or onboard IC](hs-1.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
-| [`HS-2` Lane swaps, bit swaps: warn to check actual support](hs-2.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`HS-2` Lane swaps, bit swaps: warn to check actual support](hs-2.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`HS-3` Clocked buses where some signals go through dividers or buffers and others don't: delay, setup/hold problems](hs-3.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`HS-4` Differential asymmetry](hs-4.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`HS-5` Series resistors on USB D+/D−; skip only for known parts that need them, e.g. F103](hs-5.md) | warning | <span class="berc-dot berc-done">●</span> done |
@@ -35,7 +35,7 @@ References used throughout:
 | [`HS-11` PCIe sideband missing or unpulled: PERST#, WAKE#, CLKREQ#, REFCLK; PRSNT pins on a card](hs-11.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`HS-12` PCIe, USB 3, SATA TX/RX not crossed between host and device (host TX goes to device RX)](hs-12.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`HS-13` HDMI: +5V not supplied by the source, DDC without level translation and pull-ups, HPD without its pull](hs-13.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`HS-14` DisplayPort: AUX pull-up / pull-down pair missing or on the wrong side, HPD, DP_PWR; DP++ dual-mode pins vs native DP](hs-14.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`HS-14` DisplayPort: AUX pull-up / pull-down pair missing or on the wrong side, HPD, DP_PWR; DP++ dual-mode pins vs native DP](hs-14.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`HS-15` MIPI DSI / CSI lanes with series parts or protection in line: the lanes go straight to the connector](hs-15.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`HS-16` Reference clock coupling vs receiver type: HCSL needs 50 Ω to ground at the source, LVDS 100 Ω across at the receiver, LVPECL its bias; AC coupling only where the receiver self-biases](hs-16.md) | error | <span class="berc-dot berc-planned">○</span> planned |
 

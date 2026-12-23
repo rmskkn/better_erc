@@ -9,6 +9,7 @@ mod test_2;
 mod test_4;
 mod test_5;
 mod test_6;
+mod test_7;
 mod test_8;
 mod test_9;
 

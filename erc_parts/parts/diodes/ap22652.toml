@@ -4,6 +4,7 @@ DS41186 = "Diodes Incorporated AP22652, AP22653, AP22652A, AP22653A, DS41186 Rev
 [[part]]
 name = "AP22652/AP22653"
 match = ["AP2265[23]*"]
+reverse_blocked = { is = true, doc = "DS41186 p. 1, blocked during shutdown" }
 
 [part.figures]
 vin = { min = 3.0, max = 5.5, doc = "DS41186 p. 4" }

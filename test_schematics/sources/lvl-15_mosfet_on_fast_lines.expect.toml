@@ -1,6 +1,10 @@
 # What better_erc finds on lvl-15_mosfet_on_fast_lines.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "BKF-3"
+subjects = ["net +3V3", "net +5V"]
+
+[[finding]]
 check = "BOM-1"
 subjects = ["part R1", "part R10", "part R11", "part R12", "part R13", "part R14", "part R2", "part R3", "part R4", "part R7", "part R8", "part R9"]
 

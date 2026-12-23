@@ -1,0 +1,352 @@
+board lay-17_far_capacitor
+fp C1 lib Capacitor_SMD:C_0603_1608Metric value 100nF side front at 103.175,108.095 rot 0 mount smd
+fp C1 text F.Fab 100nF at 103.175,110.595 size 1
+fp C1 text F.SilkS C1 at 103.175,105.595 size 1
+fp C2 lib Capacitor_SMD:C_0603_1608Metric value 100nF side front at 134.675,111.905 rot 0 mount smd
+fp C2 text F.Fab 100nF at 134.675,114.405 size 1
+fp C2 text F.SilkS C2 at 134.675,109.405 size 1
+fp C3 lib Capacitor_SMD:C_0603_1608Metric value 100nF side front at 104.175,128.095 rot 0 mount smd
+fp C3 text F.Fab 100nF at 104.175,130.595 size 1
+fp C3 text F.SilkS C3 at 104.175,125.595 size 1
+fp C4 lib Capacitor_SMD:C_0603_1608Metric value 100nF side back at 136.7,128.095 rot 0 mount smd
+fp C4 text B.Fab 100nF at 136.7,130.595 size 1 mirrored
+fp C4 text B.SilkS C4 at 136.7,125.595 size 1 mirrored
+fp C5 lib Capacitor_SMD:C_0603_1608Metric value 100nF side front at 195,120 rot 0 mount smd
+fp C5 text F.Fab 100nF at 195,122.5 size 1
+fp C5 text F.SilkS C5 at 195,117.5 size 1
+fp U1 lib Package_SO:SOIC-8_3.9x4.9mm_P1.27mm value IC8 side front at 110,110 rot 0 mount smd
+fp U1 text F.Fab IC8 at 110,112.5 size 1
+fp U1 text F.SilkS U1 at 110,107.5 size 1
+fp U2 lib Package_SO:SOIC-8_3.9x4.9mm_P1.27mm value IC4 side front at 110,130 rot 0 mount smd
+fp U2 text F.Fab IC4 at 110,132.5 size 1
+fp U2 text F.SilkS U2 at 110,127.5 size 1
+fp U3 lib Package_SO:SOIC-8_3.9x4.9mm_P1.27mm value IC4 side front at 140,130 rot 0 mount smd
+fp U3 text F.Fab IC4 at 140,132.5 size 1
+fp U3 text F.SilkS U3 at 140,127.5 size 1
+fp U4 lib Package_SO:SOIC-8_3.9x4.9mm_P1.27mm value IC4 side front at 170,110 rot 0 mount smd
+fp U4 text F.Fab IC4 at 170,112.5 size 1
+fp U4 text F.SilkS U4 at 170,107.5 size 1
+fp U5 lib Package_SO:SOIC-8_3.9x4.9mm_P1.27mm value IC4 side front at 170,130 rot 0 mount smd
+fp U5 text F.Fab IC4 at 170,132.5 size 1
+fp U5 text F.SilkS U5 at 170,127.5 size 1
+gfx Edge.Cuts width 0.1 rect 95,100 200,140
+label / local +3V3 at 25.4,148.59 net /+3V3
+label / local +3V3 at 43.18,33.02 net /+3V3
+label / local +3V3 at 43.18,43.18 net /+3V3
+label / local +3V3 at 50.8,148.59 net /+3V3
+label / local +3V3 at 76.2,148.59 net /+3V3
+label / local +3V3 at 93.98,43.18 net /+3V3
+label / local +3V3 at 101.6,148.59 net /+3V3
+label / local +3V3 at 144.78,43.18 net /+3V3
+label / local +5V at 43.18,93.98 net /+5V
+label / local +5V at 93.98,93.98 net /+5V
+label / local +5V at 127,148.59 net /+5V
+label / local GND at 25.4,156.21 net /GND
+label / local GND at 43.18,40.64 net /GND
+label / local GND at 43.18,101.6 net /GND
+label / local GND at 50.8,156.21 net /GND
+label / local GND at 76.2,156.21 net /GND
+label / local GND at 93.98,50.8 net /GND
+label / local GND at 93.98,101.6 net /GND
+label / local GND at 101.6,156.21 net /GND
+label / local GND at 127,156.21 net /GND
+label / local GND at 144.78,50.8 net /GND
+layer 0 F.Cu signal
+layer 31 B.Cu signal
+layer 36 B.SilkS user user B.Silkscreen
+layer 37 F.SilkS user user F.Silkscreen
+layer 38 B.Mask user
+layer 39 F.Mask user
+layer 44 Edge.Cuts user
+layer 49 F.Fab user
+layout file lay-17_far_capacitor.kicad_pcb
+nc / at 43.18,35.56 pin U1 2
+nc / at 43.18,38.1 pin U1 3
+nc / at 43.18,45.72 pin U1 6
+nc / at 43.18,48.26 pin U1 7
+nc / at 43.18,50.8 pin U1 8
+nc / at 43.18,96.52 pin U4 2
+nc / at 43.18,99.06 pin U4 3
+nc / at 93.98,45.72 pin U2 2
+nc / at 93.98,48.26 pin U2 3
+nc / at 93.98,96.52 pin U5 2
+nc / at 93.98,99.06 pin U5 3
+nc / at 144.78,45.72 pin U3 2
+nc / at 144.78,48.26 pin U3 3
+net /+3V3 class = Default @ sch lay-17_far_capacitor.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /+5V class = Default @ sch lay-17_far_capacitor.kicad_sch note "effective net class"
+net /+5V kind named
+net /GND class = Default @ sch lay-17_far_capacitor.kicad_sch note "effective net class"
+net /GND kind named
+net unconnected-(U1-IO1-Pad2) class = Default @ sch lay-17_far_capacitor.kicad_sch note "effective net class"
+net unconnected-(U1-IO1-Pad2) kind unconnected
+net unconnected-(U1-IO2-Pad3) class = Default @ sch lay-17_far_capacitor.kicad_sch note "effective net class"
+net unconnected-(U1-IO2-Pad3) kind unconnected
+net unconnected-(U1-IO3-Pad6) class = Default @ sch lay-17_far_capacitor.kicad_sch note "effective net class"
+net unconnected-(U1-IO3-Pad6) kind unconnected
+net unconnected-(U1-IO4-Pad7) class = Default @ sch lay-17_far_capacitor.kicad_sch note "effective net class"
+net unconnected-(U1-IO4-Pad7) kind unconnected
+net unconnected-(U1-IO5-Pad8) class = Default @ sch lay-17_far_capacitor.kicad_sch note "effective net class"
+net unconnected-(U1-IO5-Pad8) kind unconnected
+net unconnected-(U2-IO1-Pad2) class = Default @ sch lay-17_far_capacitor.kicad_sch note "effective net class"
+net unconnected-(U2-IO1-Pad2) kind unconnected
+net unconnected-(U2-IO2-Pad3) class = Default @ sch lay-17_far_capacitor.kicad_sch note "effective net class"
+net unconnected-(U2-IO2-Pad3) kind unconnected
+net unconnected-(U3-IO1-Pad2) class = Default @ sch lay-17_far_capacitor.kicad_sch note "effective net class"
+net unconnected-(U3-IO1-Pad2) kind unconnected
+net unconnected-(U3-IO2-Pad3) class = Default @ sch lay-17_far_capacitor.kicad_sch note "effective net class"
+net unconnected-(U3-IO2-Pad3) kind unconnected
+net unconnected-(U4-IO1-Pad2) class = Default @ sch lay-17_far_capacitor.kicad_sch note "effective net class"
+net unconnected-(U4-IO1-Pad2) kind unconnected
+net unconnected-(U4-IO2-Pad3) class = Default @ sch lay-17_far_capacitor.kicad_sch note "effective net class"
+net unconnected-(U4-IO2-Pad3) kind unconnected
+net unconnected-(U5-IO1-Pad2) class = Default @ sch lay-17_far_capacitor.kicad_sch note "effective net class"
+net unconnected-(U5-IO1-Pad2) kind unconnected
+net unconnected-(U5-IO2-Pad3) class = Default @ sch lay-17_far_capacitor.kicad_sch note "effective net class"
+net unconnected-(U5-IO2-Pad3) kind unconnected
+pad C1 1 kind smd shape rect at 104,108.095 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /+3V3
+pad C1 2 kind smd shape rect at 102.35,108.095 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /GND
+pad C2 1 kind smd shape rect at 133.85,111.905 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /+3V3
+pad C2 2 kind smd shape rect at 135.5,111.905 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /GND
+pad C3 1 kind smd shape rect at 105,128.095 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /+3V3
+pad C3 2 kind smd shape rect at 103.35,128.095 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /GND
+pad C4 1 kind smd shape rect at 137.525,128.095 rot 0 size 0.8,0.95 layers B.Cu,B.Paste,B.Mask net /+3V3
+pad C4 2 kind smd shape rect at 135.875,128.095 rot 0 size 0.8,0.95 layers B.Cu,B.Paste,B.Mask net /GND
+pad C5 1 kind smd shape rect at 195.825,120 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /+5V
+pad C5 2 kind smd shape rect at 194.175,120 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /GND
+pad U1 1 kind smd shape rect at 107.525,108.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /+3V3
+pad U1 2 kind smd shape rect at 107.525,109.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net unconnected-(U1-IO1-Pad2)
+pad U1 3 kind smd shape rect at 107.525,110.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net unconnected-(U1-IO2-Pad3)
+pad U1 4 kind smd shape rect at 107.525,111.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /GND
+pad U1 5 kind smd shape rect at 112.475,111.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /+3V3
+pad U1 6 kind smd shape rect at 112.475,110.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net unconnected-(U1-IO3-Pad6)
+pad U1 7 kind smd shape rect at 112.475,109.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net unconnected-(U1-IO4-Pad7)
+pad U1 8 kind smd shape rect at 112.475,108.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net unconnected-(U1-IO5-Pad8)
+pad U2 1 kind smd shape rect at 107.525,128.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /+3V3
+pad U2 2 kind smd shape rect at 107.525,129.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net unconnected-(U2-IO1-Pad2)
+pad U2 3 kind smd shape rect at 107.525,130.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net unconnected-(U2-IO2-Pad3)
+pad U2 4 kind smd shape rect at 107.525,131.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /GND
+pad U3 1 kind smd shape rect at 137.525,128.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /+3V3
+pad U3 2 kind smd shape rect at 137.525,129.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net unconnected-(U3-IO1-Pad2)
+pad U3 3 kind smd shape rect at 137.525,130.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net unconnected-(U3-IO2-Pad3)
+pad U3 4 kind smd shape rect at 137.525,131.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /GND
+pad U4 1 kind smd shape rect at 167.525,108.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /+5V
+pad U4 2 kind smd shape rect at 167.525,109.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net unconnected-(U4-IO1-Pad2)
+pad U4 3 kind smd shape rect at 167.525,110.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net unconnected-(U4-IO2-Pad3)
+pad U4 4 kind smd shape rect at 167.525,111.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /GND
+pad U5 1 kind smd shape rect at 167.525,128.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /+5V
+pad U5 2 kind smd shape rect at 167.525,129.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net unconnected-(U5-IO1-Pad2)
+pad U5 3 kind smd shape rect at 167.525,130.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net unconnected-(U5-IO2-Pad3)
+pad U5 4 kind smd shape rect at 167.525,131.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /GND
+part C1 field Footprint = Capacitor_SMD:C_0603_1608Metric @ sch lay-17_far_capacitor.kicad_sch
+part C1 field Value = 100nF @ sch lay-17_far_capacitor.kicad_sch
+part C1 flag dnp = no @ sch lay-17_far_capacitor.kicad_sch
+part C1 flag exclude_from_sim = no @ sch lay-17_far_capacitor.kicad_sch
+part C1 flag in_bom = yes @ sch lay-17_far_capacitor.kicad_sch
+part C1 flag on_board = yes @ sch lay-17_far_capacitor.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 1a170000-0000-4000-8000-000000000094 line 120 at 25.4,152.4 rot 0
+part C1 value = qty 0.0000001 F @ sch lay-17_far_capacitor.kicad_sch note "from the Value field"
+part C2 field Footprint = Capacitor_SMD:C_0603_1608Metric @ sch lay-17_far_capacitor.kicad_sch
+part C2 field Value = 100nF @ sch lay-17_far_capacitor.kicad_sch
+part C2 flag dnp = no @ sch lay-17_far_capacitor.kicad_sch
+part C2 flag exclude_from_sim = no @ sch lay-17_far_capacitor.kicad_sch
+part C2 flag in_bom = yes @ sch lay-17_far_capacitor.kicad_sch
+part C2 flag on_board = yes @ sch lay-17_far_capacitor.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 1a170000-0000-4000-8000-000000000104 line 129 at 50.8,152.4 rot 0
+part C2 value = qty 0.0000001 F @ sch lay-17_far_capacitor.kicad_sch note "from the Value field"
+part C3 field Footprint = Capacitor_SMD:C_0603_1608Metric @ sch lay-17_far_capacitor.kicad_sch
+part C3 field Value = 100nF @ sch lay-17_far_capacitor.kicad_sch
+part C3 flag dnp = no @ sch lay-17_far_capacitor.kicad_sch
+part C3 flag exclude_from_sim = no @ sch lay-17_far_capacitor.kicad_sch
+part C3 flag in_bom = yes @ sch lay-17_far_capacitor.kicad_sch
+part C3 flag on_board = yes @ sch lay-17_far_capacitor.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 1a170000-0000-4000-8000-000000000114 line 138 at 76.2,152.4 rot 0
+part C3 value = qty 0.0000001 F @ sch lay-17_far_capacitor.kicad_sch note "from the Value field"
+part C4 field Footprint = Capacitor_SMD:C_0603_1608Metric @ sch lay-17_far_capacitor.kicad_sch
+part C4 field Value = 100nF @ sch lay-17_far_capacitor.kicad_sch
+part C4 flag dnp = no @ sch lay-17_far_capacitor.kicad_sch
+part C4 flag exclude_from_sim = no @ sch lay-17_far_capacitor.kicad_sch
+part C4 flag in_bom = yes @ sch lay-17_far_capacitor.kicad_sch
+part C4 flag on_board = yes @ sch lay-17_far_capacitor.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 1a170000-0000-4000-8000-000000000124 line 147 at 101.6,152.4 rot 0
+part C4 value = qty 0.0000001 F @ sch lay-17_far_capacitor.kicad_sch note "from the Value field"
+part C5 field Footprint = Capacitor_SMD:C_0603_1608Metric @ sch lay-17_far_capacitor.kicad_sch
+part C5 field Value = 100nF @ sch lay-17_far_capacitor.kicad_sch
+part C5 flag dnp = no @ sch lay-17_far_capacitor.kicad_sch
+part C5 flag exclude_from_sim = no @ sch lay-17_far_capacitor.kicad_sch
+part C5 flag in_bom = yes @ sch lay-17_far_capacitor.kicad_sch
+part C5 flag on_board = yes @ sch lay-17_far_capacitor.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid 1a170000-0000-4000-8000-000000000134 line 156 at 127,152.4 rot 0
+part C5 value = qty 0.0000001 F @ sch lay-17_far_capacitor.kicad_sch note "from the Value field"
+part U1 field Footprint = Package_SO:SOIC-8_3.9x4.9mm_P1.27mm @ sch lay-17_far_capacitor.kicad_sch
+part U1 field Value = IC8 @ sch lay-17_far_capacitor.kicad_sch
+part U1 flag dnp = no @ sch lay-17_far_capacitor.kicad_sch
+part U1 flag exclude_from_sim = no @ sch lay-17_far_capacitor.kicad_sch
+part U1 flag in_bom = yes @ sch lay-17_far_capacitor.kicad_sch
+part U1 flag on_board = yes @ sch lay-17_far_capacitor.kicad_sch
+part U1 lib Fixture:IC8 sheet / symbol Fixture:IC8
+part U1 unit 1 sheet / uuid 1a170000-0000-4000-8000-000000000002 line 47 at 50.8,50.8 rot 0
+part U1 value = text IC8 @ sch lay-17_far_capacitor.kicad_sch note "from the Value field"
+part U2 field Footprint = Package_SO:SOIC-8_3.9x4.9mm_P1.27mm @ sch lay-17_far_capacitor.kicad_sch
+part U2 field Value = IC4 @ sch lay-17_far_capacitor.kicad_sch
+part U2 flag dnp = no @ sch lay-17_far_capacitor.kicad_sch
+part U2 flag exclude_from_sim = no @ sch lay-17_far_capacitor.kicad_sch
+part U2 flag in_bom = yes @ sch lay-17_far_capacitor.kicad_sch
+part U2 flag on_board = yes @ sch lay-17_far_capacitor.kicad_sch
+part U2 lib Fixture:IC4 sheet / symbol Fixture:IC4
+part U2 unit 1 sheet / uuid 1a170000-0000-4000-8000-000000000030 line 68 at 101.6,50.8 rot 0
+part U2 value = text IC4 @ sch lay-17_far_capacitor.kicad_sch note "from the Value field"
+part U3 field Footprint = Package_SO:SOIC-8_3.9x4.9mm_P1.27mm @ sch lay-17_far_capacitor.kicad_sch
+part U3 field Value = IC4 @ sch lay-17_far_capacitor.kicad_sch
+part U3 flag dnp = no @ sch lay-17_far_capacitor.kicad_sch
+part U3 flag exclude_from_sim = no @ sch lay-17_far_capacitor.kicad_sch
+part U3 flag in_bom = yes @ sch lay-17_far_capacitor.kicad_sch
+part U3 flag on_board = yes @ sch lay-17_far_capacitor.kicad_sch
+part U3 lib Fixture:IC4 sheet / symbol Fixture:IC4
+part U3 unit 1 sheet / uuid 1a170000-0000-4000-8000-000000000046 line 81 at 152.4,50.8 rot 0
+part U3 value = text IC4 @ sch lay-17_far_capacitor.kicad_sch note "from the Value field"
+part U4 field Footprint = Package_SO:SOIC-8_3.9x4.9mm_P1.27mm @ sch lay-17_far_capacitor.kicad_sch
+part U4 field Value = IC4 @ sch lay-17_far_capacitor.kicad_sch
+part U4 flag dnp = no @ sch lay-17_far_capacitor.kicad_sch
+part U4 flag exclude_from_sim = no @ sch lay-17_far_capacitor.kicad_sch
+part U4 flag in_bom = yes @ sch lay-17_far_capacitor.kicad_sch
+part U4 flag on_board = yes @ sch lay-17_far_capacitor.kicad_sch
+part U4 lib Fixture:IC4 sheet / symbol Fixture:IC4
+part U4 unit 1 sheet / uuid 1a170000-0000-4000-8000-000000000062 line 94 at 50.8,101.6 rot 0
+part U4 value = text IC4 @ sch lay-17_far_capacitor.kicad_sch note "from the Value field"
+part U5 field Footprint = Package_SO:SOIC-8_3.9x4.9mm_P1.27mm @ sch lay-17_far_capacitor.kicad_sch
+part U5 field Value = IC4 @ sch lay-17_far_capacitor.kicad_sch
+part U5 flag dnp = no @ sch lay-17_far_capacitor.kicad_sch
+part U5 flag exclude_from_sim = no @ sch lay-17_far_capacitor.kicad_sch
+part U5 flag in_bom = yes @ sch lay-17_far_capacitor.kicad_sch
+part U5 flag on_board = yes @ sch lay-17_far_capacitor.kicad_sch
+part U5 lib Fixture:IC4 sheet / symbol Fixture:IC4
+part U5 unit 1 sheet / uuid 1a170000-0000-4000-8000-000000000078 line 107 at 101.6,101.6 rot 0
+part U5 value = text IC4 @ sch lay-17_far_capacitor.kicad_sch note "from the Value field"
+pcbnet /+3V3
+pcbnet /+5V
+pcbnet /GND
+pcbnet unconnected-(U1-IO1-Pad2)
+pcbnet unconnected-(U1-IO2-Pad3)
+pcbnet unconnected-(U1-IO3-Pad6)
+pcbnet unconnected-(U1-IO4-Pad7)
+pcbnet unconnected-(U1-IO5-Pad8)
+pcbnet unconnected-(U2-IO1-Pad2)
+pcbnet unconnected-(U2-IO2-Pad3)
+pcbnet unconnected-(U3-IO1-Pad2)
+pcbnet unconnected-(U3-IO2-Pad3)
+pcbnet unconnected-(U4-IO1-Pad2)
+pcbnet unconnected-(U4-IO2-Pad3)
+pcbnet unconnected-(U5-IO1-Pad2)
+pcbnet unconnected-(U5-IO2-Pad3)
+pin C1 1 name "" unit 1 net /+3V3
+pin C1 1 type = passive @ sch lay-17_far_capacitor.kicad_sch
+pin C1 2 name "" unit 1 net /GND
+pin C1 2 type = passive @ sch lay-17_far_capacitor.kicad_sch
+pin C2 1 name "" unit 1 net /+3V3
+pin C2 1 type = passive @ sch lay-17_far_capacitor.kicad_sch
+pin C2 2 name "" unit 1 net /GND
+pin C2 2 type = passive @ sch lay-17_far_capacitor.kicad_sch
+pin C3 1 name "" unit 1 net /+3V3
+pin C3 1 type = passive @ sch lay-17_far_capacitor.kicad_sch
+pin C3 2 name "" unit 1 net /GND
+pin C3 2 type = passive @ sch lay-17_far_capacitor.kicad_sch
+pin C4 1 name "" unit 1 net /+3V3
+pin C4 1 type = passive @ sch lay-17_far_capacitor.kicad_sch
+pin C4 2 name "" unit 1 net /GND
+pin C4 2 type = passive @ sch lay-17_far_capacitor.kicad_sch
+pin C5 1 name "" unit 1 net /+5V
+pin C5 1 type = passive @ sch lay-17_far_capacitor.kicad_sch
+pin C5 2 name "" unit 1 net /GND
+pin C5 2 type = passive @ sch lay-17_far_capacitor.kicad_sch
+pin U1 1 name VDD unit 1 net /+3V3
+pin U1 1 type = power_in @ sch lay-17_far_capacitor.kicad_sch
+pin U1 2 name IO1 unit 1 nc net unconnected-(U1-IO1-Pad2)
+pin U1 2 type = bidirectional @ sch lay-17_far_capacitor.kicad_sch
+pin U1 3 name IO2 unit 1 nc net unconnected-(U1-IO2-Pad3)
+pin U1 3 type = bidirectional @ sch lay-17_far_capacitor.kicad_sch
+pin U1 4 name GND unit 1 net /GND
+pin U1 4 type = power_in @ sch lay-17_far_capacitor.kicad_sch
+pin U1 5 name VDD unit 1 net /+3V3
+pin U1 5 type = power_in @ sch lay-17_far_capacitor.kicad_sch
+pin U1 6 name IO3 unit 1 nc net unconnected-(U1-IO3-Pad6)
+pin U1 6 type = bidirectional @ sch lay-17_far_capacitor.kicad_sch
+pin U1 7 name IO4 unit 1 nc net unconnected-(U1-IO4-Pad7)
+pin U1 7 type = bidirectional @ sch lay-17_far_capacitor.kicad_sch
+pin U1 8 name IO5 unit 1 nc net unconnected-(U1-IO5-Pad8)
+pin U1 8 type = bidirectional @ sch lay-17_far_capacitor.kicad_sch
+pin U2 1 name VDD unit 1 net /+3V3
+pin U2 1 type = power_in @ sch lay-17_far_capacitor.kicad_sch
+pin U2 2 name IO1 unit 1 nc net unconnected-(U2-IO1-Pad2)
+pin U2 2 type = bidirectional @ sch lay-17_far_capacitor.kicad_sch
+pin U2 3 name IO2 unit 1 nc net unconnected-(U2-IO2-Pad3)
+pin U2 3 type = bidirectional @ sch lay-17_far_capacitor.kicad_sch
+pin U2 4 name GND unit 1 net /GND
+pin U2 4 type = power_in @ sch lay-17_far_capacitor.kicad_sch
+pin U3 1 name VDD unit 1 net /+3V3
+pin U3 1 type = power_in @ sch lay-17_far_capacitor.kicad_sch
+pin U3 2 name IO1 unit 1 nc net unconnected-(U3-IO1-Pad2)
+pin U3 2 type = bidirectional @ sch lay-17_far_capacitor.kicad_sch
+pin U3 3 name IO2 unit 1 nc net unconnected-(U3-IO2-Pad3)
+pin U3 3 type = bidirectional @ sch lay-17_far_capacitor.kicad_sch
+pin U3 4 name GND unit 1 net /GND
+pin U3 4 type = power_in @ sch lay-17_far_capacitor.kicad_sch
+pin U4 1 name VDD unit 1 net /+5V
+pin U4 1 type = power_in @ sch lay-17_far_capacitor.kicad_sch
+pin U4 2 name IO1 unit 1 nc net unconnected-(U4-IO1-Pad2)
+pin U4 2 type = bidirectional @ sch lay-17_far_capacitor.kicad_sch
+pin U4 3 name IO2 unit 1 nc net unconnected-(U4-IO2-Pad3)
+pin U4 3 type = bidirectional @ sch lay-17_far_capacitor.kicad_sch
+pin U4 4 name GND unit 1 net /GND
+pin U4 4 type = power_in @ sch lay-17_far_capacitor.kicad_sch
+pin U5 1 name VDD unit 1 net /+5V
+pin U5 1 type = power_in @ sch lay-17_far_capacitor.kicad_sch
+pin U5 2 name IO1 unit 1 nc net unconnected-(U5-IO1-Pad2)
+pin U5 2 type = bidirectional @ sch lay-17_far_capacitor.kicad_sch
+pin U5 3 name IO2 unit 1 nc net unconnected-(U5-IO2-Pad3)
+pin U5 3 type = bidirectional @ sch lay-17_far_capacitor.kicad_sch
+pin U5 4 name GND unit 1 net /GND
+pin U5 4 type = power_in @ sch lay-17_far_capacitor.kicad_sch
+sheet / name "" file lay-17_far_capacitor.kicad_sch uuid /
+source file lay-17_far_capacitor.kicad_pcb
+source file lay-17_far_capacitor.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Fixture:IC4 description "Integrated circuit"
+symbol Fixture:IC4 field Description "Integrated circuit"
+symbol Fixture:IC4 field Reference U
+symbol Fixture:IC4 field Value IC4
+symbol Fixture:IC4 hash 26d5af40438d760d
+symbol Fixture:IC4 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:IC4 pin 2 unit 1 body 1 name IO1 type bidirectional style line
+symbol Fixture:IC4 pin 3 unit 1 body 1 name IO2 type bidirectional style line
+symbol Fixture:IC4 pin 4 unit 1 body 1 name GND type power_in style line
+symbol Fixture:IC4 units 1
+symbol Fixture:IC8 description "Integrated circuit"
+symbol Fixture:IC8 field Description "Integrated circuit"
+symbol Fixture:IC8 field Reference U
+symbol Fixture:IC8 field Value IC8
+symbol Fixture:IC8 hash a9310660f3b248ae
+symbol Fixture:IC8 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:IC8 pin 2 unit 1 body 1 name IO1 type bidirectional style line
+symbol Fixture:IC8 pin 3 unit 1 body 1 name IO2 type bidirectional style line
+symbol Fixture:IC8 pin 4 unit 1 body 1 name GND type power_in style line
+symbol Fixture:IC8 pin 5 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:IC8 pin 6 unit 1 body 1 name IO3 type bidirectional style line
+symbol Fixture:IC8 pin 7 unit 1 body 1 name IO4 type bidirectional style line
+symbol Fixture:IC8 pin 8 unit 1 body 1 name IO5 type bidirectional style line
+symbol Fixture:IC8 units 1

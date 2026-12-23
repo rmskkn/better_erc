@@ -46,4 +46,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: correct the MPN on the parts whose value was edited
 ```
 
+BOM-17 also fires on the test schematics of other checks: `pas-21_unrated_safety_capacitors`, `pas-30_ferrite_saturation`, `pas-34_beads_as_inductors`.
+
 <!-- berc:generated-end -->

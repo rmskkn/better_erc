@@ -1,0 +1,150 @@
+# What better_erc finds on pas-15_capacitors_that_reverse.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board pas-15_capacitors_that_reverse"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J2"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN_RX", "pin U1.5", "pin U4.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN_TX", "pin U1.4", "pin U4.1"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /SENSE"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /SIGNAL"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V", "pin U2.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN_A", "pin U3.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN_A", "pin U5.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-12"
+subjects = ["net +3V3", "net GND", "part C8"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U1"]
+
+[[finding]]
+check = "HS-4"
+subjects = ["net /CANH", "net /CANL", "part C3"]
+
+[[finding]]
+check = "IO-3"
+subjects = ["net /EN_A", "pin U3.3", "pin U5.3"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "PAS-15"
+subjects = ["part C1"]
+
+[[finding]]
+check = "PAS-15"
+subjects = ["part C2"]
+
+[[finding]]
+check = "PAS-15"
+subjects = ["part C3"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "SER-17"
+subjects = ["net /CAN_RX", "part U1", "part U4"]
+confidence = "estimate"
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /SENSE"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /SIGNAL"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /EN_A"]

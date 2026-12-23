@@ -1,0 +1,21 @@
+# The parts snapshot of rate-29_zero_ohm_current.kicad_sch: made-up jumpers with their rated current
+version = 1
+source = "file parts.toml"
+keys = ["capacitance", "case_eia", "dcr", "dielectric", "inductance", "power", "rated_current", "rated_voltage", "resistance", "saturation_current", "technology", "tolerance"]
+unknown_keys = []
+
+[[part]]
+mpn = "JUMPER-0402-3A"
+match = "found"
+missing = []
+facts = [
+    { key = "rated_current", value = 3.0, unit = "A", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]
+
+[[part]]
+mpn = "JUMPER-0805-2A"
+match = "found"
+missing = []
+facts = [
+    { key = "rated_current", value = 2.0, unit = "A", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]

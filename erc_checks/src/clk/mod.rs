@@ -12,12 +12,14 @@ mod clk_16;
 mod clk_17;
 mod clk_18;
 mod clk_19;
+mod clk_2;
 mod clk_3;
 mod clk_4;
 mod clk_5;
 mod clk_6;
 mod clk_7;
 mod clk_8;
+mod clk_9;
 pub(crate) mod clk_accuracy;
 mod clk_parts;
 

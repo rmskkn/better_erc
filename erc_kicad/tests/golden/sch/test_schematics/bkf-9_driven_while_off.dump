@@ -1,0 +1,879 @@
+board bkf-9_driven_while_off
+label / local AMP_1 at 101.6,125.73 net /AMP_1
+label / local AMP_1 at 144.78,124.46 net /AMP_1
+label / local AMP_3 at 304.8,125.73 net /AMP_3
+label / local AMP_3 at 347.98,124.46 net /AMP_3
+label / local A_EN at 144.78,53.34 net /A_EN
+label / local A_EN at 246.38,53.34 net /A_EN
+label / local CLK_7 at 93.98,231.14 net /CLK_7
+label / local CLK_7 at 144.78,236.22 net /CLK_7
+label / local CLK_8 at 195.58,231.14 net /CLK_8
+label / local CLK_8 at 246.38,236.22 net /CLK_8
+label / local C_EN at 195.58,53.34 net /C_EN
+label / local C_EN at 246.38,55.88 net /C_EN
+label / local DIO_7 at 93.98,228.6 net /DIO_7
+label / local DIO_7 at 144.78,233.68 net /DIO_7
+label / local DIO_8 at 195.58,228.6 net /DIO_8
+label / local DIO_8 at 246.38,233.68 net /DIO_8
+label / local D_1 at 93.98,190.5 net /D_1
+label / local D_1 at 144.78,195.58 net /D_1
+label / local D_2 at 93.98,193.04 net /D_2
+label / local D_2 at 195.58,195.58 net /D_2
+label / local FOL_1 at 144.78,119.38 net /FOL_1
+label / local FOL_1 at 144.78,127 net /FOL_1
+label / local FOL_3 at 347.98,119.38 net /FOL_3
+label / local FOL_3 at 347.98,127 net /FOL_3
+label / local FOL_S at 93.98,154.94 net /FOL_S
+label / local FOL_S at 93.98,162.56 net /FOL_S
+label / local FOL_T1 at 297.18,154.94 net /FOL_T1
+label / local FOL_T1 at 297.18,162.56 net /FOL_T1
+label / local FOL_T2 at 43.18,190.5 net /FOL_T2
+label / local FOL_T2 at 43.18,198.12 net /FOL_T2
+label / local IN_1 at 43.18,119.38 net /IN_1
+label / local IN_1 at 101.6,118.11 net /IN_1
+label / local IN_1 at 355.6,196.85 net /IN_1
+label / local IN_2 at 43.18,121.92 net /IN_2
+label / local IN_2 at 203.2,118.11 net /IN_2
+label / local IN_3 at 43.18,124.46 net /IN_3
+label / local IN_3 at 304.8,118.11 net /IN_3
+label / local K_1 at 246.38,190.5 net /K_1
+label / local K_1 at 297.18,195.58 net /K_1
+label / local PU_2 at 203.2,125.73 net /PU_2
+label / local PU_2 at 246.38,124.46 net /PU_2
+label / local PU_EN at 246.38,58.42 net /PU_EN
+label / local PU_EN at 246.38,119.38 net /PU_EN
+label / local RST_7 at 93.98,233.68 net /RST_7
+label / local RST_7 at 144.78,231.14 net /RST_7
+label / local RST_8 at 195.58,233.68 net /RST_8
+label / local RST_8 at 246.38,231.14 net /RST_8
+label / local S_1 at 43.18,154.94 net /S_1
+label / local S_1 at 93.98,160.02 net /S_1
+label / local S_2 at 43.18,157.48 net /S_2
+label / local S_2 at 144.78,160.02 net /S_2
+label / local TA_1 at 254,161.29 net /TA_1
+label / local TA_1 at 297.18,160.02 net /TA_1
+label / local TA_2 at 43.18,195.58 net /TA_2
+label / local TA_2 at 355.6,161.29 net /TA_2
+label / local T_1 at 195.58,154.94 net /T_1
+label / local T_1 at 254,153.67 net /T_1
+label / local T_2 at 195.58,157.48 net /T_2
+label / local T_2 at 355.6,153.67 net /T_2
+label / local VREF at 50.8,232.41 net /VREF
+label / local VREF at 93.98,226.06 net /VREF
+label / power +3V3 at 43.18,160.02 net +3V3
+label / power +3V3 at 50.8,224.79 net +3V3
+label / power +3V3 at 93.98,55.88 net +3V3
+label / power +3V3 at 144.78,154.94 net +3V3
+label / power +3V3 at 144.78,190.5 net +3V3
+label / power +3V3 at 144.78,226.06 net +3V3
+label / power +3V3 at 195.58,190.5 net +3V3
+label / power +3V3 at 246.38,48.26 net +3V3
+label / power +3V3 at 246.38,121.92 net +3V3
+label / power +3V3 at 246.38,226.06 net +3V3
+label / power +3V3 at 297.18,190.5 net +3V3
+label / power +3V3 at 355.6,189.23 net +3V3
+label / power +3V3_A at 144.78,55.88 net +3V3_A
+label / power +3V3_C at 195.58,55.88 net +3V3_C
+label / power +5V_USB at 43.18,48.26 net +5V_USB
+label / power +5V_USB at 43.18,200.66 net +5V_USB
+label / power +5V_USB at 93.98,48.26 net +5V_USB
+label / power +5V_USB at 93.98,53.34 net +5V_USB
+label / power +5V_USB at 93.98,165.1 net +5V_USB
+label / power +5V_USB at 144.78,48.26 net +5V_USB
+label / power +5V_USB at 144.78,129.54 net +5V_USB
+label / power +5V_USB at 195.58,48.26 net +5V_USB
+label / power +5V_USB at 297.18,165.1 net +5V_USB
+label / power +5V_USB at 347.98,129.54 net +5V_USB
+label / power GND at 43.18,50.8 net GND
+label / power GND at 43.18,127 net GND
+label / power GND at 43.18,162.56 net GND
+label / power GND at 43.18,193.04 net GND
+label / power GND at 93.98,50.8 net GND
+label / power GND at 93.98,157.48 net GND
+label / power GND at 93.98,198.12 net GND
+label / power GND at 93.98,236.22 net GND
+label / power GND at 144.78,50.8 net GND
+label / power GND at 144.78,121.92 net GND
+label / power GND at 144.78,157.48 net GND
+label / power GND at 144.78,193.04 net GND
+label / power GND at 144.78,198.12 net GND
+label / power GND at 144.78,228.6 net GND
+label / power GND at 195.58,50.8 net GND
+label / power GND at 195.58,162.56 net GND
+label / power GND at 195.58,193.04 net GND
+label / power GND at 195.58,198.12 net GND
+label / power GND at 195.58,236.22 net GND
+label / power GND at 246.38,50.8 net GND
+label / power GND at 246.38,198.12 net GND
+label / power GND at 246.38,228.6 net GND
+label / power GND at 297.18,157.48 net GND
+label / power GND at 297.18,193.04 net GND
+label / power GND at 347.98,121.92 net GND
+net +3V3 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net +3V3 kind power
+net +3V3_A class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net +3V3_A kind power
+net +3V3_C class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net +3V3_C kind power
+net +5V_USB class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net +5V_USB kind power
+net /AMP_1 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /AMP_1 kind named
+net /AMP_3 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /AMP_3 kind named
+net /A_EN class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /A_EN kind named
+net /CLK_7 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /CLK_7 kind named
+net /CLK_8 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /CLK_8 kind named
+net /C_EN class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /C_EN kind named
+net /DIO_7 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /DIO_7 kind named
+net /DIO_8 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /DIO_8 kind named
+net /D_1 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /D_1 kind named
+net /D_2 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /D_2 kind named
+net /FOL_1 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /FOL_1 kind named
+net /FOL_3 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /FOL_3 kind named
+net /FOL_S class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /FOL_S kind named
+net /FOL_T1 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /FOL_T1 kind named
+net /FOL_T2 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /FOL_T2 kind named
+net /IN_1 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /IN_1 kind named
+net /IN_2 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /IN_2 kind named
+net /IN_3 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /IN_3 kind named
+net /K_1 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /K_1 kind named
+net /PU_2 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /PU_2 kind named
+net /PU_EN class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /PU_EN kind named
+net /RST_7 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /RST_7 kind named
+net /RST_8 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /RST_8 kind named
+net /S_1 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /S_1 kind named
+net /S_2 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /S_2 kind named
+net /TA_1 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /TA_1 kind named
+net /TA_2 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /TA_2 kind named
+net /T_1 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /T_1 kind named
+net /T_2 class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /T_2 kind named
+net /VREF class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net /VREF kind named
+net GND class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(J4-Pin_3-Pad3) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(J4-Pin_3-Pad3) kind unconnected
+net unconnected-(J5-Pin_3-Pad3) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(J5-Pin_3-Pad3) kind unconnected
+net unconnected-(J6-Pin_2-Pad2) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(J6-Pin_2-Pad2) kind unconnected
+net unconnected-(J6-Pin_3-Pad3) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(J6-Pin_3-Pad3) kind unconnected
+net unconnected-(J8-Pin_1-Pad1) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(J8-Pin_1-Pad1) kind unconnected
+net unconnected-(U2-PA3-Pad6) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(U2-PA3-Pad6) kind unconnected
+net unconnected-(U2-PA4-Pad7) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(U2-PA4-Pad7) kind unconnected
+net unconnected-(U2-PA5-Pad8) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(U2-PA5-Pad8) kind unconnected
+net unconnected-(U2-PA6-Pad9) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(U2-PA6-Pad9) kind unconnected
+net unconnected-(U2-PA7-Pad10) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(U2-PA7-Pad10) kind unconnected
+net unconnected-(U2-PA8-Pad11) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(U2-PA8-Pad11) kind unconnected
+net unconnected-(U2-PA9-Pad12) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(U2-PA9-Pad12) kind unconnected
+net unconnected-(U2-PA10-Pad13) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(U2-PA10-Pad13) kind unconnected
+net unconnected-(U2-PA11-Pad14) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(U2-PA11-Pad14) kind unconnected
+net unconnected-(U8-Y-Pad4) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(U8-Y-Pad4) kind unconnected
+net unconnected-(U11-Y-Pad5) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(U11-Y-Pad5) kind unconnected
+net unconnected-(U12-Y-Pad5) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(U12-Y-Pad5) kind unconnected
+net unconnected-(U13-Y-Pad4) class = Default @ sch bkf-9_driven_while_off.kicad_sch note "effective net class"
+net unconnected-(U13-Y-Pad4) kind unconnected
+part J1 field Value = USB @ sch bkf-9_driven_while_off.kicad_sch
+part J1 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part J1 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part J1 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part J1 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part J1 lib Connector:USB_C_Receptacle_PowerOnly_6P sheet / symbol Connector:USB_C_Receptacle_PowerOnly_6P
+part J1 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000001 line 208 at 50.8,50.8 rot 0
+part J1 value = text USB @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part J2 field Value = Probe @ sch bkf-9_driven_while_off.kicad_sch
+part J2 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part J2 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part J2 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part J2 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part J2 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J2 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000067 line 369 at 50.8,121.92 rot 0
+part J2 value = text Probe @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part J3 field Value = Sensor @ sch bkf-9_driven_while_off.kicad_sch
+part J3 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part J3 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part J3 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part J3 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part J3 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J3 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000126 line 493 at 50.8,157.48 rot 0
+part J3 value = text Sensor @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part J4 field Value = Meter @ sch bkf-9_driven_while_off.kicad_sch
+part J4 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part J4 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part J4 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part J4 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part J4 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J4 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000160 line 572 at 203.2,157.48 rot 0
+part J4 value = text Meter @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part J5 field Value = Logic @ sch bkf-9_driven_while_off.kicad_sch
+part J5 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part J5 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part J5 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part J5 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part J5 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J5 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000205 line 667 at 101.6,193.04 rot 0
+part J5 value = text Logic @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part J6 field Value = Button @ sch bkf-9_driven_while_off.kicad_sch
+part J6 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part J6 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part J6 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part J6 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part J6 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J6 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000240 line 752 at 254,193.04 rot 0
+part J6 value = text Button @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part J7 field Value = Debug @ sch bkf-9_driven_while_off.kicad_sch
+part J7 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part J7 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part J7 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part J7 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part J7 lib Connector_Generic:Conn_01x05 sheet / symbol Connector_Generic:Conn_01x05
+part J7 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000270 line 827 at 101.6,228.6 rot 0
+part J7 value = text Debug @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part J8 field Value = Debug @ sch bkf-9_driven_while_off.kicad_sch
+part J8 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part J8 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part J8 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part J8 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part J8 lib Connector_Generic:Conn_01x05 sheet / symbol Connector_Generic:Conn_01x05
+part J8 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000295 line 877 at 203.2,228.6 rot 0
+part J8 value = text Debug @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part Q1 field Value = DMP3098L @ sch bkf-9_driven_while_off.kicad_sch
+part Q1 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part Q1 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part Q1 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part Q1 lib Transistor_FET:Q_PMOS_GSD sheet / symbol Transistor_FET:Q_PMOS_GSD
+part Q1 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000100 line 437 at 254,121.92 rot 0
+part Q1 value = text DMP3098L @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part R1 field Value = 1k @ sch bkf-9_driven_while_off.kicad_sch
+part R1 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part R1 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part R1 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part R1 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000077 line 389 at 101.6,121.92 rot 0
+part R1 value = text 1k @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch bkf-9_driven_while_off.kicad_sch
+part R2 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part R2 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part R2 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part R2 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000095 line 427 at 203.2,121.92 rot 0
+part R2 value = text 10k @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part R3 field Value = 100k @ sch bkf-9_driven_while_off.kicad_sch
+part R3 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part R3 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part R3 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part R3 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000108 line 455 at 304.8,121.92 rot 0
+part R3 value = text 100k @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part R4 field Value = 100k @ sch bkf-9_driven_while_off.kicad_sch
+part R4 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part R4 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part R4 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part R4 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000169 line 591 at 254,157.48 rot 0
+part R4 value = text 100k @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part R5 field Value = 100k @ sch bkf-9_driven_while_off.kicad_sch
+part R5 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part R5 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part R5 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part R5 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000187 line 629 at 355.6,157.48 rot 0
+part R5 value = text 100k @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part R6 field Value = 4.7k @ sch bkf-9_driven_while_off.kicad_sch
+part R6 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part R6 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part R6 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part R6 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000258 line 795 at 355.6,193.04 rot 0
+part R6 value = text 4.7k @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part R7 field Value = 49.9 @ sch bkf-9_driven_while_off.kicad_sch
+part R7 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part R7 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part R7 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part R7 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000264 line 811 at 50.8,228.6 rot 0
+part R7 value = text 49.9 @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part U1 field Value = "LDO 3.3V" @ sch bkf-9_driven_while_off.kicad_sch
+part U1 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part U1 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part U1 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U1 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U1 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U1 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000008 line 230 at 101.6,50.8 rot 0
+part U1 value = text "LDO 3.3V" @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part U2 field Value = MCU_IO12 @ sch bkf-9_driven_while_off.kicad_sch
+part U2 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part U2 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part U2 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U2 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U2 lib MCU_Fixture:MCU_IO12 sheet / symbol MCU_Fixture:MCU_IO12
+part U2 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000045 line 332 at 254,50.8 rot 0
+part U2 value = text MCU_IO12 @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part U3 field Value = "LDO 3.3V" @ sch bkf-9_driven_while_off.kicad_sch
+part U3 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part U3 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part U3 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U3 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U3 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U3 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000021 line 268 at 152.4,50.8 rot 0
+part U3 value = text "LDO 3.3V" @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part U4 field Value = "LDO 3.3V" @ sch bkf-9_driven_while_off.kicad_sch
+part U4 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part U4 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part U4 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U4 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U4 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U4 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000033 line 300 at 203.2,50.8 rot 0
+part U4 value = text "LDO 3.3V" @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part U5 field Value = TLV9001IDBVR @ sch bkf-9_driven_while_off.kicad_sch
+part U5 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part U5 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part U5 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U5 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U5 lib Amplifier_Operational:Opamp_Test sheet / symbol Amplifier_Operational:Opamp_Test
+part U5 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000082 line 399 at 152.4,121.92 rot 0
+part U5 value = text TLV9001IDBVR @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part U6 field Value = TLV9001IDBVR @ sch bkf-9_driven_while_off.kicad_sch
+part U6 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part U6 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part U6 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U6 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U6 lib Amplifier_Operational:Opamp_Test sheet / symbol Amplifier_Operational:Opamp_Test
+part U6 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000113 line 465 at 355.6,121.92 rot 0
+part U6 value = text TLV9001IDBVR @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part U7 field Value = TLV9001IDBVR @ sch bkf-9_driven_while_off.kicad_sch
+part U7 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part U7 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part U7 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U7 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U7 lib Amplifier_Operational:Opamp_Test sheet / symbol Amplifier_Operational:Opamp_Test
+part U7 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000137 line 519 at 101.6,157.48 rot 0
+part U7 value = text TLV9001IDBVR @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part U8 field Value = 74HC14 @ sch bkf-9_driven_while_off.kicad_sch
+part U8 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part U8 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part U8 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U8 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U8 lib 74xx:74HC14_1G sheet / symbol 74xx:74HC14_1G
+part U8 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000150 line 547 at 152.4,157.48 rot 0
+part U8 value = text 74HC14 @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part U9 field Value = TLV9001IDBVR @ sch bkf-9_driven_while_off.kicad_sch
+part U9 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part U9 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part U9 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U9 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U9 lib Amplifier_Operational:Opamp_Test sheet / symbol Amplifier_Operational:Opamp_Test
+part U9 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000174 line 601 at 304.8,157.48 rot 0
+part U9 value = text TLV9001IDBVR @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part U10 field Value = TLV9001IDBVR @ sch bkf-9_driven_while_off.kicad_sch
+part U10 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part U10 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part U10 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U10 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U10 lib Amplifier_Operational:Opamp_Test sheet / symbol Amplifier_Operational:Opamp_Test
+part U10 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000192 line 639 at 50.8,193.04 rot 0
+part U10 value = text TLV9001IDBVR @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part U11 field Value = SN74LVC1G125DBVR @ sch bkf-9_driven_while_off.kicad_sch
+part U11 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part U11 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part U11 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U11 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U11 lib 74xGxx:74LVC1G125 sheet / symbol 74xGxx:74LVC1G125
+part U11 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000214 line 686 at 152.4,193.04 rot 0
+part U11 value = text SN74LVC1G125DBVR @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part U12 field Value = SN74LVC1G125DBVR @ sch bkf-9_driven_while_off.kicad_sch
+part U12 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part U12 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part U12 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U12 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U12 lib 74xGxx:74LVC1G125 sheet / symbol 74xGxx:74LVC1G125
+part U12 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000227 line 719 at 203.2,193.04 rot 0
+part U12 value = text SN74LVC1G125DBVR @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part U13 field Value = 74HC14 @ sch bkf-9_driven_while_off.kicad_sch
+part U13 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part U13 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part U13 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U13 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U13 lib 74xx:74HC14_1G sheet / symbol 74xx:74HC14_1G
+part U13 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000248 line 770 at 304.8,193.04 rot 0
+part U13 value = text 74HC14 @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part U14 field Value = MCU_SWD @ sch bkf-9_driven_while_off.kicad_sch
+part U14 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part U14 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part U14 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U14 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U14 lib MCU_Fixture:MCU_SWD sheet / symbol MCU_Fixture:MCU_SWD
+part U14 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000282 line 849 at 152.4,228.6 rot 0
+part U14 value = text MCU_SWD @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+part U15 field Value = MCU_SWD @ sch bkf-9_driven_while_off.kicad_sch
+part U15 flag dnp = no @ sch bkf-9_driven_while_off.kicad_sch
+part U15 flag exclude_from_sim = no @ sch bkf-9_driven_while_off.kicad_sch
+part U15 flag in_bom = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U15 flag on_board = yes @ sch bkf-9_driven_while_off.kicad_sch
+part U15 lib MCU_Fixture:MCU_SWD sheet / symbol MCU_Fixture:MCU_SWD
+part U15 unit 1 sheet / uuid b0b09000-0000-4000-8000-000000000306 line 898 at 254,228.6 rot 0
+part U15 value = text MCU_SWD @ sch bkf-9_driven_while_off.kicad_sch note "from the Value field"
+pin J1 1 name VBUS unit 1 net +5V_USB
+pin J1 1 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J1 2 name GND unit 1 net GND
+pin J1 2 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /IN_1
+pin J2 1 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /IN_2
+pin J2 2 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J2 3 name Pin_3 unit 1 net /IN_3
+pin J2 3 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J2 4 name Pin_4 unit 1 net GND
+pin J2 4 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /S_1
+pin J3 1 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /S_2
+pin J3 2 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J3 3 name Pin_3 unit 1 net +3V3
+pin J3 3 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J3 4 name Pin_4 unit 1 net GND
+pin J3 4 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /T_1
+pin J4 1 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J4 2 name Pin_2 unit 1 net /T_2
+pin J4 2 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J4 3 name Pin_3 unit 1 net unconnected-(J4-Pin_3-Pad3)
+pin J4 3 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J4 4 name Pin_4 unit 1 net GND
+pin J4 4 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /D_1
+pin J5 1 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J5 2 name Pin_2 unit 1 net /D_2
+pin J5 2 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J5 3 name Pin_3 unit 1 net unconnected-(J5-Pin_3-Pad3)
+pin J5 3 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J5 4 name Pin_4 unit 1 net GND
+pin J5 4 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J6 1 name Pin_1 unit 1 net /K_1
+pin J6 1 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J6 2 name Pin_2 unit 1 net unconnected-(J6-Pin_2-Pad2)
+pin J6 2 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J6 3 name Pin_3 unit 1 net unconnected-(J6-Pin_3-Pad3)
+pin J6 3 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J6 4 name Pin_4 unit 1 net GND
+pin J6 4 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J7 1 name Pin_1 unit 1 net /VREF
+pin J7 1 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J7 2 name Pin_2 unit 1 net /DIO_7
+pin J7 2 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J7 3 name Pin_3 unit 1 net /CLK_7
+pin J7 3 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J7 4 name Pin_4 unit 1 net /RST_7
+pin J7 4 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J7 5 name Pin_5 unit 1 net GND
+pin J7 5 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J8 1 name Pin_1 unit 1 net unconnected-(J8-Pin_1-Pad1)
+pin J8 1 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J8 2 name Pin_2 unit 1 net /DIO_8
+pin J8 2 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J8 3 name Pin_3 unit 1 net /CLK_8
+pin J8 3 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J8 4 name Pin_4 unit 1 net /RST_8
+pin J8 4 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin J8 5 name Pin_5 unit 1 net GND
+pin J8 5 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin Q1 1 name G unit 1 net /PU_EN
+pin Q1 1 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin Q1 2 name S unit 1 net +3V3
+pin Q1 2 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin Q1 3 name D unit 1 net /PU_2
+pin Q1 3 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin R1 1 name "" unit 1 net /IN_1
+pin R1 1 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin R1 2 name "" unit 1 net /AMP_1
+pin R1 2 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin R2 1 name "" unit 1 net /IN_2
+pin R2 1 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin R2 2 name "" unit 1 net /PU_2
+pin R2 2 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin R3 1 name "" unit 1 net /IN_3
+pin R3 1 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin R3 2 name "" unit 1 net /AMP_3
+pin R3 2 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin R4 1 name "" unit 1 net /T_1
+pin R4 1 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin R4 2 name "" unit 1 net /TA_1
+pin R4 2 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin R5 1 name "" unit 1 net /T_2
+pin R5 1 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin R5 2 name "" unit 1 net /TA_2
+pin R5 2 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin R6 1 name "" unit 1 net +3V3
+pin R6 1 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin R6 2 name "" unit 1 net /IN_1
+pin R6 2 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin R7 1 name "" unit 1 net +3V3
+pin R7 1 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin R7 2 name "" unit 1 net /VREF
+pin R7 2 type = passive @ sch bkf-9_driven_while_off.kicad_sch
+pin U1 1 name IN unit 1 net +5V_USB
+pin U1 1 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U1 3 name EN unit 1 net +5V_USB
+pin U1 3 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U1 4 name OUT unit 1 net +3V3
+pin U1 4 type = power_out @ sch bkf-9_driven_while_off.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U2 2 name VSS unit 1 net GND
+pin U2 2 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U2 3 name PA0 unit 1 net /A_EN
+pin U2 3 type = bidirectional @ sch bkf-9_driven_while_off.kicad_sch
+pin U2 4 name PA1 unit 1 net /C_EN
+pin U2 4 type = bidirectional @ sch bkf-9_driven_while_off.kicad_sch
+pin U2 5 name PA2 unit 1 net /PU_EN
+pin U2 5 type = bidirectional @ sch bkf-9_driven_while_off.kicad_sch
+pin U2 6 name PA3 unit 1 net unconnected-(U2-PA3-Pad6)
+pin U2 6 type = bidirectional @ sch bkf-9_driven_while_off.kicad_sch
+pin U2 7 name PA4 unit 1 net unconnected-(U2-PA4-Pad7)
+pin U2 7 type = bidirectional @ sch bkf-9_driven_while_off.kicad_sch
+pin U2 8 name PA5 unit 1 net unconnected-(U2-PA5-Pad8)
+pin U2 8 type = bidirectional @ sch bkf-9_driven_while_off.kicad_sch
+pin U2 9 name PA6 unit 1 net unconnected-(U2-PA6-Pad9)
+pin U2 9 type = bidirectional @ sch bkf-9_driven_while_off.kicad_sch
+pin U2 10 name PA7 unit 1 net unconnected-(U2-PA7-Pad10)
+pin U2 10 type = bidirectional @ sch bkf-9_driven_while_off.kicad_sch
+pin U2 11 name PA8 unit 1 net unconnected-(U2-PA8-Pad11)
+pin U2 11 type = bidirectional @ sch bkf-9_driven_while_off.kicad_sch
+pin U2 12 name PA9 unit 1 net unconnected-(U2-PA9-Pad12)
+pin U2 12 type = bidirectional @ sch bkf-9_driven_while_off.kicad_sch
+pin U2 13 name PA10 unit 1 net unconnected-(U2-PA10-Pad13)
+pin U2 13 type = bidirectional @ sch bkf-9_driven_while_off.kicad_sch
+pin U2 14 name PA11 unit 1 net unconnected-(U2-PA11-Pad14)
+pin U2 14 type = bidirectional @ sch bkf-9_driven_while_off.kicad_sch
+pin U3 1 name IN unit 1 net +5V_USB
+pin U3 1 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U3 3 name EN unit 1 net /A_EN
+pin U3 3 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U3 4 name OUT unit 1 net +3V3_A
+pin U3 4 type = power_out @ sch bkf-9_driven_while_off.kicad_sch
+pin U4 1 name IN unit 1 net +5V_USB
+pin U4 1 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U4 3 name EN unit 1 net /C_EN
+pin U4 3 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U4 4 name OUT unit 1 net +3V3_C
+pin U4 4 type = power_out @ sch bkf-9_driven_while_off.kicad_sch
+pin U5 1 name "" unit 1 net /FOL_1
+pin U5 1 type = output @ sch bkf-9_driven_while_off.kicad_sch
+pin U5 2 name V- unit 1 net GND
+pin U5 2 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U5 3 name + unit 1 net /AMP_1
+pin U5 3 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U5 4 name - unit 1 net /FOL_1
+pin U5 4 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U5 5 name V+ unit 1 net +5V_USB
+pin U5 5 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U6 1 name "" unit 1 net /FOL_3
+pin U6 1 type = output @ sch bkf-9_driven_while_off.kicad_sch
+pin U6 2 name V- unit 1 net GND
+pin U6 2 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U6 3 name + unit 1 net /AMP_3
+pin U6 3 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U6 4 name - unit 1 net /FOL_3
+pin U6 4 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U6 5 name V+ unit 1 net +5V_USB
+pin U6 5 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U7 1 name "" unit 1 net /FOL_S
+pin U7 1 type = output @ sch bkf-9_driven_while_off.kicad_sch
+pin U7 2 name V- unit 1 net GND
+pin U7 2 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U7 3 name + unit 1 net /S_1
+pin U7 3 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U7 4 name - unit 1 net /FOL_S
+pin U7 4 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U7 5 name V+ unit 1 net +5V_USB
+pin U7 5 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U8 1 name VCC unit 1 net +3V3
+pin U8 1 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U8 3 name A unit 1 net /S_2
+pin U8 3 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U8 4 name Y unit 1 net unconnected-(U8-Y-Pad4)
+pin U8 4 type = output @ sch bkf-9_driven_while_off.kicad_sch
+pin U9 1 name "" unit 1 net /FOL_T1
+pin U9 1 type = output @ sch bkf-9_driven_while_off.kicad_sch
+pin U9 2 name V- unit 1 net GND
+pin U9 2 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U9 3 name + unit 1 net /TA_1
+pin U9 3 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U9 4 name - unit 1 net /FOL_T1
+pin U9 4 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U9 5 name V+ unit 1 net +5V_USB
+pin U9 5 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U10 1 name "" unit 1 net /FOL_T2
+pin U10 1 type = output @ sch bkf-9_driven_while_off.kicad_sch
+pin U10 2 name V- unit 1 net GND
+pin U10 2 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U10 3 name + unit 1 net /TA_2
+pin U10 3 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U10 4 name - unit 1 net /FOL_T2
+pin U10 4 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U10 5 name V+ unit 1 net +5V_USB
+pin U10 5 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U11 1 name VCC unit 1 net +3V3
+pin U11 1 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U11 2 name GND unit 1 net GND
+pin U11 2 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U11 3 name A unit 1 net /D_1
+pin U11 3 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U11 4 name ~{OE} unit 1 net GND
+pin U11 4 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U11 5 name Y unit 1 net unconnected-(U11-Y-Pad5)
+pin U11 5 type = output @ sch bkf-9_driven_while_off.kicad_sch
+pin U12 1 name VCC unit 1 net +3V3
+pin U12 1 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U12 2 name GND unit 1 net GND
+pin U12 2 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U12 3 name A unit 1 net /D_2
+pin U12 3 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U12 4 name ~{OE} unit 1 net GND
+pin U12 4 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U12 5 name Y unit 1 net unconnected-(U12-Y-Pad5)
+pin U12 5 type = output @ sch bkf-9_driven_while_off.kicad_sch
+pin U13 1 name VCC unit 1 net +3V3
+pin U13 1 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U13 2 name GND unit 1 net GND
+pin U13 2 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U13 3 name A unit 1 net /K_1
+pin U13 3 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U13 4 name Y unit 1 net unconnected-(U13-Y-Pad4)
+pin U13 4 type = output @ sch bkf-9_driven_while_off.kicad_sch
+pin U14 1 name VDD unit 1 net +3V3
+pin U14 1 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U14 2 name VSS unit 1 net GND
+pin U14 2 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U14 3 name NRST unit 1 net /RST_7
+pin U14 3 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U14 4 name PA13/SWDIO unit 1 net /DIO_7
+pin U14 4 type = bidirectional @ sch bkf-9_driven_while_off.kicad_sch
+pin U14 5 name PA14/SWCLK unit 1 net /CLK_7
+pin U14 5 type = bidirectional @ sch bkf-9_driven_while_off.kicad_sch
+pin U15 1 name VDD unit 1 net +3V3
+pin U15 1 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U15 2 name VSS unit 1 net GND
+pin U15 2 type = power_in @ sch bkf-9_driven_while_off.kicad_sch
+pin U15 3 name NRST unit 1 net /RST_8
+pin U15 3 type = input @ sch bkf-9_driven_while_off.kicad_sch
+pin U15 4 name PA13/SWDIO unit 1 net /DIO_8
+pin U15 4 type = bidirectional @ sch bkf-9_driven_while_off.kicad_sch
+pin U15 5 name PA14/SWCLK unit 1 net /CLK_8
+pin U15 5 type = bidirectional @ sch bkf-9_driven_while_off.kicad_sch
+sheet / name "" file bkf-9_driven_while_off.kicad_sch uuid /
+source file bkf-9_driven_while_off.kicad_sch
+source tool kicad
+source version 8.0
+symbol 74xGxx:74LVC1G125 description "Single buffer gate, tri-state, low-voltage CMOS"
+symbol 74xGxx:74LVC1G125 field Description "Single buffer gate, tri-state, low-voltage CMOS"
+symbol 74xGxx:74LVC1G125 field Reference U
+symbol 74xGxx:74LVC1G125 field Value 74LVC1G125
+symbol 74xGxx:74LVC1G125 hash 6372b66f0795fd41
+symbol 74xGxx:74LVC1G125 pin 1 unit 1 body 1 name VCC type power_in style line
+symbol 74xGxx:74LVC1G125 pin 2 unit 1 body 1 name GND type power_in style line
+symbol 74xGxx:74LVC1G125 pin 3 unit 1 body 1 name A type input style line
+symbol 74xGxx:74LVC1G125 pin 4 unit 1 body 1 name ~{OE} type input style line
+symbol 74xGxx:74LVC1G125 pin 5 unit 1 body 1 name Y type output style line
+symbol 74xGxx:74LVC1G125 units 1
+symbol 74xx:74HC14_1G description "Schmitt-trigger inverter, HC family"
+symbol 74xx:74HC14_1G field Description "Schmitt-trigger inverter, HC family"
+symbol 74xx:74HC14_1G field Reference U
+symbol 74xx:74HC14_1G field Value 74HC14_1G
+symbol 74xx:74HC14_1G hash be241220ec61d00a
+symbol 74xx:74HC14_1G pin 1 unit 1 body 1 name VCC type power_in style line
+symbol 74xx:74HC14_1G pin 2 unit 1 body 1 name GND type power_in style line
+symbol 74xx:74HC14_1G pin 3 unit 1 body 1 name A type input style line
+symbol 74xx:74HC14_1G pin 4 unit 1 body 1 name Y type output style line
+symbol 74xx:74HC14_1G units 1
+symbol Amplifier_Operational:Opamp_Test description "Single rail-to-rail CMOS operational amplifier"
+symbol Amplifier_Operational:Opamp_Test field Description "Single rail-to-rail CMOS operational amplifier"
+symbol Amplifier_Operational:Opamp_Test field Reference U
+symbol Amplifier_Operational:Opamp_Test field Value Opamp_Test
+symbol Amplifier_Operational:Opamp_Test hash a319245d5838c8c3
+symbol Amplifier_Operational:Opamp_Test pin 1 unit 1 body 1 name "" type output style line
+symbol Amplifier_Operational:Opamp_Test pin 2 unit 1 body 1 name V- type power_in style line
+symbol Amplifier_Operational:Opamp_Test pin 3 unit 1 body 1 name + type input style line
+symbol Amplifier_Operational:Opamp_Test pin 4 unit 1 body 1 name - type input style line
+symbol Amplifier_Operational:Opamp_Test pin 5 unit 1 body 1 name V+ type power_in style line
+symbol Amplifier_Operational:Opamp_Test units 1
+symbol Connector:USB_C_Receptacle_PowerOnly_6P description "USB Type-C receptacle, power only"
+symbol Connector:USB_C_Receptacle_PowerOnly_6P field Description "USB Type-C receptacle, power only"
+symbol Connector:USB_C_Receptacle_PowerOnly_6P field Reference U
+symbol Connector:USB_C_Receptacle_PowerOnly_6P field Value USB_C_Receptacle_PowerOnly_6P
+symbol Connector:USB_C_Receptacle_PowerOnly_6P hash 5ee7ab25b12f71e6
+symbol Connector:USB_C_Receptacle_PowerOnly_6P pin 1 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_C_Receptacle_PowerOnly_6P pin 2 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_C_Receptacle_PowerOnly_6P units 1
+symbol Connector_Generic:Conn_01x04 description "Generic connector, single row, 01x04"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector, single row, 01x04"
+symbol Connector_Generic:Conn_01x04 field Reference U
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash 061875ab0a0e8dd4
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Connector_Generic:Conn_01x05 description "Generic connector, single row, 01x05"
+symbol Connector_Generic:Conn_01x05 field Description "Generic connector, single row, 01x05"
+symbol Connector_Generic:Conn_01x05 field Reference U
+symbol Connector_Generic:Conn_01x05 field Value Conn_01x05
+symbol Connector_Generic:Conn_01x05 hash 4d4fbaabbea8394e
+symbol Connector_Generic:Conn_01x05 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x05 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x05 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x05 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x05 pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_01x05 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_IO12 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO12 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO12 field Reference U
+symbol MCU_Fixture:MCU_IO12 field Value MCU_IO12
+symbol MCU_Fixture:MCU_IO12 hash bc6a1b7d61eb4c16
+symbol MCU_Fixture:MCU_IO12 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO12 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO12 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 8 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 9 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 10 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 11 unit 1 body 1 name PA8 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 12 unit 1 body 1 name PA9 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 13 unit 1 body 1 name PA10 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 14 unit 1 body 1 name PA11 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 units 1
+symbol MCU_Fixture:MCU_SWD description "Fixture microcontroller with a debug port"
+symbol MCU_Fixture:MCU_SWD field Description "Fixture microcontroller with a debug port"
+symbol MCU_Fixture:MCU_SWD field Reference U
+symbol MCU_Fixture:MCU_SWD field Value MCU_SWD
+symbol MCU_Fixture:MCU_SWD hash 9915a01610ed198f
+symbol MCU_Fixture:MCU_SWD pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_SWD pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_SWD pin 3 unit 1 body 1 name NRST type input style line
+symbol MCU_Fixture:MCU_SWD pin 4 unit 1 body 1 name PA13/SWDIO type bidirectional style line
+symbol MCU_Fixture:MCU_SWD pin 5 unit 1 body 1 name PA14/SWCLK type bidirectional style line
+symbol MCU_Fixture:MCU_SWD units 1
+symbol Regulator_Linear:LDO_EN_Test description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Reference U
+symbol Regulator_Linear:LDO_EN_Test field Value LDO_EN_Test
+symbol Regulator_Linear:LDO_EN_Test hash 1397a0b6fd00f81b
+symbol Regulator_Linear:LDO_EN_Test pin 1 unit 1 body 1 name IN type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Linear:LDO_EN_Test pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Regulator_Linear:LDO_EN_Test units 1
+symbol Transistor_FET:Q_PMOS_GSD description "P-MOSFET transistor, gate/source/drain"
+symbol Transistor_FET:Q_PMOS_GSD field Description "P-MOSFET transistor, gate/source/drain"
+symbol Transistor_FET:Q_PMOS_GSD field Reference U
+symbol Transistor_FET:Q_PMOS_GSD field Value Q_PMOS_GSD
+symbol Transistor_FET:Q_PMOS_GSD hash 412da279d870231e
+symbol Transistor_FET:Q_PMOS_GSD pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:Q_PMOS_GSD pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:Q_PMOS_GSD pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:Q_PMOS_GSD units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+3V3_A description "Power symbol +3V3_A"
+symbol power:+3V3_A field Description "Power symbol +3V3_A"
+symbol power:+3V3_A field Reference "#PWR"
+symbol power:+3V3_A field Value +3V3_A
+symbol power:+3V3_A hash cac8e9b52d0bdb07
+symbol power:+3V3_A pin 1 unit 1 body 1 name +3V3_A type power_in style line
+symbol power:+3V3_A units 1 power global
+symbol power:+3V3_C description "Power symbol +3V3_C"
+symbol power:+3V3_C field Description "Power symbol +3V3_C"
+symbol power:+3V3_C field Reference "#PWR"
+symbol power:+3V3_C field Value +3V3_C
+symbol power:+3V3_C hash 4b154a8e4eba071d
+symbol power:+3V3_C pin 1 unit 1 body 1 name +3V3_C type power_in style line
+symbol power:+3V3_C units 1 power global
+symbol power:+5V_USB description "Power symbol +5V_USB"
+symbol power:+5V_USB field Description "Power symbol +5V_USB"
+symbol power:+5V_USB field Reference "#PWR"
+symbol power:+5V_USB field Value +5V_USB
+symbol power:+5V_USB hash 4f38f5507cd27851
+symbol power:+5V_USB pin 1 unit 1 body 1 name +5V_USB type power_in style line
+symbol power:+5V_USB units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

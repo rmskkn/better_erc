@@ -1,0 +1,173 @@
+# What better_erc finds on pas-5_megohm_dividers.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "ANA-22"
+subjects = ["net /SENSE1", "part R1", "part R2"]
+
+[[finding]]
+check = "ANA-22"
+subjects = ["net /SENSE3", "part R5", "part R6"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R2", "part R3", "part R5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C21"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part D2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part Q1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R21"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R7"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U3"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R3", "part R4"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +17V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net unconnected-(U2-EN-Pad3)", "pin U2.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW2", "part U2"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R21", "part R7"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board pas-5_megohm_dividers"]
+
+[[finding]]
+check = "PAS-5"
+subjects = ["part R1", "pin U1.3"]
+
+[[finding]]
+check = "PAS-5"
+subjects = ["part R3", "pin U2.5"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +24V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +24V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J2.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +24V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +24V", "part J1", "part U2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +17V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

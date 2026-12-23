@@ -1,6 +1,6 @@
 //! The parts a datasheet requires at a pin (`Required` entries of the part database), looked up on the board and
-//! compared: what `RAIL-10`, `RAIL-16`, `DEC-3`, `DEC-5` and `DEC-13` share. [`Owner`] gives every requirement to one
-//! of these checks, so that a fault is reported once.
+//! compared: what `RAIL-10`, `RAIL-16`, `DEC-2`, `DEC-3`, `DEC-5` and `DEC-13` share. [`Owner`] gives every requirement
+//! to one of these checks, so that a fault is reported once.
 
 use crate::Ctx;
 use crate::component::SAME_REL;
@@ -27,6 +27,8 @@ pub(crate) enum Owner {
     CoreSupply,
     /// `DEC-5`: any other capacitor, except at a supply input, a reference input or a regulator's output
     Filter,
+    /// `DEC-2`: the capacitors at a supply input
+    Supply,
     /// `DEC-13`: any other resistor
     SetResistor,
 }
@@ -90,7 +92,7 @@ pub(crate) fn cases<'c>(cx: &'c Ctx<'_>, owner: Owner) -> Vec<Case<'c>> {
     let b = cx.board();
     let mut out = Vec::new();
     for (part, entry) in &cx.part_data().entries {
-        for required in &entry.data.required {
+        for required in entry.data.required.iter().filter(|r| !r.optional) {
             let pins = named_pins(cx.view(), *part, &required.pins);
             if pins.is_empty() || owner_of(cx, *part, required, &pins) != Some(owner) {
                 continue;
@@ -112,6 +114,33 @@ pub(crate) fn cases<'c>(cx: &'c Ctx<'_>, owner: Owner) -> Vec<Case<'c>> {
                 nets: pins.iter().filter_map(|p| b.pin(*p).net).collect(),
                 pins,
             }));
+        }
+    }
+    out
+}
+
+/// The parts fitted where a datasheet says what kind of part the pin takes ([`Required::select`]), with that
+/// requirement. The checks of [`Owner`] judge their value, `PAS-1` their kind.
+pub(crate) fn selections<'c>(cx: &'c Ctx<'_>) -> Vec<(Case<'c>, Vec<PartId>)> {
+    let b = cx.board();
+    let mut out = Vec::new();
+    for (part, entry) in &cx.part_data().entries {
+        for required in entry.data.required.iter().filter(|r| !r.select.is_empty()) {
+            let pins = named_pins(cx.view(), *part, &required.pins);
+            if pins.is_empty() {
+                continue;
+            }
+            let case = Case {
+                owner: owner_of(cx, *part, required, &pins).unwrap_or(Owner::Filter),
+                part: *part,
+                required,
+                entry,
+                nets: pins.iter().filter_map(|p| b.pin(*p).net).collect(),
+                pins,
+            };
+            if let Found::Fitted(fitted) = find(cx, &case) {
+                out.push((case, fitted.parts));
+            }
         }
     }
     out
@@ -149,11 +178,17 @@ fn capacitor_owner(cx: &Ctx, part: PartId, required: &Required, uses: &[PinUse])
         return Some(Owner::CoreSupply);
     }
     let elsewhere = uses.iter().any(|u| match u {
-        PinUse::Supply | PinUse::Reference => true,
+        PinUse::Reference => true,
         PinUse::PowerOutput => class.is_regulator(),
         _ => false,
     });
-    (!elsewhere).then_some(Owner::Filter)
+    if elsewhere {
+        return None;
+    }
+    if uses.contains(&PinUse::Supply) {
+        return Some(Owner::Supply);
+    }
+    Some(Owner::Filter)
 }
 
 /// `SS`, `RT/SYNC`, `CT1`
@@ -420,7 +455,8 @@ impl Case<'_> {
         }
     }
 
-    fn value_text(&self) -> Option<String> {
+    /// `at least 1 µF`: the value the datasheet asks for
+    pub fn value_text(&self) -> Option<String> {
         let figure = self.required.value.as_ref()?;
         let si = |v: f64| format_si(v, unit(self.required.kind));
         Some(match (figure.min, figure.typ, figure.max) {

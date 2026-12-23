@@ -1,0 +1,81 @@
+# Murata BLM: chip ferrite beads.
+[scheme]
+id = "murata.blm"
+version = 1
+maker = "Murata Manufacturing Co., Ltd."
+aliases = ["Murata", "Murata Electronics", "Murata Electronics North America"]
+class = "bead.ferrite"
+title = "Murata BLM chip ferrite beads"
+sources = [
+  { doc = "Murata reference specification: GHz noise suppression chip ferrite bead BLM18H_SN series, JENF243A_0004W-01", url = "https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/ENFA0004_PDF_FERRITEBEADINDUCTORTYPEFILTER", fetched = "2026-12-23", pages = "1" },
+  { doc = "Murata, Chip Inductors catalog (Cat.No.O05E-21), part numbering (13 Nov 2009)", url = "https://www.mouser.com/datasheet/2/281/murata_01082019_LQ_Series_Part_Numbering_Catalog-1517930.pdf", fetched = "2026-12-23", pages = "2-3" },
+]
+min_stem = "size"
+
+[implies]
+series = "BLM"
+
+[[segment]]
+name = "series"
+literal = "BLM"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "the dimension codes of the LQ catalog p. 2; 18 is 1.6 x 0.8 mm in the specification"
+table = { "03" = "0201", "15" = "0402", "18" = "0603", "21" = "0805", "31" = "1206" }
+
+[[segment]]
+name = "characteristics"
+note = "p. 1 (2)"
+free = { chars = "A-Z", len = 2 }
+
+[[segment]]
+name = "impedance"
+note = "p. 1: typical at 100 MHz, two digits and a multiplier; the language has no key for it"
+free = { chars = "0-9", len = 3 }
+
+[[segment]]
+name = "performance"
+note = "p. 1"
+free = { chars = "A-Z", len = 1 }
+
+[[segment]]
+name = "category"
+note = "p. 1"
+free = { chars = "A-Z", len = 1 }
+
+[[segment]]
+name = "circuits"
+note = "p. 1"
+free = { chars = "0-9", len = 1 }
+
+[[segment]]
+name = "packaging"
+note = "p. 1 for D"
+table = { D = "taping", B = "bulk", J = "taping, 13 inch reel" }
+
+[[example]]
+mpn = "BLM18HG601SN1D"
+params = { case_eia = "0603" }
+source = "reference specification p. 1, part numbering"
+
+[[example]]
+mpn = "BLM18HE152SN1D"
+params = { case_eia = "0603" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "BLM15BX182SN1D"
+params = { case_eia = "0402" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "BLM18EG121SN1D"
+params = { case_eia = "0603" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "BLM18KG221SN1D"
+params = { case_eia = "0603" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

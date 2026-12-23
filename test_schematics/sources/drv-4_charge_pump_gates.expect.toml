@@ -1,0 +1,101 @@
+# What better_erc finds on drv-4_charge_pump_gates.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board drv-4_charge_pump_gates"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_D"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V_A"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V_B"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V_C"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V_D"]
+
+[[finding]]
+check = "DRV-4"
+subjects = ["part Q1", "part Q2", "pin U1.5"]
+
+[[finding]]
+check = "DRV-4"
+subjects = ["part Q3", "part Q4", "pin U2.5"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board drv-4_charge_pump_gates"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V", "pin J5.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V_A", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V_B", "pin J2.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V_C", "pin J3.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V_D", "pin J4.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

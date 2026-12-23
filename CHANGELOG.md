@@ -11,6 +11,127 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Added
+
+- `ANA-2`: High-impedance analog inputs beside a clock pin or ball.
+- `ANA-6`: Op-amp inputs outside the common-mode range of the part data.
+- `ANA-7`: Op-amp outputs that cannot reach the level their stage or a logic input needs.
+- `ANA-19`: DAC outputs with too low a load resistance or too much capacitance.
+- `BKF-1`: Outputs that feed a switched-off rail through the clamp diodes of the inputs they drive.
+- `BKF-2`: Two-way lines and pull-ups that feed a switched-off rail.
+- `BKF-3`: Discrete translators whose body diodes feed the high side's rail while it is off.
+- `BKF-4`: Switching converters and discrete switches that carry current back from a live output to an input that is off.
+- `BKF-5`: LDOs whose output stays up while their input is off, without reverse protection.
+- `BKF-7`: Signal pins tied to a live rail while the part's own supply is off.
+- `BKF-8`: I2C devices on a rail that can be off, where no part data covers their bus pins.
+- `BKF-9`: Connector pins through which a device with its own supply feeds an unpowered board.
+- `BKF-12`: Pull-ups to a rail that can be off on lines that powered parts still use.
+- `BOM-2`: One capacitance bought in a second rating or dielectric that no place on the board needs.
+- `BOM-13`: DNP flags and fields of design variants that contradict each other or the base design.
+- `BOOT-2`: Strap pins on a line that another part's output may drive at reset.
+- `BOOT-10`: FPGA configuration pins without the pulls their guide asks for: Efinix T8, Lattice ECP5 and iCE40.
+- `CFG-5`: DAC load limits of eleven STM32 entries, op-amp input range and output swing.
+- `CFG-5`: Bus short currents of eight transceivers, optocoupler data of ISOM8610 and ISOM8600, current ratings of 28 transistors.
+- `CFG-7`: Order codes of common passives give maker, series, technology and ratings, each from the maker's document.
+- `CLK-2`: Crystal load capacitors that are not C0G or have a wide tolerance.
+- `CLK-9`: Crystals whose critical gain is above the oscillator's, and a missing series resistor its maker asks for.
+- `CONN-5`: High-speed pairs and fast lines on a connector without a ground contact beside them.
+- `CONN-6`: Spare connector contacts for supply and ground nets close to the contact rating.
+- `DBG-20`: I2C devices that no MCU pin can reset or power-cycle after an MCU-only reset.
+- `DEC-2`: Rails with less capacitance than the datasheets of their parts ask for.
+- `DRV-4`: Several MOSFET gates that a driver's charge pump charges too slowly or cannot hold.
+- `DRV-8`: Isolated converters without output feedback whose output lacks a minimum load or a clamp.
+- `ERR-1`: Parts used in a circuit that their maker's errata sheet warns about.
+- `ETH-1`: Ethernet centre taps that do not suit the PHY's driver type.
+- `ETH-10`: PoE powered devices without their detection and classification resistors, or without isolation from USB and HDMI.
+- `ETH-11`: PHY outputs without the series resistor that the datasheet recommends.
+- `ETH-13`: Ethernet magnetics with too low an isolation voltage or no PoE rating, second sources included.
+- `ETH-14`: Multi-level strap dividers outside the datasheet's windows, with the internal pull and tolerances.
+- `HS-2`: Lanes that arrive in another order, and crossed pairs that a part may undo.
+- `HS-14`: AUX pulls, hot plug detect, DP_PWR and adaptor detect of a DisplayPort source.
+- `I2C-11`: I2C devices that clamp the bus while their supply is off, from the part data.
+- `I2C-12`: SMBus timeouts on buses without an I2C peripheral, and thin margins to fixed thresholds.
+- `I2C-19`: Segments whose pull-ups switch off while a translator still joins them to a live bus.
+- `I2C-22`: Several MCUs, SoCs or FPGAs on one I2C bus.
+- `IMP-14`: Zone fills are read from the board file; LAY-5, 13, 14, 15 and 18 use them instead of zone outlines.
+- `IO-13`: Peripheral resets that a resistor holds in reset and only a controller's port releases.
+- `LAY-4`: Signal layers without a ground plane on a neighbouring layer.
+- `LAY-5`: Ground pours on two layers with vias too far apart for the board's highest frequency.
+- `LAY-6`: A pin-1 or polarity mark hidden by a neighbouring part or clipped at its pad.
+- `LAY-11`: Clusters of 0402 and smaller parts too tight for hand assembly.
+- `LAY-13`: Tracks that only clip a pad or via and alone hold part of the net.
+- `LAY-14`: Pads, tracks and vias across an isolation barrier closer than the project requires.
+- `LAY-15`: Mounting holes that are plated on no net, or have other copper under the screw's washer.
+- `LAY-17`: Supply pins with no decoupling capacitor within 6 mm on the board.
+- `LAY-18`: Copper under an antenna, and signals under or beside a crystal with no ground between.
+- `LAY-22`: Copper under 0.5 mm from the board edge and parts under 3 mm from a V-score line.
+- `LAY-23`: Silk on pads, silk text under 1 mm and text that reads backwards.
+- `LEAK-2`: Lists the pins that must stay low or high-impedance while another domain is off.
+- `LEAK-3`: Unconnected pins that stay floating inputs after reset.
+- `LIB-2`: Connectors compared with their standard pinout; new built-in pinouts `displayport` and `sata-data`.
+- `LIB-9`: Footprints that fit turned and show no pin-1 or polarity mark on silk or fab layer.
+- `LIB-21`: Symbols and footprints from libraries outside `libraries.allowed`.
+- `LOGIC-2`: Buttons and interrupts that also reset another controller, and shared lines that two controllers can drive.
+- `LVL-8`: Logic signals with wrong levels at parts whose ground is not the board's ground.
+- `NET-8`: Power states: which rails can be off while others are on, and the part or pin that does it.
+- `NET-23`: Passive roles: what each resistor, capacitor, inductor and ferrite bead is for, with the pins it serves.
+- `NET-24`: Each passive's technology and ratings with their sources; conflicts between sources stay visible.
+- `PAS-1`: A passive of another kind than the datasheet asks for at the pin.
+- `PAS-2`: Capacitor leakage on a current-set pin that shifts the output beyond its budget.
+- `PAS-3`: Capacitor leakage that stalls or slows a soft-start ramp.
+- `PAS-4`: A backup capacitor that leaks as much as the load it holds.
+- `PAS-5`: Resistors above 1 MΩ in a precision divider or gain network.
+- `PAS-6`: Class 2 ceramics in oscillators, timers, PLL loop filters and active filters.
+- `PAS-7`: Class 2 ceramics in audio and precision signal paths.
+- `PAS-8`: Piezoelectric ceramics at quiet pins of boards that vibrate.
+- `PAS-9`: Ceramics and unshielded inductors of converters that skip pulses at light load.
+- `PAS-10`: Dielectric absorption in hold, peak detector and reset integrator capacitors.
+- `PAS-11`: Class 3 ceramics where the capacitance counts.
+- `PAS-12`: Class 2 ceramics and polyester film in snubbers from 30 V.
+- `PAS-13`: Switching regulators without an output capacitor of the kind their loop needs.
+- `PAS-14`: Wet aluminium capacitors on a supply that works in the cold.
+- `PAS-15`: Polarized capacitors whose voltage can reverse.
+- `PAS-16`: Hot-plugged or cable-fed inputs whose bulk capacitors are all ceramic.
+- `PAS-17`: Large ceramics straight across a stiff source, with nothing to limit the current when one cracks.
+- `PAS-18`: Resistors without sulfur resistance on boards for sulfurous air.
+- `PAS-19`: Small resistors ahead of the ESD clamp of a connector line.
+- `PAS-20`: Commercial-grade passives on boards for a harsh environment.
+- `PAS-21`: Capacitors across mains or an isolation barrier without a safety class.
+- `PAS-22`: Precision resistors whose drift over temperature and life exceeds the budget of their place.
+- `PAS-23`: Thick-film resistors in a high-voltage measuring divider.
+- `PAS-25`: Current-sense shunts whose technology or two terminals limit the accuracy.
+- `PAS-26`: Wirewound resistors where their inductance matters.
+- `PAS-27`: Resistor arrays with elements at potentials beyond their rating, or power beside precision elements.
+- `PAS-28`: NTC thermistors whose bias heats them by more than the measurement's accuracy.
+- `PAS-29`: NTC inrush limiters without a bypass.
+- `PAS-30`: Ferrite inductors that saturate below the converter's switch current limit.
+- `PAS-34`: A ferrite bead in place of a converter's inductor, or behind a value in henries.
+- `PAS-35`: A ferrite bead and ceramic capacitors that resonate undamped at the converter's frequency.
+- `PAS-36`: Common-mode chokes made for another bus speed.
+- `PAS-38`: Inductor DCR current sensing without a thermistor.
+- `PAS-40`: Precision and general-grade resistors mixed in one circuit.
+- `PAS-41`: Precision resistors in a circuit whose parts do not need them.
+- `PIN-7`: Fuses whose hold current is below the stated load, or far above it.
+- `RAIL-4`: A fixed regulator whose output differs from the voltage the project file states for its rail.
+- `RAIL-13`: Boost converters whose output stays joined to the input while they are disabled.
+- `RAIL-21`: Output capacitance under DC bias outside the regulator's range, or too much for its soft start.
+- `RATE-3`: Shunts whose I²R at the stated current exceeds their rated power.
+- `RATE-11`: Efinix T8: limits of the core and PLL supplies, so a 1.8 V rail on them is reported.
+- `RATE-16`: Converter input capacitance left at DC bias, from the maker's curves.
+- `RATE-18`: Relay coils and motors that draw more than their transistor or IC pin is rated for.
+- `RATE-20`: CAN and RS-485 terminations that a bus short to the connector's supply overloads.
+- `RATE-23`: Optocoupler LEDs with too little current for their output, or above their maximum.
+- `RATE-29`: 0 Ω jumpers that carry more than their rated current.
+- `SEQ-7`: Parts whose supplies come up in another order than their datasheet asks for.
+- `SER-22`: Parasitically powered 1-Wire devices that the pull-up cannot feed.
+- `TEST-7`: Test points too narrow, too close or under solder mask, for a hand probe or a fixture.
+- `USB-14`: USB hubs with open straps, VBUS detect on their own supply, or wrong non-removable ports.
+
+### Fixed
+
+- `NET-7`: Pins named `ADC_IN1`, `ADC1_IN3` or `ADC_CH2` are analog inputs.
+- `SHORT-5`: A 1-Wire device with its supply pin on ground is parasitically powered, not shorted.
+
 ## [0.14.0] - 2026-12-23
 
 ### Added

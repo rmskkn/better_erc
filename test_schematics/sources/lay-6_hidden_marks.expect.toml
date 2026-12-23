@@ -1,0 +1,130 @@
+# What better_erc finds on lay-6_hidden_marks.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lay-6_hidden_marks"]
+
+[[finding]]
+check = "LAY-23"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LAY-6"
+subjects = ["part D1"]
+
+[[finding]]
+check = "LAY-6"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part D1", "part D2", "part D3", "part D4"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part D5"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part J1", "part J2"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part J3"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part Q1"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part R1", "part R2"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part D1", "part D2", "part D3", "part D4"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part D5"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part J1", "part J2"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part J3"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part Q1"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part R1", "part R2"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LIB-9"
+subjects = ["part D5"]
+
+[[finding]]
+check = "LIB-9"
+subjects = ["part J3"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D1", "pin D1.1", "pin D1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D2", "pin D2.1", "pin D2.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D3", "pin D3.1", "pin D3.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D4", "pin D4.1", "pin D4.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D5", "pin D5.1", "pin D5.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J1", "pin J1.1", "pin J1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J2", "pin J2.1", "pin J2.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J3", "pin J3.1", "pin J3.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part Q1", "pin Q1.1", "pin Q1.2", "pin Q1.3"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R1", "pin R1.1", "pin R1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R2", "pin R2.1", "pin R2.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.1", "pin U1.2", "pin U1.3", "pin U1.4", "pin U1.5", "pin U1.6", "pin U1.7", "pin U1.8"]
+also = ["TEST-1"]

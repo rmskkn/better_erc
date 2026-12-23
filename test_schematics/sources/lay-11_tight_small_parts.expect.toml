@@ -1,0 +1,41 @@
+# What better_erc finds on lay-11_tight_small_parts.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-11"
+subjects = ["part R1", "part R10", "part R11", "part R12", "part R13", "part R2", "part R3", "part R4", "part R5", "part R6", "part R7", "part R8", "part R9"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lay-11_tight_small_parts"]
+
+[[finding]]
+check = "BOM-3"
+subjects = ["part R13"]
+
+[[finding]]
+check = "LAY-11"
+subjects = ["board lay-11_tight_small_parts"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part C1", "part C2"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part R1", "part R13", "part R2", "part R3", "part R4", "part R5", "part R6", "part R7", "part R8"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part R10", "part R11", "part R12", "part R9"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part C1", "part C2"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part R1", "part R13", "part R2", "part R3", "part R4", "part R5", "part R6", "part R7", "part R8"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part R10", "part R11", "part R12", "part R9"]

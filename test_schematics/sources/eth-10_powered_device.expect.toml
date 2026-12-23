@@ -1,0 +1,141 @@
+# What better_erc finds on eth-10_powered_device.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board eth-10_powered_device"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /PD1_VDD"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /PD2_VDD"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /PD3_VDD"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /PD4_VDD"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net /PD4_VDD"]
+
+[[finding]]
+check = "ETH-10"
+subjects = ["part J1", "part U2"]
+
+[[finding]]
+check = "ETH-10"
+subjects = ["pin U2.3"]
+
+[[finding]]
+check = "ETH-10"
+subjects = ["pin U3.2"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board eth-10_powered_device"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /PD1_VDD"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /PD2_VDD"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /PD3_VDD"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /PD4_VDD"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.5"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /PD1_VDD"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /PD1_VSS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /PD2_VDD"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /PD2_VSS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /PD3_VDD"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /PD3_VSS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /PD4_RTN"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /PD4_VDD"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /PD4_VSS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "USB-1"
+subjects = ["part J1", "pin J1.A5"]
+
+[[finding]]
+check = "USB-1"
+subjects = ["part J1", "pin J1.B5"]
+
+[[finding]]
+check = "USB-16"
+subjects = ["part J1", "pin J1.A4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /PD1_RTN", "pin U1.5"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /PD3_RTN", "pin U3.5"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /PD1_CLS", "pin U1.3"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /PD3_CLS", "pin U3.3"]
+
+[[finding]]
+check = "WIRE-14"
+subjects = ["net /PD4_RTN", "part U4", "pin U4.8"]

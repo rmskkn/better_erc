@@ -48,6 +48,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: an unfitted 0 Ω resistor sized for the current, or a solder jumper, from +3V3 to +3V3_RF; a test point on the enable helps too
 ```
 
-DBG-9 also fires on the test schematics of other checks: `drv-13_switched_ground`, `lvl-13_output_enables`.
+DBG-9 also fires on the test schematics of other checks: `dbg-20_stuck_bus`, `drv-13_switched_ground`, `lvl-13_output_enables`.
 
 <!-- berc:generated-end -->

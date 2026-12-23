@@ -1,0 +1,40 @@
+[docs]
+LT3045 = "Analog Devices LT3045, Rev. D, 2022"
+
+[[part]]
+name = "LT3045"
+match = ["LT3045", "LT3045[EIHMX]*"]
+
+[part.figures]
+vin = { min = 2.0, max = 20.0, doc = "LT3045 p. 3, electrical characteristics" }
+vin_abs_max = { max = 22.0, doc = "LT3045 p. 2, absolute maximum ratings" }
+iout_max = { max = 0.5, doc = "LT3045 p. 1" }
+output_cap = { min = 10e-6, doc = "LT3045 p. 13, pin functions" }
+output_esr = { max = 0.02, doc = "LT3045 p. 13, pin functions" }
+
+[[part.pin]]
+names = ["SET"]
+abs_max = { volts = 16.0 }
+source_current = { min = 98e-6, typ = 100e-6, max = 102e-6, doc = "LT3045 p. 3, SET pin current over temperature" }
+doc = "LT3045 p. 2, absolute maximum ratings"
+
+[[part.required]]
+pins = ["SET"]
+kind = "capacitor"
+to = "ground"
+optional = true
+doc = "LT3045 p. 19, set pin bypass capacitance"
+
+[[part.required.select]]
+param = "technology"
+any = ["mlcc", "film"]
+prefer = true
+says = "LTC recommends the use of a good quality low leakage ceramic capacitor"
+doc = "LT3045 p. 19, set pin bypass capacitance, film p. 18"
+
+[[part.required.select]]
+param = "dielectric"
+not = ["class2", "class3"]
+intent = "vibration"
+says = "any piezoelectric response from a ceramic SET pin capacitor generates significant output noise"
+doc = "LT3045 p. 18, high vibration environments"

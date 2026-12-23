@@ -53,6 +53,18 @@ check = "DEC-1"
 subjects = ["net /VBAT2"]
 
 [[finding]]
+check = "LEAK-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LEAK-3"
+subjects = ["part U3"]
+
+[[finding]]
+check = "LEAK-3"
+subjects = ["part U4"]
+
+[[finding]]
 check = "LVL-7"
 subjects = ["net /+3V0", "net /CELL", "part U3"]
 

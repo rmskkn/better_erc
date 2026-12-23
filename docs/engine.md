@@ -64,7 +64,7 @@ The engine runs board by board, in five steps:
 1. **Availability.** For every [need](#needs-the-data-a-check-requires) of the checks, the engine works out what this board has: available, partial (known for some parts, with how many), or missing, with the reason.
 2. **Checks.** Every check whose needs are all there runs, in parallel, on one shared context, `Ctx`. The context builds each analysis the first time a check asks for it and keeps it, so a check pays only for what it uses and nothing is computed twice.
 3. **Not run.** A check with a missing need is reported as `NotRun { check, need, hint }`. The hint says why the data is missing and what would provide it, followed by the "Looks at" text of the check's page.
-4. **Overlaps.** A check that overlaps another (the catalogue's `≈`) supersedes that check's finding on the same subjects. The other finding is dropped and named in `also`, shown as `(also RAIL-1)`.
+4. **Overlaps.** A check that overlaps another (the catalogue's `≈`) supersedes that check's finding on the same subjects. The other finding is dropped and named in `also`, shown as `(also RAIL-1)`. A finding on a group also folds in the overlapping check's findings on its members, when it lists their subjects with `covers`: `LOGIC-2` reports two controllers once and covers `SHORT-7` on each line between them. It never covers a finding more severe than itself. What it covers is not part of its fingerprint.
 5. **Order.** Findings come worst first, then in catalogue order of category and number.
 
 Below the path entry, `erc_checks::run_imported` runs the engine on a design that is already imported, and `run` on a bare `Design`:
@@ -100,7 +100,7 @@ Every check reports the same `Finding` type. The fields a caller reads most are 
 
 The fingerprint leaves `related` out, so adding a related subject keeps waivers and baselines valid. For drawing checks the fingerprint ends in `@` and 8 hex digits of the drawn items' UUIDs, so two labels of one name are two findings.
 
-A finding also carries `variant` and `state`: the variant it was found in, and the power state once power states exist.
+A finding also carries `variant` and `state`: the variant it was found in, and a named power state, which a project cannot set yet.
 
 ## How certain a finding is
 
@@ -152,7 +152,11 @@ A `Need` is the contract between a check and the design. A check declares its ne
 | `MultiBoard` (`multi-board`) | the design joins boards through connectors |
 | `Project(key)` (`project:KEY`) | the run sets the setting `key`; for a path setting such as `drawing.notes`, its files were read |
 
-`PowerStates` is never available yet, because the analysis behind it is still to come. A check that declares it always reports itself as not run, and the hint names the FEATURES.md item that will provide it.
+`PowerStates` (`power-states`) is available when a connector or battery brings a rail in: without one, no rail is followed back to a source, and nothing says which rails go off together.
+
+`PassiveRoles` (`passive-roles`) is available when the circuit shows what the passives are for; partial when it does so for some only.
+
+`PassiveTech` (`passive-tech`) is available when it is known what every fitted passive is made of; partial when that is known of some only.
 
 ## Values: where a part's value comes from
 
@@ -216,6 +220,9 @@ The analyses a check author reaches for most:
 | `cx.values()` | each part's value in the unit its class gives, with tolerance, ratings, dielectric and E-series | `Values` |
 | `cx.power()` | rails with their voltages and sources, grounds, ground groups joined at DC, switching nodes | `Rails` |
 | `cx.feeds()` | the source pins of each net, and the parts that carry power between nets | `Rails` |
+| `cx.power_states()` | which rails can be off while others are on, and why ([below](#how-power-states-are-found)) | `PowerStates` |
+| `cx.passive_roles()` | what each resistor, capacitor, inductor and ferrite bead is for, with the pins it serves ([below](#how-passive-roles-are-found)) | `PassiveRoles` |
+| `cx.passive_tech()` | what each resistor, capacitor, inductor and ferrite bead is made of, and its ratings, each with its source ([below](#how-a-passives-technology-is-found)) | `PassiveTech` |
 | `cx.i2c()` | the I2C buses: pull-up pairs, devices, ties, translators, segments | `Graph`, `PartClasses` |
 | `cx.drawing()` | every label with its scope, sheet pins matched with hierarchical labels, no-connect flags | `Drawing` |
 | `cx.scenes()` | each sheet as drawn: every item with its box, and the wires, pins and labels that touch | `Geometry` |
@@ -256,6 +263,58 @@ A net that only its name makes a rail is a signal when logic outputs alone drive
 A regulator's bootstrap node is never a rail: a net on a regulator pin named `CB`, `CBOOT`, `RBOOT`, `BST`, `BOOT` or `BOOST`, and a name with the word `BST` or `BOOT` (`5V0_BST`).
 
 A rail's voltage keeps every source: the name's reading and the project file's, which ranks first. Grounds joined by a fitted net tie, jumper, 0 Ω resistor, ferrite or inductor form one ground group. A switching node, the net between an IC and an inductor that no name makes a rail, is neither rail nor ground.
+
+### How power states are found
+
+`cx.power_states()` answers whether one rail can be off while another is on: `off_while(off, on)` gives the shortest reason, with the parts and pins it rests on, such as `U2.3 (PA0) switches off U3.3 (EN)` or `J1 is absent`. The reason comes from the schematic alone, without project settings.
+
+Power enters at the sources: connectors and batteries. A connector is no source when a converter on the board makes its rail, or when a USB port, barrel jack or battery feeds that rail. Converters, load switches, transistors, diodes and series parts take the power on, each under a condition:
+
+| What sets the enable, gate or base | The part is on |
+|---|---|
+| its own input, or no enable pin at all | always |
+| another rail, or the power-good output of its converter | while that rail is on, or off where the polarity asks for it |
+| a pin of an MCU or another IC, a connector or a switch, also through transistors | as that pin says: it can be switched off |
+| nothing known | not known |
+
+A rail with several feeds, such as two diodes or a power multiplexer, is on while one of them brings power. A MOSFET whose body diode points along the current is always on, so a reverse-polarity transistor is no switch.
+
+The states are `everything on`, one with each switched supply off, one with each source absent and, on boards with more than two sources, one with each source alone. `unpowered(state, ..)` lists the parts without supply in a state.
+
+An answer that rests on something the schematic does not state, such as an enable that nothing drives or a rail chosen by an analog switch, is an assumption. A rail that is not followed back to a source has no answer. Firmware is not read, so a pin that can switch a supply counts as one that does. Leakage through a body diode or a disabled boost converter is not counted as power.
+
+### How passive roles are found
+
+`cx.passive_roles()` says what each fitted resistor, capacitor, inductor and ferrite bead is for. `get(part)` gives the roles of a part, `with_role(role)` the parts with a role, and `serving(part)` the passives around an IC. Each role names the passive's own two pins, so the elements of a resistor array are told apart, and the pins it serves.
+
+A part may have several roles: the capacitor between two regulators is the output capacitor of one and the input capacitor of the other. A part whose circuit shows no role has none.
+
+| Read from | Roles |
+|---|---|
+| the pin it is on | soft-start, bootstrap, compensation, loop filter, setting resistor and its bypass, noise filter, timing, internal supply, reference, feedback and ADC dividers, gate resistor, shunt |
+| the converter of the rail | output and input capacitors, power inductor |
+| the rail | bulk, input bulk at a connector, decoupling, discharge, rail filter, damping |
+| the parts beside it | snubber, gain, integrator, hysteresis, crystal load, LED resistor, signal filter, coupling, bias choke, peak detector, line termination |
+| the two nets alone | ground link, barrier Y capacitor, mains X capacitor (both nets in the net class `Mains`), 0 Ω link |
+
+Capacitors count as a converter's from 1 µF, or from the largest on the rail where that is smaller; those on the converter's own sheet go first. Without a layout, a decoupling capacitor serves the supply pins of its rail that are on its sheet.
+
+A role that follows from a pin's function, a converter, a value or a net is derived; one that the part database asks for names the entry. A role that only the shape of the circuit suggests, such as a coupling capacitor or a series termination, is an assumption, so a finding on it is an estimate.
+
+### How a passive's technology is found
+
+`cx.passive_tech()` gives each fitted passive a `Passive` with every statement about it: the parameter, the value, the source and, for a statement about one order code, its MPN field. The sources and their order are in [What an order code says](part-series.md#which-source-counts).
+
+| Call | Answer |
+|---|---|
+| `best(param)` | the statement of the most trusted source |
+| `each(param)` | one answer for each order code, `None` where nothing is stated |
+| `conflicts(param)` | the statements that contradict the best one |
+| `technology()`, `dielectric_class()`, `tolerance_pct()` | what holds whichever order code is mounted, `None` if one of them is not known |
+
+A part may name several order codes, and any of them may be mounted. A check that asks whether a capacitor is safe in its place therefore uses `each` or `technology()`, not `best`.
+
+`None` means that no source tells, and is never a pass. `what_would_tell()` names the field to add, for the note of the check. A technology that only the footprint suggests is an assumption, so a finding that rests on it is an estimate.
 
 ### How I2C buses are found
 

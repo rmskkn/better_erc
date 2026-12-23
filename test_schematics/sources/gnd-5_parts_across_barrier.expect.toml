@@ -82,6 +82,10 @@ subjects = ["net /SCL_ISO", "net /SDA_ISO"]
 also = ["I2C-1"]
 
 [[finding]]
+check = "I2C-22"
+subjects = ["part U2", "part U3"]
+
+[[finding]]
 check = "LVL-7"
 subjects = ["net +3V3", "net +5V_ISO", "part U1"]
 

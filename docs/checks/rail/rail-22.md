@@ -81,6 +81,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:3e6098db5b47f5ef
 ```
 
-RAIL-22 also fires on the test schematics of other checks: `bom-16_precision_tolerance`, `name-3_unnamed_voltage`, `pin-9_tvs_clamp`, `rail-25_low_input`, `rail-2_divider_output`.
+RAIL-22 also fires on the test schematics of other checks: `bom-16_precision_tolerance`, `name-3_unnamed_voltage`, `pas-9_singing_capacitors`, `pin-9_tvs_clamp`, `rail-25_low_input`, `rail-2_divider_output`.
 
 <!-- berc:generated-end -->

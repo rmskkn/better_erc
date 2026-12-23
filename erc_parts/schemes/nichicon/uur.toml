@@ -1,0 +1,59 @@
+# Nichicon UUR: surface mount aluminium electrolytic capacitors with a liquid electrolyte, high CV, 85 C.
+# The language has no technology word for aluminium electrolytic.
+[scheme]
+id = "nichicon.uur"
+version = 1
+maker = "NICHICON CORPORATION"
+aliases = ["Nichicon"]
+class = "capacitor.aluminium"
+title = "Nichicon UUR chip aluminium electrolytic capacitors"
+sources = [
+  { doc = "Nichicon data sheet: Aluminum electrolytic capacitors UUR, chip type, high CV, 85 °C", url = "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-uur.pdf", fetched = "2026-12-23", pages = "1-2" },
+]
+min_stem = "voltage"
+
+[implies]
+series = "UUR"
+
+[[segment]]
+name = "series"
+literal = "UUR"
+
+[[segment]]
+name = "voltage"
+param = "rated_voltage"
+note = "p. 1 and the ratings table"
+table = { "0G" = "4V", "0J" = "6.3V", "1A" = "10V", "1C" = "16V", "1E" = "25V", "1V" = "35V", "1H" = "50V", "1J" = "63V", "2A" = "100V" }
+
+[[segment]]
+name = "capacitance"
+param = "capacitance"
+note = "p. 1, in uF"
+code = "eia3"
+unit = "µF"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 1"
+table = { M = "±20%" }
+
+[[segment]]
+name = "size"
+note = "p. 1: size and configuration code"
+free = { chars = "A-Z", len = 2 }
+
+[[segment]]
+name = "taping"
+note = "p. 1"
+free = { chars = "A-Z0-9", len = 3 }
+
+[[example]]
+mpn = "UUR1A101MCL1GS"
+params = { rated_voltage = "10V", capacitance = "100µF", tolerance = "±20%" }
+source = "data sheet p. 1, type numbering system"
+
+[[example]]
+mpn = "UUR1C221MCL6GS"
+params = { rated_voltage = "16V", capacitance = "220µF", tolerance = "±20%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

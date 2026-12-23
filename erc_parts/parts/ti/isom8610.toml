@@ -1,9 +1,30 @@
 [docs]
 SLLSFW0C = "Texas Instruments ISOM8610, SLLSFW0C, May 2026"
+SLLSFZ4 = "Texas Instruments ISOM8600, SLLSFZ4, June 2024"
 
 [[part]]
 name = "ISOM8610"
 match = ["ISOM8610*"]
 
 [part.figures]
+forward_current_max = { max = 0.05, doc = "SLLSFW0C absolute maximum ratings p. 4" }
+forward_voltage = { min = 0.85, typ = 1.1, max = 1.35, doc = "SLLSFW0C electrical characteristics p. 8, at the trigger current, -55 °C to 125 °C" }
 isolation_rms = { max = 3750.0, doc = "SLLSFW0C section 5.6 p. 6, UL 1577, 60 s" }
+led_trigger_current = { typ = 0.65e-3, max = 1.2e-3, doc = "SLLSFW0C electrical characteristics p. 8, -55 °C to 125 °C" }
+
+[[part.optocoupler]]
+led = ["1", "2"]
+doc = "SLLSFW0C pin functions p. 3"
+
+[[part]]
+name = "ISOM8600"
+match = ["ISOM8600*"]
+
+[part.figures]
+forward_current_max = { max = 0.05, doc = "SLLSFZ4 absolute maximum ratings p. 4" }
+forward_voltage = { min = 0.85, typ = 1.1, max = 1.35, doc = "SLLSFZ4 electrical characteristics p. 6, at the trigger current, -55 °C to 125 °C" }
+led_trigger_current = { typ = 0.65e-3, max = 1.2e-3, doc = "SLLSFZ4 electrical characteristics p. 6, -55 °C to 125 °C" }
+
+[[part.optocoupler]]
+led = ["1", "2"]
+doc = "SLLSFZ4 pin functions p. 3"

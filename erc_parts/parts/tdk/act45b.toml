@@ -1,0 +1,30 @@
+[docs]
+ACT45B = "TDK Common mode filters for automotive signal lines, ACT45B type (cmf_automotive_signal_act45b_en, 24 October 2022)"
+
+[[part]]
+name = "ACT45B-110"
+match = ["ACT45B-110-2P*"]
+
+[part.figures]
+stray_inductance = { typ = 0.05e-6, doc = "ACT45B p. 1, 11 µH type at 100 kHz" }
+
+[[part]]
+name = "ACT45B-220"
+match = ["ACT45B-220-2P*"]
+
+[part.figures]
+stray_inductance = { typ = 0.08e-6, doc = "ACT45B p. 1, 22 µH type at 100 kHz" }
+
+[[part]]
+name = "ACT45B-510"
+match = ["ACT45B-510-2P*"]
+
+[part.figures]
+stray_inductance = { typ = 0.15e-6, doc = "ACT45B p. 1, 51 µH type at 100 kHz" }
+
+[[part]]
+name = "ACT45B-101"
+match = ["ACT45B-101-2P*"]
+
+[part.figures]
+stray_inductance = { typ = 0.20e-6, doc = "ACT45B p. 1, 100 µH type at 100 kHz" }

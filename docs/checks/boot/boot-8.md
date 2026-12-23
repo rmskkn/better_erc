@@ -67,4 +67,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:fa8c2d66342755f6
 ```
 
+BOOT-8 also fires on the test schematics of other checks: `usb-14_hub_straps`.
+
 <!-- berc:generated-end -->

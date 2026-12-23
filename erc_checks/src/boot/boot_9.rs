@@ -44,18 +44,18 @@ static META: CheckMeta = CheckMeta {
 const SERIES_PARTS_MAX: usize = 2;
 
 /// A pin read at reset and what holds it
-struct Strap {
-    pin: PinId,
-    net: NetId,
-    level: StrapLevel,
+pub(super) struct Strap {
+    pub(super) pin: PinId,
+    pub(super) net: NetId,
+    pub(super) level: StrapLevel,
     /// The strap resistors and their sum; `None` for the pull inside the part alone
-    outside: Option<(Vec<PartId>, f64)>,
-    fact: (String, Provenance),
+    pub(super) outside: Option<(Vec<PartId>, f64)>,
+    pub(super) fact: (String, Provenance),
 }
 
 /// How another part's pin works against a strap
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
-enum How {
+pub(super) enum How {
     /// A pull inside the part, about as strong as the one inside the strapped part
     Pulls,
     /// An output
@@ -102,7 +102,7 @@ impl Check for Boot9 {
 }
 
 /// The strap pins the part data marks and the BOOT0 pins read as delivered, each with one level it is held at
-fn straps(cx: &Ctx) -> Vec<Strap> {
+pub(super) fn straps(cx: &Ctx) -> Vec<Strap> {
     let mut out = Vec::new();
     for (part, entry) in &cx.part_data().entries {
         for data in &entry.data.pins {
@@ -174,7 +174,7 @@ fn load(cx: &Ctx, strap: &Strap) -> Option<Load> {
 
 /// Whether a strap loses against a load behind `series` ohms. A strap resistor is far stronger than a pull inside
 /// a chip; against an output it makes a divider with the series resistor.
-fn loses(cx: &Ctx, strap: &Strap, how: How, series: f64) -> bool {
+pub(super) fn loses(cx: &Ctx, strap: &Strap, how: How, series: f64) -> bool {
     match (&strap.outside, how) {
         (None, How::Pulls) => true,
         (Some(_), How::Pulls) => false,
@@ -188,7 +188,7 @@ fn loses(cx: &Ctx, strap: &Strap, how: How, series: f64) -> bool {
 }
 
 /// `net` and the signal nets at most two series parts away, with the resistance to each
-fn line(cx: &Ctx, net: NetId) -> Vec<(NetId, Option<f64>)> {
+pub(super) fn line(cx: &Ctx, net: NetId) -> Vec<(NetId, Option<f64>)> {
     let graph = cx.conduction();
     let limits = Limits {
         parts_max: SERIES_PARTS_MAX,

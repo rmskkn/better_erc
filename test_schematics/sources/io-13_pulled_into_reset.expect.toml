@@ -1,0 +1,127 @@
+# What better_erc finds on io-13_pulled_into_reset.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board io-13_pulled_into_reset"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /~{AUX_RST}", "pin U7.3"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /~{HUB_RST}", "pin U2.3"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /~{NET_RST}", "pin U6.3"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /~{PHY_RST}", "pin U5.3"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST", "pin U1.3"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /~{AUX_RST}", "pin U7.3"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /~{CAM_RST}", "pin U4.3"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /~{HUB_RST}", "pin U2.3"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /~{NET_RST}", "pin U6.3"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /~{PHY_RST}", "pin U5.3"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-8"
+subjects = ["net /~{NET_RST}", "pin U8.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "IO-13"
+subjects = ["net /DISP_RST", "pin U3.3"]
+confidence = "estimate"
+
+[[finding]]
+check = "IO-13"
+subjects = ["net /~{HUB_RST}", "pin U2.3"]
+
+[[finding]]
+check = "IO-8"
+subjects = ["net /~{NET_RST}", "pin U8.3"]
+
+[[finding]]
+check = "LOGIC-7"
+subjects = ["net /~{NET_RST}", "part U8"]
+
+[[finding]]
+check = "NAME-1"
+subjects = ["net /NRST"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /DISP_RST"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /NRST"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /~{AUX_RST}"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /~{CAM_RST}"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /~{HUB_RST}"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /~{NET_RST}"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /~{PHY_RST}"]

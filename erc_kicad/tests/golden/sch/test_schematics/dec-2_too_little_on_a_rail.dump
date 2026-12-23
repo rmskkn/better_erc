@@ -1,0 +1,574 @@
+board dec-2_too_little_on_a_rail
+label / power +3V3 at 43.18,83.82 net +3V3
+label / power +3V3 at 43.18,86.36 net +3V3
+label / power +3V3 at 101.6,82.55 net +3V3
+label / power +3V3 at 144.78,60.96 net +3V3
+label / power +3V3 at 152.4,82.55 net +3V3
+label / power +3V3 at 203.2,82.55 net +3V3
+label / power +3V3 at 254,82.55 net +3V3
+label / power +3V3_A at 43.18,119.38 net +3V3_A
+label / power +3V3_A at 43.18,121.92 net +3V3_A
+label / power +3V3_A at 101.6,118.11 net +3V3_A
+label / power +3V3_A at 144.78,48.26 net +3V3_A
+label / power +3V3_A at 152.4,118.11 net +3V3_A
+label / power +3V3_B at 43.18,226.06 net +3V3_B
+label / power +3V3_B at 43.18,228.6 net +3V3_B
+label / power +3V3_B at 144.78,50.8 net +3V3_B
+label / power +3V3_C at 93.98,226.06 net +3V3_C
+label / power +3V3_C at 93.98,228.6 net +3V3_C
+label / power +3V3_C at 144.78,53.34 net +3V3_C
+label / power +3V3_C at 152.4,224.79 net +3V3_C
+label / power +3V3_D at 43.18,261.62 net +3V3_D
+label / power +3V3_D at 101.6,260.35 net +3V3_D
+label / power +3V3_D at 144.78,55.88 net +3V3_D
+label / power +3V3_E at 58.42,154.94 net +3V3_E
+label / power +3V3_E at 152.4,153.67 net +3V3_E
+label / power +3V3_F at 58.42,190.5 net +3V3_F
+label / power +3V3_F at 203.2,189.23 net +3V3_F
+label / power +3V3_G at 109.22,190.5 net +3V3_G
+label / power +3V3_G at 254,189.23 net +3V3_G
+label / power +5V_A at 43.18,154.94 net +5V_A
+label / power +5V_A at 43.18,160.02 net +5V_A
+label / power +5V_A at 50.8,46.99 net +5V_A
+label / power +5V_A at 101.6,153.67 net +5V_A
+label / power +5V_B at 43.18,190.5 net +5V_B
+label / power +5V_B at 43.18,195.58 net +5V_B
+label / power +5V_B at 93.98,190.5 net +5V_B
+label / power +5V_B at 93.98,195.58 net +5V_B
+label / power +5V_B at 101.6,46.99 net +5V_B
+label / power +5V_B at 152.4,189.23 net +5V_B
+label / power GND at 43.18,88.9 net GND
+label / power GND at 43.18,91.44 net GND
+label / power GND at 43.18,124.46 net GND
+label / power GND at 43.18,127 net GND
+label / power GND at 43.18,157.48 net GND
+label / power GND at 43.18,193.04 net GND
+label / power GND at 43.18,231.14 net GND
+label / power GND at 43.18,233.68 net GND
+label / power GND at 43.18,264.16 net GND
+label / power GND at 50.8,54.61 net GND
+label / power GND at 93.98,193.04 net GND
+label / power GND at 93.98,231.14 net GND
+label / power GND at 93.98,233.68 net GND
+label / power GND at 101.6,54.61 net GND
+label / power GND at 101.6,90.17 net GND
+label / power GND at 101.6,125.73 net GND
+label / power GND at 101.6,161.29 net GND
+label / power GND at 101.6,267.97 net GND
+label / power GND at 144.78,58.42 net GND
+label / power GND at 152.4,90.17 net GND
+label / power GND at 152.4,125.73 net GND
+label / power GND at 152.4,161.29 net GND
+label / power GND at 152.4,196.85 net GND
+label / power GND at 152.4,232.41 net GND
+label / power GND at 203.2,90.17 net GND
+label / power GND at 203.2,196.85 net GND
+label / power GND at 254,90.17 net GND
+label / power GND at 254,196.85 net GND
+nc / at 58.42,157.48 pin U3 4
+nc / at 58.42,193.04 pin U4 4
+nc / at 109.22,193.04 pin U5 4
+net +3V3 class = Default @ sch dec-2_too_little_on_a_rail.kicad_sch note "effective net class"
+net +3V3 kind power
+net +3V3_A class = Default @ sch dec-2_too_little_on_a_rail.kicad_sch note "effective net class"
+net +3V3_A kind power
+net +3V3_B class = Default @ sch dec-2_too_little_on_a_rail.kicad_sch note "effective net class"
+net +3V3_B kind power
+net +3V3_C class = Default @ sch dec-2_too_little_on_a_rail.kicad_sch note "effective net class"
+net +3V3_C kind power
+net +3V3_D class = Default @ sch dec-2_too_little_on_a_rail.kicad_sch note "effective net class"
+net +3V3_D kind power
+net +3V3_E class = Default @ sch dec-2_too_little_on_a_rail.kicad_sch note "effective net class"
+net +3V3_E kind power
+net +3V3_F class = Default @ sch dec-2_too_little_on_a_rail.kicad_sch note "effective net class"
+net +3V3_F kind power
+net +3V3_G class = Default @ sch dec-2_too_little_on_a_rail.kicad_sch note "effective net class"
+net +3V3_G kind power
+net +5V_A class = Default @ sch dec-2_too_little_on_a_rail.kicad_sch note "effective net class"
+net +5V_A kind power
+net +5V_B class = Default @ sch dec-2_too_little_on_a_rail.kicad_sch note "effective net class"
+net +5V_B kind power
+net GND class = Default @ sch dec-2_too_little_on_a_rail.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U3-NC-Pad4) class = Default @ sch dec-2_too_little_on_a_rail.kicad_sch note "effective net class"
+net unconnected-(U3-NC-Pad4) kind unconnected
+net unconnected-(U4-NC-Pad4) class = Default @ sch dec-2_too_little_on_a_rail.kicad_sch note "effective net class"
+net unconnected-(U4-NC-Pad4) kind unconnected
+net unconnected-(U5-NC-Pad4) class = Default @ sch dec-2_too_little_on_a_rail.kicad_sch note "effective net class"
+net unconnected-(U5-NC-Pad4) kind unconnected
+part C1 field Value = 100n @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C1 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C1 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C1 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C1 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000047 line 329 at 101.6,86.36 rot 0
+part C1 value = text 100n @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part C2 field Value = 100n @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C2 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C2 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C2 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C2 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000054 line 351 at 152.4,86.36 rot 0
+part C2 value = text 100n @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part C3 field Value = 100n @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C3 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C3 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C3 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C3 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000061 line 373 at 203.2,86.36 rot 0
+part C3 value = text 100n @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part C4 field Value = 100n @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C4 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C4 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C4 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C4 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000068 line 395 at 254,86.36 rot 0
+part C4 value = text 100n @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part C5 field Value = 4u7 @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C5 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C5 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C5 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C5 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000088 line 456 at 101.6,121.92 rot 0
+part C5 value = text 4u7 @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part C6 field Value = 100n @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C6 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C6 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C6 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C6 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000095 line 478 at 152.4,121.92 rot 0
+part C6 value = text 100n @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part C7 field Value = 1u @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C7 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C7 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C7 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C7 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C7 lib Device:C sheet / symbol Device:C
+part C7 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000117 line 541 at 101.6,157.48 rot 0
+part C7 value = text 1u @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part C8 field Value = 1u @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C8 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C8 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C8 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C8 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C8 lib Device:C sheet / symbol Device:C
+part C8 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000124 line 563 at 152.4,157.48 rot 0
+part C8 value = text 1u @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part C9 field Value = 1u @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C9 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C9 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C9 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C9 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C9 lib Device:C sheet / symbol Device:C
+part C9 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000161 line 667 at 152.4,193.04 rot 0
+part C9 value = text 1u @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part C10 field Value = 1u @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C10 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C10 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C10 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C10 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C10 lib Device:C sheet / symbol Device:C
+part C10 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000168 line 689 at 203.2,193.04 rot 0
+part C10 value = text 1u @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part C11 field Value = 1u @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C11 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C11 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C11 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C11 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C11 lib Device:C sheet / symbol Device:C
+part C11 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000175 line 711 at 254,193.04 rot 0
+part C11 value = text 1u @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part C12 field Value = C @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C12 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C12 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C12 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C12 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C12 lib Device:C sheet / symbol Device:C
+part C12 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000208 line 811 at 152.4,228.6 rot 0
+part C12 value = text C @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part C13 field Value = 100n @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C13 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C13 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C13 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C13 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part C13 lib Device:C sheet / symbol Device:C
+part C13 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000222 line 856 at 101.6,264.16 rot 0
+part C13 value = text 100n @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part J1 field Value = Supply @ sch dec-2_too_little_on_a_rail.kicad_sch
+part J1 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part J1 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part J1 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part J1 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000001 line 192 at 50.8,50.8 rot 0
+part J1 value = text Supply @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part J2 field Value = Supply @ sch dec-2_too_little_on_a_rail.kicad_sch
+part J2 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part J2 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part J2 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part J2 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000008 line 214 at 101.6,50.8 rot 0
+part J2 value = text Supply @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part J3 field Value = Supply @ sch dec-2_too_little_on_a_rail.kicad_sch
+part J3 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part J3 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part J3 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part J3 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part J3 lib Connector_Generic:Conn_01x06 sheet / symbol Connector_Generic:Conn_01x06
+part J3 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000015 line 236 at 152.4,50.8 rot 0
+part J3 value = text Supply @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part U1 field Mpn1 = STM32G474RET6 @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U1 field Value = STM32G474RETx @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U1 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U1 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U1 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U1 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U1 lib MCU_ST_STM32G4:STM32G474RETx sheet / symbol MCU_ST_STM32G4:STM32G474RETx
+part U1 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000034 line 290 at 50.8,86.36 rot 0
+part U1 value = text STM32G474RETx @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part U2 field Mpn1 = STM32G474RET6 @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U2 field Value = STM32G474RETx @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U2 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U2 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U2 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U2 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U2 lib MCU_ST_STM32G4:STM32G474RETx sheet / symbol MCU_ST_STM32G4:STM32G474RETx
+part U2 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000075 line 417 at 50.8,121.92 rot 0
+part U2 value = text STM32G474RETx @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part U3 field Mpn1 = TLV75533PDBVR @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U3 field Value = TLV75533PDBV @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U3 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U3 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U3 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U3 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U3 lib Regulator_Linear:TLV75533PDBV sheet / symbol Regulator_Linear:TLV75533PDBV
+part U3 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000102 line 500 at 50.8,157.48 rot 0
+part U3 value = text TLV75533PDBV @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part U4 field Mpn1 = TLV75533PDBVR @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U4 field Value = TLV75533PDBV @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U4 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U4 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U4 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U4 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U4 lib Regulator_Linear:TLV75533PDBV sheet / symbol Regulator_Linear:TLV75533PDBV
+part U4 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000131 line 585 at 50.8,193.04 rot 0
+part U4 value = text TLV75533PDBV @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part U5 field Mpn1 = TLV75533PDBVR @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U5 field Value = TLV75533PDBV @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U5 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U5 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U5 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U5 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U5 lib Regulator_Linear:TLV75533PDBV sheet / symbol Regulator_Linear:TLV75533PDBV
+part U5 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000146 line 626 at 101.6,193.04 rot 0
+part U5 value = text TLV75533PDBV @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part U6 field Mpn1 = STM32G474RET6 @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U6 field Value = STM32G474RETx @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U6 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U6 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U6 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U6 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U6 lib MCU_ST_STM32G4:STM32G474RETx sheet / symbol MCU_ST_STM32G4:STM32G474RETx
+part U6 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000182 line 733 at 50.8,228.6 rot 0
+part U6 value = text STM32G474RETx @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part U7 field Mpn1 = STM32G474RET6 @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U7 field Value = STM32G474RETx @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U7 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U7 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U7 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U7 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U7 lib MCU_ST_STM32G4:STM32G474RETx sheet / symbol MCU_ST_STM32G4:STM32G474RETx
+part U7 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000195 line 772 at 101.6,228.6 rot 0
+part U7 value = text STM32G474RETx @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+part U8 field Mpn1 = 74TEST @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U8 field Value = Logic_Test @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U8 flag dnp = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U8 flag exclude_from_sim = no @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U8 flag in_bom = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U8 flag on_board = yes @ sch dec-2_too_little_on_a_rail.kicad_sch
+part U8 lib Interface:Logic_Test sheet / symbol Interface:Logic_Test
+part U8 unit 1 sheet / uuid dec20001-0000-4000-8000-000000000215 line 833 at 50.8,264.16 rot 0
+part U8 value = text Logic_Test @ sch dec-2_too_little_on_a_rail.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +3V3
+pin C1 1 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C2 1 name "" unit 1 net +3V3
+pin C2 1 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C3 1 name "" unit 1 net +3V3
+pin C3 1 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C4 1 name "" unit 1 net +3V3
+pin C4 1 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C5 1 name "" unit 1 net +3V3_A
+pin C5 1 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C6 1 name "" unit 1 net +3V3_A
+pin C6 1 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C6 2 name "" unit 1 net GND
+pin C6 2 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C7 1 name "" unit 1 net +5V_A
+pin C7 1 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C7 2 name "" unit 1 net GND
+pin C7 2 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C8 1 name "" unit 1 net +3V3_E
+pin C8 1 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C8 2 name "" unit 1 net GND
+pin C8 2 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C9 1 name "" unit 1 net +5V_B
+pin C9 1 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C9 2 name "" unit 1 net GND
+pin C9 2 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C10 1 name "" unit 1 net +3V3_F
+pin C10 1 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C10 2 name "" unit 1 net GND
+pin C10 2 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C11 1 name "" unit 1 net +3V3_G
+pin C11 1 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C11 2 name "" unit 1 net GND
+pin C11 2 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C12 1 name "" unit 1 net +3V3_C
+pin C12 1 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C12 2 name "" unit 1 net GND
+pin C12 2 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C13 1 name "" unit 1 net +3V3_D
+pin C13 1 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin C13 2 name "" unit 1 net GND
+pin C13 2 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +5V_A
+pin J1 1 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +5V_B
+pin J2 1 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin J3 1 name Pin_1 unit 1 net +3V3_A
+pin J3 1 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin J3 2 name Pin_2 unit 1 net +3V3_B
+pin J3 2 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin J3 3 name Pin_3 unit 1 net +3V3_C
+pin J3 3 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin J3 4 name Pin_4 unit 1 net +3V3_D
+pin J3 4 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin J3 5 name Pin_5 unit 1 net GND
+pin J3 5 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin J3 6 name Pin_6 unit 1 net +3V3
+pin J3 6 type = passive @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U1 15 name VSS unit 1 net GND
+pin U1 15 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U1 16 name VDD unit 1 net +3V3
+pin U1 16 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U1 31 name VSS unit 1 net GND
+pin U1 31 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U1 32 name VDD unit 1 net +3V3
+pin U1 32 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U2 15 name VSS unit 1 net GND
+pin U2 15 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U2 16 name VDD unit 1 net +3V3_A
+pin U2 16 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U2 31 name VSS unit 1 net GND
+pin U2 31 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U2 32 name VDD unit 1 net +3V3_A
+pin U2 32 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U3 1 name IN unit 1 net +5V_A
+pin U3 1 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U3 3 name EN unit 1 net +5V_A
+pin U3 3 type = input @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U3 4 name NC unit 1 nc net unconnected-(U3-NC-Pad4)
+pin U3 4 type = no_connect @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U3 5 name OUT unit 1 net +3V3_E
+pin U3 5 type = power_out @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U4 1 name IN unit 1 net +5V_B
+pin U4 1 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U4 3 name EN unit 1 net +5V_B
+pin U4 3 type = input @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U4 4 name NC unit 1 nc net unconnected-(U4-NC-Pad4)
+pin U4 4 type = no_connect @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U4 5 name OUT unit 1 net +3V3_F
+pin U4 5 type = power_out @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U5 1 name IN unit 1 net +5V_B
+pin U5 1 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U5 3 name EN unit 1 net +5V_B
+pin U5 3 type = input @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U5 4 name NC unit 1 nc net unconnected-(U5-NC-Pad4)
+pin U5 4 type = no_connect @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U5 5 name OUT unit 1 net +3V3_G
+pin U5 5 type = power_out @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U6 15 name VSS unit 1 net GND
+pin U6 15 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U6 16 name VDD unit 1 net +3V3_B
+pin U6 16 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U6 31 name VSS unit 1 net GND
+pin U6 31 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U6 32 name VDD unit 1 net +3V3_B
+pin U6 32 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U7 15 name VSS unit 1 net GND
+pin U7 15 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U7 16 name VDD unit 1 net +3V3_C
+pin U7 16 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U7 31 name VSS unit 1 net GND
+pin U7 31 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U7 32 name VDD unit 1 net +3V3_C
+pin U7 32 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U8 1 name VCC unit 1 net +3V3_D
+pin U8 1 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch dec-2_too_little_on_a_rail.kicad_sch
+sheet / name "" file dec-2_too_little_on_a_rail.kicad_sch uuid /
+source file dec-2_too_little_on_a_rail.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 14c525a21a3448bf
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Connector_Generic:Conn_01x06 description "Generic connector, single row, 01x06"
+symbol Connector_Generic:Conn_01x06 field Description "Generic connector, single row, 01x06"
+symbol Connector_Generic:Conn_01x06 field Reference J
+symbol Connector_Generic:Conn_01x06 field Value Conn_01x06
+symbol Connector_Generic:Conn_01x06 hash 63683b272616b1e0
+symbol Connector_Generic:Conn_01x06 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 6 unit 1 body 1 name Pin_6 type passive style line
+symbol Connector_Generic:Conn_01x06 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 4f61469a234b07ab
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Interface:Logic_Test description "Logic, test symbol"
+symbol Interface:Logic_Test field Description "Logic, test symbol"
+symbol Interface:Logic_Test field Reference U
+symbol Interface:Logic_Test field Value Logic_Test
+symbol Interface:Logic_Test hash 863767180c6f3bce
+symbol Interface:Logic_Test pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Interface:Logic_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface:Logic_Test units 1
+symbol MCU_ST_STM32G4:STM32G474RETx description "Microcontroller, test symbol"
+symbol MCU_ST_STM32G4:STM32G474RETx field Description "Microcontroller, test symbol"
+symbol MCU_ST_STM32G4:STM32G474RETx field Reference U
+symbol MCU_ST_STM32G4:STM32G474RETx field Value STM32G474RETx
+symbol MCU_ST_STM32G4:STM32G474RETx hash 54163eec133e5794
+symbol MCU_ST_STM32G4:STM32G474RETx pin 15 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32G4:STM32G474RETx pin 16 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32G4:STM32G474RETx pin 31 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32G4:STM32G474RETx pin 32 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32G4:STM32G474RETx units 1
+symbol Regulator_Linear:TLV75533PDBV description "500 mA low dropout regulator, SOT-23-5"
+symbol Regulator_Linear:TLV75533PDBV field Description "500 mA low dropout regulator, SOT-23-5"
+symbol Regulator_Linear:TLV75533PDBV field Reference U
+symbol Regulator_Linear:TLV75533PDBV field Value TLV75533PDBV
+symbol Regulator_Linear:TLV75533PDBV hash 72b67ef8a872dcb0
+symbol Regulator_Linear:TLV75533PDBV pin 1 unit 1 body 1 name IN type power_in style line
+symbol Regulator_Linear:TLV75533PDBV pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:TLV75533PDBV pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Linear:TLV75533PDBV pin 4 unit 1 body 1 name NC type no_connect style line
+symbol Regulator_Linear:TLV75533PDBV pin 5 unit 1 body 1 name OUT type power_out style line
+symbol Regulator_Linear:TLV75533PDBV units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+3V3_A description "Power symbol +3V3_A"
+symbol power:+3V3_A field Description "Power symbol +3V3_A"
+symbol power:+3V3_A field Reference "#PWR"
+symbol power:+3V3_A field Value +3V3_A
+symbol power:+3V3_A hash cac8e9b52d0bdb07
+symbol power:+3V3_A pin 1 unit 1 body 1 name +3V3_A type power_in style line
+symbol power:+3V3_A units 1 power global
+symbol power:+3V3_B description "Power symbol +3V3_B"
+symbol power:+3V3_B field Description "Power symbol +3V3_B"
+symbol power:+3V3_B field Reference "#PWR"
+symbol power:+3V3_B field Value +3V3_B
+symbol power:+3V3_B hash 9c6019b51f184efc
+symbol power:+3V3_B pin 1 unit 1 body 1 name +3V3_B type power_in style line
+symbol power:+3V3_B units 1 power global
+symbol power:+3V3_C description "Power symbol +3V3_C"
+symbol power:+3V3_C field Description "Power symbol +3V3_C"
+symbol power:+3V3_C field Reference "#PWR"
+symbol power:+3V3_C field Value +3V3_C
+symbol power:+3V3_C hash 4b154a8e4eba071d
+symbol power:+3V3_C pin 1 unit 1 body 1 name +3V3_C type power_in style line
+symbol power:+3V3_C units 1 power global
+symbol power:+3V3_D description "Power symbol +3V3_D"
+symbol power:+3V3_D field Description "Power symbol +3V3_D"
+symbol power:+3V3_D field Reference "#PWR"
+symbol power:+3V3_D field Value +3V3_D
+symbol power:+3V3_D hash 62ff7dfd206abec2
+symbol power:+3V3_D pin 1 unit 1 body 1 name +3V3_D type power_in style line
+symbol power:+3V3_D units 1 power global
+symbol power:+3V3_E description "Power symbol +3V3_E"
+symbol power:+3V3_E field Description "Power symbol +3V3_E"
+symbol power:+3V3_E field Reference "#PWR"
+symbol power:+3V3_E field Value +3V3_E
+symbol power:+3V3_E hash 65d2fc438b0eb5a3
+symbol power:+3V3_E pin 1 unit 1 body 1 name +3V3_E type power_in style line
+symbol power:+3V3_E units 1 power global
+symbol power:+3V3_F description "Power symbol +3V3_F"
+symbol power:+3V3_F field Description "Power symbol +3V3_F"
+symbol power:+3V3_F field Reference "#PWR"
+symbol power:+3V3_F field Value +3V3_F
+symbol power:+3V3_F hash 4eb73022ea0771e8
+symbol power:+3V3_F pin 1 unit 1 body 1 name +3V3_F type power_in style line
+symbol power:+3V3_F units 1 power global
+symbol power:+3V3_G description "Power symbol +3V3_G"
+symbol power:+3V3_G field Description "Power symbol +3V3_G"
+symbol power:+3V3_G field Reference "#PWR"
+symbol power:+3V3_G field Value +3V3_G
+symbol power:+3V3_G hash f56888a3dba10ea9
+symbol power:+3V3_G pin 1 unit 1 body 1 name +3V3_G type power_in style line
+symbol power:+3V3_G units 1 power global
+symbol power:+5V_A description "Power symbol +5V_A"
+symbol power:+5V_A field Description "Power symbol +5V_A"
+symbol power:+5V_A field Reference "#PWR"
+symbol power:+5V_A field Value +5V_A
+symbol power:+5V_A hash 5e83fa91a5d57efa
+symbol power:+5V_A pin 1 unit 1 body 1 name +5V_A type power_in style line
+symbol power:+5V_A units 1 power global
+symbol power:+5V_B description "Power symbol +5V_B"
+symbol power:+5V_B field Description "Power symbol +5V_B"
+symbol power:+5V_B field Reference "#PWR"
+symbol power:+5V_B field Value +5V_B
+symbol power:+5V_B hash f27c62048212a979
+symbol power:+5V_B pin 1 unit 1 body 1 name +5V_B type power_in style line
+symbol power:+5V_B units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

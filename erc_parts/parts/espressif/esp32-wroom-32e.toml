@@ -1,0 +1,39 @@
+[docs]
+ESP32-WROOM-32E = "Espressif ESP32-WROOM-32E and ESP32-WROOM-32UE, version 2.1"
+
+[[part]]
+name = "ESP32-WROOM-32E/32UE"
+match = ["ESP32-WROOM-32E*", "ESP32-WROOM-32UE*"]
+
+# The boot mode, with IO2
+[[part.pin]]
+names = ["IO0"]
+pull = { side = "up", doc = "ESP32-WROOM-32E table 4 p. 13" }
+strap = {}
+doc = "ESP32-WROOM-32E table 4 p. 13, table 3 p. 11"
+
+[[part.pin]]
+names = ["IO2"]
+pull = { side = "down", doc = "ESP32-WROOM-32E table 4 p. 13" }
+strap = {}
+doc = "ESP32-WROOM-32E table 4 p. 13, table 3 p. 11"
+
+# MTDI: the voltage of the flash supply
+[[part.pin]]
+names = ["IO12"]
+pull = { side = "down", doc = "ESP32-WROOM-32E table 4 p. 13" }
+strap = {}
+doc = "ESP32-WROOM-32E table 4 p. 13, table 3 p. 11"
+
+# MTDO: messages on U0TXD at start, and with IO5 the timing of the SDIO slave
+[[part.pin]]
+names = ["IO15"]
+pull = { side = "up", doc = "ESP32-WROOM-32E table 4 p. 13" }
+strap = {}
+doc = "ESP32-WROOM-32E table 4 p. 13, table 3 p. 11"
+
+[[part.pin]]
+names = ["IO5"]
+pull = { side = "up", doc = "ESP32-WROOM-32E table 4 p. 13" }
+strap = {}
+doc = "ESP32-WROOM-32E table 4 p. 13, table 3 p. 12"

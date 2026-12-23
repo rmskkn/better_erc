@@ -1,0 +1,477 @@
+board pas-36_choke_for_a_slow_bus
+label / local A_CN at 109.22,50.8 net /A_CN
+label / local A_CN at 144.78,50.8 net /A_CN
+label / local A_CP at 109.22,48.26 net /A_CP
+label / local A_CP at 144.78,48.26 net /A_CP
+label / local A_N at 58.42,50.8 net /A_N
+label / local A_N at 93.98,50.8 net /A_N
+label / local A_P at 58.42,48.26 net /A_P
+label / local A_P at 93.98,48.26 net /A_P
+label / local B_CN at 109.22,86.36 net /B_CN
+label / local B_CN at 144.78,86.36 net /B_CN
+label / local B_CP at 109.22,83.82 net /B_CP
+label / local B_CP at 144.78,83.82 net /B_CP
+label / local B_N at 58.42,86.36 net /B_N
+label / local B_N at 93.98,86.36 net /B_N
+label / local B_P at 58.42,83.82 net /B_P
+label / local B_P at 93.98,83.82 net /B_P
+label / local CAN_RX at 43.18,91.44 net /CAN_RX
+label / local CAN_RX at 43.18,228.6 net /CAN_RX
+label / local CAN_TX at 43.18,83.82 net /CAN_TX
+label / local CAN_TX at 43.18,226.06 net /CAN_TX
+label / local C_CN at 109.22,121.92 net /C_CN
+label / local C_CN at 144.78,121.92 net /C_CN
+label / local C_CP at 109.22,119.38 net /C_CP
+label / local C_CP at 144.78,119.38 net /C_CP
+label / local C_N at 58.42,121.92 net /C_N
+label / local C_N at 93.98,121.92 net /C_N
+label / local C_P at 58.42,119.38 net /C_P
+label / local C_P at 93.98,119.38 net /C_P
+label / local D_CN at 109.22,157.48 net /D_CN
+label / local D_CN at 144.78,157.48 net /D_CN
+label / local D_CP at 109.22,154.94 net /D_CP
+label / local D_CP at 144.78,154.94 net /D_CP
+label / local D_N at 58.42,157.48 net /D_N
+label / local D_N at 93.98,157.48 net /D_N
+label / local D_P at 58.42,154.94 net /D_P
+label / local D_P at 93.98,154.94 net /D_P
+label / local E_CN at 109.22,193.04 net /E_CN
+label / local E_CN at 144.78,193.04 net /E_CN
+label / local E_CP at 109.22,190.5 net /E_CP
+label / local E_CP at 144.78,190.5 net /E_CP
+label / local E_N at 58.42,193.04 net /E_N
+label / local E_N at 93.98,193.04 net /E_N
+label / local E_P at 58.42,190.5 net /E_P
+label / local E_P at 93.98,190.5 net /E_P
+label / power +3V3 at 43.18,48.26 net +3V3
+label / power +3V3 at 43.18,88.9 net +3V3
+label / power +3V3 at 43.18,119.38 net +3V3
+label / power +3V3 at 43.18,154.94 net +3V3
+label / power +3V3 at 43.18,190.5 net +3V3
+label / power +3V3 at 101.6,224.79 net +3V3
+label / power +3V3 at 152.4,224.79 net +3V3
+label / power GND at 43.18,50.8 net GND
+label / power GND at 43.18,86.36 net GND
+label / power GND at 43.18,121.92 net GND
+label / power GND at 43.18,157.48 net GND
+label / power GND at 43.18,193.04 net GND
+label / power GND at 43.18,231.14 net GND
+label / power GND at 101.6,232.41 net GND
+label / power GND at 144.78,53.34 net GND
+label / power GND at 144.78,88.9 net GND
+label / power GND at 144.78,124.46 net GND
+label / power GND at 144.78,160.02 net GND
+label / power GND at 144.78,195.58 net GND
+label / power GND at 152.4,232.41 net GND
+net +3V3 class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net +3V3 kind power
+net /A_CN class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /A_CN kind named
+net /A_CP class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /A_CP kind named
+net /A_N class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /A_N kind named
+net /A_P class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /A_P kind named
+net /B_CN class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /B_CN kind named
+net /B_CP class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /B_CP kind named
+net /B_N class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /B_N kind named
+net /B_P class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /B_P kind named
+net /CAN_RX class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /CAN_RX kind named
+net /CAN_TX class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /CAN_TX kind named
+net /C_CN class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /C_CN kind named
+net /C_CP class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /C_CP kind named
+net /C_N class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /C_N kind named
+net /C_P class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /C_P kind named
+net /D_CN class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /D_CN kind named
+net /D_CP class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /D_CP kind named
+net /D_N class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /D_N kind named
+net /D_P class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /D_P kind named
+net /E_CN class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /E_CN kind named
+net /E_CP class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /E_CP kind named
+net /E_N class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /E_N kind named
+net /E_P class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net /E_P kind named
+net GND class = Default @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Value = 100n @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part C1 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part C1 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part C1 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part C1 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000160 line 456 at 152.4,228.6 rot 0
+part C1 value = text 100n @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part J1 field Value = Cable @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J1 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J1 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J1 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J1 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J1 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J1 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000021 line 157 at 152.4,50.8 rot 0
+part J1 value = text Cable @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part J2 field Value = Cable @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J2 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J2 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J2 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J2 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J2 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J2 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000053 line 220 at 152.4,86.36 rot 0
+part J2 value = text Cable @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part J3 field Value = Cable @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J3 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J3 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J3 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J3 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J3 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J3 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000081 line 279 at 152.4,121.92 rot 0
+part J3 value = text Cable @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part J4 field Value = Cable @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J4 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J4 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J4 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J4 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J4 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J4 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000109 line 338 at 152.4,157.48 rot 0
+part J4 value = text Cable @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part J5 field Value = Cable @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J5 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J5 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J5 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J5 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J5 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J5 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000137 line 398 at 152.4,193.04 rot 0
+part J5 value = text Cable @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part J6 field Value = Host @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J6 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J6 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J6 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J6 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J6 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J6 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000145 line 416 at 50.8,228.6 rot 0
+part J6 value = text Host @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part J7 field Value = Supply @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J7 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J7 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J7 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J7 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part J7 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J7 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000153 line 434 at 101.6,228.6 rot 0
+part J7 value = text Supply @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part L1 field Mpn1 = ACT45B-510-2P-TL003 @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L1 field Value = Choke_CommonMode_4p @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L1 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L1 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L1 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L1 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L1 lib Filter:Choke_CommonMode_4p sheet / symbol Filter:Choke_CommonMode_4p
+part L1 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000012 line 142 at 101.6,50.8 rot 0
+part L1 value = text Choke_CommonMode_4p @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part L2 field Mpn1 = ACT45B-101-2P-TL003 @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L2 field Value = Choke_CommonMode_4p @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L2 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L2 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L2 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L2 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L2 lib Filter:Choke_CommonMode_4p sheet / symbol Filter:Choke_CommonMode_4p
+part L2 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000044 line 205 at 101.6,86.36 rot 0
+part L2 value = text Choke_CommonMode_4p @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part L3 field Value = Choke_CommonMode_4p @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L3 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L3 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L3 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L3 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L3 lib Filter:Choke_CommonMode_4p sheet / symbol Filter:Choke_CommonMode_4p
+part L3 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000072 line 265 at 101.6,121.92 rot 0
+part L3 value = text Choke_CommonMode_4p @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part L4 field Mpn1 = ACT45B-220-2P-TL003 @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L4 field Value = Choke_CommonMode_4p @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L4 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L4 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L4 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L4 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L4 lib Filter:Choke_CommonMode_4p sheet / symbol Filter:Choke_CommonMode_4p
+part L4 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000100 line 323 at 101.6,157.48 rot 0
+part L4 value = text Choke_CommonMode_4p @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part L5 field Mpn1 = ACT45B-110-2P-TL003 @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L5 field Value = Choke_CommonMode_4p @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L5 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L5 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L5 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L5 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part L5 lib Filter:Choke_CommonMode_4p sheet / symbol Filter:Choke_CommonMode_4p
+part L5 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000128 line 383 at 101.6,193.04 rot 0
+part L5 value = text Choke_CommonMode_4p @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part U1 field Mpn1 = USB3315C-CP @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U1 field Value = USB3315 @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U1 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U1 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U1 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U1 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U1 lib Interface_USB:USB3315_Test sheet / symbol Interface_USB:USB3315_Test
+part U1 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000001 line 115 at 50.8,50.8 rot 0
+part U1 value = text USB3315 @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part U2 field Value = CAN_Test @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U2 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U2 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U2 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U2 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U2 lib Interface_CAN_LIN:CAN_Test sheet / symbol Interface_CAN_LIN:CAN_Test
+part U2 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000029 line 175 at 50.8,86.36 rot 0
+part U2 value = text CAN_Test @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part U3 field Mpn1 = USB3315C-CP @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U3 field Value = USB3315 @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U3 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U3 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U3 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U3 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U3 lib Interface_USB:USB3315_Test sheet / symbol Interface_USB:USB3315_Test
+part U3 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000061 line 238 at 50.8,121.92 rot 0
+part U3 value = text USB3315 @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part U4 field Value = Link_Test @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U4 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U4 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U4 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U4 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U4 lib Interface:Link_Test sheet / symbol Interface:Link_Test
+part U4 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000089 line 297 at 50.8,157.48 rot 0
+part U4 value = text Link_Test @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+part U5 field Mpn1 = USB3315C-CP @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U5 field Value = USB3315 @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U5 flag dnp = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U5 flag exclude_from_sim = no @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U5 flag in_bom = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U5 flag on_board = yes @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+part U5 lib Interface_USB:USB3315_Test sheet / symbol Interface_USB:USB3315_Test
+part U5 unit 1 sheet / uuid a5360001-0000-4000-8000-000000000117 line 356 at 50.8,193.04 rot 0
+part U5 value = text USB3315 @ sch pas-36_choke_for_a_slow_bus.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +3V3
+pin C1 1 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /A_CP
+pin J1 1 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /A_CN
+pin J1 2 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J1 3 name Pin_3 unit 1 net GND
+pin J1 3 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /B_CP
+pin J2 1 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /B_CN
+pin J2 2 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J2 3 name Pin_3 unit 1 net GND
+pin J2 3 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /C_CP
+pin J3 1 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /C_CN
+pin J3 2 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J3 3 name Pin_3 unit 1 net GND
+pin J3 3 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /D_CP
+pin J4 1 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J4 2 name Pin_2 unit 1 net /D_CN
+pin J4 2 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J4 3 name Pin_3 unit 1 net GND
+pin J4 3 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /E_CP
+pin J5 1 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J5 2 name Pin_2 unit 1 net /E_CN
+pin J5 2 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J5 3 name Pin_3 unit 1 net GND
+pin J5 3 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J6 1 name Pin_1 unit 1 net /CAN_TX
+pin J6 1 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J6 2 name Pin_2 unit 1 net /CAN_RX
+pin J6 2 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J6 3 name Pin_3 unit 1 net GND
+pin J6 3 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J7 1 name Pin_1 unit 1 net +3V3
+pin J7 1 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin J7 2 name Pin_2 unit 1 net GND
+pin J7 2 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L1 1 name 1 unit 1 net /A_P
+pin L1 1 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L1 2 name 2 unit 1 net /A_N
+pin L1 2 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L1 3 name 3 unit 1 net /A_CN
+pin L1 3 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L1 4 name 4 unit 1 net /A_CP
+pin L1 4 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L2 1 name 1 unit 1 net /B_P
+pin L2 1 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L2 2 name 2 unit 1 net /B_N
+pin L2 2 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L2 3 name 3 unit 1 net /B_CN
+pin L2 3 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L2 4 name 4 unit 1 net /B_CP
+pin L2 4 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L3 1 name 1 unit 1 net /C_P
+pin L3 1 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L3 2 name 2 unit 1 net /C_N
+pin L3 2 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L3 3 name 3 unit 1 net /C_CN
+pin L3 3 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L3 4 name 4 unit 1 net /C_CP
+pin L3 4 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L4 1 name 1 unit 1 net /D_P
+pin L4 1 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L4 2 name 2 unit 1 net /D_N
+pin L4 2 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L4 3 name 3 unit 1 net /D_CN
+pin L4 3 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L4 4 name 4 unit 1 net /D_CP
+pin L4 4 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L5 1 name 1 unit 1 net /E_P
+pin L5 1 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L5 2 name 2 unit 1 net /E_N
+pin L5 2 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L5 3 name 3 unit 1 net /E_CN
+pin L5 3 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin L5 4 name 4 unit 1 net /E_CP
+pin L5 4 type = passive @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U1 1 name VBAT unit 1 net +3V3
+pin U1 1 type = power_in @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U1 3 name DP unit 1 net /A_P
+pin U1 3 type = bidirectional @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U1 4 name DM unit 1 net /A_N
+pin U1 4 type = bidirectional @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U2 1 name TXD unit 1 net /CAN_TX
+pin U2 1 type = input @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U2 3 name VCC unit 1 net +3V3
+pin U2 3 type = power_in @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U2 4 name RXD unit 1 net /CAN_RX
+pin U2 4 type = output @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U2 6 name CANL unit 1 net /B_N
+pin U2 6 type = bidirectional @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U2 7 name CANH unit 1 net /B_P
+pin U2 7 type = bidirectional @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U3 1 name VBAT unit 1 net +3V3
+pin U3 1 type = power_in @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U3 3 name DP unit 1 net /C_P
+pin U3 3 type = bidirectional @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U3 4 name DM unit 1 net /C_N
+pin U3 4 type = bidirectional @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U4 1 name VCC unit 1 net +3V3
+pin U4 1 type = power_in @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U4 3 name OUTA unit 1 net /D_P
+pin U4 3 type = output @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U4 4 name OUTB unit 1 net /D_N
+pin U4 4 type = output @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U5 1 name VBAT unit 1 net +3V3
+pin U5 1 type = power_in @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U5 3 name DP unit 1 net /E_P
+pin U5 3 type = bidirectional @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+pin U5 4 name DM unit 1 net /E_N
+pin U5 4 type = bidirectional @ sch pas-36_choke_for_a_slow_bus.kicad_sch
+sheet / name "" file pas-36_choke_for_a_slow_bus.kicad_sch uuid /
+source file pas-36_choke_for_a_slow_bus.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 14c525a21a3448bf
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Connector_Generic:Conn_01x03 description "Generic connector, single row, 01x03"
+symbol Connector_Generic:Conn_01x03 field Description "Generic connector, single row, 01x03"
+symbol Connector_Generic:Conn_01x03 field Reference J
+symbol Connector_Generic:Conn_01x03 field Value Conn_01x03
+symbol Connector_Generic:Conn_01x03 hash c83d23036380c313
+symbol Connector_Generic:Conn_01x03 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x03 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 4f61469a234b07ab
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Filter:Choke_CommonMode_4p description "Common mode choke, two windings"
+symbol Filter:Choke_CommonMode_4p field Description "Common mode choke, two windings"
+symbol Filter:Choke_CommonMode_4p field Reference L
+symbol Filter:Choke_CommonMode_4p field Value Choke_CommonMode_4p
+symbol Filter:Choke_CommonMode_4p hash bdaceb67685a7997
+symbol Filter:Choke_CommonMode_4p pin 1 unit 1 body 1 name 1 type passive style line
+symbol Filter:Choke_CommonMode_4p pin 2 unit 1 body 1 name 2 type passive style line
+symbol Filter:Choke_CommonMode_4p pin 3 unit 1 body 1 name 3 type passive style line
+symbol Filter:Choke_CommonMode_4p pin 4 unit 1 body 1 name 4 type passive style line
+symbol Filter:Choke_CommonMode_4p units 1
+symbol Interface:Link_Test description "Differential line driver, test symbol"
+symbol Interface:Link_Test field Description "Differential line driver, test symbol"
+symbol Interface:Link_Test field Reference U
+symbol Interface:Link_Test field Value Link_Test
+symbol Interface:Link_Test hash 215beb029f3263c4
+symbol Interface:Link_Test pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Interface:Link_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface:Link_Test pin 3 unit 1 body 1 name OUTA type output style line
+symbol Interface:Link_Test pin 4 unit 1 body 1 name OUTB type output style line
+symbol Interface:Link_Test units 1
+symbol Interface_CAN_LIN:CAN_Test description "CAN transceiver, test symbol"
+symbol Interface_CAN_LIN:CAN_Test field Description "CAN transceiver, test symbol"
+symbol Interface_CAN_LIN:CAN_Test field Reference U
+symbol Interface_CAN_LIN:CAN_Test field Value CAN_Test
+symbol Interface_CAN_LIN:CAN_Test hash 215cd7ebd45a2f27
+symbol Interface_CAN_LIN:CAN_Test pin 1 unit 1 body 1 name TXD type input style line
+symbol Interface_CAN_LIN:CAN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_CAN_LIN:CAN_Test pin 3 unit 1 body 1 name VCC type power_in style line
+symbol Interface_CAN_LIN:CAN_Test pin 4 unit 1 body 1 name RXD type output style line
+symbol Interface_CAN_LIN:CAN_Test pin 6 unit 1 body 1 name CANL type bidirectional style line
+symbol Interface_CAN_LIN:CAN_Test pin 7 unit 1 body 1 name CANH type bidirectional style line
+symbol Interface_CAN_LIN:CAN_Test units 1
+symbol Interface_USB:USB3315_Test description "USB 2.0 high-speed transceiver, test symbol"
+symbol Interface_USB:USB3315_Test field Description "USB 2.0 high-speed transceiver, test symbol"
+symbol Interface_USB:USB3315_Test field Reference U
+symbol Interface_USB:USB3315_Test field Value USB3315_Test
+symbol Interface_USB:USB3315_Test hash 9a98947b8102e8e9
+symbol Interface_USB:USB3315_Test pin 1 unit 1 body 1 name VBAT type power_in style line
+symbol Interface_USB:USB3315_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_USB:USB3315_Test pin 3 unit 1 body 1 name DP type bidirectional style line
+symbol Interface_USB:USB3315_Test pin 4 unit 1 body 1 name DM type bidirectional style line
+symbol Interface_USB:USB3315_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

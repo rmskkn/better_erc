@@ -1,0 +1,607 @@
+board lib-9_no_marks
+fp D1 gfx F.Fab width 0.12 poly 99.1,114.1 101.4,114.1 101.4,115.9 98.6,115.9 98.6,114.6
+fp D1 gfx F.SilkS width 0.12 filled poly 99.5,115 100.5,114.6 100.5,115.4
+fp D1 lib Fixture:LED_ArrowUnderBody value LED side front at 100,115 rot 0 mount smd
+fp D1 text F.Fab LED at 100,117.5 size 1
+fp D1 text F.SilkS D1 at 100,116.9 size 1
+fp D2 gfx F.Fab width 0.12 poly 114.1,114.1 116.4,114.1 116.4,115.9 113.6,115.9 113.6,114.6
+fp D2 gfx F.SilkS width 0.12 line 112.5,114.4 112.5,115.6
+fp D2 lib Fixture:D_SOD-123 value SCHOTTKY side front at 115,115 rot 0 mount smd
+fp D2 text F.Fab SCHOTTKY at 115,117.5 size 1
+fp D2 text F.SilkS D2 at 115,116.9 size 1
+fp D3 gfx F.Fab width 0.12 poly 129.1,114.1 131.4,114.1 131.4,115.9 128.6,115.9 128.6,114.6
+fp D3 lib Fixture:D_SOD-123_NoBar value TVS_BI side front at 130,115 rot 0 mount smd
+fp D3 text F.Fab TVS_BI at 130,117.5 size 1
+fp D3 text F.SilkS D3 at 130,116.9 size 1
+fp J1 gfx F.Fab width 0.12 rect 98.73,124.92 101.27,135.08
+fp J1 gfx F.SilkS width 0.12 rect 98.6,124.8 101.4,135.2
+fp J1 lib Fixture:Header_1x04_NoMark value Conn_01x04 side front at 100,130 rot 0 mount through_hole
+fp J1 text F.Fab Conn_01x04 at 100,132.5 size 1
+fp J1 text F.SilkS J1 at 100,123.8 size 1
+fp J2 gfx F.Fab width 0.12 poly 114.33,124.92 116.27,124.92 116.27,135.08 113.73,135.08 113.73,125.52
+fp J2 gfx F.SilkS width 0.12 rect 113.6,124.8 116.4,135.2
+fp J2 lib Fixture:Header_1x04 value Conn_01x04 side front at 115,130 rot 0 mount through_hole
+fp J2 text F.Fab Conn_01x04 at 115,132.5 size 1
+fp J2 text F.SilkS 1 at 112.8,126.19 size 1
+fp J2 text F.SilkS J2 at 115,123.8 size 1
+fp J3 gfx F.Fab width 0.12 rect 128.73,124.92 131.27,135.08
+fp J3 gfx F.SilkS width 0.12 rect 128.6,124.8 131.4,135.2
+fp J3 lib Fixture:Header_1x04_SquarePad1 value Conn_01x04 side front at 130,130 rot 0 mount through_hole
+fp J3 text F.Fab Conn_01x04 at 130,132.5 size 1
+fp J3 text F.SilkS J3 at 130,123.8 size 1
+fp Q1 gfx F.Fab width 0.12 poly 144.65,113.55 145.65,113.55 145.65,116.45 144.35,116.45 144.35,113.85
+fp Q1 gfx F.SilkS width 0.12 line 145,113.44 145.65,113.44
+fp Q1 gfx F.SilkS width 0.12 line 145,116.56 145.65,116.56
+fp Q1 lib Fixture:SOT-23 value NMOS side front at 145,115 rot 0 mount smd
+fp Q1 text F.Fab NMOS at 145,117.5 size 1
+fp Q1 text F.SilkS Q1 at 145,112.6 size 1
+fp U1 gfx F.Fab width 0.12 poly 99,97.55 101.95,97.55 101.95,102.45 98.05,102.45 98.05,98.5
+fp U1 gfx F.SilkS width 0.12 line 98.05,97.44 101.95,97.44
+fp U1 gfx F.SilkS width 0.12 line 98.05,102.56 101.95,102.56
+fp U1 lib Fixture:SOIC-8_NoMark value IC8 side front at 100,100 rot 0 mount smd
+fp U1 text F.Fab IC8 at 100,102.5 size 1
+fp U1 text F.SilkS U1 at 100,96.4 size 1
+fp U2 gfx F.Fab width 0.12 poly 114,97.55 116.95,97.55 116.95,102.45 113.05,102.45 113.05,98.5
+fp U2 gfx F.SilkS width 0.12 line 113.05,97.44 116.95,97.44
+fp U2 gfx F.SilkS width 0.12 line 113.05,102.56 116.95,102.56
+fp U2 lib Fixture:SOIC-8_NoMark value IC8 side front at 115,100 rot 0 mount smd
+fp U2 text F.Fab IC8 at 115,102.5 size 1
+fp U2 text F.SilkS U2 at 115,96.4 size 1
+fp U3 gfx F.Fab width 0.12 rect 128.05,97.55 131.95,102.45
+fp U3 gfx F.SilkS width 0.12 filled circle 127.525,97.25 0.15
+fp U3 gfx F.SilkS width 0.12 line 128.05,97.44 131.95,97.44
+fp U3 gfx F.SilkS width 0.12 line 128.05,102.56 131.95,102.56
+fp U3 lib Fixture:SOIC-8_PlainFab value IC8 side front at 130,100 rot 0 mount smd
+fp U3 text F.Fab IC8 at 130,102.5 size 1
+fp U3 text F.SilkS U3 at 130,96.4 size 1
+fp U4 gfx F.Fab width 0.12 poly 144,97.55 146.95,97.55 146.95,102.45 143.05,102.45 143.05,98.5
+fp U4 gfx F.SilkS width 0.12 filled circle 142.525,97.25 0.15
+fp U4 gfx F.SilkS width 0.12 line 143.05,97.44 146.95,97.44
+fp U4 gfx F.SilkS width 0.12 line 143.05,102.56 146.95,102.56
+fp U4 lib Fixture:SOIC-8 value IC8 side front at 145,100 rot 0 mount smd
+fp U4 text F.Fab IC8 at 145,102.5 size 1
+fp U4 text F.SilkS U4 at 145,96.4 size 1
+fp U5 gfx F.Fab width 0.12 poly 159,97.55 161.95,97.55 161.95,102.45 158.05,102.45 158.05,98.5
+fp U5 gfx F.SilkS width 0.12 line 158.05,97.44 161.95,97.44
+fp U5 gfx F.SilkS width 0.12 line 158.05,102.56 161.95,102.56
+fp U5 lib Fixture:SOIC-8_NoMark value IC8 side front at 160,100 rot 0 mount smd
+fp U5 text F.Fab IC8 at 160,102.5 size 1
+fp U5 text F.SilkS U5 at 160,96.4 size 1
+fp U6 lib Fixture:SOIC-8_Bare value IC8 side front at 175,100 rot 0 mount smd
+fp U6 text F.Fab IC8 at 175,102.5 size 1
+fp U6 text F.SilkS U6 at 175,96.4 size 1
+layer 0 F.Cu signal
+layer 31 B.Cu signal
+layer 36 B.SilkS user user B.Silkscreen
+layer 37 F.SilkS user user F.Silkscreen
+layer 38 B.Mask user
+layer 39 F.Mask user
+layer 41 Cmts.User user user User.Comments
+layer 44 Edge.Cuts user
+layer 49 F.Fab user
+layout file lib-9_no_marks.kicad_pcb
+net unconnected-(D1-A-Pad2) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(D1-A-Pad2) kind unconnected
+net unconnected-(D1-K-Pad1) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(D1-K-Pad1) kind unconnected
+net unconnected-(D2-A-Pad2) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(D2-A-Pad2) kind unconnected
+net unconnected-(D2-K-Pad1) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(D2-K-Pad1) kind unconnected
+net unconnected-(D3-A1-Pad1) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(D3-A1-Pad1) kind unconnected
+net unconnected-(D3-A2-Pad2) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(D3-A2-Pad2) kind unconnected
+net unconnected-(J1-Pin_1-Pad1) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_1-Pad1) kind unconnected
+net unconnected-(J1-Pin_2-Pad2) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_2-Pad2) kind unconnected
+net unconnected-(J1-Pin_3-Pad3) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_3-Pad3) kind unconnected
+net unconnected-(J1-Pin_4-Pad4) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_4-Pad4) kind unconnected
+net unconnected-(J2-Pin_1-Pad1) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_1-Pad1) kind unconnected
+net unconnected-(J2-Pin_2-Pad2) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_2-Pad2) kind unconnected
+net unconnected-(J2-Pin_3-Pad3) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_3-Pad3) kind unconnected
+net unconnected-(J2-Pin_4-Pad4) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_4-Pad4) kind unconnected
+net unconnected-(J3-Pin_1-Pad1) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_1-Pad1) kind unconnected
+net unconnected-(J3-Pin_2-Pad2) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_2-Pad2) kind unconnected
+net unconnected-(J3-Pin_3-Pad3) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_3-Pad3) kind unconnected
+net unconnected-(J3-Pin_4-Pad4) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_4-Pad4) kind unconnected
+net unconnected-(Q1-D-Pad3) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(Q1-D-Pad3) kind unconnected
+net unconnected-(Q1-G-Pad1) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(Q1-G-Pad1) kind unconnected
+net unconnected-(Q1-S-Pad2) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(Q1-S-Pad2) kind unconnected
+net unconnected-(U1-GND-Pad8) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U1-GND-Pad8) kind unconnected
+net unconnected-(U1-IO1-Pad2) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U1-IO1-Pad2) kind unconnected
+net unconnected-(U1-IO2-Pad3) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U1-IO2-Pad3) kind unconnected
+net unconnected-(U1-IO3-Pad4) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U1-IO3-Pad4) kind unconnected
+net unconnected-(U1-IO4-Pad5) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U1-IO4-Pad5) kind unconnected
+net unconnected-(U1-IO5-Pad6) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U1-IO5-Pad6) kind unconnected
+net unconnected-(U1-IO6-Pad7) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U1-IO6-Pad7) kind unconnected
+net unconnected-(U1-VDD-Pad1) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U1-VDD-Pad1) kind unconnected
+net unconnected-(U2-GND-Pad8) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U2-GND-Pad8) kind unconnected
+net unconnected-(U2-IO1-Pad2) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U2-IO1-Pad2) kind unconnected
+net unconnected-(U2-IO2-Pad3) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U2-IO2-Pad3) kind unconnected
+net unconnected-(U2-IO3-Pad4) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U2-IO3-Pad4) kind unconnected
+net unconnected-(U2-IO4-Pad5) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U2-IO4-Pad5) kind unconnected
+net unconnected-(U2-IO5-Pad6) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U2-IO5-Pad6) kind unconnected
+net unconnected-(U2-IO6-Pad7) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U2-IO6-Pad7) kind unconnected
+net unconnected-(U2-VDD-Pad1) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U2-VDD-Pad1) kind unconnected
+net unconnected-(U3-GND-Pad8) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U3-GND-Pad8) kind unconnected
+net unconnected-(U3-IO1-Pad2) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U3-IO1-Pad2) kind unconnected
+net unconnected-(U3-IO2-Pad3) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U3-IO2-Pad3) kind unconnected
+net unconnected-(U3-IO3-Pad4) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U3-IO3-Pad4) kind unconnected
+net unconnected-(U3-IO4-Pad5) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U3-IO4-Pad5) kind unconnected
+net unconnected-(U3-IO5-Pad6) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U3-IO5-Pad6) kind unconnected
+net unconnected-(U3-IO6-Pad7) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U3-IO6-Pad7) kind unconnected
+net unconnected-(U3-VDD-Pad1) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U3-VDD-Pad1) kind unconnected
+net unconnected-(U4-GND-Pad8) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U4-GND-Pad8) kind unconnected
+net unconnected-(U4-IO1-Pad2) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U4-IO1-Pad2) kind unconnected
+net unconnected-(U4-IO2-Pad3) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U4-IO2-Pad3) kind unconnected
+net unconnected-(U4-IO3-Pad4) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U4-IO3-Pad4) kind unconnected
+net unconnected-(U4-IO4-Pad5) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U4-IO4-Pad5) kind unconnected
+net unconnected-(U4-IO5-Pad6) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U4-IO5-Pad6) kind unconnected
+net unconnected-(U4-IO6-Pad7) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U4-IO6-Pad7) kind unconnected
+net unconnected-(U4-VDD-Pad1) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U4-VDD-Pad1) kind unconnected
+net unconnected-(U5-GND-Pad8) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U5-GND-Pad8) kind unconnected
+net unconnected-(U5-IO1-Pad2) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U5-IO1-Pad2) kind unconnected
+net unconnected-(U5-IO2-Pad3) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U5-IO2-Pad3) kind unconnected
+net unconnected-(U5-IO3-Pad4) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U5-IO3-Pad4) kind unconnected
+net unconnected-(U5-IO4-Pad5) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U5-IO4-Pad5) kind unconnected
+net unconnected-(U5-IO5-Pad6) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U5-IO5-Pad6) kind unconnected
+net unconnected-(U5-IO6-Pad7) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U5-IO6-Pad7) kind unconnected
+net unconnected-(U5-VDD-Pad1) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U5-VDD-Pad1) kind unconnected
+net unconnected-(U6-GND-Pad8) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U6-GND-Pad8) kind unconnected
+net unconnected-(U6-IO1-Pad2) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U6-IO1-Pad2) kind unconnected
+net unconnected-(U6-IO2-Pad3) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U6-IO2-Pad3) kind unconnected
+net unconnected-(U6-IO3-Pad4) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U6-IO3-Pad4) kind unconnected
+net unconnected-(U6-IO4-Pad5) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U6-IO4-Pad5) kind unconnected
+net unconnected-(U6-IO5-Pad6) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U6-IO5-Pad6) kind unconnected
+net unconnected-(U6-IO6-Pad7) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U6-IO6-Pad7) kind unconnected
+net unconnected-(U6-VDD-Pad1) class = Default @ sch lib-9_no_marks.kicad_sch note "effective net class"
+net unconnected-(U6-VDD-Pad1) kind unconnected
+pad D1 1 kind smd shape rect at 98.35,115 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad D1 2 kind smd shape rect at 101.65,115 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad D2 1 kind smd shape rect at 113.35,115 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad D2 2 kind smd shape rect at 116.65,115 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad D3 1 kind smd shape rect at 128.35,115 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad D3 2 kind smd shape rect at 131.65,115 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad J1 1 kind thru_hole shape circle at 100,126.19 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J1 2 kind thru_hole shape circle at 100,128.73 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J1 3 kind thru_hole shape circle at 100,131.27 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J1 4 kind thru_hole shape circle at 100,133.81 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J2 1 kind thru_hole shape circle at 115,126.19 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J2 2 kind thru_hole shape circle at 115,128.73 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J2 3 kind thru_hole shape circle at 115,131.27 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J2 4 kind thru_hole shape circle at 115,133.81 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J3 1 kind thru_hole shape rect at 130,126.19 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J3 2 kind thru_hole shape circle at 130,128.73 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J3 3 kind thru_hole shape circle at 130,131.27 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J3 4 kind thru_hole shape circle at 130,133.81 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad Q1 1 kind smd shape rect at 144.0625,114.05 rot 0 size 1.475,0.6 layers F.Cu,F.Paste,F.Mask
+pad Q1 2 kind smd shape rect at 144.0625,115.95 rot 0 size 1.475,0.6 layers F.Cu,F.Paste,F.Mask
+pad Q1 3 kind smd shape rect at 145.9375,115 rot 0 size 1.475,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 1 kind smd shape rect at 97.525,98.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 2 kind smd shape rect at 97.525,99.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 3 kind smd shape rect at 97.525,100.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 4 kind smd shape rect at 97.525,101.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 5 kind smd shape rect at 102.475,101.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 6 kind smd shape rect at 102.475,100.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 7 kind smd shape rect at 102.475,99.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 8 kind smd shape rect at 102.475,98.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U2 1 kind smd shape rect at 112.525,98.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U2 2 kind smd shape rect at 112.525,99.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U2 3 kind smd shape rect at 112.525,100.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U2 4 kind smd shape rect at 112.525,101.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U2 5 kind smd shape rect at 117.475,101.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U2 6 kind smd shape rect at 117.475,100.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U2 7 kind smd shape rect at 117.475,99.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U2 8 kind smd shape rect at 117.475,98.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U3 1 kind smd shape rect at 127.525,98.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U3 2 kind smd shape rect at 127.525,99.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U3 3 kind smd shape rect at 127.525,100.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U3 4 kind smd shape rect at 127.525,101.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U3 5 kind smd shape rect at 132.475,101.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U3 6 kind smd shape rect at 132.475,100.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U3 7 kind smd shape rect at 132.475,99.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U3 8 kind smd shape rect at 132.475,98.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U4 1 kind smd shape rect at 142.525,98.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U4 2 kind smd shape rect at 142.525,99.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U4 3 kind smd shape rect at 142.525,100.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U4 4 kind smd shape rect at 142.525,101.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U4 5 kind smd shape rect at 147.475,101.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U4 6 kind smd shape rect at 147.475,100.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U4 7 kind smd shape rect at 147.475,99.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U4 8 kind smd shape rect at 147.475,98.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U5 1 kind smd shape rect at 157.525,98.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U5 2 kind smd shape rect at 157.525,99.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U5 3 kind smd shape rect at 157.525,100.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U5 4 kind smd shape rect at 157.525,101.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U5 5 kind smd shape rect at 162.475,101.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U5 6 kind smd shape rect at 162.475,100.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U5 7 kind smd shape rect at 162.475,99.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U5 8 kind smd shape rect at 162.475,98.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U6 1 kind smd shape rect at 172.525,98.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U6 2 kind smd shape rect at 172.525,99.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U6 3 kind smd shape rect at 172.525,100.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U6 4 kind smd shape rect at 172.525,101.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U6 5 kind smd shape rect at 177.475,101.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U6 6 kind smd shape rect at 177.475,100.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U6 7 kind smd shape rect at 177.475,99.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U6 8 kind smd shape rect at 177.475,98.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+part D1 field Footprint = Fixture:LED_ArrowUnderBody @ sch lib-9_no_marks.kicad_sch
+part D1 field Value = LED @ sch lib-9_no_marks.kicad_sch
+part D1 flag dnp = no @ sch lib-9_no_marks.kicad_sch
+part D1 flag exclude_from_sim = no @ sch lib-9_no_marks.kicad_sch
+part D1 flag in_bom = yes @ sch lib-9_no_marks.kicad_sch
+part D1 flag on_board = yes @ sch lib-9_no_marks.kicad_sch
+part D1 lib Fixture:LED sheet / symbol Fixture:LED
+part D1 unit 1 sheet / uuid 1b090000-0000-4000-8000-000000000140 line 159 at 50.8,101.6 rot 0
+part D1 value = text LED @ sch lib-9_no_marks.kicad_sch note "from the Value field"
+part D2 field Footprint = Fixture:D_SOD-123 @ sch lib-9_no_marks.kicad_sch
+part D2 field Value = SCHOTTKY @ sch lib-9_no_marks.kicad_sch
+part D2 flag dnp = no @ sch lib-9_no_marks.kicad_sch
+part D2 flag exclude_from_sim = no @ sch lib-9_no_marks.kicad_sch
+part D2 flag in_bom = yes @ sch lib-9_no_marks.kicad_sch
+part D2 flag on_board = yes @ sch lib-9_no_marks.kicad_sch
+part D2 lib Fixture:SCHOTTKY sheet / symbol Fixture:SCHOTTKY
+part D2 unit 1 sheet / uuid 1b090000-0000-4000-8000-000000000150 line 166 at 91.44,101.6 rot 0
+part D2 value = text SCHOTTKY @ sch lib-9_no_marks.kicad_sch note "from the Value field"
+part D3 field Footprint = Fixture:D_SOD-123_NoBar @ sch lib-9_no_marks.kicad_sch
+part D3 field Value = TVS_BI @ sch lib-9_no_marks.kicad_sch
+part D3 flag dnp = no @ sch lib-9_no_marks.kicad_sch
+part D3 flag exclude_from_sim = no @ sch lib-9_no_marks.kicad_sch
+part D3 flag in_bom = yes @ sch lib-9_no_marks.kicad_sch
+part D3 flag on_board = yes @ sch lib-9_no_marks.kicad_sch
+part D3 lib Fixture:TVS_BI sheet / symbol Fixture:TVS_BI
+part D3 unit 1 sheet / uuid 1b090000-0000-4000-8000-000000000160 line 173 at 132.08,101.6 rot 0
+part D3 value = text TVS_BI @ sch lib-9_no_marks.kicad_sch note "from the Value field"
+part J1 field Footprint = Fixture:Header_1x04_NoMark @ sch lib-9_no_marks.kicad_sch
+part J1 field Value = Conn_01x04 @ sch lib-9_no_marks.kicad_sch
+part J1 flag dnp = no @ sch lib-9_no_marks.kicad_sch
+part J1 flag exclude_from_sim = no @ sch lib-9_no_marks.kicad_sch
+part J1 flag in_bom = yes @ sch lib-9_no_marks.kicad_sch
+part J1 flag on_board = yes @ sch lib-9_no_marks.kicad_sch
+part J1 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J1 unit 1 sheet / uuid 1b090000-0000-4000-8000-000000000182 line 188 at 50.8,152.4 rot 0
+part J1 value = text Conn_01x04 @ sch lib-9_no_marks.kicad_sch note "from the Value field"
+part J2 field Footprint = Fixture:Header_1x04 @ sch lib-9_no_marks.kicad_sch
+part J2 field Value = Conn_01x04 @ sch lib-9_no_marks.kicad_sch
+part J2 flag dnp = no @ sch lib-9_no_marks.kicad_sch
+part J2 flag exclude_from_sim = no @ sch lib-9_no_marks.kicad_sch
+part J2 flag in_bom = yes @ sch lib-9_no_marks.kicad_sch
+part J2 flag on_board = yes @ sch lib-9_no_marks.kicad_sch
+part J2 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J2 unit 1 sheet / uuid 1b090000-0000-4000-8000-000000000196 line 197 at 91.44,152.4 rot 0
+part J2 value = text Conn_01x04 @ sch lib-9_no_marks.kicad_sch note "from the Value field"
+part J3 field Footprint = Fixture:Header_1x04_SquarePad1 @ sch lib-9_no_marks.kicad_sch
+part J3 field Value = Conn_01x04 @ sch lib-9_no_marks.kicad_sch
+part J3 flag dnp = no @ sch lib-9_no_marks.kicad_sch
+part J3 flag exclude_from_sim = no @ sch lib-9_no_marks.kicad_sch
+part J3 flag in_bom = yes @ sch lib-9_no_marks.kicad_sch
+part J3 flag on_board = yes @ sch lib-9_no_marks.kicad_sch
+part J3 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J3 unit 1 sheet / uuid 1b090000-0000-4000-8000-000000000211 line 206 at 132.08,152.4 rot 0
+part J3 value = text Conn_01x04 @ sch lib-9_no_marks.kicad_sch note "from the Value field"
+part Q1 field Footprint = Fixture:SOT-23 @ sch lib-9_no_marks.kicad_sch
+part Q1 field Value = NMOS @ sch lib-9_no_marks.kicad_sch
+part Q1 flag dnp = no @ sch lib-9_no_marks.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch lib-9_no_marks.kicad_sch
+part Q1 flag in_bom = yes @ sch lib-9_no_marks.kicad_sch
+part Q1 flag on_board = yes @ sch lib-9_no_marks.kicad_sch
+part Q1 lib Fixture:NMOS sheet / symbol Fixture:NMOS
+part Q1 unit 1 sheet / uuid 1b090000-0000-4000-8000-000000000169 line 180 at 172.72,101.6 rot 0
+part Q1 value = text NMOS @ sch lib-9_no_marks.kicad_sch note "from the Value field"
+part U1 field Footprint = Fixture:SOIC-8_NoMark @ sch lib-9_no_marks.kicad_sch
+part U1 field Value = IC8 @ sch lib-9_no_marks.kicad_sch
+part U1 flag dnp = no @ sch lib-9_no_marks.kicad_sch
+part U1 flag exclude_from_sim = no @ sch lib-9_no_marks.kicad_sch
+part U1 flag in_bom = yes @ sch lib-9_no_marks.kicad_sch
+part U1 flag on_board = yes @ sch lib-9_no_marks.kicad_sch
+part U1 lib Fixture:IC8 sheet / symbol Fixture:IC8
+part U1 unit 1 sheet / uuid 1b090000-0000-4000-8000-000000000002 line 81 at 50.8,50.8 rot 0
+part U1 value = text IC8 @ sch lib-9_no_marks.kicad_sch note "from the Value field"
+part U2 field Footprint = Fixture:SOIC-8_NoMark @ sch lib-9_no_marks.kicad_sch
+part U2 field Value = IC8 @ sch lib-9_no_marks.kicad_sch
+part U2 flag dnp = no @ sch lib-9_no_marks.kicad_sch
+part U2 flag exclude_from_sim = no @ sch lib-9_no_marks.kicad_sch
+part U2 flag in_bom = yes @ sch lib-9_no_marks.kicad_sch
+part U2 flag on_board = yes @ sch lib-9_no_marks.kicad_sch
+part U2 lib Fixture:IC8 sheet / symbol Fixture:IC8
+part U2 unit 1 sheet / uuid 1b090000-0000-4000-8000-000000000025 line 94 at 91.44,50.8 rot 0
+part U2 value = text IC8 @ sch lib-9_no_marks.kicad_sch note "from the Value field"
+part U3 field Footprint = Fixture:SOIC-8_PlainFab @ sch lib-9_no_marks.kicad_sch
+part U3 field Value = IC8 @ sch lib-9_no_marks.kicad_sch
+part U3 flag dnp = no @ sch lib-9_no_marks.kicad_sch
+part U3 flag exclude_from_sim = no @ sch lib-9_no_marks.kicad_sch
+part U3 flag in_bom = yes @ sch lib-9_no_marks.kicad_sch
+part U3 flag on_board = yes @ sch lib-9_no_marks.kicad_sch
+part U3 lib Fixture:IC8 sheet / symbol Fixture:IC8
+part U3 unit 1 sheet / uuid 1b090000-0000-4000-8000-000000000048 line 107 at 132.08,50.8 rot 0
+part U3 value = text IC8 @ sch lib-9_no_marks.kicad_sch note "from the Value field"
+part U4 field Footprint = Fixture:SOIC-8 @ sch lib-9_no_marks.kicad_sch
+part U4 field Value = IC8 @ sch lib-9_no_marks.kicad_sch
+part U4 flag dnp = no @ sch lib-9_no_marks.kicad_sch
+part U4 flag exclude_from_sim = no @ sch lib-9_no_marks.kicad_sch
+part U4 flag in_bom = yes @ sch lib-9_no_marks.kicad_sch
+part U4 flag on_board = yes @ sch lib-9_no_marks.kicad_sch
+part U4 lib Fixture:IC8 sheet / symbol Fixture:IC8
+part U4 unit 1 sheet / uuid 1b090000-0000-4000-8000-000000000072 line 120 at 172.72,50.8 rot 0
+part U4 value = text IC8 @ sch lib-9_no_marks.kicad_sch note "from the Value field"
+part U5 field Footprint = Fixture:SOIC-8_NoMark @ sch lib-9_no_marks.kicad_sch
+part U5 field Value = IC8 @ sch lib-9_no_marks.kicad_sch
+part U5 flag dnp = no @ sch lib-9_no_marks.kicad_sch
+part U5 flag exclude_from_sim = no @ sch lib-9_no_marks.kicad_sch
+part U5 flag in_bom = yes @ sch lib-9_no_marks.kicad_sch
+part U5 flag on_board = yes @ sch lib-9_no_marks.kicad_sch
+part U5 lib Fixture:IC8 sheet / symbol Fixture:IC8
+part U5 unit 1 sheet / uuid 1b090000-0000-4000-8000-000000000096 line 133 at 213.36,50.8 rot 0
+part U5 value = text IC8 @ sch lib-9_no_marks.kicad_sch note "from the Value field"
+part U6 field Footprint = Fixture:SOIC-8_Bare @ sch lib-9_no_marks.kicad_sch
+part U6 field Value = IC8 @ sch lib-9_no_marks.kicad_sch
+part U6 flag dnp = no @ sch lib-9_no_marks.kicad_sch
+part U6 flag exclude_from_sim = no @ sch lib-9_no_marks.kicad_sch
+part U6 flag in_bom = yes @ sch lib-9_no_marks.kicad_sch
+part U6 flag on_board = yes @ sch lib-9_no_marks.kicad_sch
+part U6 lib Fixture:IC8 sheet / symbol Fixture:IC8
+part U6 unit 1 sheet / uuid 1b090000-0000-4000-8000-000000000119 line 146 at 254,50.8 rot 0
+part U6 value = text IC8 @ sch lib-9_no_marks.kicad_sch note "from the Value field"
+pin D1 1 name K unit 1 net unconnected-(D1-K-Pad1)
+pin D1 1 type = passive @ sch lib-9_no_marks.kicad_sch
+pin D1 2 name A unit 1 net unconnected-(D1-A-Pad2)
+pin D1 2 type = passive @ sch lib-9_no_marks.kicad_sch
+pin D2 1 name K unit 1 net unconnected-(D2-K-Pad1)
+pin D2 1 type = passive @ sch lib-9_no_marks.kicad_sch
+pin D2 2 name A unit 1 net unconnected-(D2-A-Pad2)
+pin D2 2 type = passive @ sch lib-9_no_marks.kicad_sch
+pin D3 1 name A1 unit 1 net unconnected-(D3-A1-Pad1)
+pin D3 1 type = passive @ sch lib-9_no_marks.kicad_sch
+pin D3 2 name A2 unit 1 net unconnected-(D3-A2-Pad2)
+pin D3 2 type = passive @ sch lib-9_no_marks.kicad_sch
+pin J1 1 name Pin_1 unit 1 net unconnected-(J1-Pin_1-Pad1)
+pin J1 1 type = passive @ sch lib-9_no_marks.kicad_sch
+pin J1 2 name Pin_2 unit 1 net unconnected-(J1-Pin_2-Pad2)
+pin J1 2 type = passive @ sch lib-9_no_marks.kicad_sch
+pin J1 3 name Pin_3 unit 1 net unconnected-(J1-Pin_3-Pad3)
+pin J1 3 type = passive @ sch lib-9_no_marks.kicad_sch
+pin J1 4 name Pin_4 unit 1 net unconnected-(J1-Pin_4-Pad4)
+pin J1 4 type = passive @ sch lib-9_no_marks.kicad_sch
+pin J2 1 name Pin_1 unit 1 net unconnected-(J2-Pin_1-Pad1)
+pin J2 1 type = passive @ sch lib-9_no_marks.kicad_sch
+pin J2 2 name Pin_2 unit 1 net unconnected-(J2-Pin_2-Pad2)
+pin J2 2 type = passive @ sch lib-9_no_marks.kicad_sch
+pin J2 3 name Pin_3 unit 1 net unconnected-(J2-Pin_3-Pad3)
+pin J2 3 type = passive @ sch lib-9_no_marks.kicad_sch
+pin J2 4 name Pin_4 unit 1 net unconnected-(J2-Pin_4-Pad4)
+pin J2 4 type = passive @ sch lib-9_no_marks.kicad_sch
+pin J3 1 name Pin_1 unit 1 net unconnected-(J3-Pin_1-Pad1)
+pin J3 1 type = passive @ sch lib-9_no_marks.kicad_sch
+pin J3 2 name Pin_2 unit 1 net unconnected-(J3-Pin_2-Pad2)
+pin J3 2 type = passive @ sch lib-9_no_marks.kicad_sch
+pin J3 3 name Pin_3 unit 1 net unconnected-(J3-Pin_3-Pad3)
+pin J3 3 type = passive @ sch lib-9_no_marks.kicad_sch
+pin J3 4 name Pin_4 unit 1 net unconnected-(J3-Pin_4-Pad4)
+pin J3 4 type = passive @ sch lib-9_no_marks.kicad_sch
+pin Q1 1 name G unit 1 net unconnected-(Q1-G-Pad1)
+pin Q1 1 type = passive @ sch lib-9_no_marks.kicad_sch
+pin Q1 2 name S unit 1 net unconnected-(Q1-S-Pad2)
+pin Q1 2 type = passive @ sch lib-9_no_marks.kicad_sch
+pin Q1 3 name D unit 1 net unconnected-(Q1-D-Pad3)
+pin Q1 3 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U1 1 name VDD unit 1 net unconnected-(U1-VDD-Pad1)
+pin U1 1 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U1 2 name IO1 unit 1 net unconnected-(U1-IO1-Pad2)
+pin U1 2 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U1 3 name IO2 unit 1 net unconnected-(U1-IO2-Pad3)
+pin U1 3 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U1 4 name IO3 unit 1 net unconnected-(U1-IO3-Pad4)
+pin U1 4 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U1 5 name IO4 unit 1 net unconnected-(U1-IO4-Pad5)
+pin U1 5 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U1 6 name IO5 unit 1 net unconnected-(U1-IO5-Pad6)
+pin U1 6 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U1 7 name IO6 unit 1 net unconnected-(U1-IO6-Pad7)
+pin U1 7 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U1 8 name GND unit 1 net unconnected-(U1-GND-Pad8)
+pin U1 8 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U2 1 name VDD unit 1 net unconnected-(U2-VDD-Pad1)
+pin U2 1 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U2 2 name IO1 unit 1 net unconnected-(U2-IO1-Pad2)
+pin U2 2 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U2 3 name IO2 unit 1 net unconnected-(U2-IO2-Pad3)
+pin U2 3 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U2 4 name IO3 unit 1 net unconnected-(U2-IO3-Pad4)
+pin U2 4 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U2 5 name IO4 unit 1 net unconnected-(U2-IO4-Pad5)
+pin U2 5 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U2 6 name IO5 unit 1 net unconnected-(U2-IO5-Pad6)
+pin U2 6 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U2 7 name IO6 unit 1 net unconnected-(U2-IO6-Pad7)
+pin U2 7 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U2 8 name GND unit 1 net unconnected-(U2-GND-Pad8)
+pin U2 8 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U3 1 name VDD unit 1 net unconnected-(U3-VDD-Pad1)
+pin U3 1 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U3 2 name IO1 unit 1 net unconnected-(U3-IO1-Pad2)
+pin U3 2 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U3 3 name IO2 unit 1 net unconnected-(U3-IO2-Pad3)
+pin U3 3 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U3 4 name IO3 unit 1 net unconnected-(U3-IO3-Pad4)
+pin U3 4 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U3 5 name IO4 unit 1 net unconnected-(U3-IO4-Pad5)
+pin U3 5 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U3 6 name IO5 unit 1 net unconnected-(U3-IO5-Pad6)
+pin U3 6 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U3 7 name IO6 unit 1 net unconnected-(U3-IO6-Pad7)
+pin U3 7 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U3 8 name GND unit 1 net unconnected-(U3-GND-Pad8)
+pin U3 8 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U4 1 name VDD unit 1 net unconnected-(U4-VDD-Pad1)
+pin U4 1 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U4 2 name IO1 unit 1 net unconnected-(U4-IO1-Pad2)
+pin U4 2 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U4 3 name IO2 unit 1 net unconnected-(U4-IO2-Pad3)
+pin U4 3 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U4 4 name IO3 unit 1 net unconnected-(U4-IO3-Pad4)
+pin U4 4 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U4 5 name IO4 unit 1 net unconnected-(U4-IO4-Pad5)
+pin U4 5 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U4 6 name IO5 unit 1 net unconnected-(U4-IO5-Pad6)
+pin U4 6 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U4 7 name IO6 unit 1 net unconnected-(U4-IO6-Pad7)
+pin U4 7 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U4 8 name GND unit 1 net unconnected-(U4-GND-Pad8)
+pin U4 8 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U5 1 name VDD unit 1 net unconnected-(U5-VDD-Pad1)
+pin U5 1 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U5 2 name IO1 unit 1 net unconnected-(U5-IO1-Pad2)
+pin U5 2 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U5 3 name IO2 unit 1 net unconnected-(U5-IO2-Pad3)
+pin U5 3 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U5 4 name IO3 unit 1 net unconnected-(U5-IO3-Pad4)
+pin U5 4 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U5 5 name IO4 unit 1 net unconnected-(U5-IO4-Pad5)
+pin U5 5 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U5 6 name IO5 unit 1 net unconnected-(U5-IO5-Pad6)
+pin U5 6 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U5 7 name IO6 unit 1 net unconnected-(U5-IO6-Pad7)
+pin U5 7 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U5 8 name GND unit 1 net unconnected-(U5-GND-Pad8)
+pin U5 8 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U6 1 name VDD unit 1 net unconnected-(U6-VDD-Pad1)
+pin U6 1 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U6 2 name IO1 unit 1 net unconnected-(U6-IO1-Pad2)
+pin U6 2 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U6 3 name IO2 unit 1 net unconnected-(U6-IO2-Pad3)
+pin U6 3 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U6 4 name IO3 unit 1 net unconnected-(U6-IO3-Pad4)
+pin U6 4 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U6 5 name IO4 unit 1 net unconnected-(U6-IO4-Pad5)
+pin U6 5 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U6 6 name IO5 unit 1 net unconnected-(U6-IO5-Pad6)
+pin U6 6 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U6 7 name IO6 unit 1 net unconnected-(U6-IO6-Pad7)
+pin U6 7 type = passive @ sch lib-9_no_marks.kicad_sch
+pin U6 8 name GND unit 1 net unconnected-(U6-GND-Pad8)
+pin U6 8 type = passive @ sch lib-9_no_marks.kicad_sch
+sheet / name "" file lib-9_no_marks.kicad_sch uuid /
+source file lib-9_no_marks.kicad_pcb
+source file lib-9_no_marks.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x04 description "Generic connector"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash 4bcd91571f5d22fc
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Fixture:IC8 description "Integrated circuit"
+symbol Fixture:IC8 field Description "Integrated circuit"
+symbol Fixture:IC8 field Reference U
+symbol Fixture:IC8 field Value IC8
+symbol Fixture:IC8 hash 9498f7eedca9d96a
+symbol Fixture:IC8 pin 1 unit 1 body 1 name VDD type passive style line
+symbol Fixture:IC8 pin 2 unit 1 body 1 name IO1 type passive style line
+symbol Fixture:IC8 pin 3 unit 1 body 1 name IO2 type passive style line
+symbol Fixture:IC8 pin 4 unit 1 body 1 name IO3 type passive style line
+symbol Fixture:IC8 pin 5 unit 1 body 1 name IO4 type passive style line
+symbol Fixture:IC8 pin 6 unit 1 body 1 name IO5 type passive style line
+symbol Fixture:IC8 pin 7 unit 1 body 1 name IO6 type passive style line
+symbol Fixture:IC8 pin 8 unit 1 body 1 name GND type passive style line
+symbol Fixture:IC8 units 1
+symbol Fixture:LED description "Light emitting diode"
+symbol Fixture:LED field Description "Light emitting diode"
+symbol Fixture:LED field Reference D
+symbol Fixture:LED field Value LED
+symbol Fixture:LED hash a92ab73583d70616
+symbol Fixture:LED pin 1 unit 1 body 1 name K type passive style line
+symbol Fixture:LED pin 2 unit 1 body 1 name A type passive style line
+symbol Fixture:LED units 1
+symbol Fixture:NMOS description "N-channel MOSFET"
+symbol Fixture:NMOS field Description "N-channel MOSFET"
+symbol Fixture:NMOS field Reference Q
+symbol Fixture:NMOS field Value NMOS
+symbol Fixture:NMOS hash 883e2a594be061c2
+symbol Fixture:NMOS pin 1 unit 1 body 1 name G type passive style line
+symbol Fixture:NMOS pin 2 unit 1 body 1 name S type passive style line
+symbol Fixture:NMOS pin 3 unit 1 body 1 name D type passive style line
+symbol Fixture:NMOS units 1
+symbol Fixture:SCHOTTKY description "Schottky diode"
+symbol Fixture:SCHOTTKY field Description "Schottky diode"
+symbol Fixture:SCHOTTKY field Reference D
+symbol Fixture:SCHOTTKY field Value SCHOTTKY
+symbol Fixture:SCHOTTKY hash 5c30600eb561fe5e
+symbol Fixture:SCHOTTKY pin 1 unit 1 body 1 name K type passive style line
+symbol Fixture:SCHOTTKY pin 2 unit 1 body 1 name A type passive style line
+symbol Fixture:SCHOTTKY units 1
+symbol Fixture:TVS_BI description "Bidirectional TVS diode"
+symbol Fixture:TVS_BI field Description "Bidirectional TVS diode"
+symbol Fixture:TVS_BI field Reference D
+symbol Fixture:TVS_BI field Value TVS_BI
+symbol Fixture:TVS_BI hash bcaf1222afa9daba
+symbol Fixture:TVS_BI pin 1 unit 1 body 1 name A1 type passive style line
+symbol Fixture:TVS_BI pin 2 unit 1 body 1 name A2 type passive style line
+symbol Fixture:TVS_BI units 1
+text F.SilkS 1 at 157.525,96.8 size 1

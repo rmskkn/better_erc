@@ -30,7 +30,7 @@ References used throughout:
 | [`RAIL-1` Power input pins of parts not powered](rail-1.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-2` DC-DC or LDO ref voltage known: find the divider, calculate output, compare with net name or specified voltage ≈ RAIL-3](rail-2.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-3` Net name carries a voltage (e.g. `_3V3`) that is wrong](rail-3.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`RAIL-4` Fixed-output regulator whose MPN voltage differs from the net it feeds (a 3.3 V TLV70233 on `+1V8`) ≈ RAIL-3](rail-4.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`RAIL-4` Fixed-output regulator whose output differs from the voltage stated for the rail it feeds, where the part data or the project file states it (RAIL-3 has the rail name against the part number) ≈ RAIL-3](rail-4.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RAIL-5` Power net with loads but no source: no regulator output, connector, switch, ferrite or 0R from a sourced net (`+5V_F` with nothing feeding it) ≈ RAIL-1](rail-5.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-6` Current-limit resistor (ILIM, ISET, RLIM) vs the limit the design states: recompute from the datasheet formula](rail-6.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`RAIL-7` Feedback divider impedance outside the datasheet range: too high for the FB bias current and noise, too low for the quiescent budget](rail-7.md) | warning | <span class="berc-dot berc-done">●</span> done |
@@ -39,7 +39,7 @@ References used throughout:
 | [`RAIL-10` Switching regulator bootstrap (BST, BOOT) capacitor missing or far from the datasheet value](rail-10.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-11` Feedback divider sensing the wrong node: before a ferrite, filter or switch, so the regulated voltage is not the one the load sees](rail-11.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-12` Conversion ratio vs switching frequency: minimum on-time or maximum duty cycle violated (24 V to 1 V at 2 MHz, 3.3 V from 3.6 V on a buck without 100 % mode)](rail-12.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`RAIL-13` Boost converter output not isolated when disabled: the input reaches the output through the inductor and diode, so "off" is Vin](rail-13.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RAIL-13` Boost converter output not isolated when disabled: the input reaches the output through the inductor and diode, so "off" is Vin](rail-13.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RAIL-14` PGOOD / PG open-drain output without a pull-up, or pulled to a rail that is not up when it is read](rail-14.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RAIL-15` Enable pin tied or driven above its maximum (EN rated 6 V tied to a 12 V Vin), or driven from a rail below its high threshold](rail-15.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-16` Soft-start, compensation or timing pins (SS, COMP, RT, CT) without the parts the datasheet requires](rail-16.md) | error | <span class="berc-dot berc-done">●</span> done |
@@ -47,7 +47,7 @@ References used throughout:
 | [`RAIL-18` Two regulator outputs tied together without a part that allows it (parallel LDOs fight, one sinks)](rail-18.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-19` Analog supply (VDDA, AVDD, VREF+) fed straight from the digital rail without a filter](rail-19.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-20` Reference input (VREF+, REF, VREFIN) without its own decoupling, or sourced from a noisy rail](rail-20.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`RAIL-21` Total output capacitance of a regulator outside its stable range after ceramic DC-bias derating (a 10 µF 0603 at 5 V is about 4 µF), or more than its soft-start and current limit can charge](rail-21.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RAIL-21` Total output capacitance of a regulator outside its stable range after ceramic DC-bias derating (a 10 µF 0603 at 5 V is about 4 µF), or more than its soft-start and current limit can charge](rail-21.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RAIL-22` Inductor value outside the datasheet range for the switching frequency and current](rail-22.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-23` Regulator symbol shared by orderable siblings with different VFB or Vout (0.6 / 0.8 V, 1.8 / 3.3 V): the divider or the net was computed for the other sibling, the MPN decides ≈ RAIL-2, RAIL-4](rail-23.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RAIL-24` Regulator EN pin floating on a part without an internal pull: never starts, or starts at random](rail-24.md) | error | <span class="berc-dot berc-done">●</span> done |

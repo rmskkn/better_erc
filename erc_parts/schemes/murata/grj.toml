@@ -1,0 +1,74 @@
+# Murata GRJ: multilayer ceramic capacitors with soft termination for general purpose (catalog p. 7, series J).
+# The language has no key for the termination.
+[scheme]
+id = "murata.grj"
+version = 1
+maker = "Murata Manufacturing Co., Ltd."
+aliases = ["Murata", "Murata Electronics", "Murata Electronics North America"]
+class = "capacitor.ceramic"
+title = "Murata GRJ soft termination MLCC"
+sources = [
+  { doc = "Murata, Chip Multilayer Ceramic Capacitors for General Purpose catalog (Cat.No.C02E), 18 Jan 2021", url = "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8942/490_Chip_Multilayer_CAT2021_MLCC.pdf", fetched = "2026-12-23", pages = "7-9", note = "Murata's catalog as Digi-Key hosts it" },
+]
+min_stem = "size"
+
+[implies]
+technology = "mlcc"
+series = "GRJ"
+
+[[segment]]
+name = "series"
+literal = "GRJ"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 7 (3)"
+table = { "02" = "01005", "03" = "0201", "08" = "0303", "15" = "0402", "18" = "0603", "21" = "0805", "22" = "1111", "31" = "1206", "32" = "1210", "42" = "1808", "43" = "1812", "52" = "2211", "55" = "2220" }
+
+[[segment]]
+name = "thickness"
+param = "height"
+note = "p. 7 (4)"
+table = { "1" = "0.125mm", "2" = "0.2mm", "3" = "0.3mm", "4" = "0.4mm", "5" = "0.5mm", "6" = "0.6mm", "7" = "0.7mm", "8" = "0.8mm", "9" = "0.85mm", A = "1.0mm", B = "1.25mm", C = "1.6mm", D = "2.0mm", E = "2.5mm", M = "1.15mm", Q = "1.5mm" }
+
+[[segment]]
+name = "dielectric"
+param = "dielectric"
+note = "p. 8 (5); Z7 is X7R with the change given at half the rated voltage"
+table = { "5C" = "C0G", "5G" = "X8G", "7U" = "U2J", "C6" = "X5S", "C7" = "X7S", "C8" = "X6S", "D7" = "X7T", "D8" = "X6T", "E7" = "X7U", "R6" = "X5R", "R7" = "X7R", "Z7" = "X7R" }
+
+[[segment]]
+name = "voltage"
+param = "rated_voltage"
+note = "p. 9 (6), DC"
+table = { "0E" = "2.5V", "0G" = "4V", "0J" = "6.3V", "1A" = "10V", "1C" = "16V", "1E" = "25V", YA = "35V", "1H" = "50V", "1J" = "63V", "2A" = "100V", "2D" = "200V", "2E" = "250V", "2W" = "450V", "2H" = "500V", "2J" = "630V", "3A" = "1kV", "3B" = "1.25kV", "3D" = "2kV", "3F" = "3.15kV" }
+
+[[segment]]
+name = "capacitance"
+param = "capacitance"
+note = "p. 9 (7)"
+code = "eia3"
+unit = "pF"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 9 (8)"
+table = { W = "±0.05pF", B = "±0.1pF", C = "±0.25pF", D = "±0.5pF", F = "±1%", G = "±2%", J = "±5%", K = "±10%", M = "±20%" }
+
+[[segment]]
+name = "spec"
+note = "p. 9 (9)"
+free = { chars = "A-Z0-9", len = 3 }
+
+[[segment]]
+name = "packaging"
+param = "packaging"
+note = "p. 9 (10)"
+table = { L = "reel_7in_embossed", D = "reel_7in_paper", E = "reel_7in_paper", W = "reel_7in_paper", K = "reel_13in_embossed", J = "reel_13in_paper", F = "reel_13in_paper", T = "tray" }
+
+[[example]]
+mpn = "GRJ155R60J106ME11D"
+params = { case_eia = "0402", height = "0.5mm", dielectric = "X5R", rated_voltage = "6.3V", capacitance = "10µF", tolerance = "±20%", packaging = "reel_7in_paper" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

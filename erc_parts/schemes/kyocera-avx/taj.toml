@@ -1,0 +1,60 @@
+# KYOCERA AVX TAJ: solid tantalum capacitors with an MnO2 cathode.
+# The language has no technology word for tantalum with MnO2.
+[scheme]
+id = "kyocera-avx.taj"
+version = 1
+maker = "KYOCERA AVX Components Corporation"
+aliases = ["KYOCERA AVX", "Kyocera AVX", "AVX", "AVX Corporation"]
+class = "capacitor.tantalum"
+title = "KYOCERA AVX TAJ standard tantalum capacitors"
+sources = [
+  { doc = "KYOCERA AVX data sheet: Resin molded solid tantalum chip, TAJ series, TDS-PTNO-0024 Rev 3", url = "https://datasheets.kyocera-avx.com/TAJ.pdf", fetched = "2026-12-23", pages = "1" },
+]
+min_stem = "case"
+
+[implies]
+series = "TAJ"
+
+[[segment]]
+name = "series"
+literal = "TAJ"
+
+[[segment]]
+name = "case"
+param = "case_metric"
+note = "p. 1 and the ratings table"
+table = { A = "3216-18", B = "3528-21", C = "6032-28", D = "7343-31", E = "7343-43", U = "7361-43", V = "7361-38", H = "3528-15", R = "2012-12", T = "3528-12", X = "7343-15", Y = "7343-20" }
+
+[[segment]]
+name = "capacitance"
+param = "capacitance"
+note = "p. 1"
+code = "eia3"
+unit = "pF"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 1"
+table = { K = "±10%", M = "±20%" }
+
+[[segment]]
+name = "voltage"
+param = "rated_voltage"
+note = "p. 1"
+table = { "002" = "2.5V", "004" = "4V", "006" = "6.3V", "010" = "10V", "016" = "16V", "020" = "20V", "025" = "25V", "035" = "35V", "050" = "50V" }
+
+[[segment]]
+name = "packing"
+note = "p. 1"
+table = { R = "Sn, 7 inch reel", S = "Sn, 13 inch reel", A = "Au, 7 inch reel", B = "Au, 13 inch reel", H = "SnPb, 7 inch reel", K = "SnPb, 13 inch reel" }
+
+[[segment]]
+name = "suffix"
+note = "p. 1"
+table = { NJ = "standard suffix" }
+
+[[example]]
+mpn = "TAJC106M035RNJ"
+params = { case_metric = "6032-28", capacitance = "10µF", tolerance = "±20%", rated_voltage = "35V" }
+source = "data sheet p. 1, how to order"

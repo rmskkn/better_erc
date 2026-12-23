@@ -1,0 +1,12 @@
+[docs]
+SLRS027T = "Texas Instruments ULN2002A, ULN2003A, ULN2003AI, ULN2004A, SLRS027T, March 2025"
+
+[[part]]
+name = "ULN2003A"
+match = ["ULN2002A*", "ULN2003A*", "ULN2004A*", "ULQ2003A*", "ULQ2004A*"]
+
+[[part.pin]]
+names = ["1C", "2C", "3C", "4C", "5C", "6C", "7C", "O1", "O2", "O3", "O4", "O5", "O6", "O7"]
+abs_max = { volts = 50.0 }
+current_max = 0.5
+doc = "SLRS027T section 5.1 p. 4, peak collector current"

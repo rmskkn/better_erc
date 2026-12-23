@@ -1,0 +1,81 @@
+# What better_erc finds on leak-3_spare_pins.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board leak-3_spare_pins"]
+
+[[finding]]
+check = "CLK-15"
+subjects = ["net /NRST", "pin U1.7", "pin U2.7", "pin U3.7", "pin U5.7"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /NRST", "pin U1.7", "pin U2.7", "pin U3.7", "pin U5.7"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST", "pin U1.7", "pin U2.7", "pin U3.7", "pin U5.7"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3", "part U5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "LEAK-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SHORT-7"
+subjects = ["net /IO_A", "pin U2.8", "pin U3.8"]
+
+[[finding]]
+check = "SHORT-7"
+subjects = ["net /IO_B", "pin U2.9", "pin U3.9"]
+
+[[finding]]
+check = "SHORT-7"
+subjects = ["net /IO_C", "pin U2.14", "pin U3.12"]
+
+[[finding]]
+check = "SHORT-7"
+subjects = ["net /NRST", "pin U1.7", "pin U2.7", "pin U3.7", "pin U5.7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /NRST"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.14", "pin U1.46", "pin U1.9"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U3", "pin U3.49"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U5", "pin U5.12", "pin U5.49", "pin U5.8", "pin U5.9"]
+also = ["TEST-1"]

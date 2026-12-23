@@ -1,0 +1,63 @@
+# Vishay TNPW e3: thin film flat chip resistors, automotive grade, 0201 to 1210.
+[scheme]
+id = "vishay.tnpw"
+version = 1
+maker = "Vishay"
+aliases = ["Vishay Beyschlag", "Vishay Dale"]
+class = "resistor.chip"
+title = "Vishay TNPW e3 thin film chip resistors"
+sources = [
+  { doc = "Vishay data sheet: Automotive grade TNPW e3 high stability thin film flat chip resistors, document 28758 (10 Apr 2026)", url = "https://www.vishay.com/docs/28758/tnpw_e3.pdf", fetched = "2026-12-23", pages = "1-2, 4" },
+]
+min_stem = "size"
+
+[implies]
+technology = "thin_film"
+series = "TNPW"
+aec_q200 = "yes"
+
+[[segment]]
+name = "series"
+literal = "TNPW"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 4"
+table = { "0201" = "0201", "0402" = "0402", "0603" = "0603", "0805" = "0805", "1206" = "1206", "1210" = "1210" }
+
+[[segment]]
+name = "resistance"
+param = "resistance"
+note = "p. 4"
+code = "rkm"
+digits = 4
+letters = { R = 0, K = 3, M = 6 }
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 4"
+table = { B = "±0.1%", D = "±0.5%", F = "±1%" }
+
+[[segment]]
+name = "tcr"
+param = "tcr"
+note = "p. 4"
+table = { H = "±50ppm/K", E = "±25ppm/K", X = "±15ppm/K", Y = "±10ppm/K" }
+
+[[segment]]
+name = "packaging_code"
+note = "p. 4"
+table = { ED = "reel ET7", EA = "reel ET1", EC = "reel ET6" }
+
+[[segment]]
+name = "special"
+optional = true
+note = "p. 4: 0H single lot date code"
+free = { chars = "A-Z0-9", len = { min = 1, max = 2 } }
+
+[[example]]
+mpn = "TNPW12061K32DEEA"
+params = { case_eia = "1206", resistance = "1.32kΩ", tolerance = "±0.5%", tcr = "±25ppm/K" }
+source = "data sheet p. 4, part number"

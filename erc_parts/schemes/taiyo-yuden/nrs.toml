@@ -1,0 +1,60 @@
+# Taiyo Yuden NRS: wire-wound ferrite power inductors, part numbers up to 2023.
+[scheme]
+id = "taiyo-yuden.nrs"
+version = 1
+maker = "TAIYO YUDEN CO., LTD."
+aliases = ["Taiyo Yuden"]
+class = "inductor.power"
+title = "Taiyo Yuden NRS wire-wound power inductors"
+sources = [
+  { doc = "Taiyo Yuden spec sheet NRS5030T100MMGJ", url = "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/413/NRS5030T100MMGJ_SS.pdf", fetched = "2026-12-23", pages = "1", note = "as Digi-Key hosts it" },
+  { doc = "Taiyo Yuden spec sheet LSXND5050XAT100MMG: wire-wound ferrite power inductors LSXB/LSXN/LSXP, previous number NRS5030T100MMGJ", url = "https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=LSXND5050XAT100MMG", fetched = "2026-12-23", pages = "1" },
+]
+min_stem = "size"
+
+[implies]
+series = "NRS"
+
+[[segment]]
+name = "series"
+literal = "NRS"
+
+[[segment]]
+name = "size"
+note = "spec sheet for 5030"
+table = { "5030" = "4.9 x 4.9 x 3.1 mm", "6028" = "as listed" }
+
+[[segment]]
+name = "packaging"
+table = { T = "taping" }
+
+[[segment]]
+name = "inductance"
+param = "inductance"
+code = "eia3"
+unit = "µH"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+table = { M = "±20%" }
+
+[[segment]]
+name = "suffix"
+note = "not decoded"
+free = { chars = "A-Z", len = 3 }
+
+[[example]]
+mpn = "NRS5030T100MMGJ"
+params = { inductance = "10µH", tolerance = "±20%" }
+source = "spec sheet"
+
+[[example]]
+mpn = "NRS5030T3R3MMGJ"
+params = { inductance = "3.3µH", tolerance = "±20%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "NRS6028T220MMGJ"
+params = { inductance = "22µH", tolerance = "±20%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

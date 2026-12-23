@@ -15,6 +15,7 @@ pub mod mpn;
 #[cfg(feature = "mx3")]
 pub mod mx3;
 pub mod refresh;
+pub mod series;
 pub mod source;
 
 pub use board::BoardMpns;

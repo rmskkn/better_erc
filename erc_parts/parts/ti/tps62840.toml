@@ -9,6 +9,9 @@ match = ["TPS6284[0129]*"]
 vin = { min = 1.8, max = 6.5, doc = "SLVSEC6D section 7.3 p. 6" }
 vin_abs_max = { max = 7.0, doc = "SLVSEC6D section 7.1 p. 6" }
 frequency = { typ = 1.8e6, doc = "SLVSEC6D section 7.5 p. 8, forced PWM" }
+switch_limit = { min = 1.0, typ = 1.2, max = 1.4, doc = "SLVSEC6D section 7.5 p. 8, high-side switch" }
+input_cap_effective = { min = 1e-6, typ = 4.7e-6, doc = "SLVSEC6D section 7.3 p. 6" }
+output_cap_effective = { min = 3e-6, typ = 10e-6, max = 40e-6, doc = "SLVSEC6D section 7.3 p. 6" }
 iout_max = { max = 0.75, doc = "SLVSEC6D p. 1" }
 
 [[part.pin]]

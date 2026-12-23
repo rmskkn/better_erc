@@ -1,7 +1,7 @@
 //! Rails and grounds, the first layer of the power structure (NET-5, architecture §1.4): which nets carry power,
 //! which are grounds, what voltage a rail's name gives, how grounds join into groups, and the switching nodes of
-//! converters (NET-6), which are neither. Sources, the power tree and power states come later (NET-5 full, NET-8);
-//! these rules stay as their first layer.
+//! converters (NET-6), which are neither. The sources ([`crate::feed`]), the power tree ([`crate::power_tree`])
+//! and the power states ([`crate::power_states`]) build on it.
 //!
 //! A net is a rail or a ground by up to three signals, each kept as a [`Fact`] with its rule:
 //!
@@ -745,6 +745,11 @@ const POWER_WORDS: &[(&str, RailKind)] = &[
     ("+V", RailKind::Supply),
 ];
 
+/// Words that name the way back of a supply (`VIN_RTN`, `24V_RETURN`): no rail, and no ground by the name alone, as
+/// a transistor, a shunt or an isolation barrier may be between it and the ground. `RET` is left out: `VDD_RET` is a
+/// retention supply.
+const RETURN_WORDS: &[&str] = &["RTN", "RETURN"];
+
 /// The ground word a token is, with its kind
 fn ground_word(t: &str) -> Option<GroundKind> {
     Some(match t {
@@ -862,6 +867,12 @@ pub fn read_name(full: &str, strict: bool) -> NetName {
         };
         out.role = NameRole::Ground(kind);
         return out;
+    }
+    if tokens
+        .iter()
+        .any(|t| RETURN_WORDS.contains(&t.trim_end_matches(|c: char| c.is_ascii_digit())))
+    {
+        return NetName::default();
     }
     let mut role = None;
     let mut voltage = None;
@@ -1059,6 +1070,20 @@ mod tests {
             role("+12V_BOOST"),
             NameRole::Rail(RailKind::Supply),
             "a boost converter's output"
+        );
+    }
+
+    #[test]
+    fn a_supply_return_is_no_rail() {
+        for n in ["/Power/VIN_RTN", "24V_RTN", "+12V_RETURN", "VBUS_RTN1"] {
+            assert_eq!(read_name(n, false), NetName::default(), "{n}");
+        }
+        assert_eq!(role("GND_RTN"), NameRole::Ground(GroundKind::Signal));
+        assert_eq!(role("VIN_RTN_SENSE"), NameRole::Signal);
+        assert_eq!(
+            role("VDD_RET"),
+            NameRole::Rail(RailKind::Supply),
+            "a retention supply"
         );
     }
 

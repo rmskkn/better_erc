@@ -1,0 +1,107 @@
+# What better_erc finds on hs-14_source_side.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board hs-14_source_side"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /B_HPD", "pin J2.18", "pin U6.2"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /C_CAD", "pin J3.13", "pin U7.2"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "HS-14"
+subjects = ["net /A_AUX_N", "net /A_AUX_P", "part J1"]
+
+[[finding]]
+check = "HS-14"
+subjects = ["net /B_AUX_N", "net /B_AUX_P", "part J2"]
+
+[[finding]]
+check = "HS-14"
+subjects = ["net /B_HPD", "part J2"]
+
+[[finding]]
+check = "HS-14"
+subjects = ["net /C_AUX_N", "net /C_AUX_P", "part J3"]
+
+[[finding]]
+check = "HS-14"
+subjects = ["net /C_CAD", "part J3"]
+
+[[finding]]
+check = "HS-14"
+subjects = ["part J1", "pin J1.18"]
+
+[[finding]]
+check = "HS-14"
+subjects = ["part J1", "pin J1.20"]
+
+[[finding]]
+check = "HS-14"
+subjects = ["part J2", "pin J2.20"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /E_S0_N", "pin U5.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /E_S0_P", "pin U5.1"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /B_HPD", "pin U6.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /C_CAD", "pin U7.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C14", "part C21", "part C24", "part C31", "part C34", "part C41", "part C44", "part C51"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R12", "part R21", "part R22", "part R31", "part R41", "part R44", "part R51"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J3.20"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J4.20"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

@@ -75,6 +75,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:c1f09968ed05a919
 ```
 
-RAIL-3 also fires on the test schematics of other checks: `rail-2_divider_output`, `rate-11_supply_range`.
+RAIL-3 also fires on the test schematics of other checks: `rail-2_divider_output`, `rail-4_fixed_output`, `rate-11_supply_range`.
 
 <!-- berc:generated-end -->

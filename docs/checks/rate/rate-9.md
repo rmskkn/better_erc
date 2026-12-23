@@ -50,4 +50,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:416b75dcf13d1900
 ```
 
+RATE-9 also fires on the test schematics of other checks: `rate-29_zero_ohm_current`.
+
 <!-- berc:generated-end -->

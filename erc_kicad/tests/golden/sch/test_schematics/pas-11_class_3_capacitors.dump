@@ -1,0 +1,229 @@
+board pas-11_class_3_capacitors
+label / power +3V3 at 43.18,53.34 net +3V3
+label / power +3V3 at 43.18,93.98 net +3V3
+label / power +3V3 at 43.18,144.78 net +3V3
+label / power +3V3 at 88.9,46.99 net +3V3
+label / power +3V3 at 88.9,97.79 net +3V3
+label / power +3V3 at 88.9,148.59 net +3V3
+label / power +5V at 43.18,43.18 net +5V
+label / power +5V at 43.18,48.26 net +5V
+label / power +5V at 114.3,46.99 net +5V
+label / power +12V at 152.4,46.99 net +12V
+label / power +12V at 177.8,46.99 net +12V
+label / power GND at 43.18,45.72 net GND
+label / power GND at 43.18,96.52 net GND
+label / power GND at 43.18,147.32 net GND
+label / power GND at 88.9,54.61 net GND
+label / power GND at 88.9,105.41 net GND
+label / power GND at 88.9,156.21 net GND
+label / power GND at 114.3,54.61 net GND
+label / power GND at 152.4,54.61 net GND
+label / power GND at 177.8,54.61 net GND
+nc / at 43.18,50.8 pin U1 4
+nc / at 43.18,99.06 pin U2 3
+nc / at 43.18,149.86 pin U3 3
+net +3V3 class = Default @ sch pas-11_class_3_capacitors.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch pas-11_class_3_capacitors.kicad_sch note "effective net class"
+net +5V kind power
+net +12V class = Default @ sch pas-11_class_3_capacitors.kicad_sch note "effective net class"
+net +12V kind power
+net GND class = Default @ sch pas-11_class_3_capacitors.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-NC-Pad4) class = Default @ sch pas-11_class_3_capacitors.kicad_sch note "effective net class"
+net unconnected-(U1-NC-Pad4) kind unconnected
+net unconnected-(U2-SDO-Pad3) class = Default @ sch pas-11_class_3_capacitors.kicad_sch note "effective net class"
+net unconnected-(U2-SDO-Pad3) kind unconnected
+net unconnected-(U3-SDO-Pad3) class = Default @ sch pas-11_class_3_capacitors.kicad_sch note "effective net class"
+net unconnected-(U3-SDO-Pad3) kind unconnected
+part C1 field Dielectric = Y5V @ sch pas-11_class_3_capacitors.kicad_sch
+part C1 field Value = 10u @ sch pas-11_class_3_capacitors.kicad_sch
+part C1 flag dnp = no @ sch pas-11_class_3_capacitors.kicad_sch
+part C1 flag exclude_from_sim = no @ sch pas-11_class_3_capacitors.kicad_sch
+part C1 flag in_bom = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part C1 flag on_board = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 9a110001-0000-4000-8000-000000000016 line 134 at 88.9,50.8 rot 0
+part C1 value = text 10u @ sch pas-11_class_3_capacitors.kicad_sch note "from the Value field"
+part C2 field Dielectric = X7R @ sch pas-11_class_3_capacitors.kicad_sch
+part C2 field Value = 1u @ sch pas-11_class_3_capacitors.kicad_sch
+part C2 flag dnp = no @ sch pas-11_class_3_capacitors.kicad_sch
+part C2 flag exclude_from_sim = no @ sch pas-11_class_3_capacitors.kicad_sch
+part C2 flag in_bom = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part C2 flag on_board = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 9a110001-0000-4000-8000-000000000023 line 157 at 114.3,50.8 rot 0
+part C2 value = text 1u @ sch pas-11_class_3_capacitors.kicad_sch note "from the Value field"
+part C3 field Dielectric = Z5U @ sch pas-11_class_3_capacitors.kicad_sch
+part C3 field Value = 100n @ sch pas-11_class_3_capacitors.kicad_sch
+part C3 flag dnp = no @ sch pas-11_class_3_capacitors.kicad_sch
+part C3 flag exclude_from_sim = no @ sch pas-11_class_3_capacitors.kicad_sch
+part C3 flag in_bom = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part C3 flag on_board = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 9a110001-0000-4000-8000-000000000039 line 204 at 88.9,101.6 rot 0
+part C3 value = text 100n @ sch pas-11_class_3_capacitors.kicad_sch note "from the Value field"
+part C4 field Dielectric = Z5U @ sch pas-11_class_3_capacitors.kicad_sch
+part C4 field Value = 100n @ sch pas-11_class_3_capacitors.kicad_sch
+part C4 flag dnp = no @ sch pas-11_class_3_capacitors.kicad_sch
+part C4 flag exclude_from_sim = no @ sch pas-11_class_3_capacitors.kicad_sch
+part C4 flag in_bom = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part C4 flag on_board = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 9a110001-0000-4000-8000-000000000055 line 251 at 88.9,152.4 rot 0
+part C4 value = text 100n @ sch pas-11_class_3_capacitors.kicad_sch note "from the Value field"
+part C5 field Dielectric = Y5V @ sch pas-11_class_3_capacitors.kicad_sch
+part C5 field Value = 47u @ sch pas-11_class_3_capacitors.kicad_sch
+part C5 flag dnp = no @ sch pas-11_class_3_capacitors.kicad_sch
+part C5 flag exclude_from_sim = no @ sch pas-11_class_3_capacitors.kicad_sch
+part C5 flag in_bom = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part C5 flag on_board = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid 9a110001-0000-4000-8000-000000000069 line 296 at 177.8,50.8 rot 0
+part C5 value = text 47u @ sch pas-11_class_3_capacitors.kicad_sch note "from the Value field"
+part J1 field Value = SUPPLY @ sch pas-11_class_3_capacitors.kicad_sch
+part J1 flag dnp = no @ sch pas-11_class_3_capacitors.kicad_sch
+part J1 flag exclude_from_sim = no @ sch pas-11_class_3_capacitors.kicad_sch
+part J1 flag in_bom = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part J1 flag on_board = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 9a110001-0000-4000-8000-000000000062 line 274 at 152.4,50.8 rot 0
+part J1 value = text SUPPLY @ sch pas-11_class_3_capacitors.kicad_sch note "from the Value field"
+part U1 field Value = TLV75533PDBV @ sch pas-11_class_3_capacitors.kicad_sch
+part U1 flag dnp = no @ sch pas-11_class_3_capacitors.kicad_sch
+part U1 flag exclude_from_sim = no @ sch pas-11_class_3_capacitors.kicad_sch
+part U1 flag in_bom = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part U1 flag on_board = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part U1 lib Regulator_Linear:TLV755xxPDBV sheet / symbol Regulator_Linear:TLV755xxPDBV
+part U1 unit 1 sheet / uuid 9a110001-0000-4000-8000-000000000001 line 94 at 50.8,50.8 rot 0
+part U1 value = text TLV75533PDBV @ sch pas-11_class_3_capacitors.kicad_sch note "from the Value field"
+part U2 field Value = SENSOR @ sch pas-11_class_3_capacitors.kicad_sch
+part U2 flag dnp = no @ sch pas-11_class_3_capacitors.kicad_sch
+part U2 flag exclude_from_sim = no @ sch pas-11_class_3_capacitors.kicad_sch
+part U2 flag in_bom = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part U2 flag on_board = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part U2 lib Logic_Fixture:SENSOR sheet / symbol Logic_Fixture:SENSOR
+part U2 unit 1 sheet / uuid 9a110001-0000-4000-8000-000000000030 line 180 at 50.8,101.6 rot 0
+part U2 value = text SENSOR @ sch pas-11_class_3_capacitors.kicad_sch note "from the Value field"
+part U3 field Value = SENSOR @ sch pas-11_class_3_capacitors.kicad_sch
+part U3 flag dnp = no @ sch pas-11_class_3_capacitors.kicad_sch
+part U3 flag exclude_from_sim = no @ sch pas-11_class_3_capacitors.kicad_sch
+part U3 flag in_bom = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part U3 flag on_board = yes @ sch pas-11_class_3_capacitors.kicad_sch
+part U3 lib Logic_Fixture:SENSOR sheet / symbol Logic_Fixture:SENSOR
+part U3 unit 1 sheet / uuid 9a110001-0000-4000-8000-000000000046 line 227 at 50.8,152.4 rot 0
+part U3 value = text SENSOR @ sch pas-11_class_3_capacitors.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +3V3
+pin C1 1 type = passive @ sch pas-11_class_3_capacitors.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch pas-11_class_3_capacitors.kicad_sch
+pin C2 1 name "" unit 1 net +5V
+pin C2 1 type = passive @ sch pas-11_class_3_capacitors.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch pas-11_class_3_capacitors.kicad_sch
+pin C3 1 name "" unit 1 net +3V3
+pin C3 1 type = passive @ sch pas-11_class_3_capacitors.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch pas-11_class_3_capacitors.kicad_sch
+pin C4 1 name "" unit 1 net +3V3
+pin C4 1 type = passive @ sch pas-11_class_3_capacitors.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch pas-11_class_3_capacitors.kicad_sch
+pin C5 1 name "" unit 1 net +12V
+pin C5 1 type = passive @ sch pas-11_class_3_capacitors.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch pas-11_class_3_capacitors.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +12V
+pin J1 1 type = passive @ sch pas-11_class_3_capacitors.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch pas-11_class_3_capacitors.kicad_sch
+pin U1 1 name IN unit 1 net +5V
+pin U1 1 type = power_in @ sch pas-11_class_3_capacitors.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch pas-11_class_3_capacitors.kicad_sch
+pin U1 3 name EN unit 1 net +5V
+pin U1 3 type = input @ sch pas-11_class_3_capacitors.kicad_sch
+pin U1 4 name NC unit 1 nc net unconnected-(U1-NC-Pad4)
+pin U1 4 type = no_connect @ sch pas-11_class_3_capacitors.kicad_sch
+pin U1 5 name OUT unit 1 net +3V3
+pin U1 5 type = power_out @ sch pas-11_class_3_capacitors.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch pas-11_class_3_capacitors.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch pas-11_class_3_capacitors.kicad_sch
+pin U2 3 name SDO unit 1 nc net unconnected-(U2-SDO-Pad3)
+pin U2 3 type = output @ sch pas-11_class_3_capacitors.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch pas-11_class_3_capacitors.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch pas-11_class_3_capacitors.kicad_sch
+pin U3 3 name SDO unit 1 nc net unconnected-(U3-SDO-Pad3)
+pin U3 3 type = output @ sch pas-11_class_3_capacitors.kicad_sch
+sheet / name "" file pas-11_class_3_capacitors.kicad_sch uuid /
+source file pas-11_class_3_capacitors.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 0711e142aa29a066
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Logic_Fixture:SENSOR description "Digital sensor, test symbol"
+symbol Logic_Fixture:SENSOR field Description "Digital sensor, test symbol"
+symbol Logic_Fixture:SENSOR field Reference U
+symbol Logic_Fixture:SENSOR field Value SENSOR
+symbol Logic_Fixture:SENSOR hash 5ceac19611f4c951
+symbol Logic_Fixture:SENSOR pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Logic_Fixture:SENSOR pin 2 unit 1 body 1 name GND type power_in style line
+symbol Logic_Fixture:SENSOR pin 3 unit 1 body 1 name SDO type output style line
+symbol Logic_Fixture:SENSOR units 1
+symbol Regulator_Linear:TLV755xxPDBV description "Linear regulator, test symbol"
+symbol Regulator_Linear:TLV755xxPDBV field Description "Linear regulator, test symbol"
+symbol Regulator_Linear:TLV755xxPDBV field Reference U
+symbol Regulator_Linear:TLV755xxPDBV field Value TLV755xxPDBV
+symbol Regulator_Linear:TLV755xxPDBV hash 19fbec2abe729e46
+symbol Regulator_Linear:TLV755xxPDBV pin 1 unit 1 body 1 name IN type power_in style line
+symbol Regulator_Linear:TLV755xxPDBV pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:TLV755xxPDBV pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Linear:TLV755xxPDBV pin 4 unit 1 body 1 name NC type no_connect style line
+symbol Regulator_Linear:TLV755xxPDBV pin 5 unit 1 body 1 name OUT type power_out style line
+symbol Regulator_Linear:TLV755xxPDBV units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

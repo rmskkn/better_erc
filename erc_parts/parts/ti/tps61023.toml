@@ -4,10 +4,15 @@ SLVSF14B = "Texas Instruments TPS61023, SLVSF14B, August 2020"
 [[part]]
 name = "TPS61023"
 match = ["TPS61023*"]
+light_load_skips = { is = true, doc = "SLVSF14B section 7.4 p. 10, power-save mode" }
+load_disconnect = { is = true, doc = "SLVSF14B section 7.3.2 p. 9" }
 
 [part.figures]
 vin = { min = 0.5, max = 5.5, doc = "SLVSF14B table 6.5 p. 5" }
 vin_abs_max = { max = 7.0, doc = "SLVSF14B table 6.1 p. 4" }
+switch_limit = { min = 2.7, typ = 3.7, doc = "SLVSF14B table 6.5 p. 5, valley of the inductor current" }
+input_cap_effective = { min = 1e-6, typ = 4.7e-6, doc = "SLVSF14B table 6.3 p. 4" }
+output_cap_effective = { min = 4e-6, typ = 10e-6, max = 1000e-6, doc = "SLVSF14B table 6.3 p. 4" }
 uvlo = { typ = 0.4, max = 0.5, doc = "SLVSF14B table 6.5 p. 5, VIN falling" }
 vfb = { min = 0.58, typ = 0.595, max = 0.61, doc = "SLVSF14B table 6.5 p. 5, PWM mode" }
 

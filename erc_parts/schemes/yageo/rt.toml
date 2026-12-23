@@ -1,0 +1,76 @@
+# Yageo RT: thin film high precision, high stability chip resistors, 0100 to 2512.
+# Not covered yet: the E-192 values, on request only (p. 5 note 2), read as outside the series.
+[scheme]
+id = "yageo.rt"
+version = 1
+maker = "YAGEO"
+aliases = ["Yageo Corporation", "Phycomp"]
+class = "resistor.chip"
+title = "Yageo RT thin film high precision chip resistors"
+sources = [
+  { doc = "Yageo data sheet: Thin film chip resistors RT series, product specification V.17 (12 Feb 2026)", url = "https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L", fetched = "2026-12-23", pages = "2" },
+]
+min_stem = "size"
+
+[implies]
+technology = "thin_film"
+series = "RT"
+
+[[segment]]
+name = "series"
+literal = "RT"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 2 (1)"
+table = { "0100" = "01005", "0201" = "0201", "0402" = "0402", "0603" = "0603", "0805" = "0805", "1206" = "1206", "1210" = "1210", "2010" = "2010", "2512" = "2512" }
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 2 (2)"
+table = { L = "±0.01%", P = "±0.02%", W = "±0.05%", B = "±0.1%", C = "±0.25%", D = "±0.5%", F = "±1%" }
+
+[[segment]]
+name = "packing"
+note = "p. 2 (3)"
+table = { R = "paper taping reel", K = "embossed taping reel" }
+
+[[segment]]
+name = "tcr"
+param = "tcr"
+note = "p. 2 (4)"
+table = { A = "±5ppm/K", B = "±10ppm/K", C = "±15ppm/K", D = "±25ppm/K", E = "±50ppm/K" }
+
+[[segment]]
+name = "reel"
+note = "p. 2 (5): 7W is a power grade and a reel in one code, so the reel sets no parameter"
+table = { "07" = "7 inch", "10" = "10 inch", "13" = "13 inch", "7W" = "7 inch, high power (1 W for 2512)" }
+
+[[segment]]
+name = "resistance"
+param = "resistance"
+note = "p. 2 (6)"
+code = "rkm"
+series = ["E24", "E96"]
+
+[[segment]]
+name = "default"
+note = "p. 2 (7): system default code"
+literal = "L"
+
+[[example]]
+mpn = "RT0603DRE0756RL"
+params = { case_eia = "0603", tolerance = "±0.5%", tcr = "±50ppm/K", resistance = "56Ω" }
+source = "data sheet p. 2, ordering example"
+
+[[example]]
+mpn = "RT0603BRD0715KL"
+params = { case_eia = "0603", tolerance = "±0.1%", tcr = "±25ppm/K", resistance = "15kΩ" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "RT0402BRD071K5L"
+params = { case_eia = "0402", tolerance = "±0.1%", tcr = "±25ppm/K", resistance = "1.5kΩ" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

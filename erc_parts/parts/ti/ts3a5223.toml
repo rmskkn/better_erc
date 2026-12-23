@@ -14,7 +14,8 @@ names = ["COM1", "COM2", "NO1", "NO2", "NC1", "NC2"]
 supply = "VCC"
 abs_max = { volts = 4.3 }
 operating_max = { of_supply = 1.0 }
-doc = "SCDS339B tables 6.1 and 6.3 p. 4"
+fail_safe = false
+doc = "SCDS339B tables 6.1 and 6.3 p. 4, section 10 p. 13: VCC on before NO, NC and COM"
 
 [[part.pin]]
 names = ["SEL1", "SEL2"]

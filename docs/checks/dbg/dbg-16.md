@@ -42,6 +42,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: one LED on a free GPIO, ideally one with a timer output
 ```
 
-DBG-16 also fires on the test schematics of other checks: `dbg-5_silent_flags`, `logic-7_open_drain`.
+DBG-16 also fires on the test schematics of other checks: `dbg-5_silent_flags`, `logic-7_open_drain`, `pas-41_wasted_precision`.
 
 <!-- berc:generated-end -->

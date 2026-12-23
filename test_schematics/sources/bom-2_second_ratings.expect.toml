@@ -1,0 +1,45 @@
+# What better_erc finds on bom-2_second_ratings.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-11"
+subjects = ["part C1", "part C10", "part C18", "part C19", "part C2", "part C3", "part C4", "part C5", "part C6", "part C7", "part C8", "part C9"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board bom-2_second_ratings"]
+
+[[finding]]
+check = "BOM-2"
+subjects = ["part C5", "part C6"]
+
+[[finding]]
+check = "BOM-3"
+subjects = ["part C9"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-11"
+subjects = ["net +3V3", "part C1", "part C11", "part C12", "part C13", "part C18", "part C19", "part C2", "part C3", "part C4", "part C5", "part C6", "part C8", "part C9"]
+
+[[finding]]
+check = "DEC-11"
+subjects = ["net +3V3", "part C1", "part C14", "part C15", "part C16", "part C17", "part C18", "part C19", "part C2", "part C3", "part C4", "part C5", "part C6", "part C8", "part C9"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

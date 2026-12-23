@@ -85,4 +85,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:79fbf1f0022a0804
 ```
 
+SER-17 also fires on the test schematics of other checks: `pas-15_capacitors_that_reverse`.
+
 <!-- berc:generated-end -->

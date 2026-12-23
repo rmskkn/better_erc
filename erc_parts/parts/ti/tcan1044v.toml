@@ -6,6 +6,7 @@ name = "TCAN1044V"
 match = ["TCAN1044V*"]
 
 [part.figures]
+bus_short_current = { max = 0.115, doc = "SLLSFG2 electrical characteristics p. 6, dominant, -15 V to 40 V" }
 data_rate_max = { max = 8e6, doc = "SLLSFG2 section 8.1 p. 14" }
 
 [[part.pin]]

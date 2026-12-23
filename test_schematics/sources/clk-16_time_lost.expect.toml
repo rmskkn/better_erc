@@ -33,6 +33,10 @@ check = "DEC-1"
 subjects = ["net /+5V"]
 
 [[finding]]
+check = "LEAK-3"
+subjects = ["part U1"]
+
+[[finding]]
 check = "PIN-1"
 subjects = ["net /+5V", "pin J1.1"]
 

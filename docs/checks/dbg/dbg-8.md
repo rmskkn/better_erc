@@ -43,6 +43,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a DNM (or fitted) 10 kΩ to the reader's IO rail, and a test point
 ```
 
-DBG-8 also fires on the test schematics of other checks: `conn-15_debug_pinouts`, `conn-19_high_voltage_next_to_logic`, `dbg-5_silent_flags`, `drv-9_relay_flyback`, `eth-6_ref_clk_direction`, `io-15_no_connect_flag`, `io-15_open_drain_flags`, `io-8_fet_switched_pull`, `io-8_internal_pulls`, `io-8_series_pull`, `io-8_switched_pull`, `logic-6_pin_currents`, `logic-7_fan_tach`, `logic-7_mcu_open_drain_receiver`, `logic-7_open_drain`, `logic-8_polarity`, `rail-14_power_good_pull_ups`.
+DBG-8 also fires on the test schematics of other checks: `conn-15_debug_pinouts`, `conn-19_high_voltage_next_to_logic`, `dbg-5_silent_flags`, `drv-9_relay_flyback`, `eth-6_ref_clk_direction`, `io-13_pulled_into_reset`, `io-15_no_connect_flag`, `io-15_open_drain_flags`, `io-8_fet_switched_pull`, `io-8_internal_pulls`, `io-8_series_pull`, `io-8_switched_pull`, `logic-6_pin_currents`, `logic-7_fan_tach`, `logic-7_mcu_open_drain_receiver`, `logic-7_open_drain`, `logic-8_polarity`, `rail-14_power_good_pull_ups`, `rate-18_load_current`.
 
 <!-- berc:generated-end -->

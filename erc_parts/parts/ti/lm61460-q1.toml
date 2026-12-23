@@ -8,6 +8,7 @@ match = ["LM61460A*"]
 [part.figures]
 vin = { min = 3.0, max = 36.0, doc = "SNVSB70F table 8.3 p. 5, after start-up" }
 vin_abs_max = { max = 42.0, doc = "SNVSB70F table 8.1 p. 5" }
+switch_limit = { min = 8.9, typ = 10.3, max = 11.5, doc = "SNVSB70F table 8.5 p. 7, high-side switch at a low duty cycle" }
 iout_max = { max = 6.0, doc = "SNVSB70F table 8.3 p. 5" }
 vfb = { min = 0.99, typ = 1.0, max = 1.01, doc = "SNVSB70F table 8.5 p. 7, nominal value p. 32" }
 feedback_bias = { typ = 10e-9, doc = "SNVSB70F table 8.5 p. 7" }

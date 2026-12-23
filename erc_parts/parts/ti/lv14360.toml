@@ -4,11 +4,13 @@ SNVSAZ1A = "Texas Instruments LV14360, SNVSAZ1A, September 2020"
 [[part]]
 name = "LV14360"
 match = ["LV14360*"]
+light_load_skips = { is = true, doc = "SNVSAZ1A section 8.3.3 p. 11, sleep mode" }
 
 [part.figures]
 vin = { min = 4.3, max = 60.0, doc = "SNVSAZ1A table 7.3 p. 4" }
 vin_abs_max = { max = 65.0, doc = "SNVSAZ1A table 7.1 p. 4" }
 vfb = { min = 0.746, typ = 0.75, max = 0.754, doc = "SNVSAZ1A table 7.5 p. 6, 25 °C" }
+switch_limit = { min = 3.8, typ = 4.75, max = 5.7, doc = "SNVSAZ1A table 7.5 p. 6, 25 °C" }
 iout_max = { max = 3.0, doc = "SNVSAZ1A p. 1" }
 feedback_bottom = { min = 10e3, max = 100e3, doc = "SNVSAZ1A p. 12" }
 frequency_resistor = { min = 2.2e10, typ = 2.5e10, max = 2.66e10, doc = "SNVSAZ1A table 8-1 p. 13 and 14, 11 kΩ to 133 kΩ" }
@@ -41,7 +43,9 @@ doc = "SNVSAZ1A tables 7.1 and 7.3 p. 4"
 names = ["SS"]
 abs_max = { volts = 5.0 }
 operating_max = { volts = 3.0 }
-doc = "SNVSAZ1A tables 7.1 and 7.3 p. 4"
+source_current = { typ = 3e-6, doc = "SNVSAZ1A table 7.5 p. 5, 25 °C" }
+ramp_end = 0.75
+doc = "SNVSAZ1A tables 7.1 and 7.3 p. 4, ramp to VREF section 8.3.7 p. 13"
 
 [[part.pin]]
 names = ["RT/SYNC"]
@@ -56,6 +60,12 @@ kind = "capacitor"
 to = { pin = "SW" }
 value = { typ = 0.1e-6, doc = "SNVSAZ1A p. 3" }
 doc = "SNVSAZ1A p. 3"
+
+[[part.required.select]]
+param = "dielectric"
+any = ["class1", "class2"]
+says = "must be a high-quality ceramic type with an X7R or X5R grade dielectric for temperature stability"
+doc = "SNVSAZ1A p. 20, bootstrap capacitor selection"
 
 [[part.required]]
 pins = ["SS"]

@@ -8,7 +8,11 @@ name = "STM32F072"
 match = ["STM32F072*"]
 
 [part.figures]
+dac_load_cap = { max = 50e-12, doc = "DS9826 table 60 p. 88, buffer on" }
+dac_load_ohms = { min = 5e3, doc = "DS9826 table 60 p. 88, buffer on, to ground; 25 kΩ to the supply" }
+dac_out_ohms = { max = 15e3, doc = "DS9826 table 60 p. 88, buffer off" }
 low_speed_gm_crit = { min = 1.0e-6, max = 5.0e-6, doc = "AN2867 table 5 p. 25, low to high drive" }
+osc_gm = { min = 10e-3, doc = "DS9826 table 39 p. 68, at startup" }
 usb_pull_up = { typ = 0.0, doc = "AN4879 table 3 p. 4, embedded" }
 usb_series_resistor = { typ = 0.0, doc = "AN4879 section 4 p. 19, matching impedance embedded" }
 

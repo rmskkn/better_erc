@@ -77,6 +77,10 @@ check = "DEC-1"
 subjects = ["net /+3V3"]
 
 [[finding]]
+check = "LEAK-3"
+subjects = ["part U5"]
+
+[[finding]]
 check = "MUX-7"
 subjects = ["net /CAN3_RX", "net /USB_D+", "part U3"]
 

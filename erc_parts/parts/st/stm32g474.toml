@@ -1,5 +1,6 @@
 [docs]
 DS12288 = "STMicroelectronics STM32G474, DS12288 Rev. 6"
+ES0430 = "STMicroelectronics STM32G471xx/473xx/474xx/483xx/484xx device errata, ES0430 Rev 10, November 2026"
 
 [[part]]
 name = "STM32G474"
@@ -7,8 +8,12 @@ match = ["STM32G474*"]
 
 [part.figures]
 clock_error_can = { max = 0.02, doc = "DS12288 table 43 p. 120, drift over temperature" }
+dac_load_cap = { max = 50e-12, doc = "DS12288 table 74 p. 153, buffer on" }
+dac_load_ohms = { min = 5e3, doc = "DS12288 table 74 p. 153, buffer on, to ground; 25 kΩ to the supply" }
+dac_out_ohms = { min = 9.6e3, typ = 11.7e3, max = 13.8e3, doc = "DS12288 table 74 p. 153, buffer off" }
 frequency_in = { min = 4e6, max = 48e6, doc = "DS12288 table 41 p. 117" }
 low_speed_gm_crit = { min = 0.5e-6, max = 2.7e-6, doc = "DS12288 table 42 p. 119, low to high drive" }
+osc_gm_crit = { max = 1.5e-3, doc = "DS12288 table 41 p. 117, at startup" }
 reset_delay = { typ = 250e-6, max = 400e-6, doc = "DS12288 table 19 p. 85, tRSTTEMPO" }
 usb_pull_up = { typ = 0.0, doc = "DS12288 table 92 p. 179, embedded" }
 usb_series_resistor = { typ = 0.0, doc = "DS12288 table 92 note 4 p. 179, matching impedance embedded" }
@@ -99,8 +104,30 @@ pull = { side = "up", ohms = { min = 25e3, typ = 40e3, max = 55e3, doc = "DS1228
 doc = "DS12288 table 58 p. 133"
 
 [[part.required]]
+pins = ["VDD"]
+kind = "capacitor"
+to = "ground"
+value = { typ = 4.7e-6, doc = "DS12288 figure 16 p. 81, one of 4.7 µF beside 100 nF at each pin" }
+doc = "DS12288 figure 16 p. 81, one of 4.7 µF beside 100 nF at each pin"
+
+[[part.required]]
+pins = ["VDDA"]
+kind = "capacitor"
+to = "ground"
+value = { typ = 1e-6, doc = "DS12288 figure 16 p. 81, 1 µF beside 10 nF" }
+doc = "DS12288 figure 16 p. 81, 1 µF beside 10 nF"
+
+[[part.required]]
 pins = ["VREF+"]
 kind = "capacitor"
 to = "ground"
 value = { typ = 1e-6, doc = "DS12288 figure 16 p. 81, 1 µF beside 100 nF" }
 doc = "DS12288 figure 16 p. 81, 1 µF beside 100 nF"
+
+[[part.erratum]]
+id = "2.2.8"
+match = ["STM32G474??[TU]*"]
+when = { beside_crystal = { crystal = ["PC14", "PC15"], signal = ["PC13"] } }
+effect = "each edge on it disturbs the 32 kHz oscillator, and the clock runs wrong"
+fix = "a signal on it that keeps its level while the crystal runs, or another pin for the signal"
+doc = "ES0430 section 2.2.8 p. 10"

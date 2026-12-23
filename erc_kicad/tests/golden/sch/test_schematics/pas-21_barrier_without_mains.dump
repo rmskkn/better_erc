@@ -1,0 +1,131 @@
+board pas-21_barrier_without_mains
+label / local VISO at 109.22,48.26 net /VISO
+label / local VISO at 203.2,46.99 net /VISO
+label / power +5V at 43.18,48.26 net +5V
+label / power +5V at 93.98,48.26 net +5V
+label / power GND at 43.18,50.8 net GND
+label / power GND at 93.98,50.8 net GND
+label / power GND at 152.4,46.99 net GND
+label / power GND_ISO at 109.22,50.8 net GND_ISO
+label / power GND_ISO at 152.4,54.61 net GND_ISO
+label / power GND_ISO at 203.2,54.61 net GND_ISO
+net +5V class = Default @ sch pas-21_barrier_without_mains.kicad_sch note "effective net class"
+net +5V kind power
+net /VISO class = Default @ sch pas-21_barrier_without_mains.kicad_sch note "effective net class"
+net /VISO kind named
+net GND class = Default @ sch pas-21_barrier_without_mains.kicad_sch note "effective net class"
+net GND kind power
+net GND_ISO class = Default @ sch pas-21_barrier_without_mains.kicad_sch note "effective net class"
+net GND_ISO kind power
+part C1 field Mpn1 = GRM31BR73A102KW01L @ sch pas-21_barrier_without_mains.kicad_sch
+part C1 field Value = 1n @ sch pas-21_barrier_without_mains.kicad_sch
+part C1 flag dnp = no @ sch pas-21_barrier_without_mains.kicad_sch
+part C1 flag exclude_from_sim = no @ sch pas-21_barrier_without_mains.kicad_sch
+part C1 flag in_bom = yes @ sch pas-21_barrier_without_mains.kicad_sch
+part C1 flag on_board = yes @ sch pas-21_barrier_without_mains.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid a5210002-0000-4000-8000-000000000020 line 137 at 152.4,50.8 rot 0
+part C1 value = text 1n @ sch pas-21_barrier_without_mains.kicad_sch note "from the Value field"
+part J1 field Value = Supply @ sch pas-21_barrier_without_mains.kicad_sch
+part J1 flag dnp = no @ sch pas-21_barrier_without_mains.kicad_sch
+part J1 flag exclude_from_sim = no @ sch pas-21_barrier_without_mains.kicad_sch
+part J1 flag in_bom = yes @ sch pas-21_barrier_without_mains.kicad_sch
+part J1 flag on_board = yes @ sch pas-21_barrier_without_mains.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid a5210002-0000-4000-8000-000000000001 line 83 at 50.8,50.8 rot 0
+part J1 value = text Supply @ sch pas-21_barrier_without_mains.kicad_sch note "from the Value field"
+part R1 field Value = 1k @ sch pas-21_barrier_without_mains.kicad_sch
+part R1 flag dnp = no @ sch pas-21_barrier_without_mains.kicad_sch
+part R1 flag exclude_from_sim = no @ sch pas-21_barrier_without_mains.kicad_sch
+part R1 flag in_bom = yes @ sch pas-21_barrier_without_mains.kicad_sch
+part R1 flag on_board = yes @ sch pas-21_barrier_without_mains.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid a5210002-0000-4000-8000-000000000027 line 160 at 203.2,50.8 rot 0
+part R1 value = text 1k @ sch pas-21_barrier_without_mains.kicad_sch note "from the Value field"
+part U1 field Value = Iso_DCDC_Test @ sch pas-21_barrier_without_mains.kicad_sch
+part U1 flag dnp = no @ sch pas-21_barrier_without_mains.kicad_sch
+part U1 flag exclude_from_sim = no @ sch pas-21_barrier_without_mains.kicad_sch
+part U1 flag in_bom = yes @ sch pas-21_barrier_without_mains.kicad_sch
+part U1 flag on_board = yes @ sch pas-21_barrier_without_mains.kicad_sch
+part U1 lib Converter_DCDC:Iso_DCDC_Test sheet / symbol Converter_DCDC:Iso_DCDC_Test
+part U1 unit 1 sheet / uuid a5210002-0000-4000-8000-000000000008 line 105 at 101.6,50.8 rot 0
+part U1 value = text Iso_DCDC_Test @ sch pas-21_barrier_without_mains.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net GND
+pin C1 1 type = passive @ sch pas-21_barrier_without_mains.kicad_sch
+pin C1 2 name "" unit 1 net GND_ISO
+pin C1 2 type = passive @ sch pas-21_barrier_without_mains.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +5V
+pin J1 1 type = passive @ sch pas-21_barrier_without_mains.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch pas-21_barrier_without_mains.kicad_sch
+pin R1 1 name "" unit 1 net /VISO
+pin R1 1 type = passive @ sch pas-21_barrier_without_mains.kicad_sch
+pin R1 2 name "" unit 1 net GND_ISO
+pin R1 2 type = passive @ sch pas-21_barrier_without_mains.kicad_sch
+pin U1 1 name +VIN unit 1 net +5V
+pin U1 1 type = power_in @ sch pas-21_barrier_without_mains.kicad_sch
+pin U1 2 name -VIN unit 1 net GND
+pin U1 2 type = power_in @ sch pas-21_barrier_without_mains.kicad_sch
+pin U1 3 name -VOUT unit 1 net GND_ISO
+pin U1 3 type = power_out @ sch pas-21_barrier_without_mains.kicad_sch
+pin U1 4 name +VOUT unit 1 net /VISO
+pin U1 4 type = power_out @ sch pas-21_barrier_without_mains.kicad_sch
+sheet / name "" file pas-21_barrier_without_mains.kicad_sch uuid /
+source file pas-21_barrier_without_mains.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash ed260e46fd0fd1bb
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Converter_DCDC:Iso_DCDC_Test description "Isolated DC/DC converter, test symbol"
+symbol Converter_DCDC:Iso_DCDC_Test field Description "Isolated DC/DC converter, test symbol"
+symbol Converter_DCDC:Iso_DCDC_Test field Reference U
+symbol Converter_DCDC:Iso_DCDC_Test field Value Iso_DCDC_Test
+symbol Converter_DCDC:Iso_DCDC_Test hash 3945674f11a0f25d
+symbol Converter_DCDC:Iso_DCDC_Test pin 1 unit 1 body 1 name +VIN type power_in style line
+symbol Converter_DCDC:Iso_DCDC_Test pin 2 unit 1 body 1 name -VIN type power_in style line
+symbol Converter_DCDC:Iso_DCDC_Test pin 3 unit 1 body 1 name -VOUT type power_out style line
+symbol Converter_DCDC:Iso_DCDC_Test pin 4 unit 1 body 1 name +VOUT type power_out style line
+symbol Converter_DCDC:Iso_DCDC_Test units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 4f61469a234b07ab
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:GND_ISO description "Power symbol GND_ISO"
+symbol power:GND_ISO field Description "Power symbol GND_ISO"
+symbol power:GND_ISO field Reference "#PWR"
+symbol power:GND_ISO field Value GND_ISO
+symbol power:GND_ISO hash 395abf7f5faa4733
+symbol power:GND_ISO pin 1 unit 1 body 1 name GND_ISO type power_in style line
+symbol power:GND_ISO units 1 power global
