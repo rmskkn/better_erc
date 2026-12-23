@@ -207,7 +207,10 @@ impl Form<'_> {
             for (name, help, tone, verdict) in gives {
                 let button = ActionButton::new(name, help).tone(tone);
                 let button = button.disabled_because(why_off(verdict));
-                if ui.add(button).clicked() {
+                let button = ui.add(button);
+                // The next item may be open by the second click of a double click: nobody has looked at it
+                let is_repeat = button.double_clicked() || button.triple_clicked();
+                if button.clicked() && !is_repeat {
                     act = Some(Act::Give(verdict));
                 }
             }

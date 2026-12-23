@@ -11,6 +11,7 @@ use egui_kittest::Harness;
 use egui_kittest::kittest::{NodeT, Queryable};
 use std::fmt::Write;
 use std::path::{Path, PathBuf};
+use std::time::{Duration, Instant};
 use ve_app::Layout;
 
 const DESIGN: &str = "i2c-11_device_off_on_live_bus";
@@ -264,6 +265,49 @@ fn a_verdict_goes_on_to_the_next_item() {
     settle(&mut h);
     assert!(is_selected(&h, &nets[at]), "it stays open");
     assert!(is_off(&h, "Take back"));
+}
+
+#[test]
+fn a_double_click_gives_one_verdict() {
+    let options = options(vec![copy(DESIGN, "review-double", "")], layout);
+    // So short a step that both clicks are one double click, however long the write takes
+    let mut h: App = Harness::builder()
+        .with_size(egui::vec2(1300.0, 800.0))
+        .with_step_dt(1e-6)
+        .wgpu()
+        .build_eframe(|cc| BetterErcApp::new(cc, options));
+    let session = h.state().session().clone();
+    let is_given = |r: &ReviewRow| ReviewFilter::Approved.shows(r);
+    let wait = |h: &mut App, is_done: &dyn Fn(&App) -> bool| {
+        let start = Instant::now();
+        while !is_done(h) {
+            assert!(start.elapsed() < Duration::from_secs(60));
+            std::thread::sleep(Duration::from_millis(5));
+            assert!(session.workspace().wait_idle(Duration::from_secs(60)));
+            h.run_steps(2);
+            assert!(session.wait_answers(Duration::from_secs(60)));
+            h.run_steps(2);
+        }
+    };
+    wait(&mut h, &|h| h.query_by_label("Approve").is_some());
+    let nets = rows(&h, Reviewed::Nets);
+    h.get_by_label("Approve").click();
+    h.run_steps(2);
+    wait(&mut h, &|h| is_selected(h, &nets[1]));
+    h.get_by_label("Approve").click();
+    h.run_steps(2);
+    // A verdict by another way after it shows that the click had its time
+    let part = row(&h, Reviewed::Parts, "U2").item.item;
+    let give = ReviewEdit::Give {
+        item: part.clone(),
+        verdict: Verdict::Approved,
+        comment: None,
+        audience: None,
+    };
+    session.apply([Request::Review(part.project, vec![give])]);
+    wait(&mut h, &|h| is_given(&row(h, Reviewed::Parts, "U2")));
+    let given = rows(&h, Reviewed::Nets);
+    assert_eq!(given.iter().filter(|r| is_given(r)).count(), 1);
 }
 
 #[test]
