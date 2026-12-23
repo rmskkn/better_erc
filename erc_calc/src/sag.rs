@@ -16,7 +16,7 @@ use erc_analysis::divider::{Divider, Element};
 use erc_analysis::pins::PinUse;
 use erc_analysis::power_states::{Control, Feed, Level, PowerSource};
 use erc_analysis::power_tree::{Converter, ConverterKind};
-use erc_model::part_data::Level as PinLevel;
+use erc_model::part_data::{Figure as PartFigure, Level as PinLevel};
 use erc_model::{Fact, NetId, PartClass, PartId, PinId, Provenance};
 use std::collections::{BTreeMap, BTreeSet};
 
@@ -109,6 +109,8 @@ pub(crate) struct Stretch {
     /// The net to name it by
     pub net: NetId,
     pub nets: BTreeSet<NetId>,
+    /// The stretch in front of it, by its place in the list; `None` for the supply itself
+    pub from: Option<usize>,
     /// The switches, transistors and diodes from the supply
     pub via: Vec<PartId>,
     /// The voltage lost on the way
@@ -237,6 +239,19 @@ impl<'a> Supplies<'a> {
         self.of.get(&net).copied()
     }
 
+    /// Whether a part takes its supply from a group, or something makes or passes on a supply there. A net that only a
+    /// small resistor joins to a rail, such as that of an LED, is none.
+    pub(crate) fn is_supply(&self, group: usize) -> bool {
+        let cx = &self.cx;
+        let is_fed = |net: &NetId| {
+            cx.power.is_rail(*net)
+                || cx.tree.loads.contains_key(net)
+                || cx.tree.made_by(*net).is_some()
+                || !cx.feeds.sources_on(*net).is_empty()
+        };
+        self.ups[group].is_some() || self.groups[group].iter().any(is_fed)
+    }
+
     pub(crate) fn is_off(&self, group: usize) -> bool {
         let mut nets = self.groups[group].iter();
         nets.any(|n| self.cx.level(*n) == Some(Level::Off))
@@ -263,6 +278,7 @@ impl<'a> Supplies<'a> {
         let mut out = vec![Stretch {
             net: self.name(root),
             nets: self.groups[root].clone(),
+            from: None,
             via: Vec::new(),
             drop: Ok(nothing),
         }];
@@ -283,6 +299,7 @@ impl<'a> Supplies<'a> {
                 out.push(Stretch {
                     net: self.name(next),
                     nets: self.groups[next].clone(),
+                    from: Some(at),
                     via,
                     drop,
                 });
@@ -312,18 +329,23 @@ pub(crate) fn stated(cx: &Circuit, part: PartId, key: &str, unit: Unit) -> Readi
     let what = key.replace('_', " ");
     let figures = cx.data.entries.get(&part).map(|e| &e.data.figures);
     let figure = figures.and_then(|f| f.get(key));
-    let nominal = figure.and_then(|f| f.typ.or(f.max).or(f.min));
-    let (Some(figure), Some(nominal)) = (figure, nominal) else {
-        return Err(Missing::new(format!(
+    let known = figure.and_then(|f| from_figure(format!("{name} {what}"), f, unit));
+    known.ok_or_else(|| {
+        Missing::new(format!(
             "No source states the {what} of {name}: a part file for its MPN can state it as `{key}`."
-        )));
-    };
+        ))
+    })
+}
+
+/// A datasheet figure as an input; `None` for one without a number
+pub(crate) fn from_figure(name: String, figure: &PartFigure, unit: Unit) -> Option<Known> {
+    let nominal = figure.typ.or(figure.max).or(figure.min)?;
     let ends = (figure.min.unwrap_or(nominal), figure.max.unwrap_or(nominal));
     let source = Provenance::Datasheet {
         doc: figure.doc.clone(),
     };
     let spread = Spread::new(ends.0, nominal, ends.1);
-    Ok(Known::input(format!("{name} {what}"), spread, unit, source))
+    Some(Known::input(name, spread, unit, source))
 }
 
 /// The lowest supply voltage that the datasheet recommends for a part
