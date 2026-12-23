@@ -1,5 +1,6 @@
 //! `BAT-4` Primary cell with a path that can charge it
 
+use super::lithium::{names_any, words};
 use crate::meta::*;
 use crate::text::designators;
 use crate::{Ctx, Finding};
@@ -51,26 +52,26 @@ fn primary(text: &str) -> Option<bool> {
     let non_rechargeable = ["NON-RECHARGEABLE", "NON RECHARGEABLE", "NONRECHARGEABLE"]
         .iter()
         .any(|w| text.contains(w));
-    let squeezed: String = text.chars().filter(char::is_ascii_alphanumeric).collect();
+    let words: Vec<&str> = words(&text).collect();
     // A letter code with the cell's size: at least `digits` digits, then a short suffix (`CR123A`, `CR2032H`)
     let coded = |codes: &[&str], digits: usize| {
-        text.split(|c: char| !c.is_ascii_alphanumeric())
-            .any(|word| {
-                codes.iter().any(|code| {
-                    word.strip_prefix(code).is_some_and(|rest| {
-                        let suffix = rest.trim_start_matches(|c: char| c.is_ascii_digit());
-                        rest.len() - suffix.len() >= digits
-                            && suffix.len() <= 3
-                            && suffix.chars().all(|c| c.is_ascii_alphabetic())
-                    })
+        words.iter().any(|word| {
+            codes.iter().any(|code| {
+                word.strip_prefix(code).is_some_and(|rest| {
+                    let suffix = rest.trim_start_matches(|c: char| c.is_ascii_digit());
+                    rest.len() - suffix.len() >= digits
+                        && suffix.len() <= 3
+                        && suffix.chars().all(|c| c.is_ascii_alphabetic())
                 })
             })
+        })
     };
     let rechargeable = (!non_rechargeable && text.contains("RECHARGEABLE"))
         || coded(&["LIR", "ML", "VL", "MS"], 3)
-        || ["LIION", "LITHIUMION", "LIPO", "LIFEPO", "NIMH", "NICD"]
-            .iter()
-            .any(|w| squeezed.contains(w));
+        || names_any(
+            &words,
+            &["LIION", "LITHIUMION", "LIPO", "LIFEPO", "NIMH", "NICD"],
+        );
     if rechargeable {
         Some(false)
     } else if non_rechargeable
@@ -349,6 +350,7 @@ mod tests {
             "Battery_Cell",
             "Single-cell battery",
             "BAT-HLD-001",
+            "Clip-on battery holder",
             "CR",
             "3 V",
         ] {
@@ -358,7 +360,7 @@ mod tests {
 
     #[test]
     fn primary_cells_charged() {
-        // Right: BT3 (its own diode), BT4 (rechargeable), BT5 (no type stated), BT7 (only a divider to ground), BT8
+        // BT9's description says "clip-on", which spells no LiPo. Right: BT3 (its own diode), BT4 (rechargeable), BT5 (no type stated), BT7 (only a divider to ground), BT8
         // (10 MΩ to the rail)
         let found = crate::testing::fingerprints(&super::Bat4, "bat-4_primary_cells");
         assert_eq!(
@@ -367,6 +369,7 @@ mod tests {
                 "BAT-4:net +3V0|part BT2",
                 "BAT-4:net /VB1|part BT1",
                 "BAT-4:net /VB6|part BT6",
+                "BAT-4:net /VB9|part BT9",
             ],
             "{found:?}"
         );

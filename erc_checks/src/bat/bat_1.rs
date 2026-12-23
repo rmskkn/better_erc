@@ -119,12 +119,19 @@ mod tests {
 
     #[test]
     fn bare_cells() {
-        // BT1 on a charger, BT2 and BT3 in series. Right: BT4 (a protector behind 330 Ω), BT5 (its text says it is
-        // protected), BT6 (a primary cell), BT7 (no type stated), J2 (a pack nothing is said of)
+        // BT1 on a charger, BT2 and BT3 in series, BT8 (non-protected), BT10 (an LDO with thermal protection is no
+        // protector), BT11 (without PCM). Right: BT4 (a protector behind 330 Ω), BT5 (its text says it is
+        // protected), BT6 (a primary cell), BT7 and BT9 (no type stated), J2 (a pack nothing is said of)
         let found = fingerprints(&Bat1, SCHEMATIC);
         assert_eq!(
             found,
-            ["BAT-1:part BT1", "BAT-1:part BT2|part BT3"],
+            [
+                "BAT-1:part BT1",
+                "BAT-1:part BT10",
+                "BAT-1:part BT11",
+                "BAT-1:part BT2|part BT3",
+                "BAT-1:part BT8",
+            ],
             "{found:?}"
         );
     }
@@ -147,7 +154,14 @@ mod tests {
         let bare = fingerprints_with(&Bat1, SCHEMATIC, &with_pack("bare"));
         assert_eq!(
             bare,
-            ["BAT-1:part BT1", "BAT-1:part BT2|part BT3", "BAT-1:part J2"],
+            [
+                "BAT-1:part BT1",
+                "BAT-1:part BT10",
+                "BAT-1:part BT11",
+                "BAT-1:part BT2|part BT3",
+                "BAT-1:part BT8",
+                "BAT-1:part J2",
+            ],
             "{bare:?}"
         );
         let protected = fingerprints_with(&Bat1, SCHEMATIC, &with_pack("protected"));
