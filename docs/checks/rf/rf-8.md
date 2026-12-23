@@ -29,7 +29,9 @@
 - A rail within `feed_max` of a pin with `rf_dc` set to `must_block` or `block_or_zero` in the [part database](../../part-database.md#pins) is an error.
 - At a `blocked` pin the rail may not exceed the pin's `abs_max`. This is not judged if the line also conducts to ground, because that divides the voltage.
 - An amplifier that takes its supply through its output (`supplied`) is right.
-- A rail and ground that an RF line connects through less than `short_max` in total are a short, whatever the parts on the line.
+- A rail and ground that an RF line connects through less than `short_max` in total are a short, whatever the parts on the line. Resistance in the line before the two ways part does not count.
+
+The defaults of `feed_max` and `short_max` are chosen values.
 
 A pin without `rf_dc` is not judged. An antenna that is grounded at DC, such as an inverted-F, is not recognized: the schematic does not show it. Check by hand that no antenna supply reaches one, also when a passive antenna replaces an active one.
 

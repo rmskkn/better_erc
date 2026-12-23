@@ -178,7 +178,14 @@ fn shorted_feeds(cx: &Ctx, ports: &[DcPort]) -> Vec<Finding> {
         let (Some(feed), Some(shunt)) = (rail.parts.last(), ground.parts.last()) else {
             continue;
         };
-        let ohms = rail.ohms + ground.ohms;
+        // The line's own resistance up to where the two ways part carries none of the current
+        let shared = rail.parts.iter().zip(&ground.parts);
+        let shared = shared.take_while(|(a, b)| a == b).count();
+        let to_fork = reached
+            .iter()
+            .find(|r| r.parts == rail.parts[..shared])
+            .map_or(0.0, |r| r.ohms);
+        let ohms = rail.ohms + ground.ohms - 2.0 * to_fork;
         if ohms > short_max || !told.insert(((rail.net, *feed), *shunt)) {
             continue;
         }
@@ -223,12 +230,14 @@ mod tests {
     #[test]
     fn dc_at_ports_that_take_none() {
         // L1 feeds a switch, L2 an LNA through the filter inductor, L3 12 V to a receiver that takes 5.5 V, L4 a line
-        // with a shunt inductor to ground. Right: U4 (3.3 V to the same receiver), U5 (a capacitor behind the feed),
-        // U6 (an amplifier supplied over its output), U7 (a capacitor before the shunt inductor)
+        // with a shunt inductor to ground, L12 the same behind a resistor in the line. Right: U4 (3.3 V to the same
+        // receiver), U5 (a capacitor behind the feed), U6 (an amplifier supplied over its output), U7 (a capacitor
+        // before the shunt inductor)
         let found = crate::testing::fingerprints(&super::Rf8, "rf-8_dc_feeds");
         assert_eq!(
             found,
             [
+                "RF-8:part L12|part L13",
                 "RF-8:part L4|part L5",
                 "RF-8:pin U1.5",
                 "RF-8:pin U2.3",
